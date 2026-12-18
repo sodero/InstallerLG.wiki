@@ -32,7 +32,7 @@
 | [IFX_Small](http://aminet.net/util/cdity/IFX_Small.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [IICopier2.0PL](http://aminet.net/util/wb/IICopier2.0PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-wb-iicopier2-0pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.1 |
 | [IMake099c](http://aminet.net/dev/misc/IMake099c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 0.99c (beta) |
-| [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 37.20 |
+| [IOBlixUsr](http://aminet.net/driver/other/IOBlixUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 37.20 |
 | [IOPEditor](http://aminet.net/gfx/3d/IOPEditor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-3d-iopeditor-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [IPmui](http://aminet.net/comm/tcp/IPmui.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-28</sub> | Unknown | 1.0 |
 | [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | 1.1 |
