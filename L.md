@@ -126,7 +126,7 @@
 | [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 0.1.6 |
 | [libxmi](http://aminet.net/dev/lib/libxmi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-lib-libxmi-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.2 |
 | [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
-| [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.17 |
+| [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.17 |
 | [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#comm-mebbs-lineid100-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 1.6 |
 | [loto-francais](http://aminet.net/misc/misc/loto-francais.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#misc-misc-loto-francais-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | freeware,demo only, but you can |
