@@ -572,6 +572,10 @@ ANSIshell/Install, InstallerLG d20775f. Both end alike with nothing installed. C
 
 OnlineStatus_Install/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="comm-ambos-aponlinestatus-expert"></a>APOnlineStatus · Expert
+
+OnlineStatus_Install/InstallAutoPOINT, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-ambos-ap_developer-novice"></a>AP_Developer · Novice
 
 bsp_autopoint/Bsp_AutoPOINT/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alike with nothing installed.
