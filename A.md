@@ -197,7 +197,7 @@
 | [AmiRocket](http://aminet.net/comm/net/AmiRocket.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#comm-net-amirocket-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#comm-net-amirocket-average)</sup><br><sub>2026-12-15</sub> | Unknown | 0.3 |
 | AmiRocket.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amirocket-os3-0-1-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#amirocket-os3-0-1-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | AmiRocket.OS3.0.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amirocket-os3-0-2-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#amirocket-os3-0-2-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
-| AmiSSL-4.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
+| AmiSSL-4.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | [AmiSSL-v5-OS3](http://aminet.net/util/libs/AmiSSL-v5-OS3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 5.27 |
 | AmiSSL-v5-OS3_5.19 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | AmiSSL-v5-OS3_5.20 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
