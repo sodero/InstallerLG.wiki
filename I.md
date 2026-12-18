@@ -38,7 +38,7 @@
 | [IRQuery-1.1](http://aminet.net/comm/tcp/IRQuery-1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | 1.1 |
 | [ISEP](http://aminet.net/util/misc/ISEP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 2.0 |
 | [IT2000](http://aminet.net/game/strat/IT2000.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
-| [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#game-strat-it2000_st-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [IT2000_ST](http://aminet.net/game/strat/IT2000_ST.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#game-strat-it2000_st-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-I#game-strat-it2000_st-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.1 |
 | [ITA1004Config](http://aminet.net/comm/misc/ITA1004Config.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.0 |
 | [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#comm-misc-ita1004daemon-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
