@@ -4,6 +4,10 @@ Notes for the [K](K) table.
 
 KC1.0/Instaluj KC, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="game-role-kc1-0-average"></a>KC1.0 · Average
+
+KC1.0/Instaluj KC, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="game-role-kc-novice"></a>KC · Novice
 
 KC/Instaluj KC, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "KC/KC" in line 16.".

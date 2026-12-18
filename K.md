@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
-| [KC1.0](http://aminet.net/game/role/KC1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#game-role-kc1-0-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
+| [KC1.0](http://aminet.net/game/role/KC1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#game-role-kc1-0-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-K#game-role-kc1-0-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [KC](http://aminet.net/game/role/KC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#game-role-kc-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 2.0 |
 | [KCommodity-ff885](https://ftp.funet.fi/pub/amiga/fish/801-900/ff885/KCommodity.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [KFCDProV25](http://aminet.net/comm/bbs/KFCDProV25.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#comm-bbs-kfcdprov25-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2.5 |
