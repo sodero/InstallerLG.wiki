@@ -888,7 +888,7 @@ Install Accounts, InstallerLG 43e727d. Both finish (rc 0) but leave different re
 
 ### <a name="alpha-accounts-v1-1-expert"></a>Alpha Accounts v1.1 · Expert
 
-Install Accounts, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:Alpha Accounts (dir ----rwed); only in B pkg:Alpha Accounts.info (2811 bytes ----rwed); only in B pkg:Alpha Accounts/Accounts (41508 bytes ----rwed); only in B pkg:Alpha Accounts/Accounts.info (450 bytes ----rw-d); only in B pkg:Alpha Accounts/Budget_Data (dir ----rwed); only in B pkg:Alpha Accounts/Budget_Data/Demo-Budget (9479 bytes ----rwed). Commodore's log ends with "SET: Can't change type of an '@' symbol in line 28.".
+Install Accounts, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "SET: Can't change type of an '@' symbol in line 28." there too, and that cell is PASS by the user's decision (see its note): only in B pkg:Alpha Accounts (dir ----rwed); only in B pkg:Alpha Accounts.info (2811 bytes ----rwed); only in B pkg:Alpha Accounts/Accounts (41508 bytes ----rwed); only in B pkg:Alpha Accounts/Accounts.info (450 bytes ----rw-d); only in B pkg:Alpha Accounts/Budget_Data (dir ----rwed); only in B pkg:Alpha Accounts/Budget_Data/Demo-Budget (9479 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
 ### <a name="alpha-sound-v1-1-novice"></a>Alpha Sound v1.1 · Novice
 
