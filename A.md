@@ -359,7 +359,7 @@
 | [asplit.i386-aros](http://aminet.net/util/cli/asplit.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | 2.03 |
 | [atop](http://aminet.net/util/moni/atop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 1.0.1 |
 | audacious | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#audacious-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| audioevolution4 | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| audioevolution4 | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [avalanche](http://aminet.net/util/arc/avalanche.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 4.1 |
 | [AVL](http://aminet.net/misc/sci/AVL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.00 |
 | [AW-Filter11](http://aminet.net/text/dtp/AW-Filter11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-dtp-aw-filter11-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#text-dtp-aw-filter11-average)</sup><br><sub>2026-12-15</sub> | Unknown | 1.0 |
