@@ -42,7 +42,7 @@ MultiView/Install, InstallerLG 65fa058. Both finish (rc 0) but leave different r
 
 ### <a name="util-sys-2b_mv_os2-expert"></a>2b_mv_os2 · Expert
 
-MultiView/Install, InstallerLG c7cbab5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/FileID.library (25392 bytes ----rwed); only in B System:Locale/Help/MultiView.guide (40385 bytes ----rwed).
+MultiView/Install, InstallerLG c7cbab5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/FileID.library (25392 bytes ----rwed); only in B System:Locale/Help/MultiView.guide (40385 bytes ----rwed). Commodore's log ends with "CONFIRM: Integer or string argument expected in line 1325.".
 
 ### <a name="util-sys-2b_mv_os2_loca-average"></a>2b_mv_os2_loca · Average
 
