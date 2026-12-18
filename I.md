@@ -218,7 +218,7 @@
 | [impyamailssm](http://aminet.net/comm/mail/impyamailssm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.5 |
 | [infoDT39.1](http://aminet.net/util/dtype/infoDT39.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [info](http://aminet.net/util/sys/info.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
-| [info_dt](http://aminet.net/util/dtype/info_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 52.2 |
+| [info_dt](http://aminet.net/util/dtype/info_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 52.2 |
 | [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#comm-mebbs-infoid100-novice)</sup><br><sub>2026-12-15</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown |
 | iodbc | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-I#iodbc-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
