@@ -102,7 +102,7 @@ Herald/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different resu
 
 ### <a name="util-cdity-herald-average"></a>Herald · Average
 
-Herald/Install, InstallerLG c7cbab5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed RAM:T/Notification.log (content 394 -> 394 bytes).
+Herald/Install, InstallerLG c7cbab5. The one difference: changed RAM:T/Notification.log (394 bytes both), a log Herald's own program writes; only the times differ. As at Novice (2026-12-09). PASS set by the user 2026-12-18 (issue #103: "It's a PASS").
 
 ### <a name="util-misc-hexsee-novice"></a>HexSee · Novice
 
