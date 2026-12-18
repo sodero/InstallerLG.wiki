@@ -256,6 +256,10 @@ Tools/MFS/MFS-install, InstallerLG 7373e1d. Both end alike and leave the same re
 
 Tools/MFS/MFS-install, InstallerLG 43e727d. Both end alike and leave the same results.
 
+### <a name="afs-ami-filesafe-pro-v2-4-rev-16-15-expert"></a>AFS - Ami-FileSafe Pro v2.4 Rev 16.15 · Expert
+
+Tools/MFS/MFS-install, InstallerLG c7cbab5. Both end alike and leave the same results.
+
 ### <a name="afs-ami-filesafe-user-v2-2-rev-15-7-novice"></a>AFS - Ami-FileSafe User v2.2 Rev 15.7 · Novice
 
 Tools/MFS/MFS-install, InstallerLG de3896e. Both end alike and leave the same results.
