@@ -266,6 +266,24 @@ Part 6 of 7, InstallerNG/examples/stringformat.installer: PASS. InstallerNG/exam
 
 Part 7 of 7, InstallerNG/examples/sysinfo.installer: PASS. InstallerNG/examples/sysinfo.installer, InstallerLG 45635d4. Both end alike with nothing installed.
 
+### <a name="util-sys-installerng-average"></a>InstallerNG · Average
+
+This package has several install scripts and none is the main one: each of its 7 scripts runs on its own (the user, 2026-12-12): InstallerNG/examples/descent.installer, InstallerNG/examples/functionplugin.installer, InstallerNG/examples/iconpos.installer, InstallerNG/examples/math.installer, InstallerNG/examples/properties.installer, InstallerNG/examples/stringformat.installer, InstallerNG/examples/sysinfo.installer. The cell is PASS only when every one is PASS.
+
+Part 1 of 7, InstallerNG/examples/descent.installer: PASS. InstallerNG/examples/descent.installer, InstallerLG c7cbab5. Both end alike with nothing installed.
+
+Part 2 of 7, InstallerNG/examples/functionplugin.installer: PASS. InstallerNG/examples/functionplugin.installer, InstallerLG c7cbab5. Both end alike with nothing installed.
+
+Part 3 of 7, InstallerNG/examples/iconpos.installer: PASS. InstallerNG/examples/iconpos.installer, InstallerLG c7cbab5. Both end alike with nothing installed.
+
+Part 4 of 7, InstallerNG/examples/math.installer: PASS. InstallerNG/examples/math.installer, InstallerLG c7cbab5. Both end alike with nothing installed.
+
+Part 5 of 7, InstallerNG/examples/properties.installer: PASS. InstallerNG/examples/properties.installer, InstallerLG c7cbab5. Both end alike with nothing installed.
+
+Part 6 of 7, InstallerNG/examples/stringformat.installer: PASS. InstallerNG/examples/stringformat.installer, InstallerLG c7cbab5. Both end alike with nothing installed.
+
+Part 7 of 7, InstallerNG/examples/sysinfo.installer: PASS. InstallerNG/examples/sysinfo.installer, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="interbase-pro-novice"></a>InterBase Pro · Novice
 
 Install InterBase, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
