@@ -32,6 +32,10 @@ HFMounter2_2/Install_HFM, InstallerLG c7cbab5. Both finish (rc 0) but leave diff
 
 HangInThere!/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Games:HangInThere!" in line 19.".
 
+### <a name="game-wb-hit1_0-average"></a>HIT1_0 · Average
+
+HangInThere!/Install, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="comm-www-hlhandler110-novice"></a>HLHandler110 · Novice
 
 Installer, InstallerLG e90b872. Both end alike with nothing installed.
