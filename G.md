@@ -150,7 +150,7 @@
 | [gng](http://aminet.net/comm/www/gng.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.01 |
 | gnumeric | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [golembetademo](http://aminet.net/biz/misc/golembetademo.lha) | Unknown | Unknown | Unknown<sup>[*](Notes-G#biz-misc-golembetademo-average)</sup> | Unknown | Unknown |
-| [goosa](http://aminet.net/dev/misc/goosa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [goosa](http://aminet.net/dev/misc/goosa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [gpatch](http://aminet.net/util/misc/gpatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#util-misc-gpatch-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 3.0 |
 | gqview | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gqview-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [graal2a](http://aminet.net/game/role/graal2a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-role-graal2a-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
