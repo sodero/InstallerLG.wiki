@@ -320,6 +320,10 @@ HDPP2.0/Install_HDPP, InstallerLG 9493985. Both end alike with nothing installed
 
 Heretic2_Deutsch_Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="game-data-heretic2_ger-average"></a>heretic2_ger · Average
+
+Heretic2_Deutsch_Install, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="util-dtype-hguide_hdtc-novice"></a>hguide_hdtc · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
