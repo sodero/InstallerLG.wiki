@@ -100,6 +100,10 @@ HD_Install, InstallerLG 43e727d. Both end alike and leave the same results. Comm
 
 Lib-Install/Lib-Install, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="dev-misc-lib-install-average"></a>Lib-Install · Average
+
+Lib-Install/Lib-Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="game-data-liga05-06-novice"></a>Liga05-06 · Novice
 
 Liga2005-06/Instalar, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TEAM.035" in line 72.".
