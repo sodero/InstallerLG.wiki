@@ -752,6 +752,10 @@ ASpellGUI/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. C
 
 ASpellGUI/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="text-misc-aspellgui-expert"></a>ASpellGUI · Expert
+
+ASpellGUI/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ASpellGUI.guide" in line 16.".
+
 ### <a name="text-misc-aspell-syntax"></a>ASpell · Syntax
 
 Register line 30: the German texts break off in the middle of a string, (set country-text "Welche, so the quotes pair up wrongly from there on and the file ends two ')' short; the Commodore Installer stops at the end of the file too ("Unexpected end of file"). Line 7, two strings after the name in (set intro-text ...), is only an error when executed. Neither installer can run the script; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
