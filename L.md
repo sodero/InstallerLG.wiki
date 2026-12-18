@@ -125,7 +125,7 @@
 | [libtre](http://aminet.net/dev/lib/libtre.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-lib-libtre-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-L#dev-lib-libtre-average)</sup><br><sub>2026-12-19</sub> | Unknown | 0.8.0 |
 | [libuemf-0.1.6](http://aminet.net/dev/lib/libuemf-0.1.6.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 0.1.6 |
 | [libxmi](http://aminet.net/dev/lib/libxmi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-lib-libxmi-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-L#dev-lib-libxmi-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.2 |
-| [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [lightsoff110](http://aminet.net/game/think/lightsoff110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-L#game-think-lightsoff110-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [limpidclock](http://aminet.net/util/wb/limpidclock.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.17 |
 | [lineid100](http://aminet.net/comm/mebbs/lineid100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#comm-mebbs-lineid100-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [lingMUI4](http://aminet.net/util/crypt/lingMUI4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 1.6 |
