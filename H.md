@@ -137,7 +137,7 @@
 | [hdfrequency](http://aminet.net/mus/misc/hdfrequency.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#mus-misc-hdfrequency-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown |
 | [hdpp20](http://aminet.net/util/boot/hdpp20.lha) | PASS<sup>[*](Notes-H#util-boot-hdpp20-syntax)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-H#util-boot-hdpp20-novice)</sup><br><sub>2026-12-12</sub> | N/A | N/A | 2.0 (03-02-1999) |
 | [heretic2_ger](http://aminet.net/game/data/heretic2_ger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#game-data-heretic2_ger-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
-| [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-dtype-hguide_hdtc-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 40.20 |
+| [hguide_hdtc](http://aminet.net/util/dtype/hguide_hdtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-dtype-hguide_hdtc-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 40.20 |
 | hidtouchusbfd | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-H#hidtouchusbfd-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | high speed pascal v1.20 1994 hisoft disk 1 of 2 | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-H#high-speed-pascal-v1-20-1994-hisoft-disk-1-of-2-novice)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown |
 | [hivelyplay](http://aminet.net/mus/play/hivelyplay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#mus-play-hivelyplay-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-08</sub> | Unknown | 1.3 |
