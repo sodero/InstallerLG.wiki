@@ -19,7 +19,7 @@
 | [LMChat](http://aminet.net/comm/tcp/LMChat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.1 |
 | [LOON02](http://aminet.net/game/hint/LOON02.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 1.0 |
 | [LOS_ED](http://aminet.net/game/edit/LOS_ED.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | Unknown |
-| [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#gfx-3d-lw4up060-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 0.95 beta |
+| [LW4UP060](http://aminet.net/gfx/3d/LW4UP060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#gfx-3d-lw4up060-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-L#gfx-3d-lw4up060-average)</sup><br><sub>2026-12-19</sub> | Unknown | 0.95 beta |
 | [LW4UP](http://aminet.net/gfx/3d/LW4UP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#gfx-3d-lw4up-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-L#gfx-3d-lw4up-average)</sup><br><sub>2026-12-19</sub> | Unknown | 0.95 beta |
 | [LaTeX-Hilfe](http://aminet.net/text/tex/LaTeX-Hilfe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#text-tex-latex-hilfe-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown |
 | [LabelDes1_2](http://aminet.net/text/print/LabelDes1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
