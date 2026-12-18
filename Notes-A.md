@@ -52,6 +52,10 @@ A-MaxIV/A-MaxInstall, InstallerLG c7cbab5. The only differences are icons for a 
 
 a-ua1.3demo-install/AUA-Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="comm-ambos-a-ua-expert"></a>A-UA · Expert
+
+a-ua1.3demo-install/AUA-Install, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="a4091-scsi-controller-install-disk-novice"></a>A4091 SCSI Controller Install Disk · Novice
 
 A4091Setup/A4091Setup, InstallerLG e0927c1. Both end alike with nothing installed.
