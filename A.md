@@ -339,7 +339,7 @@
 | apod | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | applogviewer | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [arbor](http://aminet.net/util/dir/arbor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dir-arbor-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4.4 |
-| arcedit | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| arcedit | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#arcedit-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | aspell-dict-cs | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict-cs-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | aspell-dict-en | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict-en-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | aspell-dict-hu | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict-hu-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
