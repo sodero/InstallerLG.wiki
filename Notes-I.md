@@ -436,6 +436,10 @@ imdb3_5/MDB-Install, InstallerLG 7c4dce4. Both Installers stop at the same point
 
 ImperiumHD/Install_Imperium, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Imperium disk in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-113351-pkg-commodore and 20261210-113736-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="util-dtype-infodt39-1-average"></a>infoDT39.1 · Average
+
+infoDataType/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/DataTypes/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/DataTypes/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-mebbs-infoid100-novice"></a>infoid100 · Novice
 
 InfoID/Install_InfoID, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "InfoID" in line 17.".
