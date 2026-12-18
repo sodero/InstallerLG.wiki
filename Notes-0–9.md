@@ -48,6 +48,10 @@ MultiView/Install, InstallerLG c7cbab5. Both finish (rc 0) but leave different r
 
 MultiView/deutsch/Install MultiView, InstallerLG 65fa058. Both end alike with nothing installed.
 
+### <a name="util-sys-2b_mv_os2_loca-expert"></a>2b_mv_os2_loca · Expert
+
+MultiView/deutsch/Install MultiView, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="misc-sci-3d_stars-novice"></a>3D_Stars · Novice
 
 3DStars_Install/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:3DStars.info" in line 111.".
