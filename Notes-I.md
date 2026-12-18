@@ -360,6 +360,10 @@ i2cHost/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Install, InstallerLG 40c3fbf. PASS by design. The script copies its font with (copyfiles (source "icdbfont") (dest "FONTS:") (newname "icdb") (all)), where icdbfont is a drawer holding the font file 11. Commodore's Installer 43.3 ignores (newname) there and copies the drawer's contents as they are ("Copy contents of drawer icdbfont to FONTS:"), giving System:Fonts/11; InstallerLG uses the new name and writes the file as System:Fonts/icdb (both 3144 bytes). Everything else is the same. Neither makes FONTS:icdb/11, which icdb.font needs (a script bug). InstallerLG honours (newname) here on purpose; ignoring it is a bug in Commodore's Installer (decision 2026-12-08).
 
+### <a name="biz-dbase-icdb-average"></a>icdb · Average
+
+Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Fonts/11 (3144 bytes ----rwed); only in B System:Fonts/icdb (3144 bytes ----rwed).
+
 ### <a name="util-arc-icearc150-novice"></a>icearc150 · Novice
 
 IceArc/IceArc_Install, InstallerLG 2e47acd. Both copy IceArc into C: (29480 bytes) and then stop (rc 0) at line 42, the copy of IceArc.guide to the askdir default AmigaGuide:, an assign the rig does not have (the rig cancels the volume requester), leaving the same files.
