@@ -220,6 +220,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Install, InstallerLG 7373e1d. Both end alike with nothing installed.
 
+### <a name="util-sys-installerlg-ppc-morphos-average"></a>InstallerLG.ppc-morphos · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-sys-installerlg-src-novice"></a>InstallerLG.src · Novice
 
 InstallerLG-1.0.3/dist/InstallerLG installer, InstallerLG 570290d. Both end alike with nothing installed.
