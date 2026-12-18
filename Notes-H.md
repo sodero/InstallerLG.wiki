@@ -10,7 +10,7 @@ HDEnv/Install-HDEnv, InstallerLG 0092bb1. Both finish (rc 0) but leave different
 
 ### <a name="util-boot-hdenv14-average"></a>HDEnv14 · Average
 
-HDEnv/Install-HDEnv, InstallerLG c7cbab5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Env/mui/INSTALLERLG.1.prefs (90 bytes ----rw-d).
+HDEnv/Install-HDEnv, InstallerLG c7cbab5. The one difference: only in B System:Env/mui/INSTALLERLG.1.prefs (90 bytes), InstallerLG's MUI settings file (named INSTALLERLG since PR #95), which shows up in System:Env because the script moves ENV: to the disk. As at Novice (2026-12-09, then UNNAMED.1.prefs). PASS set by the user 2026-12-18 (issue #103: "It's a PASS").
 
 ### <a name="mus-edit-hd-rec-novice"></a>HD-Rec · Novice
 
