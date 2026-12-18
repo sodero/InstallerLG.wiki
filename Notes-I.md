@@ -376,6 +376,10 @@ IceArc/IceArc_Install, InstallerLG d20775f. Both end alike and leave the same re
 
 iconv-shared-lib/Install-OS4, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
 
+### <a name="util-libs-iconv_os4-average"></a>iconv_os4 · Average
+
+iconv-shared-lib/Install-OS4, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
+
 ### <a name="gfx-misc-id_v143-novice"></a>id_v143 · Novice
 
 ID/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
