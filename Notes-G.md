@@ -332,6 +332,10 @@ GlobalTrash/InstallGlobalTrash, InstallerLG 0092bb1. Both finish (rc 0) but leav
 
 GloomTrainer/GloomTrainer/Install_GloomTrainer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-gloomtrainer-average"></a>GloomTrainer · Average
+
+GloomTrainer/GloomTrainer/Install_GloomTrainer, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="dev-c-goldice-novice"></a>GolDICE · Novice
 
 GolDICE/Install, InstallerLG 2e47acd. Both end alike with nothing installed.
