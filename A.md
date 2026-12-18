@@ -317,7 +317,7 @@
 | amaya | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#amaya-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [ami2ha-0.3.1](http://aminet.net/comm/tcp/ami2ha-0.3.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 0.3.1 |
 | [ami2ha-0.4](http://aminet.net/comm/tcp/ami2ha-0.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 0.4 |
-| [ami2ha-0.5](http://aminet.net/comm/tcp/ami2ha-0.5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 0.5 |
+| [ami2ha-0.5](http://aminet.net/comm/tcp/ami2ha-0.5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 0.5 |
 | [amicygnix-base](http://aminet.net/misc/x11/amicygnix-base.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amicygnix-base-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#misc-x11-amicygnix-base-average)</sup><br><sub>2026-12-15</sub> | Unknown | 1.7r2 |
 | amicygnix-games | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#amicygnix-games-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | amicygnix-sdk-lite | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#amicygnix-sdk-lite-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
