@@ -296,6 +296,10 @@ Install InterBase, InstallerLG c7cbab5. Both end alike with nothing installed. C
 
 Install InterBase, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="interbase-v1-02-average"></a>InterBase v1.02 · Average
+
+Install InterBase, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="interspread-pro-v1-00-novice"></a>InterSpread Pro v1.00 · Novice
 
 Install InterSpread, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
