@@ -112,6 +112,10 @@ Install_ADMail, InstallerLG 0092bb1. Both end alike and leave the same results. 
 
 Install_ADMail, InstallerLG 43e727d. Both end alike and leave the same results.
 
+### <a name="comm-mail-admail-expert"></a>ADMail · Expert
+
+Install_ADMail, InstallerLG c7cbab5. Both end alike and leave the same results.
+
 ### <a name="gfx-misc-adprorunner1_8-novice"></a>ADProRunner1_8 · Novice
 
 ADProRunner/Install ADProRunner, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ADProRunner" in line 31.".
