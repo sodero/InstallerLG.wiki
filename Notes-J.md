@@ -4,6 +4,10 @@ Notes for the [J](J) table.
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
 
+### <a name="j4th1of3-average"></a>J4th1of3 · Average
+
+Textra120/Textra Installer, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-fido-js_toss102b-novice"></a>JS_Toss102b · Novice
 
 js_tosser/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "JS_Toss" in line 210.".
