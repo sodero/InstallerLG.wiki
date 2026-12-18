@@ -1106,6 +1106,10 @@ Install_AmiTCP, InstallerLG 9493985. Both end alike and leave the same results. 
 
 Install_AmiTCP, InstallerLG 43e727d. Both end alike and leave the same results.
 
+### <a name="amitcp-v4-22-1994-nsdi-cr-netgods-disk-1-of-2-hd-expert"></a>AmiTCP v4.22 1994 NSDi cr NetGods Disk 1 of 2 HD · Expert
+
+Install_AmiTCP, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="amitcp-ip-pro-v4-3-novice"></a>AmiTCP-IP Pro v4.3 · Novice
 
 Install_AmiTCP, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
