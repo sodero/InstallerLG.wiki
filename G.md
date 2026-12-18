@@ -163,7 +163,7 @@
 | [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [guideformat](http://aminet.net/text/edit/guideformat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-guideformat-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [guifront10](http://aminet.net/dev/gui/guifront10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-gui-guifront10-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 37.10 |
+| [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 37.10 |
 | [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 37.10 |
 | [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 37.10 |
 | [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 37.10 |
