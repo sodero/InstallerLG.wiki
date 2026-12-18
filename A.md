@@ -107,7 +107,7 @@
 | APlayer - AccessiblePlayer v2.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#aplayer-accessibleplayer-v2-10-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#aplayer-accessibleplayer-v2-10-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [APrepDL](http://aminet.net/comm/tcp/APrepDL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | 1.3 |
 | [APrint3.2](http://aminet.net/biz/dbase/APrint3.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#biz-dbase-aprint3-2-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-03</sub> | Unknown | Unknown |
-| [ARC32](http://aminet.net/util/misc/ARC32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | 3.2 |
+| [ARC32](http://aminet.net/util/misc/ARC32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | PASS<br><sub>2026-12-18</sub> | 3.2 |
 | [ARCHandler2_0c](http://aminet.net/util/arc/ARCHandler2_0c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-arc-archandler2_0c-novice)</sup><br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [ARTIKELFinder](http://aminet.net/biz/dbase/ARTIKELFinder.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-24</sub> | Unknown | 1.11Demo |
 | [ARTM2_04](http://aminet.net/util/moni/ARTM2_04.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-A#util-moni-artm2_04-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
