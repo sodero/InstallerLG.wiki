@@ -42,7 +42,7 @@
 | [ITA1004Cfg](http://aminet.net/comm/misc/ITA1004Cfg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.1 |
 | [ITA1004Config](http://aminet.net/comm/misc/ITA1004Config.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.0 |
 | [ITA1004Daemon](http://aminet.net/comm/misc/ITA1004Daemon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#comm-misc-ita1004daemon-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
-| [IT_2](http://aminet.net/game/strat/IT_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [IT_2](http://aminet.net/game/strat/IT_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [Ibiza](http://aminet.net/comm/www/Ibiza.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#text-misc-icelandic-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.1 |
 | [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
