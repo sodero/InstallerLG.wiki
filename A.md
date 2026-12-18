@@ -153,7 +153,7 @@
 | AmbianceMC.OS3.0.9.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | AmbianceMC.OS3.0.9.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | AmbianceMC.OS3.0.9.6 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
-| Ami-Back Plus Tools | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#ami-back-plus-tools-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
+| Ami-Back Plus Tools | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#ami-back-plus-tools-average)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#ami-back-plus-tools-expert)</sup><br><sub>2026-12-18</sub> | Unknown |
 | Ami-Back Tools v1.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | Ami-Back Tools v1.02 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | Ami-Back Tools v1.04 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
