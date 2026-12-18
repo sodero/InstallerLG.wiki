@@ -97,7 +97,7 @@
 | Hisoft C v4.0 1997 Hisoft Disk 1 of 7 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.6r |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.6 |
-| [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.0 |
+| [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.0 |
 | [HitTiles2SEreg](http://aminet.net/game/think/HitTiles2SEreg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.1r |
 | [HitTiles2](http://aminet.net/game/think/HitTiles2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [HitUtility](http://aminet.net/util/misc/HitUtility.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
