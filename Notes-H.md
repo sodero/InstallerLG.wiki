@@ -8,6 +8,10 @@ installer_data/Data_Installer, InstallerLG 3705439. Both end alike with nothing 
 
 HDEnv/Install-HDEnv, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Env/mui/UNNAMED.1.prefs (90 bytes ----rw-d). Commodore's log ends with "Interpreter: Executing non-function in line 135.". Cause: both stop at line 135, where (newnam "Startup-sequence.bak") is a typo for (newname ...): Commodore's Installer 43.3 with "Executing non-function", InstallerLG with "Undefined function 'newnam'". The one difference is MUI's prefs file UNNAMED.1.prefs, which InstallerLG, a MUI program, writes to ENV:mui, where the test machine knows it and doesn't count it. Here the script has just moved ENV: to System:Env (lines 84-110, (makeassign "ENV" env)), so the file shows up there. Counted as PASS (the user's decision, 2026-12-09).
 
+### <a name="util-boot-hdenv14-average"></a>HDEnv14 · Average
+
+HDEnv/Install-HDEnv, InstallerLG c7cbab5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Env/mui/INSTALLERLG.1.prefs (90 bytes ----rw-d).
+
 ### <a name="mus-edit-hd-rec-novice"></a>HD-Rec · Novice
 
 HD-Rec_Install/HD-Rec.Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the Software Failure of Tools/RecoverEBit (error 8000000B), a program the script runs, which crashes in both runs. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-175558-pkg-commodore and 20261210-175801-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
