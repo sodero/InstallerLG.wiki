@@ -20,6 +20,10 @@ HD-Rec_Install/HD-Rec.Install, InstallerLG 7c4dce4. Both Installers stop at the 
 
 Install-HF, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "HF1:" in line 11.".
 
+### <a name="game-2play-hf1-average"></a>HF1 · Average
+
+Install-HF, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="game-wb-hit1_0-novice"></a>HIT1_0 · Novice
 
 HangInThere!/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Games:HangInThere!" in line 19.".
