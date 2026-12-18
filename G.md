@@ -161,7 +161,7 @@
 | [gtbtranslatorppc](http://aminet.net/dev/misc/gtbtranslatorppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 2.3 |
 | [guardamy](http://aminet.net/comm/www/guardamy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | Unknown |
 | [guicreator20](http://aminet.net/dev/gui/guicreator20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
-| [guideformat](http://aminet.net/text/edit/guideformat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-guideformat-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| [guideformat](http://aminet.net/text/edit/guideformat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-guideformat-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-G#text-edit-guideformat-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [guifront10](http://aminet.net/dev/gui/guifront10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-gui-guifront10-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 37.10 |
 | [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 37.10 |
