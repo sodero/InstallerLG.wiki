@@ -1166,6 +1166,10 @@ AmigaE_CubicIDE_Addon/Install-English, InstallerLG 43e727d. Both end alike with 
 
 AmigaE_CubicIDE_Addon/Install-English, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="amigagpt_2-12-0-expert"></a>AmigaGPT_2.12.0 · Expert
+
+AmigaGPT/Install-AmigaGPT, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="amigagpt_2-8-0-average"></a>AmigaGPT_2.8.0 · Average
 
 AmigaGPT/Install-AmigaGPT, InstallerLG 43e727d. Both end alike and leave the same results.
