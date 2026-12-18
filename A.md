@@ -308,7 +308,7 @@
 | [aamp](http://aminet.net/comm/www/aamp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aamp-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2.1 |
 | [abcm2ps.i386-aros](http://aminet.net/mus/misc/abcm2ps.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 8.14.11 |
 | abiword | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#abiword-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| ace_ftp | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ace_ftp-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#ace_ftp-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
+| ace_ftp | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ace_ftp-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#ace_ftp-average)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#ace_ftp-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | [afid.i386-aros](http://aminet.net/misc/emu/afid.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.1 |
 | [ahidev_4.16](http://aminet.net/dev/misc/ahidev_4.16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-misc-ahidev_4-16-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#dev-misc-ahidev_4-16-average)</sup><br><sub>2026-12-15</sub> | Unknown | 4.16 |
 | [ahidev_4.18](http://aminet.net/dev/misc/ahidev_4.18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-misc-ahidev_4-18-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#dev-misc-ahidev_4-18-average)</sup><br><sub>2026-12-15</sub> | Unknown | 4.18 |
