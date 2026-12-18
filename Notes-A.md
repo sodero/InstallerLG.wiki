@@ -716,6 +716,10 @@ Install ASM-One V1.20, InstallerLG de3896e. Both end alike with nothing installe
 
 Install ASM-One V1.20, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="asm-one-v1-20-expert"></a>ASM-One v1.20 · Expert
+
+Install ASM-One V1.20, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="asm-one-v1-25-novice"></a>ASM-One v1.25 · Novice
 
 Install ASM-One V1.25, InstallerLG de3896e. Both end alike with nothing installed.
