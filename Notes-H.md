@@ -100,6 +100,10 @@ LionKingAGA/Lion King Install, InstallerLG c7cbab5. Both end alike and leave the
 
 Herald/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/Notification.log (content 394 -> 394 bytes). Cause: the only difference is RAM:T/Notification.log, a file the script does not write (same size, other content), so not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
 
+### <a name="util-cdity-herald-average"></a>Herald · Average
+
+Herald/Install, InstallerLG c7cbab5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed RAM:T/Notification.log (content 394 -> 394 bytes).
+
 ### <a name="util-misc-hexsee-novice"></a>HexSee · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 468 -> 464 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
