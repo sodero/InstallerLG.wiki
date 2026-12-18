@@ -146,7 +146,7 @@
 | [Magic2Morph](http://aminet.net/util/wb/Magic2Morph.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-magic2morph-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
 | [MagicA2024_1_1](http://aminet.net/util/wb/MagicA2024_1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-magica2024_1_1-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.1 |
 | [MagicASL](http://aminet.net/util/libs/MagicASL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | 40.7 |
-| [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [MagicBNS](http://aminet.net/misc/misc/MagicBNS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MagicBNSv1.02](http://aminet.net/misc/misc/MagicBNSv1.02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#misc-misc-magicbnsv1-02-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [MagicCX12](http://aminet.net/util/cdity/MagicCX12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [MagicClockV1.1](http://aminet.net/util/wb/MagicClockV1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
