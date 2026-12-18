@@ -520,6 +520,10 @@ AMarquee/Install_AMarquee, InstallerLG d20775f. The only differences are icons f
 
 AMidi/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="mus-midi-amidi-expert"></a>AMidi · Expert
+
+AMidi/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="mus-play-amodplay-novice"></a>AModPlay · Novice
 
 amodplay/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AModPlay.guide" in line 136.".
