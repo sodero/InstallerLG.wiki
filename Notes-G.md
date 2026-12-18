@@ -300,6 +300,10 @@ GetMail/Install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
 GetNET/Install GetNET, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-thor-getnet22-average"></a>GetNET22 · Average
+
+GetNET/Install GetNET, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="util-misc-getver400-novice"></a>GetVer400 · Novice
 
 GetVer/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 204.".
