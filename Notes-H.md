@@ -136,6 +136,10 @@ Install-HCPPD, InstallerLG 43e727d. The only differences are icons for a (copyfi
 
 Install_HighSpeed_Pascal, InstallerLG 7373e1d. The script sets variables of its own whose names start with @. Commodore's Installer 44.10 (43.3 the same) stops at one of them with "SET: Can't change a reserved name" (line 27) and installs nothing; InstallerLG accepts such names and installs everything. Counted as PASS: InstallerLG is less strict here on purpose (the user's decision, 2026-12-13).
 
+### <a name="high-speed-pascal-2-v1-20-average"></a>High Speed Pascal 2 v1.20 · Average
+
+Install_HighSpeed_Pascal, InstallerLG c7cbab5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Prefs/Env-Archive/HSPascal (dir ----rwed); only in B System:Prefs/Env-Archive/HSPascal.info (628 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_cfg.info (839 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_pas.info (467 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_prefs.info (839 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_project.info (467 bytes ----rw-d); only in B System:Prefs/Env-Archive/HSPascal/def_tool.info (822 bytes ----rw-d); changed System:S/user-startup (content 896 -> 994 bytes); only in B Work:HSPascal (dir ----rwed); only in B Work:HSPascal.info (2811 bytes ----rwed); and 150 more.
+
 ### <a name="dev-hwood-hollywoodplayer-novice"></a>HollywoodPlayer · Novice
 
 Both stop at the same point and leave the same results (1 change, alike in both): at its end the script starts the Hollywood Player on its sample presentation, whose "Hollywood Startup" window (Run, Cancel) waits under both Installers, until the rig's timeout.
