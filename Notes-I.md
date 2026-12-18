@@ -144,6 +144,10 @@ https://morph.zone/modules/newbb_plus/viewtopic.php?forum=9&topic_id=13707&post_
 
 ImageStudioPch/InstallPatch, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="gfx-conv-imagestudiopch-average"></a>ImageStudioPch · Average
+
+ImageStudioPch/InstallPatch, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="gfx-conv-imagestudio_1-novice"></a>ImageStudio_1 · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ImageStudio_1:" in line 72.".
