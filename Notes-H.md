@@ -68,6 +68,10 @@ HTML-Heaven/Install, InstallerLG c7cbab5. The only differences are icons for a (
 
 HTMLreadINSTALL/Install, InstallerLG de3896e. Commodore's Installer ran the script with line 7: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "UnInstall" in line 114.".
 
+### <a name="comm-mail-htmlread-average"></a>HTMLread · Average
+
+HTMLreadINSTALL/Install, InstallerLG c7cbab5. Commodore's Installer ran the script with line 7: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="comm-www-httpresume_pol-novice"></a>HTTPResume_Pol · Novice
 
 httpresume1.9pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "HTTPResume.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/HTTPResume.catalog (4598 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).

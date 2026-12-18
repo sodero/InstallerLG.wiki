@@ -22,7 +22,7 @@
 | [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-H#text-hyper-html-heaven-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
-| [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-mail-htmlread-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1 |
+| [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-mail-htmlread-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-H#comm-mail-htmlread-average)</sup><br><sub>2026-12-18</sub> | Unknown | 1.1 |
 | [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-www-httpresume_pol-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
 | [HTTX](http://aminet.net/comm/www/HTTX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-www-httx-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.0b |
 | [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.4 |
