@@ -153,7 +153,7 @@
 | [hsc-source](http://aminet.net/text/hyper/hsc-source.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#text-hyper-hsc-source-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [hsc](http://aminet.net/text/hyper/hsc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#text-hyper-hsc-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 0.917 |
 | [hsdisk1](http://aminet.net/comm/bbs/hsdisk1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hsdisk1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [hserv](http://aminet.net/comm/www/hserv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 35.0 |
+| [hserv](http://aminet.net/comm/www/hserv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 35.0 |
 | [html-php](http://aminet.net/text/edit/html-php.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#text-edit-html-php-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 3.6 |
 | [html-text](http://aminet.net/text/misc/html-text.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [html_gadget](http://aminet.net/dev/gui/html_gadget.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.2 |
