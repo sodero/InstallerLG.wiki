@@ -108,6 +108,10 @@ Install.KENO, InstallerLG d20775f. Both end alike and leave the same results.
 
 Install.KENO, InstallerLG 9493985. Both end alike and leave the same results.
 
+### <a name="misc-misc-keno-francais-average"></a>keno-francais · Average
+
+Install.KENO, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="disk-cdrom-kl3up-novice"></a>kl3up · Novice
 
 klondike_update/Klondike_Update_Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 18.".
