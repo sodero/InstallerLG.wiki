@@ -137,7 +137,7 @@
 | InstallerLG.ppc-morphos_0.1.0-alpha.37 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | InstallerLG.ppc-morphos_010_alpha20180928 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | InstallerLG.ppc-morphos_010alpha34 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
-| [InstallerLG.src](http://aminet.net/util/sys/InstallerLG.src.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-sys-installerlg-src-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.0.3 |
+| [InstallerLG.src](http://aminet.net/util/sys/InstallerLG.src.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-sys-installerlg-src-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-I#util-sys-installerlg-src-average)</sup><br><sub>2026-12-18</sub> | Unknown | 1.0.3 |
 | InstallerLG.src_0.1.0-alpha.36 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | InstallerLG.src_0.1.0-alpha.37 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | InstallerLG.src_010-alpha | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
