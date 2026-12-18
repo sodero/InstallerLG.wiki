@@ -12,6 +12,10 @@ lcr-i/Install LCR-I, InstallerLG d20775f. The only differences are icons for a (
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order).
 
+### <a name="comm-misc-lcr-p-average"></a>LCR-P · Average
+
+lcr-p/Install LCR-P, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-misc-lcr-t-novice"></a>LCR-T · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order).
