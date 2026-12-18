@@ -136,6 +136,10 @@ Install-Script, InstallerLG 9493985. Both end alike with nothing installed. Comm
 
 Install-Script, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="ae-powereffects-for-arteffect-expert"></a>AE PowerEffects for ArtEffect · Expert
+
+Install-Script, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Alien.pss" in line 30.".
+
 ### <a name="ae-powerpc-effects-for-arteffect-v2-x-novice"></a>AE PowerPC-Effects for ArtEffect v2.x · Novice
 
 Install2-Script, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CaricaturePPC.pss" in line 9.".
