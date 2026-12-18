@@ -88,7 +88,7 @@
 | [LumiPNG](http://aminet.net/util/dtype/LumiPNG.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 50.1 |
 | [LumiPass](http://aminet.net/util/crypt/LumiPass.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-crypt-lumipass-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.5 |
 | [LumiReg](http://aminet.net/util/misc/LumiReg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.4 |
-| [LumiSMB](http://aminet.net/comm/net/LumiSMB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.0 |
+| [LumiSMB](http://aminet.net/comm/net/LumiSMB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [LumiSVG](http://aminet.net/util/dtype/LumiSVG.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 50.1 |
 | [LumiSnap](http://aminet.net/gfx/misc/LumiSnap.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.5 |
 | [LumiTGA](http://aminet.net/util/dtype/LumiTGA.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | 47.1 |
