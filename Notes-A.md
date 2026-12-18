@@ -556,6 +556,10 @@ ANSI-Draw/HD-Install, InstallerLG 570290d. Both end alike with nothing installed
 
 ANSI-Draw/HD-Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="text-edit-ansi-draw_v097-expert"></a>ANSI-Draw_v097 · Expert
+
+ANSI-Draw/HD-Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-misc-ansishll-novice"></a>ANSIshll · Novice
 
 ANSIshell/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/ANSIshell" in line 5.".
