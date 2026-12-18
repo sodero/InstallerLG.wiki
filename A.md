@@ -331,7 +331,7 @@
 | [amilisp](http://aminet.net/dev/lang/amilisp.lha) | Unknown<br><sub>2026-12-18</sub> | N/A<sup>[*](Notes-A#dev-lang-amilisp-novice)</sup> | Unknown | Unknown | 0.13.0 |
 | [amisync](http://aminet.net/comm/net/amisync.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 0.10.5 |
 | amoskittens | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#amoskittens-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#amoskittens-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
-| anc_update | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#anc_update-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| anc_update | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#anc_update-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#anc_update-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | anotice_lite | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | Unknown |
 | aos-iconsupdate5 | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aos-iconsupdate5-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | aos-netsurf-icon | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aos-netsurf-icon-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
