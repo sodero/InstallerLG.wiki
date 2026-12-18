@@ -333,7 +333,7 @@
 | amoskittens | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#amoskittens-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#amoskittens-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | anc_update | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#anc_update-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#anc_update-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | anotice_lite | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | Unknown |
-| aos-iconsupdate5 | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aos-iconsupdate5-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| aos-iconsupdate5 | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aos-iconsupdate5-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#aos-iconsupdate5-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | aos-netsurf-icon | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aos-netsurf-icon-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 0.8.1 |
 | apod | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
