@@ -464,6 +464,10 @@ glib-2.30.1/Install-OS4, InstallerLG de3896e. Both end alike with nothing instal
 
 GMSDev/Install_English, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="dev-misc-gms_dev-average"></a>gms_dev · Average
+
+GMSDev/Install_English, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="biz-misc-golembetademo-average"></a>golembetademo · Average
 
 Was FAIL (2020-07-30): InstallerLG then refused a (choices) embedded in (prompt). Fixed in InstallerLG 28d9774 (2026-12-06): an option nested in another applies to the command around it, as in Commodore's Installer. The archive is gone from Aminet, so it can't be rerun. Unknown (the user's decision, 2026-12-13).
