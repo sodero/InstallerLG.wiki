@@ -76,7 +76,7 @@
 | [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | V2.X |
 | [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#biz-misc-gestion2-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.5 |
 | [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.3 |
-| [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-tcp-getmailv1-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0a |
 | [GetMailv1](http://aminet.net/comm/www/GetMailv1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-www-getmailv1-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.0a |
 | [GetNET22](http://aminet.net/comm/thor/GetNET22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-thor-getnet22-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
