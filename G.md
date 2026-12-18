@@ -68,7 +68,7 @@
 | [GeoWorld-Upd13](http://aminet.net/misc/edu/GeoWorld-Upd13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-edu-geoworld-upd13-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [GeoWorld](http://aminet.net/misc/edu/GeoWorld.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | Unknown |
 | Geografia | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
-| [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.6 |
+| [Geometry_16](http://aminet.net/misc/math/Geometry_16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.6 |
 | [Geoworld-Upd03](http://aminet.net/misc/edu/Geoworld-Upd03.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#misc-edu-geoworld-upd03-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [German](http://aminet.net/text/misc/German.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-misc-german-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | 1.1 |
 | [GestaFacture20](http://aminet.net/biz/misc/GestaFacture20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | V2.X |
