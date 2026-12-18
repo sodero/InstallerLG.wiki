@@ -29,7 +29,7 @@
 | [ACal12](http://aminet.net/util/time/ACal12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-18</sub> | 1.2 |
 | [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#game-hint-acheatboxlight-average)</sup><br><sub>2026-12-14</sub> | Unknown | Version 1.2 |
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-misc-adhelp10-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
-| [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-20</sub> | Unknown | Unknown |
+| [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-20</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | [ADMail](http://aminet.net/comm/mail/ADMail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-mail-admail-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#comm-mail-admail-average)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown |
 | [ADPCM_Package](http://aminet.net/util/pack/ADPCM_Package.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown |
 | ADPro v2.1.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown |
