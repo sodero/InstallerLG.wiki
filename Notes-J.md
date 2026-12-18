@@ -20,6 +20,10 @@ jkffdisp113/JKFFDisp-Install, InstallerLG d20775f. The only differences are icon
 
 js_tosser/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "JS_Toss" in line 210.".
 
+### <a name="comm-fido-js_toss102b-average"></a>JS_Toss102b · Average
+
+js_tosser/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "JS_Toss" in line 210.".
+
 ### <a name="whdload-de-games-jamespond2-novice"></a>JamesPond2 · Novice
 
 JamesPond2Install/Install, InstallerLG 3705439. Cannot be compared on the rig: a WHDLoad game installer. The script runs Which WHDLoad and aborts when WHDLoad is not found, which the rig has not got; with it, the game's disks would be asked for next, which the rig has not got either. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
