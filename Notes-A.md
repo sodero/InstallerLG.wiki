@@ -918,6 +918,10 @@ Install ABTools, InstallerLG de3896e. Both finish (rc 0) but leave different res
 
 Install ABTools, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:C/Assign (content 6272 -> 6272 bytes); changed System:C/Copy (content 8632 -> 8632 bytes). Cause: a virus, as at Novice. This disk image is infected (Hitch Hiker 4.11), and at its end the script runs a program from the disk, as both installers did. The virus then infected the first commands the test machine ran afterwards to record the results, C:Assign and C:Copy (its code varies, so the two sides differ). Both installers installed the same files. Counted as PASS (the user's decisions, 2026-12-12 and 2026-12-15).
 
+### <a name="ami-back-tools-v1-05-expert"></a>Ami-Back Tools v1.05 · Expert
+
+Install ABTools, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:C/Assign (content 6272 -> 6272 bytes); changed System:C/Copy (content 8632 -> 8632 bytes).
+
 ### <a name="ami-back-v2-0f-1-novice"></a>Ami-Back v2.0f.1 · Novice
 
 Install Ami-Back, InstallerLG de3896e. Commodore's Installer ran the script with line 107: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.

@@ -157,7 +157,7 @@
 | Ami-Back Tools v1.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | Ami-Back Tools v1.02 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | Ami-Back Tools v1.04 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
-| Ami-Back Tools v1.05 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ami-back-tools-v1-05-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#ami-back-tools-v1-05-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
+| Ami-Back Tools v1.05 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ami-back-tools-v1-05-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#ami-back-tools-v1-05-average)</sup><br><sub>2026-12-15</sub> | FAIL<sup>[*](Notes-A#ami-back-tools-v1-05-expert)</sup><br><sub>2026-12-18</sub> | Unknown |
 | Ami-Back v2.0f.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ami-back-v2-0f-1-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#ami-back-v2-0f-1-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AmiAirPrint](http://aminet.net/driver/print/AmiAirPrint.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | 1.2 |
 | [AmiAirPrintItaCat](http://aminet.net/driver/print/AmiAirPrintItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | 1.2 |
