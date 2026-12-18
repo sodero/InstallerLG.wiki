@@ -190,7 +190,7 @@
 | [AmiNetXDuo-1.0.0-rc1](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-aminetxduo-1-0-0-rc1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.0.0-rc1 |
 | [AmiNetXDuo-1.0.0-rc3](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-aminetxduo-1-0-0-rc3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.0.0-rc3 |
 | [AmiNetXDuo-1.0.0-rc7](http://aminet.net/comm/net/AmiNetXDuo-1.0.0-rc7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-aminetxduo-1-0-0-rc7-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.0.0-rc7 |
-| [AmiNotis](http://aminet.net/util/wb/AmiNotis.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#util-wb-aminotis-average)</sup><br><sub>2026-12-15</sub> | Unknown | 0.2 |
+| [AmiNotis](http://aminet.net/util/wb/AmiNotis.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#util-wb-aminotis-average)</sup><br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | 0.2 |
 | AmiNotis.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#aminotis-os3-0-1-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AmiOwnCloud](http://aminet.net/comm/net/AmiOwnCloud.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.13 |
 | AmiOwnCloud.OS3.0.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amiowncloud-os3-0-10-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-A#amiowncloud-os3-0-10-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
