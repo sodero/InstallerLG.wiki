@@ -396,6 +396,10 @@ CyberGraphics/Cybershare/CyberGfx_Install, InstallerLG 0092bb1. Both end alike a
 
 CyberGraphics/Cybershare/CyberGfx_Install, InstallerLG 43e727d. Both end alike and leave the same results.
 
+### <a name="misc-amag-am9503_2-expert"></a>AM9503_2 · Expert
+
+CyberGraphics/Cybershare/CyberGfx_Install, InstallerLG c7cbab5. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "drivers/adpro/CyBERgraphics" in line 777.".
+
 ### <a name="misc-amag-am9505_3-novice"></a>AM9505_3 · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Amiga-Magazin-PD:Liesmich" in line 32.".
