@@ -46,7 +46,7 @@
 | LightWave v3.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-L#lightwave-v3-5-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [LimitWhite](http://aminet.net/util/misc/LimitWhite.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | V1.0 |
 | [Ling](http://aminet.net/util/misc/Ling.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-misc-ling-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.5 |
-| [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2.0 |
+| [LocaleCS_main](http://aminet.net/misc/misc/LocaleCS_main.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#misc-misc-localecs_main-novice)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown | 2.0 |
 | [LocaleHR](http://aminet.net/misc/misc/LocaleHR.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6 |
 | [LocalePL20](http://aminet.net/misc/misc/LocalePL20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.0 |
 | [LocalePL_OS39](http://aminet.net/misc/misc/LocalePL_OS39.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#misc-misc-localepl_os39-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.8 |
