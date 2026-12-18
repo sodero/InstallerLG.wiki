@@ -24,6 +24,10 @@ Install-HF, InstallerLG 0092bb1. Both end alike with nothing installed. Commodor
 
 Install-HF, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="disk-misc-hfm2_2-average"></a>HFM2_2 · Average
+
+HFMounter2_2/Install_HFM, InstallerLG c7cbab5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C.info (2811 bytes ----rwed); only in A System:C/.info (2811 bytes ----rwed); only in B System:Locale/Help/deutsch (dir ----rwed); only in B System:Locale/Help/deutsch/HFM.guide (16654 bytes ----rwed); only in B System:Locale/Help/deutsch/HFM.guide.info (1658 bytes ----rwed); changed System:S/user-startup (content 896 -> 945 bytes); only in A System:Storage/DOSDrivers/.info (2811 bytes ----rwed); only in B assign FMS: System:.
+
 ### <a name="game-wb-hit1_0-novice"></a>HIT1_0 · Novice
 
 HangInThere!/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Games:HangInThere!" in line 19.".
