@@ -22,7 +22,7 @@
 | [Klingon-Accent](http://aminet.net/util/libs/Klingon-Accent.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [KlondikeIII_1](http://aminet.net/game/think/KlondikeIII_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-K#game-think-klondikeiii_1-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-K#game-think-klondikeiii_1-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Klotz](http://aminet.net/game/wb/Klotz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | 2.10 (18.02.98) |
-| [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [Kls13762](http://aminet.net/util/misc/Kls13762.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-K#util-misc-kls13762-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Knack116](http://aminet.net/util/arc/Knack116.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 1.16 |
 | [KnowledgeSvr](http://aminet.net/comm/tcp/KnowledgeSvr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.12 |
 | [KnowledgeSvr](http://aminet.net/dev/misc/KnowledgeSvr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.14 |
