@@ -384,6 +384,10 @@ hsc/hsc-Tschak, InstallerLG c7cbab5. Both finish (rc 0) but leave different resu
 
 InstallerScript, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 35.".
 
+### <a name="comm-bbs-hsdisk1-average"></a>hsdisk1 · Average
+
+InstallerScript, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 35.".
+
 ### <a name="text-edit-html-php-novice"></a>html-php · Novice
 
 html-php/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
