@@ -214,7 +214,7 @@
 | [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.6 |
 | [impthmailsyam](http://aminet.net/comm/yam/impthmailsyam.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.2 |
 | [impthuserssm](http://aminet.net/comm/mail/impthuserssm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.5 |
-| [impthusersyam](http://aminet.net/comm/yam/impthusersyam.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.2 |
+| [impthusersyam](http://aminet.net/comm/yam/impthusersyam.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.2 |
 | [impyamailssm](http://aminet.net/comm/mail/impyamailssm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.5 |
 | [infoDT39.1](http://aminet.net/util/dtype/infoDT39.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [info](http://aminet.net/util/sys/info.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
