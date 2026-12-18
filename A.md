@@ -245,7 +245,7 @@
 | AmigaGPT_2.13.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | AmigaGPT_2.16.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | AmigaGPT_2.3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
-| AmigaGPT_2.3.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
+| AmigaGPT_2.3.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | AmigaGPT_2.4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | AmigaGPT_2.5.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | AmigaGPT_2.6.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
