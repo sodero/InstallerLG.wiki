@@ -1062,6 +1062,10 @@ AmiRocket/Install, InstallerLG de3896e. Both end alike with nothing installed.
 
 AmiRocket/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="comm-net-amirocket-expert"></a>AmiRocket · Expert
+
+AmiRocket/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="amirocket-os3-0-1-novice"></a>AmiRocket.OS3.0.1 · Novice
 
 AmiRocket/Install, InstallerLG 9493985. Both end alike with nothing installed.
