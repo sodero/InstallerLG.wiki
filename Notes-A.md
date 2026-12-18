@@ -834,6 +834,10 @@ AWeb_APL_040/Install, InstallerLG de3896e. Both end alike with nothing installed
 
 AWeb_APL_040/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="comm-www-aweb_apl34_full_040-expert"></a>AWeb_APL34_full_040 · Expert
+
+AWeb_APL_040/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-www-aweb_apl34_full_060-novice"></a>AWeb_APL34_full_060 · Novice
 
 AWeb_APL_060/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
