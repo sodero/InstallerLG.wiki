@@ -288,6 +288,10 @@ Part 7 of 7, InstallerNG/examples/sysinfo.installer: PASS. InstallerNG/examples/
 
 Install InterBase, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="interbase-pro-average"></a>InterBase Pro · Average
+
+Install InterBase, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="interbase-v1-02-novice"></a>InterBase v1.02 · Novice
 
 Install InterBase, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
