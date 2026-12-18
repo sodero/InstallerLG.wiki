@@ -25,7 +25,7 @@
 | [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-mail-htmlread-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1 |
 | [HTTPResume_Pol](http://aminet.net/comm/www/HTTPResume_Pol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-www-httpresume_pol-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
 | [HTTX](http://aminet.net/comm/www/HTTX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-www-httx-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.0b |
-| [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.4 |
+| [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.4 |
 | [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2018-10-13</sub> | Unknown | 1.2 |
 | [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.4 |
 | [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.7 |
