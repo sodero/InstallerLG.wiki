@@ -471,3 +471,7 @@ Installa ItaCats, InstallerLG d20775f. Both end alike and leave the same results
 ### <a name="gfx-misc-ivdemo-novice"></a>ivdemo · Novice
 
 Install_IV, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "IV_Install_1.0:Fonts" in line 70.".
+
+### <a name="gfx-misc-ivdemo-average"></a>ivdemo · Average
+
+Install_IV, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "IV_Install_1.0:Fonts" in line 70.".
