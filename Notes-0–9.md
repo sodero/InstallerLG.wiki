@@ -16,6 +16,10 @@ Haracz/Install/Install.script, InstallerLG c7cbab5. Both end alike with nothing 
 
 HfMounterMUI/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Tools/HfMounterMui/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Tools/HfMounterMui/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="disk-misc-2b_hfmountermu-expert"></a>2b_HfMounterMu · Expert
+
+HfMounterMUI/Install, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Tools/HfMounterMui/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Tools/HfMounterMui/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-sys-2b_mv_french-average"></a>2b_mv_french · Average
 
 MultiView/Install MultiView, InstallerLG 65fa058. Both end alike with nothing installed.
