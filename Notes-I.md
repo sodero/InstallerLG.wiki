@@ -152,6 +152,10 @@ ImageStudioPch/InstallPatch, InstallerLG c7cbab5. Both end alike with nothing in
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ImageStudio_1:" in line 72.".
 
+### <a name="gfx-conv-imagestudio_1-average"></a>ImageStudio_1 · Average
+
+Install, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ImageStudio_1:" in line 72.".
+
 ### <a name="util-dopus-install-o55cd-novice"></a>Install-O55CD · Novice
 
 InstallOpus/InstallOpus, InstallerLG 0812e2e. Both end alike with nothing installed.
