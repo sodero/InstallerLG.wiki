@@ -1466,6 +1466,10 @@ AmiCygnix-Base/Install, InstallerLG de3896e. Both end alike with nothing install
 
 AmiCygnix-Base/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="misc-x11-amicygnix-base-expert"></a>amicygnix-base · Expert
+
+AmiCygnix-Base/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="amicygnix-games-novice"></a>amicygnix-games · Novice
 
 AmiCygnix-Games-1.6/Install, InstallerLG 43e727d. Both end alike with nothing installed.
