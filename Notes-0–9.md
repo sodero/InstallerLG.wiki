@@ -28,6 +28,10 @@ Ort/Instaluj, InstallerLG c7cbab5. Both end alike and leave the same results.
 
 MultiView/Install MultiView, InstallerLG 65fa058. Both end alike with nothing installed.
 
+### <a name="util-sys-2b_mv_french-expert"></a>2b_mv_french · Expert
+
+MultiView/Install MultiView, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="util-sys-2b_mv_os2-novice"></a>2b_mv_os2 · Novice
 
 MultiView/Install, InstallerLG d6bb9f9. PASS by design. The package has no Prefs drawer, and line 1338 copies it with (copyfiles (source "Prefs/") (all) (optional nofail) ...). Commodore's Installer 43.3 stops there with "COPYFILES: Problem with source file/drawer "Prefs/"": it stops on every missing (source), with or without nofail (a probe on the rig). InstallerLG skips that copy, as nofail asks, and goes on, so only it copies MultiView.guide to Help: (only in B System:Locale/Help/MultiView.guide, the only difference). Then it stops at line 1374, where a copy without nofail misses Docs/english/MultiViewPrefs.guide (seen with d4ad6bc), an error Commodore's would stop on too. InstallerLG skips a missing (source) with nofail on purpose (decision 2026-12-08).
