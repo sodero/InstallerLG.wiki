@@ -84,6 +84,10 @@ httpresume1.9pl/Install, InstallerLG c7cbab5. The script copies into System:Loca
 
 httx/Install-AWebHTTXPlugin, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-www-httx-average"></a>HTTX · Average
+
+httx/Install-AWebHTTXPlugin, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="game-patch-hd_lion_v_m-novice"></a>Hd_Lion_V_M · Novice
 
 LionKingAGA/Lion King Install, InstallerLG e90b872. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "hf1:" in line 63.".
