@@ -337,7 +337,7 @@
 | aos-netsurf-icon | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aos-netsurf-icon-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [apartee-0.8.1](http://aminet.net/comm/irc/apartee-0.8.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 0.8.1 |
 | apod | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
-| applogviewer | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| applogviewer | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [arbor](http://aminet.net/util/dir/arbor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dir-arbor-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4.4 |
 | arcedit | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | aspell-dict-cs | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict-cs-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
