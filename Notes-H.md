@@ -124,6 +124,10 @@ Install_HiSoft_Basic_2, InstallerLG c7cbab5. Both finish (rc 0) but leave differ
 
 Install_HiSoft_Basic_2, InstallerLG 7373e1d. The script sets variables of its own whose names start with @. Commodore's Installer 44.10 (43.3 the same) stops at one of them with "SET: Can't change a reserved name" (line 51) and installs nothing; InstallerLG accepts such names and installs everything. Counted as PASS: InstallerLG is less strict here on purpose (the user's decision, 2026-12-13).
 
+### <a name="hisoft-basic-v2-00-1994-hisoft-average"></a>HiSoft BASIC v2.00 1994 HiSoft · Average
+
+Install_HiSoft_Basic_2, InstallerLG c7cbab5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/hbasic2.library (53508 bytes ----r-ed); only in B System:Prefs/Env-Archive/HBasic (dir ----rwed); only in B System:Prefs/Env-Archive/HBasic.info (628 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_bas.info (574 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_bh.info (574 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_opts.info (598 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_prefs.info (846 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_project.info (846 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_tool.info (478 bytes ----rw-d); changed System:S/user-startup (content 896 -> 1035 bytes); and 431 more.
+
 ### <a name="hisoft-c-v4-0-novice"></a>HiSoft C++ v4.0 · Novice
 
 Install-HCPPD, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info; RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed); only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
