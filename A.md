@@ -344,7 +344,7 @@
 | aspell-dict-en | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict-en-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#aspell-dict-en-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | aspell-dict-hu | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict-hu-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#aspell-dict-hu-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | aspell-dict-nl | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict-nl-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#aspell-dict-nl-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
-| aspell-dict-pt | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict-pt-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| aspell-dict-pt | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict-pt-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#aspell-dict-pt-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | aspell-dict_dan | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_dan-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | aspell-dict_deu | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_deu-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | aspell-dict_ell | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_ell-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
