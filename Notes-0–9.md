@@ -68,6 +68,10 @@ HD_Install, InstallerLG 7373e1d. Both end alike with nothing installed. Commodor
 
 HD_Install, InstallerLG 65fa058. Both end alike with nothing installed.
 
+### <a name="demo-aga-3ad_mus2-dms-expert"></a>3ad_mus2.dms · Expert
+
+HD_Install, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-4dv292s-novice"></a>4Dv292s · Novice
 
 4D-Demo/4D-BBS Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "4D-BBS_Install:BBS" in line 145.".
