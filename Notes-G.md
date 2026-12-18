@@ -368,6 +368,10 @@ GrabURL/GrabURL_Install, InstallerLG c7cbab5. The only differences are icons for
 
 Greed/Install Greed, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-cnet-greed2_1-average"></a>Greed2_1 · Average
+
+Greed/Install Greed, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="text-hyper-guidetotex-novice"></a>GuideToTeX · Novice
 
 GuideToTeX/Install/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "Can't open file "TEX:config/GuideToDVI.config" in line 522.".

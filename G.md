@@ -106,7 +106,7 @@
 | [Golem](http://aminet.net/biz/misc/Golem.lha) | PASS<sup>[*](Notes-G#biz-misc-golem-syntax)</sup><br><sub>2026-12-13</sub> | N/A<sup>[*](Notes-G#biz-misc-golem-novice)</sup> | N/A | N/A | 1.4 |
 | [GrabURL](http://aminet.net/comm/www/GrabURL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-G#comm-www-graburl-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
 | Graphics Workbench v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
-| [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-cnet-greed2_1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [Greed2_1](http://aminet.net/comm/cnet/Greed2_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-cnet-greed2_1-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-G#comm-cnet-greed2_1-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [GroovyPlayer](http://aminet.net/disk/cdrom/GroovyPlayer.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-05</sub> | Unknown | 1.12 |
 | [Grunch](http://aminet.net/util/misc/Grunch.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-08-10</sub> | Unknown | 2.18 |
 | [GuardAmy_PL](http://aminet.net/comm/www/GuardAmy_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.0 |
