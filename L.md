@@ -111,7 +111,7 @@
 | [lazymines](http://aminet.net/game/think/lazymines.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.2 |
 | [lazymines_mos](http://aminet.net/game/think/lazymines_mos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | 3.2 |
 | lbreakout2_net | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-L#lbreakout2_net-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [lcontrol200](http://aminet.net/util/misc/lcontrol200.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [lexicon-multi](http://aminet.net/text/misc/lexicon-multi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#text-misc-lexicon-multi-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.5 |
 | [lfsb20](http://aminet.net/util/sys/lfsb20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.0 |
 | [lfsystem](http://aminet.net/util/wb/lfsystem.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.1 |
