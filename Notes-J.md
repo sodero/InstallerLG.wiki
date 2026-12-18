@@ -48,6 +48,10 @@ Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
 JASSPA-MEmacs-20091011/Install, InstallerLG 5f12afb. Both end alike with nothing installed.
 
+### <a name="text-edit-jasspa-memacs-average"></a>jasspa-memacs · Average
+
+JASSPA-MEmacs-20091011/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-dtype-jng_dt-novice"></a>jng_dt · Novice
 
 jng_dt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Not counted, known differences (the user, 2026-12-08): System:Devs/DataTypes/JNG.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); System:Devs/DataTypes/MNG.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
