@@ -1170,6 +1170,10 @@ AmigaE_CubicIDE_Addon/Install-English, InstallerLG d20775f. Both end alike with 
 
 AmigaGPT/Install-AmigaGPT, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/Catalogs/slovak (dir ----rwed); only in B System:Locale/Catalogs/slovak/AmigaGPT.catalog (16670 bytes ----rwed).
 
+### <a name="amigagpt_2-11-1-expert"></a>AmigaGPT_2.11.1 · Expert
+
+AmigaGPT/Install-AmigaGPT, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/Catalogs/slovak (dir ----rwed); only in B System:Locale/Catalogs/slovak/AmigaGPT.catalog (11274 bytes ----rwed).
+
 ### <a name="amigagpt_2-12-0-expert"></a>AmigaGPT_2.12.0 · Expert
 
 AmigaGPT/Install-AmigaGPT, InstallerLG d20775f. Both end alike and leave the same results.
