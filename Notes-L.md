@@ -84,6 +84,10 @@ EricUpdate1.5/Install, InstallerLG d20775f. Both end alike with nothing installe
 
 L2Ed-Install/L2Ed-Install, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-edit-lem2leved210rg-average"></a>Lem2LevEd210Rg · Average
+
+L2Ed-Install/L2Ed-Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="biz-dbase-lex_demo-novice"></a>Lex_Demo · Novice
 
 HD_Install, InstallerLG 43e727d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "LEXIKA:Lexika" in line 59.".

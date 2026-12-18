@@ -33,7 +33,7 @@
 | [LegendElvesUpd](http://aminet.net/game/role/LegendElvesUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-role-legendelvesupd-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-L#game-role-legendelvesupd-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.5 |
 | [LegendofElves](http://aminet.net/game/role/LegendofElves.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | 1.5 |
 | [Leggi2V25](http://aminet.net/text/show/Leggi2V25.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 2.0 |
-| [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-edit-lem2leved210rg-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | V2.1 (04-May-98) |
+| [Lem2LevEd210Rg](http://aminet.net/game/edit/Lem2LevEd210Rg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-edit-lem2leved210rg-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-L#game-edit-lem2leved210rg-average)</sup><br><sub>2026-12-19</sub> | Unknown | V2.1 (04-May-98) |
 | Leto v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [Lex_Demo](http://aminet.net/biz/dbase/Lex_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#biz-dbase-lex_demo-novice)</sup><br><sub>2026-12-15</sub> | PASS<br><sub>2020-05-10</sub> | Unknown | 1.0 DEMO |
 | [Lexikon](http://aminet.net/text/misc/Lexikon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | 1.49 |
