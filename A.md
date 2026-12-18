@@ -222,7 +222,7 @@
 | AmiTCP-IP Pro v4.3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amitcp-ip-pro-v4-3-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | AmiTCP-IP v4.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amitcp-ip-v4-1-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | AmiTCP-IP v4.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amitcp-ip-v4-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [AmiTimeKeeper](http://aminet.net/util/cdity/AmiTimeKeeper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.05 |
+| [AmiTimeKeeper](http://aminet.net/util/cdity/AmiTimeKeeper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | 1.05 |
 | [AmiTradeCenter_FR](http://aminet.net/comm/tcp/AmiTradeCenter_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.4 |
 | [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.1 |
 | [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.13 |
