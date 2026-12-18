@@ -1522,6 +1522,10 @@ arcedit/Install, InstallerLG d20775f. The only differences are icons for a (copy
 
 aspell6-cs-20040614-1/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="aspell-dict-cs-expert"></a>aspell-dict-cs · Expert
+
+aspell6-cs-20040614-1/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="aspell-dict-en-novice"></a>aspell-dict-en · Novice
 
 aspell6-en-6.0-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
