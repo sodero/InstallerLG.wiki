@@ -496,6 +496,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 GraphDQ/Install GraphDQ, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "APPLICATIONS:GraphDQ" in line 11.".
 
+### <a name="misc-math-graphdq-average"></a>graphdq · Average
+
+GraphDQ/Install GraphDQ, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="game-patch-gs2000agafix-novice"></a>gs2000AGAfix · Novice
 
 gs2000AGAfix/Install Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.
