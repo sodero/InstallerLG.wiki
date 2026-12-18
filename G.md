@@ -74,7 +74,7 @@
 | [GestaFacture20](http://aminet.net/biz/misc/GestaFacture20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-G#biz-misc-gestafacture20-average)</sup><br><sub>2026-12-18</sub> | Unknown | V2.X |
 | [GestaLivre20](http://aminet.net/biz/misc/GestaLivre20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-G#biz-misc-gestalivre20-average)</sup><br><sub>2026-12-18</sub> | Unknown | V2.X |
 | [GestaStock20](http://aminet.net/biz/misc/GestaStock20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-G#biz-misc-gestastock20-average)</sup><br><sub>2026-12-18</sub> | Unknown | V2.X |
-| [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#biz-misc-gestion2-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.5 |
+| [Gestion2](http://aminet.net/biz/misc/Gestion2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#biz-misc-gestion2-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-G#biz-misc-gestion2-average)</sup><br><sub>2026-12-18</sub> | Unknown | 1.5 |
 | [GetIcon](http://aminet.net/util/wb/GetIcon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.3 |
 | [GetLastAlert](http://aminet.net/util/misc/GetLastAlert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [GetMailv1](http://aminet.net/comm/tcp/GetMailv1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-tcp-getmailv1-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0a |
