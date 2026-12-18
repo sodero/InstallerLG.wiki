@@ -27,7 +27,7 @@
 | [HTTX](http://aminet.net/comm/www/HTTX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-www-httx-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.0b |
 | [HWP_AHX](http://aminet.net/dev/hwood/HWP_AHX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.4 |
 | [HWP_AIFF](http://aminet.net/dev/hwood/HWP_AIFF.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2018-10-13</sub> | Unknown | 1.2 |
-| [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.4 |
+| [HWP_APNG](http://aminet.net/dev/hwood/HWP_APNG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.4 |
 | [HWP_AVCodec](http://aminet.net/dev/hwood/HWP_AVCodec.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.7 |
 | HWP_AVCodec_1.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [HWP_DigiBooster](http://aminet.net/dev/hwood/HWP_DigiBooster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.2 |
