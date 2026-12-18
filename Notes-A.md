@@ -588,6 +588,10 @@ bsp_autopoint/Bsp_AutoPOINT/InstallAutoPOINT, InstallerLG d20775f. Both end alik
 
 AP_UpDownload/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="comm-ambos-ap_updownload-expert"></a>AP_UpDownload · Expert
+
+AP_UpDownload/InstallAutoPOINT, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="aplayer-accessibleplayer-v2-10-novice"></a>APlayer - AccessiblePlayer v2.10 · Novice
 
 APlayer/HDInstall, InstallerLG e0927c1. Both end alike with nothing installed.
