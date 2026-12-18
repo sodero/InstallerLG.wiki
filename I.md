@@ -227,7 +227,7 @@
 | [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 3.11 |
 | [iris](http://aminet.net/comm/mail/iris.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-I#comm-mail-iris-average)</sup><br><sub>2026-12-18</sub> | Unknown | 2.3 |
 | [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-misc-irmaster333-novice)</sup><br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [irslave](http://aminet.net/util/misc/irslave.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2.00 |
+| [irslave](http://aminet.net/util/misc/irslave.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.00 |
 | [isomount](http://aminet.net/util/rexx/isomount.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 3.3.9 |
 | [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Unknown |
 | [itacats](http://aminet.net/util/misc/itacats.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-misc-itacats-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.5 |
