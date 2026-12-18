@@ -1506,6 +1506,10 @@ AOS-IconsUpdate5/Icons/AOS-NetSurf-Icon/Install-Theme, InstallerLG d20775f. Both
 
 AOS-NetSurf-Icon/Install-Theme, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NetSurf.info" in line 69.".
 
+### <a name="aos-netsurf-icon-expert"></a>aos-netsurf-icon · Expert
+
+AOS-NetSurf-Icon/Install-Theme, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NetSurf.info" in line 69.".
+
 ### <a name="util-dir-arbor-novice"></a>arbor · Novice
 
 arbor/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
