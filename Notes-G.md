@@ -380,6 +380,10 @@ GuideToTeX/Install/Install, InstallerLG 75ed5d2. Both end alike and leave the sa
 
 Install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "gage_xxx.doc" in line 95.".
 
+### <a name="driver-other-gagedrv_demo-average"></a>gagedrv_demo · Average
+
+Install, InstallerLG c7cbab5. Both end alike and leave the same results.
+
 ### <a name="driver-input-gb_mac-novice"></a>gb_mac · Novice
 
 gb_mac/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gb_mac_ISO-8859-15" in line 5.".
