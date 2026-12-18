@@ -164,6 +164,10 @@ HB_4.40/HB.install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
 HunOpus/Install-HunOpus, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "HUNO-" in line 41.".
 
+### <a name="util-dopus-hunopus-average"></a>HunOpus · Average
+
+HunOpus/Install-HunOpus, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="comm-mail-hurl-novice"></a>Hurl · Novice
 
 Hurl!/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "YAM:Rexx/" in line 53.".
