@@ -1390,6 +1390,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 AAMP-native/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="comm-www-aamp-expert"></a>aamp · Expert
+
+AAMP-native/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="abiword-novice"></a>abiword · Novice
 
 AbiWord-2.8.6r4/Install, InstallerLG 43e727d. Both end alike with nothing installed.
