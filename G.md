@@ -166,6 +166,6 @@
 | [gutil_dev](http://aminet.net/dev/gui/gutil_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 37.10 |
 | [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 37.10 |
 | [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 37.10 |
-| [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 37.10 |
+| [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 37.10 |
 | [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 1.2.4 |
 | [gzrt.i386-aros](http://aminet.net/util/arc/gzrt.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 0.5 |
