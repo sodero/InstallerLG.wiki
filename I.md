@@ -15,7 +15,7 @@
 | IBrowse2.3-Documentation | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#ibrowse2-3-documentation-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-I#ibrowse2-3-documentation-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [IBrowse2.4-020+](https://www.ibrowse-dev.net/resources/IBrowse2.4-020+.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2019-04-22</sub> | Unknown | Unknown |
 | [IBrowse_ger](http://aminet.net/comm/www/IBrowse_ger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
-| [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#game-patch-icfdesert_greek-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
+| [ICFDesert_Greek](http://aminet.net/game/patch/ICFDesert_Greek.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#game-patch-icfdesert_greek-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-I#game-patch-icfdesert_greek-average)</sup><br><sub>2026-12-18</sub> | Unknown | 1.0 |
 | [ICFDesert_fix](http://aminet.net/game/patch/ICFDesert_fix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#game-patch-icfdesert_fix-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.3 |
 | [ICS101](http://aminet.net/driver/other/ICS101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#driver-other-ics101-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.01 |
 | [ICSItaCat](http://aminet.net/driver/other/ICSItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | 1.0 |

@@ -20,6 +20,10 @@ IBrowse2.3-Documentation/Install-IBrowse-Docs, InstallerLG c7cbab5. Both end ali
 
 ICFDesert_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="game-patch-icfdesert_greek-average"></a>ICFDesert_Greek · Average
+
+ICFDesert_Greek/Install_Translation, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="game-patch-icfdesert_fix-novice"></a>ICFDesert_fix · Novice
 
 ICFDesert_fix/Install_Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.
