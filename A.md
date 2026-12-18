@@ -101,7 +101,7 @@
 | [ANSIshll](http://aminet.net/comm/misc/ANSIshll.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-misc-ansishll-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.1 |
 | [AOM_Raw_dt40.2](http://aminet.net/util/dtype/AOM_Raw_dt40.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | [APOnlineStatus](http://aminet.net/comm/ambos/APOnlineStatus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-ambos-aponlinestatus-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | 1.0 |
-| [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
+| [APT1-10](http://aminet.net/comm/bbs/APT1-10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | [AP_Developer](http://aminet.net/comm/ambos/AP_Developer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-ambos-ap_developer-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | 1.0 |
 | [AP_UpDownload](http://aminet.net/comm/ambos/AP_UpDownload.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-ambos-ap_updownload-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | 0.6 |
 | APlayer - AccessiblePlayer v2.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#aplayer-accessibleplayer-v2-10-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#aplayer-accessibleplayer-v2-10-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
