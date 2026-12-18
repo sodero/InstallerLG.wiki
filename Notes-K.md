@@ -16,6 +16,10 @@ KC/Instaluj KC, InstallerLG 75ed5d2. Both end alike with nothing installed. Comm
 
 KFCDProV2.5/KFCDPro_Installer, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Dokumente (dir ----rwed); only in B System:Dokumente/KFCDPro.GUIDE (37485 bytes ----rwed); only in B System:Dokumente/KFCDPro.GUIDE.info (1419 bytes ----rwed). Cause: line 234 copies the guide with (dest "Sys:Dokumente/"), a drawer that does not exist, and (optional "nofail" "askuser"). Commodore's Installer 43.3 does not create it and skips the copy; InstallerLG creates the drawer and copies the guide. Counted as PASS: InstallerLG does the right thing here, as for Gallery and DataM_II (the user's decision, 2026-12-12).
 
+### <a name="comm-bbs-kfcdprov25-average"></a>KFCDProV25 · Average
+
+KFCDProV2.5/KFCDPro_Installer, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Dokumente (dir ----rwed); only in B System:Dokumente/KFCDPro.GUIDE (37485 bytes ----rwed); only in B System:Dokumente/KFCDPro.GUIDE.info (1419 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="gfx-fract-kfrac50-syntax"></a>KFrac50 · Syntax
 
 Install_KFracPlus.script line 19: (dirs) stands at the top level, outside the (copyfiles) it belongs to, which is closed before it, so it is a call of an unknown function, always executed. Commodore's Installer 44.10 stops there too when run ("Executing non-function in line 19", the test machine). Neither installer can run the script; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-14).
