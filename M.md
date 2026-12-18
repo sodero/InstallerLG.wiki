@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
-| [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 5.73 (18.11.97) |
+| [M2I5_73](http://aminet.net/util/wb/M2I5_73.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 5.73 (18.11.97) |
 | [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | 5.78 (25.05.99) |
 | [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-m2iupd76-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 5.76 (24.03.98) |
 | [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-m2iupd78-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 5.78 (25.05.99) |
