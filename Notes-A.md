@@ -1482,6 +1482,10 @@ AmiCygnix-Games-1.6/Install, InstallerLG d20775f. Both end alike with nothing in
 
 AmiCygnix-SDK-lite/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="amicygnix-sdk-lite-expert"></a>amicygnix-sdk-lite · Expert
+
+AmiCygnix-SDK-lite/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="misc-x11-amicygnix-tools-novice"></a>amicygnix-tools · Novice
 
 AmiCygnix-Tools/Install, InstallerLG de3896e. Both end alike with nothing installed.
