@@ -16,7 +16,7 @@
 | [Jonglv46](http://aminet.net/misc/edu/Jonglv46.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 4.6 |
 | [JpegDataType](http://aminet.net/util/dtype/JpegDataType.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [JpegLibraryItaCat](http://aminet.net/util/libs/JpegLibraryItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-19</sub> | Unknown | 1.1 |
-| JpegLibraryPrefsItaCat_11 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| JpegLibraryPrefsItaCat_11 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [JumpED](http://aminet.net/text/edit/JumpED.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 5.0 (30.11.2001) |
 | [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-J#util-wb-janimator1-0pl-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.1 |
