@@ -46,7 +46,7 @@
 | [Ibiza](http://aminet.net/comm/www/Ibiza.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [Icelandic](http://aminet.net/text/misc/Icelandic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#text-misc-icelandic-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.1 |
 | [IcoDT](http://aminet.net/util/dtype/IcoDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
-| [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [IconAdder](http://aminet.net/util/wb/IconAdder.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [IconCopier](http://aminet.net/util/misc/IconCopier.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.1 |
 | [IconDT402](http://aminet.net/util/dtype/IconDT402.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 40.2 |
 | [IconDT44](http://aminet.net/util/dtype/IconDT44.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | Unknown |
