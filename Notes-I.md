@@ -68,6 +68,10 @@ ST/Install_ST, InstallerLG c7cbab5. Both end alike with nothing installed. Commo
 
 ITA1004Daemon-Install/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-misc-ita1004daemon-average"></a>ITA1004Daemon · Average
+
+ITA1004Daemon-Install/Install, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-misc-icelandic-novice"></a>Icelandic · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
