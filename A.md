@@ -237,7 +237,7 @@
 | [AmigaE_CubicIDE_Addon](http://aminet.net/dev/e/AmigaE_CubicIDE_Addon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-e-amigae_cubicide_addon-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#dev-e-amigae_cubicide_addon-average)</sup><br><sub>2026-12-15</sub> | Unknown | 1.0 |
 | [AmigaGPT](http://aminet.net/util/misc/AmigaGPT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 3.4.0 |
 | AmigaGPT_2.10.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
-| AmigaGPT_2.11.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
+| AmigaGPT_2.11.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | AmigaGPT_2.11.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | AmigaGPT_2.11.12 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | AmigaGPT_2.11.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
