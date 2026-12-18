@@ -300,6 +300,10 @@ Install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
 update, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 40.".
 
+### <a name="comm-bbs-hardchecker-average"></a>hardchecker · Average
+
+update, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="mus-misc-hdfrequency-novice"></a>hdfrequency · Novice
 
 HD_Freq/Install_HDFrequency, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "HD_Frequency:HDFrequency_68000" in line 141.".
