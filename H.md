@@ -146,7 +146,7 @@
 | [hmrpatch](http://aminet.net/util/misc/hmrpatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Homer v1.5P (Patched) |
 | [hnet](http://aminet.net/comm/net/hnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [hotlist_module](http://aminet.net/util/dopus/hotlist_module.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-dopus-hotlist_module-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
-| [hp_control](http://aminet.net/text/print/hp_control.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| [hp_control](http://aminet.net/text/print/hp_control.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [hp_dj600](http://aminet.net/text/print/hp_dj600.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [hpasm3.10e](http://aminet.net/misc/emu/hpasm3.10e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#misc-emu-hpasm3-10e-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [hsc-ps](http://aminet.net/text/hyper/hsc-ps.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Unknown |
