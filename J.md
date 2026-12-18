@@ -24,7 +24,7 @@
 | [jasspa-memacs](http://aminet.net/text/edit/jasspa-memacs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-J#text-edit-jasspa-memacs-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.5 |
 | [jdl](http://aminet.net/game/role/jdl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2.20 |
 | [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
-| [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [jiv150p](http://aminet.net/gfx/show/jiv150p.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-J#util-dtype-jng_dt-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.3 |
 | [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-01</sub> | Unknown | 53.2 |
 | [jpeglibrary](http://aminet.net/util/libs/jpeglibrary.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
