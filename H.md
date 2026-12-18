@@ -19,7 +19,7 @@
 | [HSMathLibs_040](http://aminet.net/util/libs/HSMathLibs_040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 46.00 demo (24.09.11) |
 | [HSMathLibs_060](http://aminet.net/util/libs/HSMathLibs_060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 46.00 demo (24.09.11) |
 | [HSMathLibs_881](http://aminet.net/util/libs/HSMathLibs_881.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 46.00 demo (24.09.11) |
-| [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [HTML-Heaven](http://aminet.net/text/hyper/HTML-Heaven.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-H#text-hyper-html-heaven-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [HTMLEdit](http://aminet.net/text/hyper/HTMLEdit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [HTMLGrad1_0](http://aminet.net/text/hyper/HTMLGrad1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [HTMLread](http://aminet.net/comm/mail/HTMLread.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-mail-htmlread-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1 |
