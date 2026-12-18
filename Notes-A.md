@@ -1538,6 +1538,10 @@ aspell6-en-6.0-0/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 aspell6-hu-0.99.4.2-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="aspell-dict-hu-expert"></a>aspell-dict-hu · Expert
+
+aspell6-hu-0.99.4.2-0/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="aspell-dict-nl-novice"></a>aspell-dict-nl · Novice
 
 aspell-nl-0.50-2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
