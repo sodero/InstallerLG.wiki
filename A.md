@@ -302,7 +302,7 @@
 | [AudioPlayer](http://aminet.net/dev/mui/AudioPlayer.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 1.1 |
 | Australian Graphic Atlas v3.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | AutoTrader Project, The v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#autotrader-project-the-v1-0-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
-| [Avalanche_FR](http://aminet.net/util/arc/Avalanche_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 3.4 |
+| [Avalanche_FR](http://aminet.net/util/arc/Avalanche_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 3.4 |
 | [Azerty-NF](http://aminet.net/driver/input/Azerty-NF.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#driver-input-azerty-nf-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1 |
 | [a2tools.i386-aros](http://aminet.net/misc/emu/a2tools.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 0.0 |
 | [aamp](http://aminet.net/comm/www/aamp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aamp-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2.1 |
