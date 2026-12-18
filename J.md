@@ -31,5 +31,5 @@
 | [js_tools123](http://aminet.net/dev/gui/js_tools123.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [jst32b_dev](http://aminet.net/game/patch/jst32b_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [jst](http://aminet.net/game/patch/jst.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [jst_dev](http://aminet.net/game/patch/jst_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [jst_dev](http://aminet.net/game/patch/jst_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [jst_hdinstalls](http://aminet.net/game/patch/jst_hdinstalls.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-J#game-patch-jst_hdinstalls-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
