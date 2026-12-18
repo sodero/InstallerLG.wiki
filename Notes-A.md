@@ -1570,6 +1570,10 @@ aspell-da-0.50.1-0/Install, InstallerLG d20775f. Both end alike with nothing ins
 
 aspell6-de-20030222-1/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="aspell-dict_deu-expert"></a>aspell-dict_deu · Expert
+
+aspell6-de-20030222-1/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="aspell-dict_ell-novice"></a>aspell-dict_ell · Novice
 
 aspell-el-0.50-3/Install, InstallerLG 43e727d. Both end alike with nothing installed.
