@@ -63,7 +63,7 @@
 | [IdentifyLib_FR](http://aminet.net/util/libs/IdentifyLib_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 45.1 |
 | [IdentifyLibraryItaCat](http://aminet.net/util/libs/IdentifyLibraryItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 2.0 |
 | [IdentifyMOS](http://aminet.net/util/libs/IdentifyMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 37.1 |
-| [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 45.2.1 |
+| [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-I#util-libs-identifyusr-average)</sup><br><sub>2026-12-18</sub> | Unknown | 45.2.1 |
 | IdentifyUsr.OS3.45.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [Ilona](http://aminet.net/comm/irc/Ilona.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.3 |
 | [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-edit-imengv3-41p1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
