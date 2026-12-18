@@ -312,6 +312,10 @@ Install InterSpread, InstallerLG c7cbab5. Both end alike with nothing installed.
 
 Install InterTalk, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="intertalk-pro-v1-04-average"></a>InterTalk Pro v1.04 · Average
+
+Install InterTalk, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="intertalk-v1-04-novice"></a>InterTalk v1.04 · Novice
 
 INSTALL INTERTALK, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 28.".
