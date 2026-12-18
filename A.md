@@ -321,7 +321,7 @@
 | [amicygnix-base](http://aminet.net/misc/x11/amicygnix-base.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amicygnix-base-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#misc-x11-amicygnix-base-average)</sup><br><sub>2026-12-15</sub> | Unknown | 1.7r2 |
 | amicygnix-games | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#amicygnix-games-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | amicygnix-sdk-lite | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#amicygnix-sdk-lite-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [amicygnix-tools](http://aminet.net/misc/x11/amicygnix-tools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amicygnix-tools-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#misc-x11-amicygnix-tools-average)</sup><br><sub>2026-12-15</sub> | Unknown | 1.7 |
+| [amicygnix-tools](http://aminet.net/misc/x11/amicygnix-tools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#misc-x11-amicygnix-tools-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#misc-x11-amicygnix-tools-average)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#misc-x11-amicygnix-tools-expert)</sup><br><sub>2026-12-19</sub> | 1.7 |
 | amidark2dengine | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [amiga-git](http://aminet.net/dev/misc/amiga-git.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#dev-misc-amiga-git-average)</sup><br><sub>2026-12-15</sub> | Unknown | 0.9.0 |
 | amiga_a2ps | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | Unknown |
