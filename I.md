@@ -119,7 +119,7 @@
 | Installer v43.3 1996 Amiga International | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | Unknown |
 | Installer v43.3 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | Unknown |
 | [Installer-43_3](http://aminet.net/util/misc/Installer-43_3.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-21</sub> | Unknown | 43.3 |
-| [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown |
+| [Installer-Fr](http://aminet.net/util/misc/Installer-Fr.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Unknown |
 | [InstallerFX](http://aminet.net/util/misc/InstallerFX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-misc-installerfx-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [InstallerGenItaCat](http://aminet.net/util/misc/InstallerGenItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-27</sub> | Unknown | 1.1 |
 | [InstallerGen](http://aminet.net/util/misc/InstallerGen.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2019-02-19</sub> | Unknown | 1.5 |
@@ -181,9 +181,9 @@
 | [Ital301](http://aminet.net/text/misc/Ital301.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#driver-other-i2chost-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2.0 |
 | [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6.0 |
-| [i386-aros-ahiusr](http://aminet.net/driver/audio/i386-aros-ahiusr.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | 6.0 |
+| [i386-aros-ahiusr](http://aminet.net/driver/audio/i386-aros-ahiusr.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 6.0 |
 | [i686be-amithlon-ahidev](http://aminet.net/driver/audio/i686be-amithlon-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6.0 |
-| [i686be-amithlon-ahiusr](http://aminet.net/driver/audio/i686be-amithlon-ahiusr.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | 6.0 |
+| [i686be-amithlon-ahiusr](http://aminet.net/driver/audio/i686be-amithlon-ahiusr.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 6.0 |
 | [iGame](http://aminet.net/util/misc/iGame.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | v2.6.1 |
 | [iGame-v2.1](http://aminet.net/util/misc/iGame-v2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.1 |
 | [icdb](http://aminet.net/biz/dbase/icdb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-dbase-icdb-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | V1.35 (2/97) |
@@ -192,7 +192,7 @@
 | [id_v143](http://aminet.net/gfx/misc/id_v143.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-misc-id_v143-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.4.3 |
 | identify_library | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-I#identify_library-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#comm-bbs-idpfc400-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 4.00 |
-| [iecutil](http://aminet.net/misc/emu/iecutil.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Second version |
+| [iecutil](http://aminet.net/misc/emu/iecutil.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Second version |
 | [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 40.2 |
 | [ifr11](http://aminet.net/comm/misc/ifr11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
@@ -208,7 +208,7 @@
 | [imaged](http://aminet.net/gfx/misc/imaged.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 2.4 |
 | [imagefx45](https://os4depot.net/share/graphics/edit/imagefx45.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-I#os4depot-net-share-graphics-edit-imagefx45-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 0.1 |
 | [imdb3_5_bin](http://aminet.net/misc/imdb/imdb3_5_bin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#misc-imdb-imdb3_5_bin-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
-| [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown |
+| [imdbDiff040716](http://aminet.net/misc/imdb/imdbDiff040716.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Unknown |
 | [imperiumhd](http://aminet.net/game/patch/imperiumhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#game-patch-imperiumhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [impsmmailsyam](http://aminet.net/comm/yam/impsmmailsyam.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.4 |
 | [impthmailssm](http://aminet.net/comm/mail/impthmailssm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.6 |
@@ -229,6 +229,6 @@
 | [irmaster333](http://aminet.net/util/misc/irmaster333.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-misc-irmaster333-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [irslave](http://aminet.net/util/misc/irslave.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2.00 |
 | [isomount](http://aminet.net/util/rexx/isomount.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 3.3.9 |
-| [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown |
+| [ispell-3.3LJR](http://aminet.net/text/misc/ispell-3.3LJR.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Unknown |
 | [itacats](http://aminet.net/util/misc/itacats.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-misc-itacats-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.5 |
 | [ivdemo](http://aminet.net/gfx/misc/ivdemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-misc-ivdemo-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |

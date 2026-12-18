@@ -19,7 +19,7 @@
 | [GED5MorphED_Pas](http://aminet.net/text/edit/GED5MorphED_Pas.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 0.75 |
 | [GED_Hexedit](http://aminet.net/text/edit/GED_Hexedit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-edit-ged_hexedit-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-G#text-edit-ged_hexedit-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [GEMImageDT](http://aminet.net/util/dtype/GEMImageDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | 1.3 |
-| [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | 0.5 |
+| [GG-docs-bin](http://aminet.net/dev/gg/GG-docs-bin.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 0.5 |
 | [GHelpDeluxeMUI](http://aminet.net/util/wb/GHelpDeluxeMUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 4.2 |
 | [GI1_led_ic](http://aminet.net/dev/gui/GI1_led_ic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [GLQuakeR200](http://aminet.net/game/shoot/GLQuakeR200.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-shoot-glquaker200-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-G#game-shoot-glquaker200-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.7.1 |
@@ -116,12 +116,12 @@
 | [GuideToTeX](http://aminet.net/text/hyper/GuideToTeX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-hyper-guidetotex-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.01 |
 | [GuruStatistix](http://aminet.net/util/misc/GuruStatistix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.77 |
 | [gagedrv_demo](http://aminet.net/driver/other/gagedrv_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#driver-other-gagedrv_demo-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
-| [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | 3.0.2 |
+| [gawk-bin](http://aminet.net/dev/gg/gawk-bin.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 3.0.2 |
 | [gb_mac](http://aminet.net/driver/input/gb_mac.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#driver-input-gb_mac-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1a |
 | [gcc270-readme](http://aminet.net/dev/gcc/gcc270-readme.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-gcc-gcc270-readme-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown |
+| [gccdoc](http://aminet.net/dev/gcc/gccdoc.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Unknown |
 | [gcp_device](http://aminet.net/driver/print/gcp_device.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#driver-print-gcp_device-novice)</sup><br><sub>2026-12-16</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | 1.4 |
-| [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | 4.16 |
+| [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 4.16 |
 | [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [getit](http://aminet.net/comm/tcp/getit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 4.9 |
 | [gfront11](http://aminet.net/dev/gui/gfront11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-gui-gfront11-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
@@ -167,5 +167,5 @@
 | [gutil_dev_up](http://aminet.net/dev/gui/gutil_dev_up.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 37.10 |
 | [gutil_usr](http://aminet.net/util/libs/gutil_usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 37.10 |
 | [gutil_usr_3710](http://aminet.net/util/libs/gutil_usr_3710.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 37.10 |
-| [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | Unknown<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | 1.2.4 |
+| [gzip-bin](http://aminet.net/dev/gg/gzip-bin.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 1.2.4 |
 | [gzrt.i386-aros](http://aminet.net/util/arc/gzrt.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 0.5 |
