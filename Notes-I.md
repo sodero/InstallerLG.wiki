@@ -464,6 +464,10 @@ IR-Master333/Install, InstallerLG 0092bb1. Both end alike and leave the same res
 
 Installa ItaCats, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "CT:" in line 135.".
 
+### <a name="util-misc-itacats-average"></a>itacats · Average
+
+Installa ItaCats, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "CT:" in line 135.".
+
 ### <a name="gfx-misc-ivdemo-novice"></a>ivdemo · Novice
 
 Install_IV, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "IV_Install_1.0:Fonts" in line 70.".
