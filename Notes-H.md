@@ -156,6 +156,10 @@ Both stop at the same point and leave the same results (1 change, alike in both)
 
 HB_4.40/HB.install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="comm-misc-homebank_sk-average"></a>Homebank_SK · Average
+
+HB_4.40/HB.install, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="util-dopus-hunopus-novice"></a>HunOpus · Novice
 
 HunOpus/Install-HunOpus, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "HUNO-" in line 41.".
