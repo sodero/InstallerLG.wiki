@@ -105,7 +105,7 @@
 | Imagine v3.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | Imagine v3.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Imagine v4.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [ImpPr620](http://aminet.net/game/role/ImpPr620.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [InBootItaCat](http://aminet.net/disk/misc/InBootItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 1.0 |
 | [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | v1.24 |
