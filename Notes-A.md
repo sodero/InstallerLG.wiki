@@ -100,6 +100,10 @@ ACB_1.2_Light/SearchGuide/Install/Install_SearchGuide, InstallerLG c7cbab5. The 
 
 ADHelp10/Install ADHelp, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gcc:man" in line 491.".
 
+### <a name="dev-misc-adhelp10-expert"></a>ADHelp10 · Expert
+
+ADHelp10/Install ADHelp, InstallerLG c7cbab5. Both end alike and leave the same results.
+
 ### <a name="comm-mail-admail-novice"></a>ADMail · Novice
 
 Install_ADMail, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "ADMail.config" in line 353.".
