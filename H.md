@@ -86,7 +86,7 @@
 | [Henry](http://aminet.net/comm/irc/Henry.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [Herald](http://aminet.net/util/cdity/Herald.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-cdity-herald-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.6 |
 | [HexSee](http://aminet.net/util/misc/HexSee.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-misc-hexsee-novice)</sup><br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.0.2 |
-| [HexSee_OS4](http://aminet.net/util/misc/HexSee_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-misc-hexsee_os4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1 |
+| [HexSee_OS4](http://aminet.net/util/misc/HexSee_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#util-misc-hexsee_os4-novice)</sup><br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.1 |
 | [HexagonII](http://aminet.net/game/board/HexagonII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | V1R0 |
 | HiSoft BASIC v2.00 | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-H#hisoft-basic-v2-00-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | HiSoft BASIC v2.00 1994 HiSoft | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-H#hisoft-basic-v2-00-1994-hisoft-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
