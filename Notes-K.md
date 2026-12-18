@@ -100,6 +100,10 @@ keen4-amiga/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Install.KENO, InstallerLG 9493985. Both end alike and leave the same results.
 
+### <a name="misc-misc-keno-belge-average"></a>keno-belge · Average
+
+Install.KENO, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="misc-misc-keno-francais-novice"></a>keno-francais · Novice
 
 Install.KENO, InstallerLG 9493985. Both end alike and leave the same results.
