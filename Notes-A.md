@@ -564,6 +564,10 @@ ANSI-Draw/HD-Install, InstallerLG d20775f. Both end alike with nothing installed
 
 ANSIshell/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/ANSIshell" in line 5.".
 
+### <a name="comm-misc-ansishll-expert"></a>ANSIshll · Expert
+
+ANSIshell/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/ANSIshell" in line 5.".
+
 ### <a name="comm-ambos-aponlinestatus-novice"></a>APOnlineStatus · Novice
 
 OnlineStatus_Install/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alike with nothing installed.
