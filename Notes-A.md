@@ -420,6 +420,10 @@ HD-Installation, InstallerLG 570290d. Both end alike and leave the same results.
 
 HD-Installation, InstallerLG 43e727d. Both end alike and leave the same results.
 
+### <a name="misc-amag-am9506_4a-expert"></a>AM9506_4a · Expert
+
+HD-Installation, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AUTO1:s/Oldtimer.info" in line 27.".
+
 ### <a name="misc-amag-am9506_4b-novice"></a>AM9506_4b · Novice
 
 HD-Installation, InstallerLG 570290d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Oldtimer1:Oldtimer.inf" in line 21.".
