@@ -173,7 +173,7 @@
 | [AmiDevIDE](http://aminet.net/dev/misc/AmiDevIDE.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | PASS<br><sub>2026-12-18</sub> | 0.8 |
 | AmiDevIDE.OS3.0.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | [AmiDrop](http://aminet.net/comm/net/AmiDrop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | 1.2 |
-| [AmiDrop_MUI](http://aminet.net/comm/net/AmiDrop_MUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.1 |
+| [AmiDrop_MUI](http://aminet.net/comm/net/AmiDrop_MUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | 1.1 |
 | AmiExpress Professional v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AmiGemini](http://aminet.net/comm/net/AmiGemini.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#comm-net-amigemini-average)</sup><br><sub>2026-12-15</sub> | Unknown | 0.11 |
 | [AmiGmail](http://aminet.net/comm/mail/AmiGmail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.12 |
