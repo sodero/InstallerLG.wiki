@@ -92,6 +92,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 keen4-amiga/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-jump-keen4-average"></a>keen4 · Average
+
+keen4-amiga/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="misc-misc-keno-belge-novice"></a>keno-belge · Novice
 
 Install.KENO, InstallerLG 9493985. Both end alike and leave the same results.
