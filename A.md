@@ -261,7 +261,7 @@
 | Amilopedia v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#amilopedia-v1-0-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [Aminet-UploaderItaCat](http://aminet.net/util/misc/Aminet-UploaderItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | 1.0 |
 | [Amix560](http://aminet.net/comm/amiex/Amix560.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | 5.6.0 |
-| [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown |
+| [Amix561](http://aminet.net/comm/amiex/Amix561.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | PASS<br><sub>2026-12-18</sub> | Unknown |
 | [Amix570](http://aminet.net/comm/amiex/Amix570.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 5.7.0 |
 | AnCoS v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#ancos-v1-0-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#ancos-v1-0-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | Anim Workshop v2.01 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
