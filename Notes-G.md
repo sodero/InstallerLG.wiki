@@ -508,6 +508,10 @@ grep.install, InstallerLG c7cbab5. The only differences are icons for a (copyfil
 
 gs2000AGAfix/Install Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="game-patch-gs2000agafix-average"></a>gs2000AGAfix · Average
+
+gs2000AGAfix/Install Patch, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="text-edit-guideformat-novice"></a>guideformat · Novice
 
 GuideFormat/Install/GuideFormat.install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GoldED:tools/GuideFormat" in line 448.".
