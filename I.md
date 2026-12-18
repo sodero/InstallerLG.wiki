@@ -65,7 +65,7 @@
 | [IdentifyMOS](http://aminet.net/util/libs/IdentifyMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 37.1 |
 | [IdentifyUsr](http://aminet.net/util/libs/IdentifyUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-I#util-libs-identifyusr-average)</sup><br><sub>2026-12-18</sub> | Unknown | 45.2.1 |
 | IdentifyUsr.OS3.45.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| [Ilona](http://aminet.net/comm/irc/Ilona.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.3 |
+| [Ilona](http://aminet.net/comm/irc/Ilona.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-I#comm-irc-ilona-average)</sup><br><sub>2026-12-18</sub> | Unknown | 1.3 |
 | [ImEngV3.41p1](http://aminet.net/gfx/edit/ImEngV3.41p1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-edit-imengv3-41p1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [ImEngV3.41p2](http://aminet.net/gfx/edit/ImEngV3.41p2.lha) | PASS<sup>[*](Notes-I#gfx-edit-imengv3-41p2-syntax)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-I#gfx-edit-imengv3-41p2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Image Studio v2.0.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
