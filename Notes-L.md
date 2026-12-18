@@ -28,6 +28,10 @@ lcr-t/Install LCR-T, InstallerLG d20775f. The only differences are icons for a (
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order).
 
+### <a name="comm-misc-lcr-average"></a>LCR · Average
+
+lcr-i/Install LCR-I, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="misc-emu-ldba1-30-novice"></a>LDBA1.30 · Novice
 
 LDBA Install Script, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 26.".
