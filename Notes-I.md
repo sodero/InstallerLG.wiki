@@ -12,6 +12,10 @@ ibrowse2.2pl/Instalacja, InstallerLG c7cbab5. The script copies into System:Loca
 
 IBrowse2.3-Documentation/Install-IBrowse-Docs, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="ibrowse2-3-documentation-average"></a>IBrowse2.3-Documentation · Average
+
+IBrowse2.3-Documentation/Install-IBrowse-Docs, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="game-patch-icfdesert_greek-novice"></a>ICFDesert_Greek · Novice
 
 ICFDesert_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with nothing installed.
