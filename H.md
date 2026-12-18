@@ -79,7 +79,7 @@
 | [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 0.33 |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#game-patch-hd_lion_v_m-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [Headquarters](http://aminet.net/game/misc/Headquarters.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 2.057 |
-| [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [Heddley11](http://aminet.net/text/hyper/Heddley11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | Helm v1.37 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | Unknown |
 | Helm v1.46 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Helm v1.46 1993 Eagle Tree Software Disk 1 of 3 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
