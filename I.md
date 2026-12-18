@@ -110,7 +110,7 @@
 | [Indexeur10](http://aminet.net/gfx/ifx/Indexeur10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [InfoBoot1_24](http://aminet.net/util/boot/InfoBoot1_24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | v1.24 |
 | [InfoWin](http://aminet.net/util/cli/InfoWin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 1.0 |
-| Infonexus v2.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| Infonexus v2.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [InfraRexx](http://aminet.net/util/rexx/InfraRexx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.8c |
 | [Install-O55CD](http://aminet.net/util/dopus/Install-O55CD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#util-dopus-install-o55cd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | Install-PGP5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
