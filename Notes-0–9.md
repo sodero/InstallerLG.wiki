@@ -40,6 +40,10 @@ MultiView/Install, InstallerLG d6bb9f9. PASS by design. The package has no Prefs
 
 MultiView/Install, InstallerLG 65fa058. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/FileID.library (25392 bytes ----rwed); only in B System:Locale/Help/MultiView.guide (40385 bytes ----rwed). Cause: at Average Commodore's Installer 44.10 stops at line 1325 with "CONFIRM: Integer or string argument expected": the script writes (copylib (confirm average) ...), and average is a variable it never sets. InstallerLG goes on and installs FileID.library and, later, MultiView.guide (at Novice 43.3 doesn't evaluate the (confirm), so it installed the library there). Counted as PASS: an unset variable where Commodore's Installer wants a string (the user's decision of 2026-12-12; set by the user 2026-12-14).
 
+### <a name="util-sys-2b_mv_os2-expert"></a>2b_mv_os2 · Expert
+
+MultiView/Install, InstallerLG c7cbab5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/FileID.library (25392 bytes ----rwed); only in B System:Locale/Help/MultiView.guide (40385 bytes ----rwed).
+
 ### <a name="util-sys-2b_mv_os2_loca-average"></a>2b_mv_os2_loca · Average
 
 MultiView/deutsch/Install MultiView, InstallerLG 65fa058. Both end alike with nothing installed.
