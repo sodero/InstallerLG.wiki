@@ -329,7 +329,7 @@
 | [amigaohm_rus](http://aminet.net/util/misc/amigaohm_rus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 0.9.1 |
 | amigaohm_spa | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [amilisp](http://aminet.net/dev/lang/amilisp.lha) | Unknown<br><sub>2026-12-18</sub> | N/A<sup>[*](Notes-A#dev-lang-amilisp-novice)</sup> | Unknown | Unknown | 0.13.0 |
-| [amisync](http://aminet.net/comm/net/amisync.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 0.10.5 |
+| [amisync](http://aminet.net/comm/net/amisync.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 0.10.5 |
 | amoskittens | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#amoskittens-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | anc_update | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#anc_update-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | anotice_lite | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |

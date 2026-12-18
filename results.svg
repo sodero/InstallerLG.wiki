@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="256" viewBox="0 0 780 256" role="img" aria-labelledby="t d">
-<title id="t">Test results, 2026-12-19 00:20</title>
-<desc id="d">Novice: 4,631 PASS, 0 FAIL, 16 N/A, 420 Unknown. Average: 2,498 PASS, 0 FAIL, 14 N/A, 2,555 Unknown. Expert: 254 PASS, 2 FAIL, 14 N/A, 4,797 Unknown. 21 tests/h (up from 0), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-19 00:20.</desc>
+<title id="t">Test results, 2026-12-19 00:21</title>
+<desc id="d">Novice: 4,631 PASS, 0 FAIL, 16 N/A, 420 Unknown. Average: 2,498 PASS, 0 FAIL, 14 N/A, 2,555 Unknown. Expert: 255 PASS, 2 FAIL, 14 N/A, 4,796 Unknown. 22 tests/h (up from 0), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-19 00:20.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -21,13 +21,13 @@
 </style>
 <rect x="0.5" y="0.5" width="779" height="255" rx="8" class="card"/>
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
-<text x="20" y="56" font-size="12" class="ink2">2026-12-19 00:20</text>
+<text x="20" y="56" font-size="12" class="ink2">2026-12-19 00:21</text>
 <line x1="20" y1="74.5" x2="760" y2="74.5" class="rule"/>
 <polygon points="750.5,34.2 759.5,34.2 755.0,26.8" class="PASS"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,34.2 639.5,34.2 635.0,26.8" class="PASS"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">21</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">22</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -61,13 +61,13 @@
 <text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">14</text>
 <text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">2,555</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
-<rect x="100.0" y="208" width="16.8" height="28" rx="4.0" class="PASS"/>
-<rect x="118.8" y="208" width="2.0" height="28" rx="1.0" class="FAIL"/>
-<rect x="122.8" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="126.8" y="208" width="314.2" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="134.8" y="226.5" font-size="12" font-weight="600" class="num on-UNKNOWN">95%</text>
-<text x="520" y="226.5" font-size="13" text-anchor="end" class="num ink">254</text>
+<rect x="100.0" y="208" width="16.9" height="28" rx="4.0" class="PASS"/>
+<rect x="118.9" y="208" width="2.0" height="28" rx="1.0" class="FAIL"/>
+<rect x="122.9" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="126.9" y="208" width="314.1" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="134.9" y="226.5" font-size="12" font-weight="600" class="num on-UNKNOWN">95%</text>
+<text x="520" y="226.5" font-size="13" text-anchor="end" class="num ink">255</text>
 <text x="593" y="226.5" font-size="13" text-anchor="end" class="num ink">2</text>
 <text x="663" y="226.5" font-size="13" text-anchor="end" class="num ink">14</text>
-<text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">4,797</text>
+<text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">4,796</text>
 </svg>
