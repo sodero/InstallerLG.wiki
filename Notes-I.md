@@ -44,6 +44,10 @@ iicopier2.0pl/Install, InstallerLG c7cbab5. The script copies into System:Locale
 
 HDInstall, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="gfx-3d-iopeditor-average"></a>IOPEditor · Average
+
+HDInstall, InstallerLG c7cbab5. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="game-strat-it2000_st-novice"></a>IT2000_ST · Novice
 
 ST/Install_ST, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
