@@ -392,6 +392,10 @@ InstallerScript, InstallerLG c7cbab5. Both end alike with nothing installed. Com
 
 html-php/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
 
+### <a name="text-edit-html-php-average"></a>html-php · Average
+
+html-php/Install, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="util-dtype-html_hdtc-novice"></a>html_hdtc · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
