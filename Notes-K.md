@@ -151,3 +151,7 @@ ksmED/Install_ksmED, InstallerLG d20775f. Both end alike with nothing installed.
 ### <a name="game-patch-kulthd-novice"></a>kulthd · Novice
 
 Kult/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="game-patch-kulthd-average"></a>kulthd · Average
+
+Kult/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
