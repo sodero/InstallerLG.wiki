@@ -528,6 +528,10 @@ AMidi/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 amodplay/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AModPlay.guide" in line 136.".
 
+### <a name="mus-play-amodplay-expert"></a>AModPlay · Expert
+
+amodplay/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AModPlay.guide" in line 136.".
+
 ### <a name="anim-workshop-v1-00-average"></a>ANIM Workshop v1.00 · Average
 
 InstallAW, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
