@@ -408,6 +408,10 @@ Install, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) d
 
 httpproxy/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-tcp-httpproxy-0_14-average"></a>httpproxy-0_14 · Average
+
+httpproxy/Install, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="dev-cross-hypass10-novice"></a>hypass10 · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
