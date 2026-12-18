@@ -368,6 +368,10 @@ Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A:
 
 IceArc/IceArc_Install, InstallerLG 2e47acd. Both copy IceArc into C: (29480 bytes) and then stop (rc 0) at line 42, the copy of IceArc.guide to the askdir default AmigaGuide:, an assign the rig does not have (the rig cancels the volume requester), leaving the same files.
 
+### <a name="util-arc-icearc150-average"></a>icearc150 · Average
+
+IceArc/IceArc_Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "IceArc.guide" in line 42.".
+
 ### <a name="util-libs-iconv_os4-novice"></a>iconv_os4 · Novice
 
 iconv-shared-lib/Install-OS4, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
