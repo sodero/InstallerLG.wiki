@@ -1,5 +1,9 @@
 Notes for the [0–9](0–9) table.
 
+### <a name="util-boot-1touchmac25-expert"></a>1TouchMac25 · Expert
+
+1TouchMac25/install, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-misc-2b_haracz-novice"></a>2b_Haracz · Novice
 
 Haracz/Install/Install.script, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
