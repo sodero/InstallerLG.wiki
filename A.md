@@ -26,7 +26,7 @@
 | [ABook_10upd](http://aminet.net/biz/dbase/ABook_10upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-20</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | [ACDPlay_16](http://aminet.net/disk/cdrom/ACDPlay_16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | PASS<br><sub>2026-12-18</sub> | Unknown |
 | [ACS_HLPlugin](http://aminet.net/comm/net/ACS_HLPlugin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-acs_hlplugin-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#comm-net-acs_hlplugin-average)</sup><br><sub>2026-12-14</sub> | Unknown | 1.2 |
-| [ACal12](http://aminet.net/util/time/ACal12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | 1.2 |
+| [ACal12](http://aminet.net/util/time/ACal12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-18</sub> | 1.2 |
 | [ACheatBoxLight](http://aminet.net/game/hint/ACheatBoxLight.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#game-hint-acheatboxlight-average)</sup><br><sub>2026-12-14</sub> | Unknown | Version 1.2 |
 | [ADHelp10](http://aminet.net/dev/misc/ADHelp10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-misc-adhelp10-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [ADM362](http://aminet.net/biz/dbase/ADM362.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-20</sub> | Unknown | Unknown |
