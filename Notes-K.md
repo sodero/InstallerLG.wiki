@@ -116,6 +116,10 @@ Install.KENO, InstallerLG d20775f. Both end alike and leave the same results.
 
 klondike_update/Klondike_Update_Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 18.".
 
+### <a name="disk-cdrom-kl3up-average"></a>kl3up · Average
+
+klondike_update/Klondike_Update_Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 18.".
+
 ### <a name="game-think-klondikeadpt25-novice"></a>klondikeadpt25 · Novice
 
 Klondike_ADPTools_v2.5/Install/Install_Klondike_ADPTools, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
