@@ -12,6 +12,10 @@ Textra120/Textra Installer, InstallerLG d20775f. The only differences are icons 
 
 jfifdt44.19/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/DataTypes/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/DataTypes/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-sys-jkffdisp-average"></a>JKFFDisp · Average
+
+jkffdisp113/JKFFDisp-Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-fido-js_toss102b-novice"></a>JS_Toss102b · Novice
 
 js_tosser/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "JS_Toss" in line 210.".
