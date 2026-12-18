@@ -224,7 +224,7 @@
 | AmiTCP-IP v4.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amitcp-ip-v4-2-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [AmiTimeKeeper](http://aminet.net/util/cdity/AmiTimeKeeper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | 1.05 |
 | [AmiTradeCenter_FR](http://aminet.net/comm/tcp/AmiTradeCenter_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | 1.4 |
-| [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.1 |
+| [AmiTranslateItaCat](http://aminet.net/text/misc/AmiTranslateItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | 1.1 |
 | [AmiVCS](http://aminet.net/dev/misc/AmiVCS.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 0.13 |
 | AmiVCS.OS3.0.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Amiga Client Software for Novell NetWare v1.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
