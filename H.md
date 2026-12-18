@@ -114,7 +114,7 @@
 | [HuntnGather](http://aminet.net/util/dir/HuntnGather.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-H#util-dir-huntngather-average)</sup><br><sub>2026-12-18</sub> | Unknown | 1.7.7 |
 | [Hurl](http://aminet.net/comm/mail/Hurl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-mail-hurl-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-01</sub> | Unknown | 2.15 |
 | [HydraBBS](http://aminet.net/comm/bbs/HydraBBS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hydrabbs-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 1.10 |
-| [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hydrabbsu10-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.10 |
+| [HydraBBSu10](http://aminet.net/comm/bbs/HydraBBSu10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hydrabbsu10-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-H#comm-bbs-hydrabbsu10-average)</sup><br><sub>2026-12-18</sub> | Unknown | 1.10 |
 | [HydraBBSu11](http://aminet.net/comm/bbs/HydraBBSu11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hydrabbsu11-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.11 |
 | [HydraBBSu12](http://aminet.net/comm/bbs/HydraBBSu12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hydrabbsu12-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.12 |
 | [HydraBBSu1](http://aminet.net/comm/bbs/HydraBBSu1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#comm-bbs-hydrabbsu1-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.01 |
