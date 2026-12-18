@@ -26,7 +26,7 @@ Install-HF, InstallerLG c7cbab5. Both end alike with nothing installed.
 
 ### <a name="disk-misc-hfm2_2-average"></a>HFM2_2 · Average
 
-HFMounter2_2/Install_HFM, InstallerLG c7cbab5. Commodore's Installer 44.10 stops at line 391, "COPYFILES: Couldn't copy file \"HFM.guide\"": the destination (tackon "locale:help/deutsch/" "") ends in / and does not exist. InstallerLG makes the drawer, copies the guide and runs the lines after it, so only in B: System:Locale/Help/deutsch with HFM.guide and its icon, the user-startup lines and the FMS: assign. The rest are icons named .info only in A (System:C/.info, System:Storage/DOSDrivers/.info) against System:C.info in B (the .info decision of 2026-12-14). Missing-drawer decision of 2026-12-07. PASS set by the user 2026-12-18 (issue #103: "It's a PASS").
+HFMounter2_2/Install_HFM, InstallerLG c7cbab5. Commodore's Installer 44.10 stops at line 391, "COPYFILES: Couldn't copy file HFM.guide": the destination (tackon "locale:help/deutsch/" "") ends in / and does not exist. InstallerLG makes the drawer, copies the guide and runs the lines after it, so only in B: System:Locale/Help/deutsch with HFM.guide and its icon, the user-startup lines and the FMS: assign. The rest are icons named .info only in A (System:C/.info, System:Storage/DOSDrivers/.info) against System:C.info in B (the .info decision of 2026-12-14). Missing-drawer decision of 2026-12-07. PASS set by the user 2026-12-18 (issue #103: "It's a PASS").
 
 ### <a name="game-wb-hit1_0-novice"></a>HIT1_0 · Novice
 
