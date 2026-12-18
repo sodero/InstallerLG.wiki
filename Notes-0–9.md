@@ -56,6 +56,10 @@ MultiView/deutsch/Install MultiView, InstallerLG c7cbab5. Both end alike with no
 
 3DStars_Install/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:3DStars.info" in line 111.".
 
+### <a name="misc-sci-3d_stars-expert"></a>3D_Stars · Expert
+
+3DStars_Install/Install, InstallerLG c7cbab5. Both end alike with nothing installed.
+
 ### <a name="demo-aga-3ad_mus2-dms-novice"></a>3ad_mus2.dms · Novice
 
 HD_Install, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Musical_Sensation:Musical_Sensation/Music" in line 98.".
