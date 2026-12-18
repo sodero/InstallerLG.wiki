@@ -2,7 +2,7 @@
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
 | [LCR-I](http://aminet.net/comm/misc/LCR-I.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#comm-misc-lcr-i-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-L#comm-misc-lcr-i-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.7 |
 | [LCR-P](http://aminet.net/comm/misc/LCR-P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#comm-misc-lcr-p-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-L#comm-misc-lcr-p-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.3 |
-| [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#comm-misc-lcr-t-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3.8 |
+| [LCR-T](http://aminet.net/comm/misc/LCR-T.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#comm-misc-lcr-t-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-L#comm-misc-lcr-t-average)</sup><br><sub>2026-12-19</sub> | Unknown | 3.8 |
 | [LCR](http://aminet.net/comm/misc/LCR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#comm-misc-lcr-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [LDBA1.30](http://aminet.net/misc/emu/LDBA1.30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#misc-emu-ldba1-30-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.30 |
