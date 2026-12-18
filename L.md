@@ -100,7 +100,7 @@
 | [Lupa](http://aminet.net/util/cdity/Lupa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-cdity-lupa-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.1.12 |
 | Lupa.OS3.1.1.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-L#lupa-os3-1-1-10-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-L#lupa-os3-1-1-10-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Lupa.OS3.1.1.11 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-L#lupa-os3-1-1-11-novice)</sup><br><sub>2026-12-13</sub> | FAIL<sup>[*](Notes-L#lupa-os3-1-1-11-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| Lupa.OS3.1.1.6 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-L#lupa-os3-1-1-6-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| Lupa.OS3.1.1.6 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-L#lupa-os3-1-1-6-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-L#lupa-os3-1-1-6-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Lupa.OS3.1.1.7 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-L#lupa-os3-1-1-7-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Lupa.OS3.1.1.9 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-L#lupa-os3-1-1-9-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [Lupe1.9PL](http://aminet.net/util/wb/Lupe1.9PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-wb-lupe1-9pl-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 1.1 |
