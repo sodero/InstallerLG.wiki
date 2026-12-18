@@ -60,6 +60,10 @@ Installiere_JdL, InstallerLG d20775f. The only differences are icons for a (copy
 
 jng_dt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Not counted, known differences (the user, 2026-12-08): System:Devs/DataTypes/JNG.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); System:Devs/DataTypes/MNG.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-dtype-jng_dt-average"></a>jng_dt · Average
+
+jng_dt/Install, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="game-patch-jst_hdinstalls-novice"></a>jst_hdinstalls · Novice
 
 installers/Millenium/WarlockAvenger/Install-WarlockAvenger, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
