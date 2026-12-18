@@ -1454,6 +1454,10 @@ AHI/Install AHI, InstallerLG d20775f. Both finish (rc 0) but leave different res
 
 Amaya11.3.1/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="amaya-expert"></a>amaya · Expert
+
+Amaya11.3.1/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="misc-x11-amicygnix-base-novice"></a>amicygnix-base · Novice
 
 AmiCygnix-Base/Install, InstallerLG de3896e. Both end alike with nothing installed.
