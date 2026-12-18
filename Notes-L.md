@@ -276,6 +276,10 @@ LineID/Install_LineID, InstallerLG d20775f. Both end alike with nothing installe
 
 Install.LOTO, InstallerLG 9493985. Both end alike and leave the same results.
 
+### <a name="misc-misc-loto-francais-average"></a>loto-francais · Average
+
+Install.LOTO, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="game-think-ltris-novice"></a>ltris · Novice
 
 LTris-1.0.9+/Install_LTris+, InstallerLG 75ed5d2. Both end alike with nothing installed.
