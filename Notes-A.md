@@ -1774,6 +1774,10 @@ Install_AmiTCP, InstallerLG 9493985. Both end alike and leave the same results. 
 
 Install_AmiTCP, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-cdity-amitimekeeper-explorative"></a>AmiTimeKeeper · Explorative
+
+AmiTimeKeeper_1.14/Install, InstallerLG ddd9643. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 988 bytes); only in B Work:Explore Dir/AmiTimeKeeper (dir ----rwed); only in B Work:Explore Dir/AmiTimeKeeper.info (2811 bytes ----rwed); only in B Work:Explore Dir/AmiTimeKeeper/Script (dir ----rwed); only in B Work:Explore Dir/AmiTimeKeeper/Script/SetTZCentralEurope (277 bytes ----rwed); only in B Work:Explore Dir/AmiTimeKeeper/Script/SetTZNorthEastAmerica (282 bytes ----rwed); only in B Work:Explore Dir/AmiTimeKeeper/TimeCtrl (22304 bytes ----rwed); only in B Work:Explore Dir/AmiTimeKeeper/TimeKeeper (97016 bytes ----rwed); only in B Work:Explore Dir/AmiTimeKeeper/TimeKeeper.guide (37593 bytes ----rwed); only in B Work:Explore Dir/AmiTimeKeeper/TimeKeeper.guide.info (861 bytes ----rwed); and 5 more. Commodore's log ends with "SELECT: Integer argument expected in line 289.".
+
 ### <a name="amiga-client-software-for-novell-netware-v1-4-expert"></a>Amiga Client Software for Novell NetWare v1.4 · Expert
 
 Install_ACS, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Network/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Network/.info (129 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
