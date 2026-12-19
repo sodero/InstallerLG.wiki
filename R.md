@@ -113,7 +113,7 @@
 | Rexecute | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 1.1 |
 | [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-R#util-rexx-rexxlocaldates-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.14 |
-| [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#comm-net-rexxnet-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.3 |
+| [RexxNet](http://aminet.net/comm/net/RexxNet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#comm-net-rexxnet-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-R#comm-net-rexxnet-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.3 |
 | [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 38.6 |
