@@ -124,6 +124,10 @@ klondike_update/Klondike_Update_Install, InstallerLG d20775f. Both end alike wit
 
 Klondike_ADPTools_v2.5/Install/Install_Klondike_ADPTools, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-think-klondikeadpt25-average"></a>klondikeadpt25 · Average
+
+Klondike_ADPTools_v2.5/Install/Install_Klondike_ADPTools, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="game-think-klondikeprefs-novice"></a>klondikeprefs · Novice
 
 KlondikePrefs_v1.0/Install/Install_KlondikePrefs, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "KlondikePrefs" in line 97.".
