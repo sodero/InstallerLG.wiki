@@ -844,6 +844,10 @@ ahp_2.2/ahp/Install, InstallerLG d108431. Both end alike and leave the same resu
 
 ahp_2.2/ahp/Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "AHP_v2.1:Libs/reqtools.library" in line 92.". The rig cancelled the request for volume "AHP_v2.1" in both runs.
 
+### <a name="comm-misc-ahp_2-2-pretend"></a>AHP_2.2 · Pretend
+
+ahp_2.2/ahp/Install, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "AHP_v2.1:Libs/reqtools.library" in line 92.". The rig cancelled the request for volume "AHP_v2.1" in both runs.
+
 ### <a name="util-cdity-ahelp15-novice"></a>AHelp15 · Novice
 
 AHelp1_5/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
