@@ -1038,6 +1038,10 @@ MUI_CD_Player/MUI_CD_Player.install, InstallerLG d20775f. Both end alike and lea
 
 MUI.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 94.".
 
+### <a name="comm-tcp-muimiamipanel-average"></a>muimiamipanel · Average
+
+MUI.MiamiPanel/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 94.".
+
 ### <a name="comm-tcp-muinlmiamipane-novice"></a>muinlmiamipane · Novice
 
 MUINList.MiamiPanel/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUINList.MiamiPanel" in line 94.".
