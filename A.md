@@ -433,7 +433,7 @@
 | [AmiPhoneMiami](http://aminet.net/comm/net/AmiPhoneMiami.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 1.0 |
 | [AmiPhone](http://aminet.net/comm/tcp/AmiPhone.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#comm-tcp-amiphone-average)</sup><br><sub>2026-12-15</sub> | Unknown | 1.93 |
 | [AmiPodder](http://aminet.net/comm/misc/AmiPodder.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 1.6 |
-| [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.0 |
+| [AmiReadMeGen](http://aminet.net/dev/misc/AmiReadMeGen.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 1.0 |
 | [AmiSPICEed](http://aminet.net/misc/sci/AmiSPICEed.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2.1 |
 | [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | Unknown | Unknown | PASS<br><sub>2020-04-06</sub> | Unknown | Unknown |
 | [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.1 |
