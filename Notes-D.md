@@ -436,6 +436,10 @@ Opus55SV/Installera, InstallerLG 0812e2e. Both end alike with nothing installed.
 
 Opus55SV/Installera, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-dopus-dopus55sv-expert"></a>DOpus55SV · Expert
+
+Opus55SV/Installera, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-dopus-dopus565spa-novice"></a>DOpus565SPA · Novice
 
 Dopus565SPA/Instalar, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
