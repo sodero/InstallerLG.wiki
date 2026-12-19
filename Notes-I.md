@@ -468,6 +468,10 @@ ID/Install, InstallerLG c7cbab5. Commodore's Installer ran the script with line 
 
 identify_library/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Catalogs/.info; RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Locale/Catalogs.info (2811 bytes ----rwed); only in A System:Locale/Catalogs/.info (2811 bytes ----rwed); only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="identify_library-average"></a>identify_library · Average
+
+identify_library/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Catalogs/.info; RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Locale/Catalogs.info (2811 bytes ----rwed); only in A System:Locale/Catalogs/.info (2811 bytes ----rwed); only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-bbs-idpfc400-novice"></a>idpfc400 · Novice
 
 FileCheck/Install-FileCheck, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
