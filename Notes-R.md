@@ -234,6 +234,10 @@ Ref3install, InstallerLG d20775f. Both end alike and leave the same results. Com
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="mus-play-resid_tnplug-average"></a>resid_tnplug · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-rexxcd-novice"></a>rexxcd · Novice
 
 ProRexxCD/Install_RexxCD, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Catalogs" in line 78.".
