@@ -100,6 +100,10 @@ MIMEhandlerII/MIMEhandlerII.install, InstallerLG 0812e2e. Both end alike with no
 
 MIMEhandlerII/MIMEhandlerII.install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-misc-miohandler-average"></a>MIOHandler · Average
+
+mio-handler-1.0/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/DOSDrivers/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/DOSDrivers/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-mail-ml-support-novice"></a>ML-Support · Novice
 
 ML-Support/ML-Support.install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: (while (= #H_module 0) (set #H_Module (askoptions ... (default 0)))) repeats while the answer is 0, and Novice takes the default 0 every time (Commodore's shows "Working on installation...", InstallerLG its welcome page). Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
