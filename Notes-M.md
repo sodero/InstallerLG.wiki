@@ -296,6 +296,10 @@ MUIReaderX/MUIReaderX-Install, InstallerLG de3896e. Both end alike with nothing 
 
 MUIReaderX/MUIReaderX-Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Xenolink:MUIReaderX" in line 118.".
 
+### <a name="comm-xeno-mrx_045-expert"></a>MRX_045 · Expert
+
+MUIReaderX/MUIReaderX-Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Xenolink:MUIReaderX" in line 118.".
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff997-mtool-novice"></a>MTool-ff997 · Novice
 
 MTool/Install, InstallerLG 43e727d. Both end alike and leave the same results.
