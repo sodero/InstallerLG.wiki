@@ -1491,3 +1491,7 @@ Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing instal
 ### <a name="text-fwrit-fw9730r1-average"></a>fw9730r1 · Average
 
 Install FinalWriter-030, InstallerLG c1dbe55. Both end alike with nothing installed.
+
+### <a name="text-fwrit-fw9730r1-expert"></a>fw9730r1 · Expert
+
+Install FinalWriter-030, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
