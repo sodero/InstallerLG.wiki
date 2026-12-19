@@ -568,10 +568,6 @@ Install_English, InstallerLG d20775f. The only differences are icons for a (copy
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Utilities/BriefDeluxe2/BriefDeluxe2.info (content 3302 -> 3298 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
-### <a name="brilliance-v1-0-expert"></a>Brilliance v1.0 · Expert
-
-Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/SetPatchMrgCop (1444 bytes ----rwed); only in B System:Libs/dctv.library (16196 bytes ----rw-d); changed System:S/user-startup (content 896 -> 986 bytes).
-
 ### <a name="brilliance-v2-0-expert"></a>Brilliance v2.0 · Expert
 
 Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/SetPatchMrgCop (1444 bytes ----rwed); only in B System:Libs/dctv.library (16196 bytes ----rw-d); changed System:S/user-startup (content 896 -> 986 bytes).
