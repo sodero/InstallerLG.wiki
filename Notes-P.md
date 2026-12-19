@@ -82,7 +82,7 @@ Install PEGGER, Commodore's Installer 44.10 and InstallerLG 3de4d57. The icon Wo
 
 ### <a name="pegger-v2-06-average"></a>PEGGER v2.06 · Average
 
-Install PEGGER, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:PEGGER/CJPEG_CueList1 (content 51200 -> 51200 bytes); changed Work:PEGGER/CJPEG_CueList2 (content 51200 -> 51200 bytes); changed Work:PEGGER/DJPEG_CueList1 (content 51200 -> 51200 bytes); changed Work:PEGGER/DJPEG_CueList2 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGERError1 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGERError2 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGERSnoop1 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGERSnoop2 (content 51200 -> 51200 bytes).
+Install PEGGER, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:PEGGER/CJPEG_CueList1 (content 51200 -> 51200 bytes); changed Work:PEGGER/CJPEG_CueList2 (content 51200 -> 51200 bytes); changed Work:PEGGER/DJPEG_CueList1 (content 51200 -> 51200 bytes); changed Work:PEGGER/DJPEG_CueList2 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGERError1 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGERError2 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGERSnoop1 (content 51200 -> 51200 bytes); changed Work:PEGGER/PEGGERSnoop2 (content 51200 -> 51200 bytes). Cause, as at Novice: the only differences are data files written by a program the script runs. Counted as PASS: files written by programs (2026-12-12) (issue #111).
 
 ### <a name="comm-thor-peinstaller-novice"></a>PEInstaller · Novice
 
