@@ -79,7 +79,7 @@
 | [nlwinner](http://aminet.net/util/misc/nlwinner.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#util-misc-nlwinner-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-N#util-misc-nlwinner-average)</sup><br><sub>2026-12-19</sub> | Unknown | 3.0beta |
 | nmtm-solution | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [nomarch-1.4.i386-aros](http://aminet.net/util/arc/nomarch-1.4.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | 1.4 |
-| [novadock](http://aminet.net/util/wb/novadock.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 0.7 |
+| [novadock](http://aminet.net/util/wb/novadock.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-N#util-wb-novadock-average)</sup><br><sub>2026-12-19</sub> | Unknown | 0.7 |
 | novadock.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-N#novadock-os3-0-1-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | novadock.OS3.0.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | novadock.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
