@@ -117,7 +117,7 @@
 | [RexxReqTools](http://aminet.net/util/rexx/RexxReqTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [RexxTricksItaCat](http://aminet.net/util/rexx/RexxTricksItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [RexxTricks_386](http://aminet.net/util/rexx/RexxTricks_386.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 38.6 |
-| [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-dopus-rndpic1-3-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [RndPic1.3](http://aminet.net/util/dopus/RndPic1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-dopus-rndpic1-3-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-R#util-dopus-rndpic1-3-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [RoadShowItaCat](http://aminet.net/comm/tcp/RoadShowItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [Roadshow](http://www.amigafuture.de/downloads.php?view=detail&df_id=3657) | Unknown | Unknown | PASS<br><sub>2019-11-11</sub> | Unknown | Unknown |
 | [Roadshow_FR](http://aminet.net/comm/tcp/Roadshow_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.18 |

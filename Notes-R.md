@@ -162,6 +162,10 @@ RexxNet/Install-RexxNet, InstallerLG 7c4dce4. Commodore's Installer ran the scri
 
 rndpic/Module-Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:Help/" in line 70.".
 
+### <a name="util-dopus-rndpic1-3-average"></a>RndPic1.3 · Average
+
+rndpic/Module-Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:Help/" in line 70.".
+
 ### <a name="dev-c-roboticsdp-novice"></a>RoboticsDP · Novice
 
 RoboticsDP/Install, InstallerLG 43e727d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "clib.info" in line 224.".
