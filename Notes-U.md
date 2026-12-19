@@ -148,6 +148,10 @@ Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 UMS/Install/Install_UMS-RFC, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="comm-ums-umsrfc1_0-average"></a>umsrfc1_0 · Average
+
+UMS/Install/Install_UMS-RFC, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-ums-umsrfc-novice"></a>umsrfc · Novice
 
 UMS/Install/Install_UMS-RFC, InstallerLG 7c4dce4. Both end alike with nothing installed.
