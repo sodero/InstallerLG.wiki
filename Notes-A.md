@@ -480,6 +480,10 @@ AImonc/AImonc-Install.inst, InstallerLG d20775f. Commodore's Installer ran the s
 
 AImonc/AImonc-Install.inst, InstallerLG c7cbab5. Commodore's Installer ran the script with line 5: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:AImonc/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:AImonc/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-tcp-aimonc-explorative"></a>AImonc · Explorative
+
+AImonc/AImonc-Install.inst, InstallerLG d108431. Commodore's Installer ran the script with line 5: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:Explore Dir/AImonc/.info (2811 bytes ----rwed); changed pkg:AImonc/AImonc-Install.inst (content 12577 -> 12582 bytes).
+
 ### <a name="misc-amag-am9211_2-novice"></a>AM9211_2 · Novice
 
 MakeCat/Install/install.script, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's disk request ("Please insert correct disk to continue!"), a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-025451-pkg-commodore and 20261210-025633-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
