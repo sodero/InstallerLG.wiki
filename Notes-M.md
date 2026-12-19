@@ -618,7 +618,7 @@ MajorBank/Install_MajorBank, InstallerLG 75ed5d2. Commodore's Installer ran the 
 
 ### <a name="biz-misc-majorbank-expert"></a>MajorBank · Expert
 
-MajorBank/Install_MajorBank, InstallerLG ddd9643. Commodore's Installer ran the script with line 417: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Gadgets/string.gadget (content 4752 -> 20052 bytes); only in A System:Libs/.info (2811 bytes ----rwed).
+MajorBank/Install_MajorBank, InstallerLG ddd9643. Commodore's Installer ran the script with line 417: (set @user-level 2) -> (user 2), as at Novice. Two differences: changed System:Classes/Gadgets/string.gadget (content 4752 -> 20052 bytes), the Novice cell's difference, the same file the same way: 44.10's (copylib) puts the package's older string.gadget (41.15) over the rig's newer one (45.7), InstallerLG keeps the newer; and only in A System:Libs/.info (2811 bytes), an icon named .info that Commodore's Installer writes for a (copyfiles) destination. PASS under the rule that carries such a result to the other levels (the user, 2026-12-18, issue #104), from the Novice cell (the user, 2026-12-14), and under the rule that a .info is never a valid icon (the user, 2026-12-14).
 
 ### <a name="util-misc-majordome_20-average"></a>Majordome_20 · Average
 
