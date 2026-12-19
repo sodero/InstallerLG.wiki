@@ -26,7 +26,7 @@
 | [TLPrefs12](http://aminet.net/comm/fido/TLPrefs12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-fido-tlprefs12-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | Unknown |
 | [TLPrefs12a_pch](http://aminet.net/comm/fido/TLPrefs12a_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-21</sub> | Unknown | Unknown |
 | [TNet-Avon](http://aminet.net/comm/misc/TNet-Avon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#comm-misc-tnet-avon-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.3.1 |
-| [TPP500](http://aminet.net/text/tex/TPP500.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-tex-tpp500-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [TPP500](http://aminet.net/text/tex/TPP500.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-tex-tpp500-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#text-tex-tpp500-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [TRSI-DC110p](http://aminet.net/comm/bbs/TRSI-DC110p.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dc110p-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [TRSI-MDL](http://aminet.net/comm/bbs/TRSI-MDL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-mdl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
 | [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
