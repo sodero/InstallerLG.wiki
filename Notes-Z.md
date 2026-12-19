@@ -12,6 +12,10 @@ ZJTools/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 ZJTools/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="zeus-bbs-v0-145-1995-disk-1-of-3-hd-novice"></a>Zeus BBS v0.145 1995 - Disk 1 of 3 HD · Novice
+
+Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after making four drawers in the destination (the unpacking commands the script runs leave nothing in either run), the script asks with (askdisk) for its second disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="comm-cnet-zooldizii-average"></a>ZoolDIZII · Average
 
 ZoolDIZ_Distribution/Extras/xpk_User/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:System/MUI/Locale/Catalogs/dansk/xpkmaster.catalog (1660 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed).

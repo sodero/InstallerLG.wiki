@@ -6,7 +6,7 @@
 | [Zaero_Installer_68k](http://aminet.net/game/shoot/Zaero_Installer_68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0.0 |
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | 1.0c |
 | Zeus BBS v0.145 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| Zeus BBS v0.145 1995 - Disk 1 of 3 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Zeus BBS v0.145 1995 - Disk 1 of 3 HD | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-Z#zeus-bbs-v0-145-1995-disk-1-of-3-hd-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [Zeus_BBS_release_1.7](http://aminet.net/comm/bbs/Zeus_BBS_release_1.7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.71 |
 | [ZitaFTPServer](http://aminet.net/comm/tcp/ZitaFTPServer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.36 |
 | [ZoolDIZII](http://aminet.net/comm/cnet/ZoolDIZII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | FAIL<sup>[*](Notes-Z#comm-cnet-zooldizii-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.66 |
