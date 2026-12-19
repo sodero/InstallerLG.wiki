@@ -1055,3 +1055,7 @@ exodus_patch/Exodus_AmigaOS4_Patch_Installer, InstallerLG 43e727d. Both end alik
 ### <a name="exodus_patch-average"></a>exodus_patch · Average
 
 exodus_patch/Exodus_AmigaOS4_Patch_Installer, InstallerLG d20775f. Both end alike with nothing installed.
+
+### <a name="exodus_patch-expert"></a>exodus_patch · Expert
+
+exodus_patch/Exodus_AmigaOS4_Patch_Installer, InstallerLG d20775f. Both end alike with nothing installed.
