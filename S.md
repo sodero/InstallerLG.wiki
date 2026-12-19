@@ -310,7 +310,7 @@
 | [Stroke](http://aminet.net/util/cdity/Stroke.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-cdity-stroke-novice)</sup><br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.2 |
 | Studio Printer Utility v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#studio-printer-utility-v1-0-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Studio Professional v2.00 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#studio-professional-v2-00-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
-| Studio Professional v2.03 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Studio Professional v2.03 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#studio-professional-v2-03-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Studio Professional v2.04 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Studio Professional v2.08 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Studio Professional v2.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
