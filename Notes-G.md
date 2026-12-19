@@ -88,6 +88,10 @@ envHEX15/install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 envHEX15/install, InstallerLG c1dbe55. Both end alike with nothing installed.
 
+### <a name="text-edit-ged_hexedit-expert"></a>GED_Hexedit · Expert
+
+envHEX15/install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="game-shoot-glquaker200-novice"></a>GLQuakeR200 · Novice
 
 GLQuakeR200/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
