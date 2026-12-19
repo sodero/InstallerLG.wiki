@@ -722,6 +722,10 @@ PinballDreams/Install-Pinball, InstallerLG d20775f. Both end alike and leave the
 
 camd-dist/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-edit-pgs12-12a-novice"></a>pgs12-12a · Novice
+
+Patch/Update-Photogenics-1.2, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for Photogenics release 1.2 disk 1, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="text-dtp-pgs30a-novice"></a>pgs30a · Novice
 
 3.0aUpdate/Install-PageStream3.0a, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
