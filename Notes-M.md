@@ -580,6 +580,10 @@ Magnum_Opus3_1/Magnum_Opus.Install, InstallerLG 994aa38. Both end alike with not
 
 Magnum_Opus3_1/Magnum_Opus.Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-magnum_opus31a-expert"></a>Magnum_Opus31a · Expert
+
+Magnum_Opus3_1/Magnum_Opus.Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "DOpus5" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-sys-magyar-novice"></a>Magyar · Novice
 
 Install/Install (a Workbench 3.0 install script, Hungarian), InstallerLG 3705439. Commodore's Installer 44.10 resets the Amiga at line 3701, (set old_wb (substr old_wb 0 (- (strlen old_wb) 1))): the rig has no Install3.0: disk, so GuessBootDev writes nothing, BootDev is empty, and (substr "" 0 -1) resets 44.10 (shown by a probe, also with the 3.9 system's own Installer). InstallerLG goes on along the script's path and waits at the Amiga Locale disk request, as 44.10 does in the Workbench rows. Counted as PASS: a bug in Commodore's Installer (the user, 2026-12-16, issue #82).
