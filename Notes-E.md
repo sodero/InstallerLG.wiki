@@ -676,6 +676,10 @@ Install-Exchange, InstallerLG 75ed5d2. Both end alike with nothing installed. Co
 
 Install-Exchange, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-cdity-exchangev200-expert"></a>ExChangeV200 · Expert
+
+Install-Exchange, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Install/ExChange" in line 72.".
+
 ### <a name="util-sys-execute_101nol-novice"></a>Execute_101NoL · Novice
 
 Execute/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/bgui.library" in line 59.".
