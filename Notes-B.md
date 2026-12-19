@@ -92,6 +92,10 @@ SysdudeSend/Install_SysdudeSend, InstallerLG d4ad6bc. Both end alike with nothin
 
 SysdudeSend/Install_SysdudeSend, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-amiex-bk-ss153-expert"></a>BK-SS153 · Expert
+
+SysdudeSend/Install_SysdudeSend, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BBS:Commands/BBS.CMD" in line 242.".
+
 ### <a name="util-blank-bogl-novice"></a>BOGL · Novice
 
 BOGL/BOGL.install, InstallerLG 0092bb1. Both end alike with nothing installed.
