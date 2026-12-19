@@ -314,6 +314,10 @@ ToolType/Install_ToolType, InstallerLG d20775f. Commodore's Installer ran the sc
 
 ToolType/Install_ToolType, InstallerLG 43e727d. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff994-tooltype-average"></a>ToolType-ff994 · Average
+
+ToolType/Install_ToolType, InstallerLG d20775f. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="comm-ambos-topgun-novice"></a>TopGun · Novice
 
 TopGun_Install/Install_TopGun, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Externe/TopGun" in line 39.".
