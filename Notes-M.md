@@ -1930,6 +1930,10 @@ MUIPictureCatalog/Install, InstallerLG d4ad6bc. Both end alike with nothing inst
 
 MUIPictureCatalog/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIPictureCatalog" in line 75.".
 
+### <a name="text-dtp-muipiccatalog-expert"></a>muipiccatalog · Expert
+
+MUIPictureCatalog/Install, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIPictureCatalog" in line 75.". The rig cancelled the request for volume "PageStream" in both runs.
+
 ### <a name="comm-bbs-muita-novice"></a>muita · Novice
 
 MUI-TransAmiga-Cfg Instal, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUITACfg.info" in line 17.".
