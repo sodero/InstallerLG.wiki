@@ -400,6 +400,10 @@ installe, InstallerLG 0812e2e. Both end alike and leave the same results. Commod
 
 installe, InstallerLG c7cbab5. Both end alike and leave the same results.
 
+### <a name="biz-misc-gestion2-expert"></a>Gestion2 · Expert
+
+installe, InstallerLG 5f6137c. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Gestion2000:Gestion_2000" in line 34.".
+
 ### <a name="comm-tcp-getmailv1-novice"></a>GetMailv1 · Novice
 
 GetMail/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68020.v4" in line 62.".
