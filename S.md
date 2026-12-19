@@ -355,7 +355,7 @@
 | [SysPic400](http://aminet.net/util/boot/SysPic400.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [SysPic400free](http://aminet.net/util/boot/SysPic400free.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [SysSpeedItaCat](http://aminet.net/util/moni/SysSpeedItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-27</sub> | Unknown | 1.1 |
-| [SysSpeed_FR](http://aminet.net/util/moni/SysSpeed_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.5.2 |
+| [SysSpeed_FR](http://aminet.net/util/moni/SysSpeed_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.5.2 |
 | [SystemDisk-431](http://aminet.net/driver/other/SystemDisk-431.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | 4.31 |
 | [SystemPatch299](http://aminet.net/util/boot/SystemPatch299.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2.99 |
 | [SystemPrefs](http://aminet.net/util/wb/SystemPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
