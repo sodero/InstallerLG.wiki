@@ -616,6 +616,10 @@ InstallerScript, InstallerLG 45635d4. Both end alike with nothing installed. Com
 
 InstallerScript, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 35.".
 
+### <a name="comm-bbs-hsdisk1-expert"></a>hsdisk1 · Expert
+
+InstallerScript, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 35.".
+
 ### <a name="text-edit-html-php-novice"></a>html-php · Novice
 
 html-php/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
