@@ -1010,6 +1010,10 @@ MicroDot1_16/Install-MicroDot, InstallerLG d20775f. The only differences are ico
 
 MM/Installation/Workbench_2.1+/Install_MM_2.1+, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "MAIL:MM" in line 195.".
 
+### <a name="comm-mmgr-mmgr-030-average"></a>mmgr-030 · Average
+
+MM/Installation/Workbench_2.1+/Install_MM_2.1+, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "MAIL:MM" in line 195.".
+
 ### <a name="comm-mmgr-mmgr-novice"></a>mmgr · Novice
 
 MM/Installation/Workbench_2.1+/Install_MM_2.1+, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "MAIL:MM" in line 195.".

@@ -399,7 +399,7 @@
 | [mline115](http://aminet.net/mus/edit/mline115.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [mlink132](http://aminet.net/comm/net/mlink132.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [mm-reader0.9a](http://aminet.net/misc/misc/mm-reader0.9a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.9a |
-| [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mmgr-mmgr-030-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.21 |
+| [mmgr-030](http://aminet.net/comm/mmgr/mmgr-030.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mmgr-mmgr-030-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-M#comm-mmgr-mmgr-030-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.21 |
 | [mmgr](http://aminet.net/comm/mmgr/mmgr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mmgr-mmgr-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 1.21 |
 | modicon | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [modlist.i386-aros](http://aminet.net/util/shell/modlist.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 50.4 |
