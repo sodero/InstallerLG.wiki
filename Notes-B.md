@@ -188,6 +188,10 @@ BallMasterUpdate/Update, InstallerLG 75ed5d2. Both end alike with nothing instal
 
 BallMasterUpdate/Update, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="game-think-ballmasterupd-expert"></a>BallMasterUpd · Expert
+
+BallMasterUpdate/Update, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="game-demo-barkanoid2demo-novice"></a>Barkanoid2Demo · Novice
 
 Barkanoid II Demo/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
