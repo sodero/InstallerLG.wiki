@@ -812,6 +812,10 @@ Connect/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Connexion/Install_Connexion, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="game-think-connexion-expert"></a>Connexion · Expert
+
+Connexion/Install_Connexion, InstallerLG d20775f. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-sys-convert35icon-novice"></a>Convert35Icon · Novice
 
 Convert35Icon/Install, InstallerLG d6bb9f9. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:C/Convert35Icon (content 6104 -> 5640 bytes); changed System:C/Convert35Icon.info (content 1565 -> 1551 bytes); only in B RAM:T/Convert35Icon (5640 bytes ----rwed); only in B RAM:T/Convert35Icon.info (1551 bytes ----rw-d); changed pkg:Convert35Icon/Convert35Icon.info (content 1565 -> 1528 bytes; protection ----rw-d -> ----rwed). Cause: The script asks (askbool (prompt "Do You want OS3.1 version installed?") ... (default 2)) and tests (= #os31 1). At NOVICE Commodore's Installer 43.3 returns the default as given, 2, so it takes the OS3.5 branch and copies the archive's Convert35Icon (6104 bytes); InstallerLG returns 1 for any default that is not 0, so it takes the OS3.1 branch, patches the program into T: with GPatch (5640 bytes, the copies left in RAM:T are from that branch) and copies that. A probe on the rig: Commodore's askbool returns 2 for (default 2) and -1 for (default -1), InstallerLG 1 for both. Counted as PASS (the user's decision, 2026-12-08).
