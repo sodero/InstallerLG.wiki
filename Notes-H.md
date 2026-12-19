@@ -636,6 +636,10 @@ html-php/Install, InstallerLG d108431. Both end alike with nothing installed.
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-dtype-html_hdtc-expert"></a>html_hdtc · Expert
+
+html_hdtc/DT-Install, InstallerLG d108431. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Developer/C (dir ----rwed); only in B System:Developer/C.info (2811 bytes ----rwed); only in B System:Developer/C/Include (dir ----rwed); only in B System:Developer/C/Include/Datatypes (dir ----rwed); only in B System:Developer/C/Include/Datatypes/htmlclass.h (822 bytes ----rwed).
+
 ### <a name="gfx-misc-htmlcat-average"></a>htmlcat · Average
 
 Install, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
