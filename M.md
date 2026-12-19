@@ -241,7 +241,7 @@
 | Merlin Install | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Merlin Install v1.36 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#merlin-install-v1-36-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Merlin Install v1.40 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#merlin-install-v1-40-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
-| Merlin Install v1.44 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Merlin Install v1.44 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#merlin-install-v1-44-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Messie](http://aminet.net/driver/other/Messie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.01 |
 | [MetaInstall16a](http://aminet.net/comm/mail/MetaInstall16a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mail-metainstall16a-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-M#comm-mail-metainstall16a-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.6a |
