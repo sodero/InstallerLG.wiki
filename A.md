@@ -418,7 +418,7 @@
 | [AmiComSys](http://aminet.net/comm/net/AmiComSys.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-amicomsys-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#comm-net-amicomsys-average)</sup><br><sub>2026-12-15</sub> | Unknown | 2.4 |
 | [AmiDisk_2.02](http://aminet.net/util/dir/AmiDisk_2.02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dir-amidisk_2-02-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#util-dir-amidisk_2-02-average)</sup><br><sub>2026-12-15</sub> | Unknown | 2.02 |
 | [AmiExec](http://aminet.net/dev/cross/AmiExec.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | Unknown | V3R2 |
-| [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-31</sub> | Unknown | 1.0 |
+| [AmiFTPItaCat](http://aminet.net/comm/tcp/AmiFTPItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-31</sub> | PASS<br><sub>2026-12-19</sub> | 1.0 |
 | [AmiFTP](http://aminet.net/comm/tcp/AmiFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amiftp-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#comm-tcp-amiftp-average)</sup><br><sub>2026-12-15</sub> | Unknown | 1.843 |
 | [AmiGameBoy](http://aminet.net/misc/emu/AmiGameBoy.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 0.96 |
 | [AmiGreet](http://aminet.net/util/boot/AmiGreet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | Unknown | Unknown |
