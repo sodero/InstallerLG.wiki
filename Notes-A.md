@@ -332,6 +332,10 @@ Install_ADMail, InstallerLG c7cbab5. Both end alike and leave the same results.
 
 Install_ADMail, InstallerLG d108431. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Read_Mail" in line 168.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Explore.info (2811 bytes ----rwed); only in B System:Explore/ADMail.guide (44168 bytes ----rwed); only in B System:Explore/ADMail.guide.info (1796 bytes ----rwed); only in B System:Explore/AFD-Copyright (7215 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/Read_Mail (31 bytes ----rwed); only in B Work:Explore New/Sub/Read_Mail.info (7153 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-mail-admail-update"></a>ADMail · Update
+
+Install_ADMail, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ADMail.config" in line 353.". The rig cancelled the request for volume "USR" in both runs.
+
 ### <a name="gfx-misc-adprorunner1_8-novice"></a>ADProRunner1_8 · Novice
 
 ADProRunner/Install ADProRunner, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ADProRunner" in line 31.".
