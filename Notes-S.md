@@ -112,6 +112,10 @@ Both stop at the same point and leave the same results (the same 5 files, alike 
 
 Wave-GL_PPC/Wave-Script, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="util-libs-sm_wave_ppc-average"></a>SM_Wave_PPC · Average
+
+Wave-GL_PPC/Wave-Script, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-cnet-sn_bul21-novice"></a>SN_Bul21 · Novice
 
 SN_Bulletins/Install_Bulletins, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:Bulls" in line 31.".
