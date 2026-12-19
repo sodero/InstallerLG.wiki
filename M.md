@@ -51,7 +51,7 @@
 | [MCC_TimeString](http://aminet.net/dev/mui/MCC_TimeString.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 12.5 |
 | [MCC_TimeText](http://aminet.net/dev/mui/MCC_TimeText.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-09-29</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 12.1 |
 | [MCC_Time](http://aminet.net/dev/mui/MCC_Time.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 12.5 |
-| [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | Unknown | 15.8 |
+| [MCC_TipOfDay](http://aminet.net/dev/mui/MCC_TipOfDay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 15.8 |
 | [MCC_TransferAn](http://aminet.net/dev/mui/MCC_TransferAn.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | Unknown | 1.5 |
 | [MCC_UrltextMOS](http://aminet.net/dev/mui/MCC_UrltextMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-mui-mcc_urltextmos-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-22</sub> | Unknown | Unknown | 19.7 |
 | [MCC_Urltext](http://aminet.net/dev/mui/MCC_Urltext.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | Unknown | 19.7 |
