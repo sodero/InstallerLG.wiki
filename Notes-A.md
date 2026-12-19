@@ -484,6 +484,10 @@ AImonc/AImonc-Install.inst, InstallerLG c7cbab5. Commodore's Installer ran the s
 
 AImonc/AImonc-Install.inst, InstallerLG d108431. Commodore's Installer ran the script with line 5: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:Explore Dir/AImonc/.info (2811 bytes ----rwed); changed pkg:AImonc/AImonc-Install.inst (content 12577 -> 12582 bytes).
 
+### <a name="util-cli-akcc-explorative"></a>AKCC · Explorative
+
+Install_AKCC.script, InstallerLG d108431. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 968 bytes); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/c (dir ----rwed); only in B Work:Explore New/Sub/c.info (500 bytes ----rwed); only in B Work:Explore New/Sub/c/AboutCLI (2976 bytes ----rwed); only in B Work:Explore New/Sub/c/AD (4004 bytes ----rwed); only in B Work:Explore New/Sub/c/CheckExec (11084 bytes ----rwed); only in B Work:Explore New/Sub/c/Comment (3580 bytes ----rwed); only in B Work:Explore New/Sub/c/DateAct (4480 bytes ----rwed); and 96 more. Commodore's log ends with "COPYFILES: Couldn't copy file "c.info" in line 13.".
+
 ### <a name="misc-amag-am9211_2-novice"></a>AM9211_2 · Novice
 
 MakeCat/Install/install.script, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's disk request ("Please insert correct disk to continue!"), a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-025451-pkg-commodore and 20261210-025633-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
