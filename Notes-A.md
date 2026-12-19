@@ -1140,6 +1140,14 @@ Part 1 of 2, LJ4Boost/LJ4Boost-Install: PASS. LJ4Boost/LJ4Boost-Install, Install
 
 Part 2 of 2, V42Printer/V42PrinterInstall: PASS. V42Printer/V42PrinterInstall, InstallerLG d108431. The seed set the (askdir) for the printer device's drawer to "Work:Explore New/Sub", which does not exist. Commodore's Installer 44.10 stops at line 274, "COPYFILES: Couldn't copy file printer.device": it does not make the destination. InstallerLG makes Work:Explore New/Sub (with drawer icons), copies printer.device, printer-handler and the PrinterPorts icons into it and goes on: the Printer and PrtMgr tools to Work:Explore Dir and its lines in S:User-Startup (19 lines only in B or changed). PASS under the rule for a destination drawer that InstallerLG makes where Commodore's Installer fails (the user, 2026-12-07; for 44.10, 2026-12-13; for Explorative rows, 2026-12-19, issue #134).
 
+### <a name="misc-amag-am9512_4b-update"></a>AM9512_4b · Update
+
+This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): LJ4Boost/LJ4Boost-Install, V42Printer/V42PrinterInstall. The cell is PASS only when every one is PASS.
+
+Part 1 of 2, LJ4Boost/LJ4Boost-Install: PASS. LJ4Boost/LJ4Boost-Install, InstallerLG 236e30a. Both end alike with nothing installed.
+
+Part 2 of 2, V42Printer/V42PrinterInstall: PASS. V42Printer/V42PrinterInstall, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="amospro-aga-extension-v1-00-build-312-novice"></a>AMOSPro AGA Extension v1.00 build 312 · Novice
 
 Install_AGA, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
