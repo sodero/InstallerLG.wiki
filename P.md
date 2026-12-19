@@ -235,7 +235,7 @@
 | [PureBasic_Upd2](http://aminet.net/dev/basic/PureBasic_Upd2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#dev-basic-purebasic_upd2-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#dev-basic-purebasic_upd2-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.32 |
 | [PureBasic_Upd](http://aminet.net/dev/basic/PureBasic_Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#dev-basic-purebasic_upd-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#dev-basic-purebasic_upd-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.60 |
 | [PuzzleBOBS_Dem](http://aminet.net/game/demo/PuzzleBOBS_Dem.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-demo-puzzlebobs_dem-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#game-demo-puzzlebobs_dem-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [Python152](http://aminet.net/dev/lang/Python152.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [Python152](http://aminet.net/dev/lang/Python152.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#dev-lang-python152-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Python16](http://aminet.net/dev/lang/Python16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [Python20](http://aminet.net/dev/lang/Python20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | Unknown |
 | [Python_14](http://aminet.net/dev/lang/Python_14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.4 |
