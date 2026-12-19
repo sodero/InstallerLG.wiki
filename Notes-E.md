@@ -992,6 +992,10 @@ envWRD44/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Epistula Install/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Internet:Epistula" in line 24.".
 
+### <a name="comm-net-epistula_install-expert"></a>epistula_install · Expert
+
+Epistula Install/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Internet:Epistula" in line 24.".
+
 ### <a name="game-think-escape-novice"></a>escape · Novice
 
 Escape-beta2/Install_Escape, InstallerLG 75ed5d2. Both end alike with nothing installed.
