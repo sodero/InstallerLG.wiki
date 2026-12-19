@@ -384,6 +384,10 @@ Install, InstallerLG 7373e1d. Both end alike with nothing installed.
 
 Install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="util-sys-installerlg-i386-aros-expert"></a>InstallerLG.i386-aros · Expert
+
+Install, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="util-sys-installerlg-m68kamigaos-novice"></a>InstallerLG.m68kamigaos · Novice
 
 Install, InstallerLG 7373e1d. Both end alike with nothing installed.
