@@ -152,6 +152,10 @@ Install.KENO, InstallerLG 9493985. Both end alike and leave the same results.
 
 Install.KENO, InstallerLG d20775f. Both end alike and leave the same results.
 
+### <a name="misc-misc-keno-belge-expert"></a>keno-belge · Expert
+
+Install.KENO, InstallerLG d108431. Both end alike and leave the same results.
+
 ### <a name="misc-misc-keno-francais-novice"></a>keno-francais · Novice
 
 Install.KENO, InstallerLG 9493985. Both end alike and leave the same results.
