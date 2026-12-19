@@ -40,6 +40,10 @@ A-MaxII/A-Max Install, InstallerLG d108431. The only differences are icons for a
 
 A-MaxII/A-Max Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="a-max-ii-v2-56-pretend"></a>A-Max II v2.56 · Pretend
+
+A-MaxII/A-Max Install, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="a-max-iv-v4-0-novice"></a>A-Max IV v4.0 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
