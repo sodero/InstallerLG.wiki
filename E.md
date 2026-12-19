@@ -40,7 +40,7 @@
 | [EVBerruguete](http://aminet.net/gfx/show/EVBerruguete.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Berruguete |
 | [EVButtons](http://aminet.net/gfx/show/EVButtons.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.00 |
 | [EVGoyaSE](http://aminet.net/gfx/show/EVGoyaSE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | GoyaSE |
-| [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Goya |
+| [EVGoya](http://aminet.net/gfx/show/EVGoya.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Goya |
 | [EVSkullSigns](http://aminet.net/gfx/show/EVSkullSigns.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.00 |
 | [EVSkullflags](http://aminet.net/gfx/show/EVSkullflags.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 3.04 |
 | [EVVelazquez](http://aminet.net/gfx/show/EVVelazquez.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
