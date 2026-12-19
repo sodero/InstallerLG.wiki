@@ -7,7 +7,7 @@
 | [WBPerplexity16](http://aminet.net/game/wb/WBPerplexity16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-wb-wbperplexity16-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [WBReboot](http://aminet.net/util/boot/WBReboot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown |
 | [WBStartup+](http://aminet.net/util/boot/WBStartup+.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown |
-| [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-boot-wbstartupplus-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-boot-wbstartupplus-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-W#util-boot-wbstartupplus-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [WBrain-ff916](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff916/WBrain.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-W#ftp-funet-fi-pub-amiga-fish-901-1000-ff916-wbrain-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | PASS<sup>[*](Notes-W#misc-emu-whdlopener-syntax)</sup><br><sub>2026-12-13</sub> | N/A<sup>[*](Notes-W#misc-emu-whdlopener-novice)</sup> | N/A | N/A | 1.3 |
 | [WHDLoadMenu](http://aminet.net/util/misc/WHDLoadMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.9 |
