@@ -442,6 +442,10 @@ PPage4.1 Upgrade, InstallerLG d20775f. Both end alike with nothing installed. Co
 
 ProfiPacket/Install_HD, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:ProfiPacket/Data/users.dat (content 678 -> 678 bytes); changed System:ProfiPacket/Data/users.idx (content 32 -> 32 bytes). Cause: the only differences are users.dat and users.idx, which the package's ConvertUsers writes: the script runs it on users.dat (line 547). Not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
 
+### <a name="comm-misc-profipacket-average"></a>ProfiPacket · Average
+
+ProfiPacket/Install_HD, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:ProfiPacket/Data/users.dat (content 678 -> 678 bytes); changed System:ProfiPacket/Data/users.idx (content 32 -> 32 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="mus-edit-protracker3-61-novice"></a>Protracker3.61 · Novice
 
 Install-Protracker/ProtrackerEngl-Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
