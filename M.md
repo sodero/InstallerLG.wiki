@@ -411,7 +411,7 @@
 | [mp32html_deu](http://aminet.net/mus/misc/mp32html_deu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#mus-misc-mp32html_deu-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [mpatrol](http://aminet.net/dev/debug/mpatrol.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Unknown |
 | [mpega_update](http://aminet.net/util/dopus/mpega_update.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2.1 |
-| [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 20.5 |
+| [mpegadt](http://aminet.net/util/dtype/mpegadt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 20.5 |
 | [mpegau_update](http://aminet.net/util/dopus/mpegau_update.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 2.3 |
 | [mpls_v1_4_demo](http://aminet.net/util/cdity/mpls_v1_4_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-cdity-mpls_v1_4_demo-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | PASS<sup>[*](Notes-M#util-cdity-mplspatch_1_85-syntax)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
