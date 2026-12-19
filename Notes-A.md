@@ -1546,6 +1546,10 @@ AmiRocket/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
 AmiRocket/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="amirocket-os3-0-2-explorative"></a>AmiRocket.OS3.0.2 · Explorative
+
+AmiRocket/Install, InstallerLG ddd9643. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-cdity-amisnip-novice"></a>AmiSnip · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/AmiSnipPrefs.info (content 366 -> 362 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
