@@ -62,7 +62,7 @@
 | [TeleBase2.6](http://aminet.net/util/cdity/TeleBase2.6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-cdity-telebase2-6-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown |
 | TeleGazeta v1.39 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#telegazeta-v1-39-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-T#telegazeta-v1-39-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | TeleGazeta v1.57 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#telegazeta-v1-57-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-T#telegazeta-v1-57-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| TeleGazeta v1.59 beta | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#telegazeta-v1-59-beta-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| TeleGazeta v1.59 beta | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#telegazeta-v1-59-beta-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-T#telegazeta-v1-59-beta-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | TeleGazeta v2.04 test | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#telegazeta-v2-04-test-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [Tellme](http://aminet.net/comm/irc/Tellme.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | Termite | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
