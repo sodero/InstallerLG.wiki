@@ -1376,6 +1376,10 @@ ANSI-Draw/HD-Install, InstallerLG d20775f. Both end alike with nothing installed
 
 ANSI-Draw/HD-Install, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-edit-ansi-draw_v097-pretend"></a>ANSI-Draw_v097 · Pretend
+
+ANSI-Draw/HD-Install, InstallerLG 7128ffa. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-misc-ansishll-novice"></a>ANSIshll · Novice
 
 ANSIshell/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/ANSIshell" in line 5.".
