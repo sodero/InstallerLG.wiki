@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
-| [VA_V30](http://aminet.net/biz/dbase/VA_V30.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-03-19</sub> | Unknown | Unknown |
+| [VA_V30](http://aminet.net/biz/dbase/VA_V30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#biz-dbase-va_v30-novice)</sup><br><sub>2026-12-19</sub> | PASS<br><sub>2020-03-19</sub> | Unknown | Unknown |
 | [VBRControler](http://aminet.net/util/wb/VBRControler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [VCArchive340](http://aminet.net/text/print/VCArchive340.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-V#text-print-vcarchive340-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [VDTerminal](http://aminet.net/comm/tcp/VDTerminal.lha) | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | 0.4 |
