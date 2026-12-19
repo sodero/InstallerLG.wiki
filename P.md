@@ -187,7 +187,7 @@
 | [PowerWindowsUp](http://aminet.net/util/misc/PowerWindowsUp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-misc-powerwindowsup-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1.1 |
 | [Powermonger](http://www.whdload.de/games/Powermonger.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-P#whdload-de-games-powermonger-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [Pragma-V3.0](http://aminet.net/dev/misc/Pragma-V3.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
-| [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.1.911 |
+| [Prayer2](http://aminet.net/mus/play/Prayer2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.1.911 |
 | [Predator](http://aminet.net/misc/sci/Predator.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [PreludeAHI](http://aminet.net/driver/audio/PreludeAHI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 6.37 |
 | [PreludeSoftwareBundleV4](http://aminet.net/driver/audio/PreludeSoftwareBundleV4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#driver-audio-preludesoftwarebundlev4-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 4.1 |
