@@ -132,6 +132,10 @@ WhizzHD-Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 WhizzHD-Install/WhizzHD-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the message "Please insert the disk labeled 'Whizz 1' in your drive DF0:", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-161851-pkg-commodore and 20261210-162033-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="driver-input-win95map_s-novice"></a>Win95Map_s · Novice
+
+Win95Map_s/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the keymap the script runs SYS:Prefs/Input, which waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="util-cdity-winsoundv1-4-average"></a>WinSoundv1.4 · Average
 
 Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info; System:Prefs/.info; System:Prefs/Env-Archive/.info; System:WBStartup/.info; ENV:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A System:Prefs/.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed); only in A System:WBStartup/.info (2811 bytes ----rwed); only in A ENV:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).

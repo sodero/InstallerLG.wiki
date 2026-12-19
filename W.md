@@ -63,7 +63,7 @@
 | Wicher Software v2.7 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Wicher Software v2.8b3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Wicher_Installer](http://aminet.net/driver/other/Wicher_Installer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.0 |
-| [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-16</sub> | Unknown | 1.3 |
+| [Win95Map_s](http://aminet.net/driver/input/Win95Map_s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#driver-input-win95map_s-novice)</sup><br><sub>2026-12-19</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 1.3 |
 | [WinSoundv1.4](http://aminet.net/util/cdity/WinSoundv1.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-W#util-cdity-winsoundv1-4-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [WinToFront19](http://aminet.net/util/cdity/WinToFront19.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.9 |
 | [WinZoom](http://aminet.net/util/cdity/WinZoom.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 1.0 |
