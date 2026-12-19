@@ -128,7 +128,7 @@
 | [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.36 |
 | [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
-| [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | MUIbase-4.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#muibase-4-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | Unknown | Unknown | PASS<br><sub>2019-03-29</sub> | Unknown | Unknown |
 | [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
