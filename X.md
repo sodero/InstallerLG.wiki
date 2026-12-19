@@ -27,7 +27,7 @@
 | [Xtruder37](http://aminet.net/util/virus/Xtruder37.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 3.7 |
 | x1ktemp | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-X#x1ktemp-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [xFX](http://aminet.net/util/arc/xFX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 1.2 |
-| [xSysInfo](http://aminet.net/util/moni/xSysInfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 0.12.0 |
+| [xSysInfo](http://aminet.net/util/moni/xSysInfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.12.0 |
 | [xad_7z](http://aminet.net/util/arc/xad_7z.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-01</sub> | Unknown | 2.8 |
 | [xad_PackDir](http://aminet.net/dev/src/xad_PackDir.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
 | [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | 53.1 |
