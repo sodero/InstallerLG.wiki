@@ -400,6 +400,10 @@ Install_CandyFactoryPro, InstallerLG 0092bb1. Both end alike and leave the same 
 
 Install_CandyFactoryPro, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="gfx-edit-candypro103b-expert"></a>CandyPro103b · Expert
+
+Install_CandyFactoryPro, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="gfx-edit-candyprodemo-novice"></a>CandyProDemo · Novice
 
 Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options.
