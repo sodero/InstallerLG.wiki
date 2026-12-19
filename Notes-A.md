@@ -1404,6 +1404,10 @@ AP_UpDownload/InstallAutoPOINT, InstallerLG d20775f. Both end alike with nothing
 
 AP_UpDownload/InstallAutoPOINT, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="comm-ambos-ap_updownload-update"></a>AP_UpDownload · Update
+
+AP_UpDownload/InstallAutoPOINT, InstallerLG 7128ffa. Both end alike with nothing installed. The rig cancelled the request for volume "bbs" in both runs.
+
 ### <a name="aplayer-accessibleplayer-v2-10-novice"></a>APlayer - AccessiblePlayer v2.10 · Novice
 
 APlayer/HDInstall, InstallerLG e0927c1. Both end alike with nothing installed.
