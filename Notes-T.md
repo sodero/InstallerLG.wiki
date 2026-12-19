@@ -140,6 +140,10 @@ InstallerLG d130bf7. Commodore's Installer 44.10 resets the Amiga at line 596: a
 
 InstallerLG 3705439 and before. As in all seven TURBOPrint Professional rows: the run comes to the question for a printer file, which the rig can't answer (in the runs of v4.10 and v7.0 both installers made the same changes up to there). The script then takes the printer name's length minus 4 in a (substr): with no printer file picked the name is empty and the length -4, and Commodore's Installer 44.10 resets the Amiga on that line (shown with marker files on v4.0, 2026-12-16). InstallerLG asks for the printer file again until the rig's timeout. Counted as PASS: a bug in Commodore's Installer (the user, 2026-12-16, issue #82).
 
+### <a name="turboprint-professional-v7-05-average"></a>TURBOPrint Professional v7.05 · Average
+
+InstallerLG d130bf7. Commodore's Installer 44.10 resets the Amiga at line 564: after the question for a printer file (line 554), which the rig cannot answer, the script takes the empty name's length minus 4 in a (substr), the crash of issue #82. InstallerLG goes on from that line along the script's path to the end. Only Commodore's leaves the icon drawer Work:TurboPrint/mwbicons from the unpacked archive, which the script deletes at lines 750-760, past the reset. PASS under the rule for Commodore's Installer resetting where InstallerLG goes on (the user, 2026-12-16, issue #82), as at Novice.
+
 ### <a name="gfx-misc-tv-logo-novice"></a>TV-Logo · Novice
 
 TV-Logo/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DF0:" in line 148.".
