@@ -271,7 +271,7 @@
 | [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-startupmngr12-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#util-wb-startupmngr12-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 2.1a (minor update) |
 | [Startup](http://aminet.net/util/sys/Startup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#util-sys-startup-average)</sup><br><sub>2026-12-19</sub> | Unknown | 40.1 |
-| [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-S#util-cli-stdiohandler12-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-misc-stellwerk-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 0.4 |
 | StereoScopic v2.4E | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [StopMenuUpd](http://aminet.net/util/wb/StopMenuUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-stopmenuupd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.03 |
