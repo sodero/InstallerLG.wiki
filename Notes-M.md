@@ -388,6 +388,10 @@ Menu-LZX&LHA/Install_Menu-LZX&LHA, InstallerLG d20775f. The only differences are
 
 MetaTool_install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Can't open file "AmiTCP:.EMailAddr" in line 146.".
 
+### <a name="comm-mail-metainstall16a-average"></a>MetaInstall16a · Average
+
+MetaTool_install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "Can't open file "AmiTCP:.EMailAddr" in line 146.".
+
 ### <a name="comm-www-metalweb401-novice"></a>MetalWEB401 · Novice
 
 Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix.
