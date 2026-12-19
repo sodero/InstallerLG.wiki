@@ -1662,6 +1662,10 @@ MIndicator2.3/Install/InstallMI_E, InstallerLG ddd9643. The only differences are
 
 MicroDot1_16/Install-MicroDot, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info; Work:Rexx/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed); only in B Work:Rexx.info (2811 bytes ----rwed); only in A Work:Rexx/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-uucp-microdot1_16-expert"></a>microdot1_16 · Expert
+
+MicroDot1_16/Install-MicroDot, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info; Work:Rexx/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed); only in B Work:Rexx.info (2811 bytes ----rwed); only in A Work:Rexx/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-mmgr-mmgr-030-novice"></a>mmgr-030 · Novice
 
 MM/Installation/Workbench_2.1+/Install_MM_2.1+, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "MAIL:MM" in line 195.".
