@@ -125,7 +125,7 @@
 | [TuneFinderMUI](http://aminet.net/comm/misc/TuneFinderMUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0-beta |
 | TuneFinderMUI_0.1beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | TuneFinderMUI_0.2beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| TuneFinderMUI_0.6beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| TuneFinderMUI_0.6beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | TuneFinderMUI_0.7beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-bfont-tupelo_fonts-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | TurboCalc v3.5 (1995)(Scatztruhe) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
