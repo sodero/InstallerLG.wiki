@@ -264,6 +264,10 @@ LumiJXL/Install, InstallerLG 43e727d. Both end alike with nothing installed. Com
 
 LumiJXL/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dtype-lumijxl-expert"></a>LumiJXL · Expert
+
+LumiJXL/Install, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-crypt-lumipass-novice"></a>LumiPass · Novice
 
 LumiPass/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
