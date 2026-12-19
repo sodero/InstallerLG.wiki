@@ -40,7 +40,7 @@
 | [ubbinstall](http://aminet.net/dev/blitz/ubbinstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#dev-blitz-ubbinstall-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-U#dev-blitz-ubbinstall-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | ufraw | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-U#ufraw-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | uget | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-U#uget-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [ui120](http://aminet.net/comm/misc/ui120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [ui120](http://aminet.net/comm/misc/ui120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-U#comm-misc-ui120-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [ui125](http://aminet.net/util/misc/ui125.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [ukacd](http://aminet.net/text/misc/ukacd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-misc-ukacd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
