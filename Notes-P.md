@@ -310,6 +310,10 @@ PhoneList/install-pl, InstallerLG 43e727d. Both end alike with nothing installed
 
 photofolio/Install-PhotoFolio, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-show-photofolio1_2-average"></a>PhotoFolio1_2 · Average
+
+photofolio/Install-PhotoFolio, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-edit-photocraft_m68k_1-0_rc2-novice"></a>Photocraft_m68k_1.0_RC2 · Novice
 
 PhotoCraft-1.0-RC2/Install-PhotoCraft, InstallerLG 7c4dce4. Both end alike with nothing installed.
