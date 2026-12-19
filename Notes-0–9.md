@@ -235,3 +235,7 @@ Install English, InstallerLG c7cbab5. The only differences are icons for a (copy
 ### <a name="driver-other-68060systemdisk-update"></a>68060systemdisk · Update
 
 Install English, InstallerLG ddd9643. Both end alike with nothing installed.
+
+### <a name="util-arc-7zip-update"></a>7zip · Update
+
+7zip/Install, InstallerLG ddd9643. Both end alike with nothing installed.
