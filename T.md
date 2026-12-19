@@ -149,7 +149,7 @@
 | Twist3 v3.00 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#twist3-v3-00-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [Twst203221](http://aminet.net/biz/dbase/Twst203221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst203221-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [Twst204221](http://aminet.net/biz/dbase/Twst204221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst204221-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
-| [Twst205221](http://aminet.net/biz/dbase/Twst205221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst205221-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [Twst205221](http://aminet.net/biz/dbase/Twst205221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst205221-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst205221-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Twst207221](http://aminet.net/biz/dbase/Twst207221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst207221-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [Twst208221](http://aminet.net/biz/dbase/Twst208221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst208221-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [Twst211221](http://aminet.net/biz/dbase/Twst211221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst211221-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
