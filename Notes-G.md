@@ -100,6 +100,10 @@ GLQuakeR200/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 GLQuakeR200/Install, InstallerLG c1dbe55. Both end alike with nothing installed.
 
+### <a name="game-shoot-glquaker200-expert"></a>GLQuakeR200 · Expert
+
+GLQuakeR200/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="game-actio-gltron-novice"></a>GLTron · Novice
 
 GLTron/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
