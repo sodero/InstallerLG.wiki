@@ -52,7 +52,7 @@
 | [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.01 |
 | SPIMasterBus Installer v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | SPIMasterBus Installer v1.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [SPlayLib31](http://aminet.net/mus/play/SPlayLib31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#mus-play-splaylib31-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [SPlayer_v1.9e](http://aminet.net/mus/play/SPlayer_v1.9e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [SQLMan](http://aminet.net/biz/dbase/SQLMan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 0.6 |
