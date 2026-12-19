@@ -130,7 +130,7 @@
 | [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-cdity-screenselect-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown |
 | [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [ScreenTab_3_2](http://aminet.net/util/cdity/ScreenTab_3_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.2 |
 | [ScriptFTP](http://aminet.net/comm/misc/ScriptFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 1.2 |
 | [ScriptFile301](http://aminet.net/disk/cdrom/ScriptFile301.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
