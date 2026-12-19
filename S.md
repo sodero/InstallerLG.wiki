@@ -323,7 +323,7 @@
 | [StudioUpV215c](http://aminet.net/driver/print/StudioUpV215c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-print-studioupv215c-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [StudioUpV216c](http://aminet.net/driver/print/StudioUpV216c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-print-studioupv216c-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [StudioUpV221](http://aminet.net/driver/print/StudioUpV221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-print-studioupv221-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [Stumpf19](http://aminet.net/game/think/Stumpf19.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [SubTitler](http://aminet.net/gfx/show/SubTitler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | Unknown |
 | [SullotRNG](http://aminet.net/util/misc/SullotRNG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2.0 |
 | [SunAUdt](http://aminet.net/util/dtype/SunAUdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | Unknown |
