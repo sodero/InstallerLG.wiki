@@ -88,6 +88,10 @@ Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "REKO01:" in line 47.".
 
+### <a name="game-think-klondikeiii_1-expert"></a>KlondikeIII_1 · Expert
+
+Install, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "REKO01:" in line 47.".
+
 ### <a name="util-misc-kls13762-average"></a>Kls13762 · Average
 
 Install KLS, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
