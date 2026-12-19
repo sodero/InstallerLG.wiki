@@ -1514,6 +1514,10 @@ CatEdit/Install, InstallerLG d20775f. Both finish (rc 0) but leave different res
 
 CBMConvert/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/cbmconvert (61376 bytes ----rwed); only in B System:C/disk2zip (9972 bytes ----rwed); only in B System:C/zip2disk (9348 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 29.". Cause: line 29 copies with (dest (tackon #source @destination)), and #source is never set. Commodore's Installer 43.3 stops there ("TACKON: String argument expected") and installs nothing more; InstallerLG takes the unset variable as "" and installs into C:, as the script means. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="util-conv-cbmconvert-i386-aros-average"></a>cbmconvert.i386-aros · Average
+
+CBMConvert/Install, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "TACKON: String argument expected in line 29." there too, and that cell is PASS by the user's decision (see its note): only in B System:C/cbmconvert (61376 bytes ----rwed); only in B System:C/disk2zip (9972 bytes ----rwed); only in B System:C/zip2disk (9348 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-conv-cbmconvert-i386-aros-expert"></a>cbmconvert.i386-aros · Expert
 
 CBMConvert/Install, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "TACKON: String argument expected in line 29." there too, and that cell is PASS by the user's decision (see its note): only in B System:C/cbmconvert (61376 bytes ----rwed); only in B System:C/disk2zip (9972 bytes ----rwed); only in B System:C/zip2disk (9348 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
