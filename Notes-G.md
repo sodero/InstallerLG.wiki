@@ -480,6 +480,10 @@ GetMail/Install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
 GetMail/Install, InstallerLG 470259d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68020.v4" in line 62.".
 
+### <a name="comm-www-getmailv1-explorative"></a>GetMailv1 · Explorative
+
+GetMail/Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68000.v4" in line 50.".
+
 ### <a name="comm-thor-getnet22-novice"></a>GetNET22 · Novice
 
 GetNET/Install GetNET, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
