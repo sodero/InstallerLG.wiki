@@ -358,6 +358,10 @@ TrapPrefs/Install_TrapPrefs, InstallerLG 65fa058. Commodore's Installer ran the 
 
 Trasfondo/Instalar, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed ENV:Trasfondo.registro (content 45 -> 45 bytes). Cause: the script doesn't write that file. It ends by starting the pieces it installed (a (run) of its prefs program with ARRANCAR), and the Trasfondo program writes ENV:Trasfondo.registro with the date and time: the same size, other digits. A file written by a program the script runs, not by the installer: PASS (the user's decision, 2026-12-12; set by the user 2026-12-14).
 
+### <a name="util-moni-trasfondo-average"></a>Trasfondo · Average
+
+Trasfondo/Instalar, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed ENV:Trasfondo.registro (content 45 -> 45 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-wb-trashman-novice"></a>Trashman · Novice
 
 Trashman/Install-Trashman, InstallerLG d6bb9f9. PASS by design. Lines 53-55 are (if (= @language "italiano") ( )), an empty block. Commodore's Installer 43.3 refuses the script before it runs ("Unable to compile script. ERROR: empty clause not allowed on line 54") and installs nothing; InstallerLG accepts the empty block and runs the script to the end: Trashman with its icon, guides and catalog sources into SYS:Utilities, and the catalogs into LOCALE: (norsk into System:Locale; italiano and polski into System:System/MUI/Locale, the only directory of the multi-assign that has those drawers). InstallerLG lets an empty block pass when @strict is off, on purpose (decision 2026-12-06).
