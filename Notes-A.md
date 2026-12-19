@@ -2782,6 +2782,10 @@ aspell6-en-6.0-0/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 aspell6-en-6.0-0/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="aspell-dict-en-explorative"></a>aspell-dict-en · Explorative
+
+aspell6-en-6.0-0/Install, InstallerLG 7128ffa. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="aspell-dict-hu-novice"></a>aspell-dict-hu · Novice
 
 aspell6-hu-0.99.4.2-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
