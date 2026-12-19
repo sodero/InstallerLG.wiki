@@ -564,6 +564,10 @@ AmigaFighterSkin/Installer, InstallerLG ddd9643. The script copies into Work:gfx
 
 AmigaFighterSkin/Installer, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="comm-mail-afm3-pretend"></a>AFM3 · Pretend
+
+afm3/Install, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="afs-ami-filesafe-pro-v2-1-rev-14-03-novice"></a>AFS - Ami-FileSafe Pro v2.1 Rev 14.03 · Novice
 
 Tools/MFS/MFS-install, InstallerLG de3896e. Both end alike and leave the same results.
