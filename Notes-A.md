@@ -1734,6 +1734,10 @@ aspell6-it-2.2_20050523-0/Install, InstallerLG d20775f. Both end alike with noth
 
 aspell-no-0.50-2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="aspell-dict_nor-average"></a>aspell-dict_nor · Average
+
+aspell-no-0.50-2/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="aspell-dict_nor-expert"></a>aspell-dict_nor · Expert
 
 aspell-no-0.50-2/Install, InstallerLG d20775f. Both end alike with nothing installed.
