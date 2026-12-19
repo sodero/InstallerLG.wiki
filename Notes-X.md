@@ -224,6 +224,10 @@ XRef/Install/install, InstallerLG d20775f. The only differences are icons for a 
 
 XSane-0.999r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="xsane-average"></a>xsane · Average
+
+XSane-0.999r2/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="game-data-xtr-adf-novice"></a>xtr-adf · Novice
 
 xtr-adf/Install_Tracks, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
