@@ -718,6 +718,10 @@ SouthTyrolAnim/Install, InstallerLG d20775f. Both end alike with nothing install
 
 SpamFryerPatch/Patch, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-mail-spamfryerpatch-average"></a>SpamFryerPatch · Average
+
+SpamFryerPatch/Patch, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-mail-spamfryersmrx-novice"></a>SpamFryerSMRX · Novice
 
 SpamFryerSMRX/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
