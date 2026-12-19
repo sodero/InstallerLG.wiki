@@ -44,6 +44,10 @@ PuzzleBOBS_TIME.lev/Install_level, InstallerLG 0812e2e. Both end alike with noth
 
 PuzzleBOBS_TIME.lev/Install_level, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="game-data-pbtimelev-expert"></a>PBTimeLev · Expert
+
+PuzzleBOBS_TIME.lev/Install_level, InstallerLG 7128ffa. Both end alike with nothing installed.
+
 ### <a name="comm-misc-pc2am308-novice"></a>PC2Am308 · Novice
 
 PC2Am/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
