@@ -132,7 +132,7 @@
 | [DRemind](http://aminet.net/util/time/DRemind.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 1.72 (Prefs Ed v2.72) |
 | [DTPrefItaCat](http://aminet.net/util/dtype/DTPrefItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.1 |
 | [DTpref40](http://aminet.net/util/dtype/DTpref40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#util-dtype-dtpref40-average)</sup><br><sub>2026-12-16</sub> | Unknown | 4.0 |
-| [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 0.94 |
+| [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 0.94 |
 | [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dir-dw2releaseupd1-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#util-dir-dw2releaseupd1-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
