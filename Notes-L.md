@@ -274,7 +274,7 @@ LotanLibs/Libs.install, InstallerLG d20775f. Both end alike with nothing install
 
 ### <a name="dev-blitz-lotanlibs-average"></a>LotanLibs · Average
 
-LotanLibs/Libs.install, InstallerLG d130bf7. Both end alike with nothing installed.
+LotanLibs/Libs.install, InstallerLG d108431. Both end alike with nothing installed. The rig cancelled the request for volume "BlitzLibs" and volume "Blitz2" in both runs.
 
 ### <a name="misc-misc-loves-novice"></a>Loves · Novice
 
