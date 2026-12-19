@@ -664,6 +664,10 @@ BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG d4ad6bc. Both end alike with no
 
 BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="game-patch-bbagafix-expert"></a>bbagafix · Expert
+
+BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="driver-net-bcm5780_eth-novice"></a>bcm5780_eth · Novice
 
 bcm5780_eth/Install, InstallerLG de3896e. Both end alike and leave the same results.
