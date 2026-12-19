@@ -308,7 +308,7 @@
 | [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [pmd_tnplug](http://aminet.net/mus/play/pmd_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#mus-play-pmd_tnplug-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.1 |
 | [pmdev](http://aminet.net/dev/gui/pmdev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 10.8.6 |
-| [pmuser](http://aminet.net/util/libs/pmuser.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 10.8.6 |
+| [pmuser](http://aminet.net/util/libs/pmuser.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 10.8.6 |
 | [png16_lib](http://aminet.net/util/libs/png16_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 53.2 |
 | [pnm_dt](http://aminet.net/util/dtype/pnm_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-dtype-pnm_dt-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.2 |
 | [pnmview_grf](http://aminet.net/gfx/show/pnmview_grf.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-show-pnmview_grf-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.19 |
