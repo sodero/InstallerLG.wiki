@@ -88,6 +88,10 @@ gngrabber1.0pl/Install, InstallerLG b1d5aa3. The script copies into System:Local
 
 gngrabber1.0pl/Install, InstallerLG c1dbe55. The script copies into System:Locale/Catalogs/Polski, which the rig does not have. Commodore's Installer 44.10 neither creates nor copies into them, with no error, and ends; InstallerLG creates them and installs there. Those drawers and what is in them are all that differ (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/GiambyNetGrabber.catalog (4772 bytes ----rwed); only in B System:Locale/Catalogs/Polski/HTTP_Downloader.catalog (1372 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07, which holds when Commodore's says nothing too: AF-ArTKanoidSkin, 2026-12-14).
 
+### <a name="gpfax-v2-01-novice"></a>GPFax v2.01 · Novice
+
+Install-GPFax, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the script repeats its modem setup until it has a fax class. At Novice its questions take their defaults, which choose an automatic check by a program from the package that asks the modem; the rig has no modem, so no fax class comes back and the setup never ends: Commodore's Installer 44.10 shows "Working on installation..." at 0%, InstallerLG still its welcome page, where Proceed no longer reacts, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="game-actio-gs-fullgame01-novice"></a>GS-FullGame01 · Novice
 
 This package has several install scripts and none is the main one: each of its 4 scripts runs on its own (the user, 2026-12-12): Install/AHI/Install AHI, Install/MUI/Install-MUI, Install/Picasso96/InstallPicasso96, Install/RTGmaster/Install_Rtgmaster. The cell is PASS only when every one is PASS.

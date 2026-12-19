@@ -31,7 +31,7 @@
 | [GNGrabber1.0PL](http://aminet.net/comm/www/GNGrabber1.0PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#comm-www-gngrabber1-0pl-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-G#comm-www-gngrabber1-0pl-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [GOldNEST](http://aminet.net/misc/emu/GOldNEST.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 0.42 |
 | [GPDialv1.0](http://aminet.net/comm/tcp/GPDialv1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | Unknown |
-| GPFax v2.01 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| GPFax v2.01 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-G#gpfax-v2-01-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | GPFax v2.3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [GS-FullGame01](http://aminet.net/game/actio/GS-FullGame01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#game-actio-gs-fullgame01-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [GS510-Install](http://aminet.net/text/dtp/GS510-Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-dtp-gs510-install-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-G#text-dtp-gs510-install-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
