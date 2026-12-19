@@ -136,7 +136,7 @@
 | [racer_up](http://aminet.net/game/race/racer_up.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#game-race-racer_up-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-R#game-race-racer_up-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [rachmist](http://aminet.net/misc/math/rachmist.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2.0 |
 | [raconmod10](http://aminet.net/biz/dbase/raconmod10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-08</sub> | Unknown | Unknown |
-| [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-misc-radder1_0-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [radder1_0](http://aminet.net/util/misc/radder1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-misc-radder1_0-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-R#util-misc-radder1_0-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [rasm_os4](http://aminet.net/dev/cross/rasm_os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.3 |
 | [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
