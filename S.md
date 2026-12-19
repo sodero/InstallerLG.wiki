@@ -438,7 +438,7 @@
 | [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.4 |
 | [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [sq101105](http://aminet.net/driver/media/sq101105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-media-sq101105-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#driver-media-sq101105-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [sq102105](http://aminet.net/driver/media/sq102105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-media-sq102105-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [sq102105](http://aminet.net/driver/media/sq102105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-media-sq102105-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#driver-media-sq102105-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [sq105107](http://aminet.net/driver/media/sq105107.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-media-sq105107-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [srec](http://aminet.net/gfx/misc/srec.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-09</sub> | Unknown | 2.6 |
 | [ssh2fs.i386-aros](http://aminet.net/disk/misc/ssh2fs.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 53.1 |
