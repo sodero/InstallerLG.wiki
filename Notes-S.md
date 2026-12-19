@@ -406,7 +406,7 @@ SView5/Install_SView5, InstallerLG 75ed5d2. Both finish (rc 0) but leave differe
 
 ### <a name="gfx-misc-sview5-68k-average"></a>SView5-68k · Average
 
-SView5/Install_SView5, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Libs/install_log_file (13551 bytes ----rwed); only in A System:Libs/install_log_file.info (528 bytes ----rwed); only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d).
+SView5/Install_SView5, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Libs/install_log_file (13551 bytes ----rwed); only in A System:Libs/install_log_file.info (528 bytes ----rwed); only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d). As SvII-1 at Average (issue #119): System:Libs/install_log_file is the default log of the Commodore Installer the script starts with (run) for its libraries, ENV:mui/INSTALLERLG.2.prefs the MUI settings of the second InstallerLG it starts. PASS under the rule that log files need not match (the user, 2026-12-12, 2026-12-14).
 
 ### <a name="util-virus-safe14_5-novice"></a>Safe14_5 · Novice
 
