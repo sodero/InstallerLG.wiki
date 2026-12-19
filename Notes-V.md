@@ -192,6 +192,10 @@ VisionFX/VisionFX_Install, InstallerLG 0092bb1. Both end alike with nothing inst
 
 Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:S/.info (2811 bytes ----rwed); only in B System:S/VistaPro.prefs (551 bytes ----rwed). Cause (from Commodore's log, rerun 2026-12-14 08:04): Commodore's Installer 44.10 stops at line 175 with "SET: Can't change a reserved name": a procedure of the script sets a variable with its own name. It runs the script's onerror statements and ends, before the last step, which puts the prefs file into S:. InstallerLG accepts the (set) and goes on to that step; everything before it is the same. Less strict, as for variables named with @: PASS (set by the user 2026-12-14).
 
+### <a name="vista-pro-v3-05-average"></a>Vista Pro v3.05 · Average
+
+Install, InstallerLG d20775f. Commodore's Installer 44.10 stops with "SET: Can't change a reserved name in line 175.": the script sets a variable named like one of its own procedures, which it counts as a reserved name, and stops there. InstallerLG accepts it and goes on (only in B System:S/VistaPro.prefs (551 bytes ----rwed)). Counted as PASS, as for names starting with @ (the user's decision, 2026-12-14).
+
 ### <a name="util-misc-voiceshell-novice"></a>VoiceShell · Novice
 
 Install, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 93.".
