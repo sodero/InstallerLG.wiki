@@ -396,6 +396,10 @@ Install, InstallerLG 7373e1d. Both end alike with nothing installed.
 
 Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-sys-installerlg-m68kamigaos-expert"></a>InstallerLG.m68kamigaos · Expert
+
+Install, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="util-sys-installerlg-ppc-amigaos-novice"></a>InstallerLG.ppc-amigaos · Novice
 
 Install, InstallerLG 7373e1d. Both end alike with nothing installed.
