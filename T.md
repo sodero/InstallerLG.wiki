@@ -144,7 +144,7 @@
 | [TurkceWB15](http://aminet.net/misc/misc/TurkceWB15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.5 |
 | [Twilight1.1](http://aminet.net/util/wb/Twilight1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Twist v1.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#twist-v1-10-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-T#twist-v1-10-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| Twist2 v2.08 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| Twist2 v2.08 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-T#twist2-v2-08-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Twist2 v2.11 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#twist2-v2-11-novice)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown |
 | Twist3 v3.00 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#twist3-v3-00-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [Twst203221](http://aminet.net/biz/dbase/Twst203221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst203221-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
