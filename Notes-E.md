@@ -204,6 +204,10 @@ Install-Engish, InstallerLG e0927c1. Both end alike and leave the same results. 
 
 Install-Engish, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="easylife-v1-10-expert"></a>EasyLife v1.10 · Expert
+
+Install-Engish, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AMOSPro_EasyLife.Lib" in line 330.".
+
 ### <a name="dev-e-easyplugins-novice"></a>EasyPLUGINs · Novice
 
 EasyPLUGINs/Install_English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "EModules:EasyPLUGINs" in line 32.".
