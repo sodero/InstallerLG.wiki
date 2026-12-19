@@ -133,7 +133,7 @@
 | [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [Executive](http://aminet.net/util/misc/Executive.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-misc-executive-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 2.10 |
 | [ExgExe12](http://aminet.net/util/cli/ExgExe12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 4.60 |
+| [Explorer46](http://aminet.net/util/wb/Explorer46.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | 4.60 |
 | [Explorer5](http://aminet.net/util/wb/Explorer5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 5.00 |
 | [ExplorerNG](http://aminet.net/util/wb/ExplorerNG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 internal 0.90 BETA |
 | [Explorer](http://aminet.net/util/wb/Explorer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 5.01 |
