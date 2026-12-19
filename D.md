@@ -59,7 +59,7 @@
 | [DefBrowser](http://aminet.net/comm/www/DefBrowser.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.5 |
 | DefBrowser.OS3.1.3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | Delitracker v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| Deluxe Music II v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#deluxe-music-ii-v2-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
+| Deluxe Music II v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#deluxe-music-ii-v2-0-average)</sup><br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | Deluxe Music II v2.0 1993 Eletronics Arts Disk 1 of 2 Program | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#deluxe-music-ii-v2-0-1993-eletronics-arts-disk-1-of-2-program-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Deluxe Paint IV v4.5 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | Unknown |
 | Deluxe Paint IV v4.61 Update | PASS<sup>[*](Notes-D#deluxe-paint-iv-v4-61-update-syntax)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-D#deluxe-paint-iv-v4-61-update-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
