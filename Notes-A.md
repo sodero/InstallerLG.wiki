@@ -1614,6 +1614,10 @@ aspell6-cs-20040614-1/Install, InstallerLG d20775f. Both end alike with nothing 
 
 aspell6-en-6.0-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="aspell-dict-en-average"></a>aspell-dict-en · Average
+
+aspell6-en-6.0-0/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="aspell-dict-en-expert"></a>aspell-dict-en · Expert
 
 aspell6-en-6.0-0/Install, InstallerLG d20775f. Both end alike with nothing installed.
