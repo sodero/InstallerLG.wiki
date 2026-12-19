@@ -578,6 +578,10 @@ ProfiPacket/Install_HD, InstallerLG d20775f. The differences are the ones of the
 
 Promotor/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/Env-Archive/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="protext-v6-10-novice"></a>Protext v6.10 · Novice
+
+Install_Protext, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing from all four disks, the script starts the program's configuration tool as its last step, and that tool waits for its user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="mus-edit-protracker3-61-novice"></a>Protracker3.61 · Novice
 
 Install-Protracker/ProtrackerEngl-Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.

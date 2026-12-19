@@ -220,7 +220,7 @@
 | [ProfiPacket](http://aminet.net/comm/misc/ProfiPacket.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-misc-profipacket-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#comm-misc-profipacket-average)</sup><br><sub>2026-12-19</sub> | Unknown | 0.26 |
 | [Promotor](http://aminet.net/util/cdity/Promotor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-P#util-cdity-promotor-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.14 beta |
 | Proper Grammer 2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| Protext v6.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Protext v6.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#protext-v6-10-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Protext v6.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Protext v6.11 1993 Arnor Disk 1 of 4 Program | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#mus-edit-protracker3-61-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#mus-edit-protracker3-61-average)</sup><br><sub>2026-12-19</sub> | Unknown | V3.61 |
