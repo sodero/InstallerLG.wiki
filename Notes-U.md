@@ -156,6 +156,10 @@ UMS/Install/Install_UMS-RFC, InstallerLG d20775f. Both end alike with nothing in
 
 UMS/Install/Install_UMS-RFC, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="comm-ums-umsrfc-average"></a>umsrfc · Average
+
+UMS/Install/Install_UMS-RFC, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-ums-umszco-novice"></a>umszco · Novice
 
 UMS/Install/Install_UMSZCo, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
