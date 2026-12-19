@@ -398,6 +398,10 @@ Install-PowerPlayer, InstallerLG d20775f. The only differences are icons for a (
 
 PointerEyesV4.4&3.12/PointerEyes4.4/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PointerEyes.guide" in line 95.".
 
+### <a name="util-wb-pointereyes4-4-average"></a>PointerEyes4.4 · Average
+
+PointerEyesV4.4&3.12/PointerEyes4.4/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PointerEyes.guide" in line 95.".
+
 ### <a name="biz-misc-poswiz_demo-novice"></a>Poswiz_Demo · Novice
 
 Install-Demo, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Poswiz:" in line 24.".
