@@ -1402,6 +1402,10 @@ Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Star-Drivers:drivers/Star24Plus" in line 495.".
 
+### <a name="util-boot-startmem-novice"></a>startmem · Novice
+
+StartMem/StartMem_Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying its files and changing S:Startup-Sequence the same way, the script runs StartMem (the default choice), whose window asks the user to click and reboot and waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="mus-edit-stonefree2-novice"></a>stonefree2 · Novice
 
 Install-StoneTracker, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StoneTracker.Disk1:StoneTracker" in line 399.".
