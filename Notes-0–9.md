@@ -96,6 +96,10 @@ Ort/Instaluj, InstallerLG ddd9643. Both end alike with nothing installed.
 
 PCBDesigner034/Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="misc-sci-2b_pcbdesign-pretend"></a>2b_PCBDesign · Pretend
+
+PCBDesigner034/Install, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="disk-misc-2b_wformat-update"></a>2b_WFormat · Update
 
 worseformat/Install, InstallerLG ddd9643. Both end alike with nothing installed.
