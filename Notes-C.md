@@ -24,6 +24,10 @@ ca_3.6/Install-Deutsch, InstallerLG 75ed5d2. Both end alike with nothing install
 
 ca_3.6/Install-Deutsch, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-wb-ca_deutsch-expert"></a>CA_Deutsch · Expert
+
+ca_3.6/Install-Deutsch, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 144.".
+
 ### <a name="util-wb-ca_italian-novice"></a>CA_Italian · Novice
 
 ClassAction/CA_3.5_(MUI)/Installa-Italiano, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 124.".
