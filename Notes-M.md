@@ -1082,6 +1082,10 @@ MUIPictureCatalog/Install, InstallerLG d20775f. Both end alike with nothing inst
 
 MUI-TransAmiga-Cfg Instal, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUITACfg.info" in line 17.".
 
+### <a name="comm-bbs-muita-average"></a>muita · Average
+
+MUI-TransAmiga-Cfg Instal, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUITACfg.info" in line 17.".
+
 ### <a name="comm-bbs-mv-m132-novice"></a>mv-m132 · Novice
 
 MVMail_install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DayDream:Utils" in line 77.".
