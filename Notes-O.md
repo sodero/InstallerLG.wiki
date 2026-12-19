@@ -40,6 +40,10 @@ HD_Install, Commodore's Installer 44.10 and InstallerLG e467770. Both stop at th
 
 OnF_Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OnFormV2.0:libs/Amos.library" in line 92.".
 
+### <a name="biz-dbase-onform_v20-expert"></a>OnForm_V20 · Expert
+
+OnF_Install, InstallerLG 236e30a. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OnFormV2.0:libs/Amos.library" in line 92.". The rig cancelled the request for volume "OnFormV2.0" in both runs.
+
 ### <a name="util-cdity-ongo-novice"></a>OnGo · Novice
 
 OnGo/Install-OnGo, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
