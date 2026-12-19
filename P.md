@@ -5,7 +5,7 @@
 | [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 1.2 |
 | [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PBDemoUp01](http://aminet.net/game/demo/PBDemoUp01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-demo-pbdemoup01-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-P#game-demo-pbdemoup01-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-demo-pbdemoup02-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [PBDemoUp02](http://aminet.net/game/demo/PBDemoUp02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-demo-pbdemoup02-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-P#game-demo-pbdemoup02-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PBTimeLev](http://aminet.net/game/data/PBTimeLev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-data-pbtimelev-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | PC-Task v3.00 r1.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | PC-Task v3.10 r2.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
