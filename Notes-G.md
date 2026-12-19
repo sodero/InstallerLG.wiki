@@ -136,6 +136,10 @@ gngrabber1.0pl/Install, InstallerLG c1dbe55. The script copies into System:Local
 
 gngrabber1.0pl/Install, InstallerLG d20775f. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "GiambyNetGrabber.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/GiambyNetGrabber.catalog (4772 bytes ----rwed); only in B System:Locale/Catalogs/Polski/HTTP_Downloader.catalog (1372 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-tcp-gpdialv1-0-expert"></a>GPDialv1.0 · Expert
+
+GPDial/Install.GPDial, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="gpfax-v2-01-novice"></a>GPFax v2.01 · Novice
 
 Install-GPFax, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the script repeats its modem setup until it has a fax class. At Novice its questions take their defaults, which choose an automatic check by a program from the package that asks the modem; the rig has no modem, so no fax class comes back and the setup never ends: Commodore's Installer 44.10 shows "Working on installation..." at 0%, InstallerLG still its welcome page, where Proceed no longer reacts, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
