@@ -388,6 +388,10 @@ mailfilter/Install_MailFilter_MD, InstallerLG d20775f. The only differences are 
 
 MajorBank/Install_MajorBank, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 417: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Gadgets/string.gadget (content 4752 -> 20052 bytes). Cause: 44.10's (copylib) put the package's older string.gadget (41.15, 4,752 bytes) over the rig's own (45.7, 20,052 bytes; its version in the RomTag's ID string, no "$VER:"), with a plain "Copy file" in its log; 44.10's own (getversion) reads 45.7 from the rig's file, as InstallerLG does, which keeps the rig's file. Counted as PASS: a version bug of Commodore's Installer 44.10, which reads a version it can't find as 0; InstallerLG reads it and keeps the newer file, which is what (copylib) is for (set by the user 2026-12-14).
 
+### <a name="util-misc-majordome_20-average"></a>Majordome_20 · Average
+
+Majordome/Install/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Classes/Gadgets/.info; System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Classes/gadgets.info (2811 bytes ----rwed); only in A System:Classes/Gadgets/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="maple-v-r3-novice"></a>Maple V r3 · Novice
 
 Install_MapleVR3, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
