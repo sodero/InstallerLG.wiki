@@ -166,6 +166,10 @@ the documentation's askdir default is Docs:, which the rig does not have; the "P
 
 RevCo/Install_RevCo, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "RevCo.guide" in line 83.".
 
+### <a name="rexecute-novice"></a>Rexecute · Novice
+
+Rexecute_install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script installs everything and, as its last step, starts the manual viewer in the background; the viewer's window covers the screen and waits for its user, with the Installer's window behind it (Commodore's run shows its closing message just before the viewer opens). Both time out there. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="util-rexx-rexxlocaldates-average"></a>RexxLocalDates · Average
 
 RexxLocalDates/Install-RexxLocalDates, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
