@@ -117,7 +117,7 @@
 | [TrashIt](http://aminet.net/util/app/TrashIt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [TrashMngr095](http://aminet.net/util/app/TrashMngr095.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [Trashman](http://aminet.net/util/wb/Trashman.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-wb-trashman-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
-| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-trekkie-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [Trekkie](http://aminet.net/biz/dbase/Trekkie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-trekkie-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#biz-dbase-trekkie-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Trigger](http://aminet.net/comm/irc/Trigger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.25 |
 | [TritonRexx376](http://aminet.net/util/rexx/TritonRexx376.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Trueprint v1.0.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
