@@ -726,6 +726,10 @@ ign-AddOn-XLSX/xlsx-install-english, InstallerLG 0092bb1. Both end alike with no
 
 ign-AddOn-XLSX/xlsx-install-english, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="biz-spread-ign-addon-xlsx-expert"></a>ign-AddOn-XLSX · Expert
+
+ign-AddOn-XLSX/xlsx-install-english, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="biz-spread-ign-addon-ods-novice"></a>ign-addon-ods · Novice
 
 Both end alike with nothing installed.
