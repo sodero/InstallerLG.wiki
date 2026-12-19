@@ -4,6 +4,10 @@ Notes for the [S](S) table.
 
 SANA2Meter/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:SANA2Meter" in line 248.".
 
+### <a name="comm-net-sana2meter-average"></a>SANA2Meter · Average
+
+SANA2Meter/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:SANA2Meter" in line 248.".
+
 ### <a name="util-wb-sgrab1-14pl-novice"></a>SGrab1.14PL · Novice
 
 sgrab1.14pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "sgrab.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/sgrab.catalog (1494 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
