@@ -18,7 +18,7 @@
 | [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.12 |
 | [TGM](http://aminet.net/util/wb/TGM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-T#util-wb-tgm-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [TGest2free](http://aminet.net/biz/misc/TGest2free.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-18</sub> | Unknown | 2.3 |
-| [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tguestbook-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [TGuestbook](http://aminet.net/comm/tcp/TGuestbook.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tguestbook-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-T#comm-tcp-tguestbook-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [THE2](http://aminet.net/util/wb/THE2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 2.2 |
 | [THE](http://aminet.net/util/wb/THE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-wb-the-novice)</sup><br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.4 |
 | [TIFFDT](http://aminet.net/util/dtype/TIFFDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |

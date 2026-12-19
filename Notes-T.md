@@ -56,6 +56,10 @@ tgm-demo/Install-TGM_DEMO, InstallerLG d20775f. The only differences are icons f
 
 TGuestbook/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "guestbook" in line 70.".
 
+### <a name="comm-tcp-tguestbook-average"></a>TGuestbook · Average
+
+TGuestbook/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "guestbook" in line 70.".
+
 ### <a name="util-wb-the-novice"></a>THE · Novice
 
 T.H.E%2e/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
