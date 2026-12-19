@@ -460,6 +460,10 @@ MaxManager/Install/InstallMaxManager, InstallerLG 75ed5d2. Both end alike with n
 
 INSTALL-MaxonC++-HD, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DDX:MCPP" in line 252.".
 
+### <a name="maxon-c-light-v3-00-0-average"></a>Maxon C++ Light v3.00.0 · Average
+
+INSTALL-MaxonC++-HD, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DDX:MCPP" in line 252.".
+
 ### <a name="maxon-c-v1-01-6-novice"></a>Maxon C++ v1.01.6 · Novice
 
 INSTALL-MaxonC++, InstallerLG 7373e1d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/rct.library (88292 bytes ----rwed); only in B System:S/.info (2811 bytes ----rwed); only in B System:S/MaxonC++.config (859 bytes ----rwed); only in B System:S/rctfiler.conf (582 bytes ----rwed); changed System:S/user-startup (content 1868 -> 1954 bytes); only in B Work:MCPP/AREXX (dir ----rwed); only in B Work:MCPP/AREXX.info (2811 bytes ----rwed); only in B Work:MCPP/AREXX/CmdShell.ed (1781 bytes ----rwed); only in B Work:MCPP/AREXX/loadall.ed (497 bytes ----rwed); only in B Work:MCPP/AREXX/StripCom.ed (96 bytes ----rwed); and 586 more. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 160.". Cause: the script sets variables of its own whose names start with @; Commodore's Installer stops at one of them and installs nothing, InstallerLG accepts such names and installs everything. Counted as PASS: InstallerLG is less strict here on purpose (the user's decision, 2026-12-13).
