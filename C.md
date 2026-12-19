@@ -38,7 +38,7 @@
 | [CManagerMOS](http://aminet.net/comm/misc/CManagerMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-misc-cmanagermos-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2019-09-16</sub> | Unknown | 34.3 |
 | [CManager](http://aminet.net/comm/misc/CManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-misc-cmanager-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#comm-misc-cmanager-average)</sup><br><sub>2026-12-16</sub> | Unknown | 34.2 |
 | [CManager_OLD](http://aminet.net/comm/misc/CManager_OLD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-misc-cmanager_old-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#comm-misc-cmanager_old-average)</sup><br><sub>2026-12-16</sub> | Unknown | 30.0 |
-| [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
+| [CManager_PL](http://aminet.net/comm/misc/CManager_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.0 |
 | CNet Pro v3.03 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | CNet Pro v3.05c | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CPRFiX](http://aminet.net/dev/c/CPRFiX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-c-cprfix-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#dev-c-cprfix-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.1 (13.05.00) |
