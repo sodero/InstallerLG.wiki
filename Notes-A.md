@@ -3102,6 +3102,10 @@ AMIS_C/Install, InstallerLG d20775f. Both end alike with nothing installed. Comm
 
 AMIS_HTML/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-www-amis_html-average"></a>amis_html · Average
+
+AMIS_HTML/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-www-amis_html-expert"></a>amis_html · Expert
 
 AMIS_HTML/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
