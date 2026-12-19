@@ -1678,6 +1678,10 @@ CNMP/install_cnmp, InstallerLG d20775f. Both end alike and leave the same result
 
 ColorField/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="dev-gui-colorfield-average"></a>colorfield · Average
+
+ColorField/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="dev-gui-colorfield-expert"></a>colorfield · Expert
 
 ColorField/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

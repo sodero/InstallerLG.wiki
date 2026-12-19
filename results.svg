@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="256" viewBox="0 0 780 256" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-19 10:32</title>
-<desc id="d">Novice: 4,782 PASS, 1 FAIL, 16 N/A, 268 Unknown. Average: 4,186 PASS, 37 FAIL, 14 N/A, 830 Unknown. Expert: 1,187 PASS, 25 FAIL, 14 N/A, 3,841 Unknown. 107 tests/h (down from 190), success rate 99.4% (down from 99.4%), 1 hour to 2026-12-19 10:31.</desc>
+<desc id="d">Novice: 4,782 PASS, 1 FAIL, 16 N/A, 268 Unknown. Average: 4,187 PASS, 37 FAIL, 14 N/A, 829 Unknown. Expert: 1,187 PASS, 25 FAIL, 14 N/A, 3,841 Unknown. 107 tests/h (down from 191), success rate 99.4% (down from 99.4%), 1 hour to 2026-12-19 10:31.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -55,13 +55,13 @@
 <rect x="100.0" y="164" width="275.7" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="182.5" font-size="12" font-weight="600" class="num on-PASS">83%</text>
 <rect x="377.7" y="164" width="2.4" height="28" rx="1.2" class="FAIL"/>
-<rect x="382.1" y="164" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="386.1" y="164" width="54.9" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="394.1" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">16%</text>
-<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">4,186</text>
+<rect x="382.2" y="164" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="386.2" y="164" width="54.8" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="394.2" y="182.5" font-size="12" font-weight="600" class="num on-UNKNOWN">16%</text>
+<text x="520" y="182.5" font-size="13" text-anchor="end" class="num ink">4,187</text>
 <text x="593" y="182.5" font-size="13" text-anchor="end" class="num ink">37</text>
 <text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">14</text>
-<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">830</text>
+<text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">829</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
 <rect x="100.0" y="208" width="78.5" height="28" rx="4.0" class="PASS"/>
 <text x="108.0" y="226.5" font-size="12" font-weight="600" class="num on-PASS">23%</text>
