@@ -3266,7 +3266,7 @@ asl_v42.0/Install/Install, InstallerLG 3705439. Both finish (rc 0) but leave dif
 
 ### <a name="util-libs-asl_v42-0-expert"></a>asl_v42.0 · Expert
 
-asl_v42.0/Install/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Prefs/.info (2811 bytes ----rwed); only in A RAM:T/51Y1AI.0000 (0 bytes ----rw-d); only in B RAM:T/HO05AI.0000 (0 bytes ----rw-d). Commodore's log ends with "Script aborted in line 0.".
+asl_v42.0/Install/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Prefs/.info (2811 bytes ----rwed); only in A RAM:T/51Y1AI.0000 (0 bytes ----rw-d); only in B RAM:T/HO05AI.0000 (0 bytes ----rw-d). Commodore's log ends with "Script aborted in line 0.". Cause, as at Average: System:Prefs/.info only in A is a destination icon as written, and the RAM:T files are temporary. Counted as PASS: the .info rule (the user, 2026-12-14) (issue #114).
 
 ### <a name="util-wb-assmas-expert"></a>assmas · Expert
 
