@@ -750,6 +750,10 @@ SpamFryerYAM/Install, InstallerLG d20775f. The only differences are icons for a 
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="text-misc-spanish-average"></a>Spanish · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="spectrapaint-v1-2-upgrade-disk-novice"></a>SpectraPaint v1.2 - Upgrade Disk · Novice
 
 SPaint1.2_install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
