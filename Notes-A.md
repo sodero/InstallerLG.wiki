@@ -1344,6 +1344,10 @@ ANSIshell/Install, InstallerLG ddd9643. The only differences are icons for a (co
 
 ANSIshell/Install, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/ANSIshell" in line 5.". The rig cancelled the request for volume "Workbench" in both runs.
 
+### <a name="util-dtype-aom_raw_dt40-2-update"></a>AOM_Raw_dt40.2 · Update
+
+AOM_Raw_DT/Install, InstallerLG ceb2c29. Both end alike with nothing installed.
+
 ### <a name="comm-ambos-aponlinestatus-novice"></a>APOnlineStatus · Novice
 
 OnlineStatus_Install/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alike with nothing installed.
