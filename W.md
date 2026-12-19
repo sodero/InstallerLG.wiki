@@ -146,6 +146,6 @@
 | [wordmania](http://aminet.net/text/misc/wordmania.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | wordnet | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-W#wordnet-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | Unknown |
-| [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#text-edit-write_4-144-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [write_4.144](http://aminet.net/text/edit/write_4.144.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#text-edit-write_4-144-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-W#text-edit-write_4-144-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [wsr_tnplug](http://aminet.net/mus/play/wsr_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#mus-play-wsr_tnplug-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.1 |
 | [wu-ftpd-37.21](http://aminet.net/comm/tcp/wu-ftpd-37.21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-tcp-wu-ftpd-37-21-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
