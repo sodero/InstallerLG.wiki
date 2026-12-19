@@ -792,6 +792,10 @@ deliplaymodule/Module-Install, InstallerLG 0092bb1. Both end alike with nothing 
 
 deliplaymodule/Module-Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-dopus-deliplay1-1-expert"></a>DeliPlay1.1 · Expert
+
+deliplaymodule/Module-Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:" in line 30.".
+
 ### <a name="mus-play-delitracker232-average"></a>DeliTracker232 · Average
 
 DeliTracker_II/Install-DT_II, InstallerLG 3705439. Both end alike with nothing installed.
