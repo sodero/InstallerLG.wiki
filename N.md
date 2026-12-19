@@ -71,7 +71,7 @@
 | [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [nfs-handler_rs](http://aminet.net/comm/net/nfs-handler_rs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-net-nfs-handler_rs-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-N#comm-net-nfs-handler_rs-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#game-data-ngl-muiminedz-rmx-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-N#game-data-ngl-muiminedz-rmx-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
-| [ngnfs.aarch64-aros](http://aminet.net/comm/net/ngnfs.aarch64-aros.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 1.2.4 |
+| [ngnfs.aarch64-aros](http://aminet.net/comm/net/ngnfs.aarch64-aros.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-N#comm-net-ngnfs-aarch64-aros-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | 1.2.4 |
 | [ngnfs.i386-aros](http://aminet.net/comm/net/ngnfs.i386-aros.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 1.2.4 |
 | [ngnfs.x86_64-aros](http://aminet.net/comm/net/ngnfs.x86_64-aros.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 1.2.4 |
 | [nlv103](http://aminet.net/comm/fido/nlv103.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-29</sub> | Unknown | Unknown |

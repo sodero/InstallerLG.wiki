@@ -210,6 +210,10 @@ ngl-MUIMineDZ-RMX/Faces/Install.script, InstallerLG 40c3fbf. Both end alike with
 
 ngl-MUIMineDZ-RMX/Faces/Install.script, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Images/#?" in line 45.".
 
+### <a name="comm-net-ngnfs-aarch64-aros-novice"></a>ngnfs.aarch64-aros · Novice
+
+NG-nfs-handler/Source/dist/Install-NG-nfs-handler, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script run is the copy in Source/dist, which does not find the archive's Docs/COPYING beside it, so it loops asking with (askdir) for the archive's NG-nfs-handler drawer; the default SYS: is not it, and both ask again after every Proceed. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="util-misc-nlwinner-novice"></a>nlwinner · Novice
 
 NL_Winner/NL_Extras/NL_Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NL_Winner:" in line 22.".
