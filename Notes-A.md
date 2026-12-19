@@ -2646,6 +2646,10 @@ abt_install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodo
 
 abt_install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="disk-bakup-abtoolspch104-expert"></a>abtoolspch104 · Expert
+
+abt_install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Ami-Back Tools:Libs2.0/amigaguide.library" in line 23.".
+
 ### <a name="disk-cdrom-acdb_pch-novice"></a>acdb_pch · Novice
 
 Programming/Projects/acdb_patch/install, InstallerLG 0812e2e. Both end alike with nothing installed.
