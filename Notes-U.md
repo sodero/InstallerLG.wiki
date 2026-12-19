@@ -180,6 +180,10 @@ uae-app/Install, InstallerLG ddd9643. Both end alike with nothing installed. Com
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="misc-emu-uae_app_015fix-average"></a>uae_app_015fix · Average
+
+Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-blitz-ubbinstall-novice"></a>ubbinstall · Novice
 
 UltimateBB_CD/InstallBlitz2, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BlitzCD:Blitz2/Blitz2" in line 61.".
