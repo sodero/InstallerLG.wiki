@@ -535,7 +535,7 @@
 | [AssignerPro05](http://aminet.net/util/misc/AssignerPro05.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 0.5 |
 | [AssignerPro1f](http://aminet.net/util/misc/AssignerPro1f.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.0 |
 | [Assistant-100](http://aminet.net/util/time/Assistant-100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | PASS<sup>[*](Notes-A#util-time-assistant-100-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
-| [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.4 |
+| [AsteroidsTR](http://aminet.net/game/shoot/AsteroidsTR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-shoot-asteroidstr-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | 1.4 |
 | [Atapi_PnP300](http://aminet.net/driver/media/Atapi_PnP300.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 3.00 |
 | [Atlantis11](http://aminet.net/dev/misc/Atlantis11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-06</sub> | PASS<br><sub>2026-12-19</sub> | 1.1 |
 | [AtoZ](http://aminet.net/comm/misc/AtoZ.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | PASS<br><sub>2026-12-19</sub> | 2.0 |
