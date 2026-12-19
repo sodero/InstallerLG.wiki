@@ -914,6 +914,10 @@ Mui-Class-Lib/Install, InstallerLG d20775f. Both end alike and leave the same re
 
 Install-Extras, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="stormdj-os3-1-0-average"></a>StormDJ.OS3.1.0 · Average
+
+Install-Extras, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="stormdj-os3-1-1-novice"></a>StormDJ.OS3.1.1 · Novice
 
 Install-Extras, InstallerLG 75ed5d2. Both end alike with nothing installed.
