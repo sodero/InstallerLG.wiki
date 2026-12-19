@@ -13,7 +13,7 @@
 | [XMouseD](http://aminet.net/driver/input/XMouseD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 1.0 |
 | [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-moni-xopa1_95-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-moni-xopa1_96-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
-| [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [XPKGuide](http://aminet.net/text/hyper/XPKGuide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | Unknown |
 | [XPKatana](http://aminet.net/util/pack/XPKatana.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.8 |
 | [XSearch-ff724](https://ftp.funet.fi/pub/amiga/fish/701-800/ff724/XSearch.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-X#ftp-funet-fi-pub-amiga-fish-701-800-ff724-xsearch-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
