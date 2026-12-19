@@ -29,7 +29,7 @@
 | [NewChange13](http://aminet.net/util/cdity/NewChange13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | Unknown |
 | [NewCommandSet](http://aminet.net/dev/blitz/NewCommandSet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#dev-blitz-newcommandset-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.90 |
 | [NewEXT](http://aminet.net/util/batch/NewEXT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | Unknown |
-| [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [NewEdit116](http://aminet.net/util/cdity/NewEdit116.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [NewHomer](http://aminet.net/util/misc/NewHomer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.89c RC7 (16.10.03) |
 | [NewIcons46](http://aminet.net/util/wb/NewIcons46.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#util-wb-newicons46-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | [NewInstaller17](http://aminet.net/util/wb/NewInstaller17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#util-wb-newinstaller17-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
