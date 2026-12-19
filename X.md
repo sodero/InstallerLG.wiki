@@ -62,6 +62,6 @@
 | [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | xsane | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-X#xsane-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#game-data-xtr-adf-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
-| [xtru](http://aminet.net/game/patch/xtru.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2.1 |
+| [xtru](http://aminet.net/game/patch/xtru.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.1 |
 | [xuucp](http://aminet.net/comm/xeno/xuucp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#comm-xeno-xuucp-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [xvslibrary](http://aminet.net/util/virus/xvslibrary.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-virus-xvslibrary-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 33.49 |
