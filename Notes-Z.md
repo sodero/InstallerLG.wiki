@@ -18,7 +18,7 @@ Install, InstallerLG d20775f. Both Installers stop at the same point and leave t
 
 ### <a name="comm-cnet-zooldizii-average"></a>ZoolDIZII · Average
 
-ZoolDIZ_Distribution/Extras/xpk_User/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:System/MUI/Locale/Catalogs/dansk/xpkmaster.catalog (1660 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed).
+ZoolDIZ_Distribution/Extras/xpk_User/Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="util-app-zoom-novice"></a>Zoom · Novice
 
