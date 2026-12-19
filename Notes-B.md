@@ -32,6 +32,10 @@ BBase13a_020pch/Update_eng, InstallerLG 75ed5d2. Both end alike with nothing ins
 
 BBase13a_020pch/Update_eng, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="biz-misc-bbase_020_pch-expert"></a>BBase_020_pch · Expert
+
+BBase13a_020pch/Update_eng, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="biz-misc-bbase_030_pch-novice"></a>BBase_030_pch · Novice
 
 BBase13a_030pch/Update_eng, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
