@@ -136,6 +136,10 @@ ONline_Check41/Install, InstallerLG d20775f. Both end alike with nothing install
 
 onEscapeeRTGpatch/Install_OnEscapee_Rtg, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Start" in line 62.".
 
+### <a name="game-patch-onescaprtg-average"></a>onEscapRTG · Average
+
+onEscapeeRTGpatch/Install_OnEscapee_Rtg, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Start" in line 62.".
+
 ### <a name="driver-net-openpci-rtl8029-novice"></a>openpci-rtl8029 · Novice
 
 openpci-rtl8029/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
