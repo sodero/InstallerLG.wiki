@@ -94,7 +94,7 @@
 | High Speed Pascal 2 v1.20 | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-H#high-speed-pascal-2-v1-20-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-H#high-speed-pascal-2-v1-20-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
 | Hiper Slownik - Angielsko-Polski | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-H#hiper-slownik-angielsko-polski-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
 | Hiper Slownik - Polsko-Angielski | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-H#hiper-slownik-polsko-angielski-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
-| Hisoft C v4.0 1997 Hisoft Disk 1 of 7 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Hisoft C v4.0 1997 Hisoft Disk 1 of 7 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-H#hisoft-c-v4-0-1997-hisoft-disk-1-of-7-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [HitPuzzleReg](http://aminet.net/game/think/HitPuzzleReg.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.6r |
 | [HitPuzzle](http://aminet.net/game/think/HitPuzzle.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.6 |
 | [HitTiles2SE](http://aminet.net/game/think/HitTiles2SE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.0 |
