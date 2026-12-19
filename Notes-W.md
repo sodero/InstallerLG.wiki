@@ -176,10 +176,6 @@ PASS by the user's decision (2026-12-15, GitHub issue #79: "PASS with a note"). 
 
 PASS by the user's decision (2026-12-15, GitHub issue #79: "PASS with a note"). Run on InstallerLG 3705439 against Commodore's Installer 44.10: Commodore's Installer was reset at about 85%, while the script ran its own unpacking program (5 resets), and never reached the end. InstallerLG ran to the end (137 s). Both left the same 34 changes on System: and Work:, so Commodore's side had done its work there before the reset; RAM: and ENV: could not be compared after the reset.
 
-### <a name="wordworth-v7-0-average"></a>Wordworth v7.0 · Average
-
-Install Wordworth 7, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:Wordworth7/Wordworth.info (content 1185 -> 1167 bytes).
-
 ### <a name="wordworth-v7-0-1998-digita-international-cr-fth-disk-1-of-4-novice"></a>Wordworth v7.0 1998 Digita International cr FTH Disk 1 of 4 · Novice
 
 Install Wordworth 7, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing the files of its first disk, the script asks with (askdisk) for its second disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
