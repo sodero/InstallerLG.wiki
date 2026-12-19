@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="300" viewBox="0 0 780 300" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-19 15:39</title>
-<desc id="d">Novice: 4,787 PASS, 0 FAIL, 16 N/A, 264 Unknown. Average: 4,463 PASS, 2 FAIL, 14 N/A, 588 Unknown. Expert: 1,857 PASS, 4 FAIL, 14 N/A, 3,192 Unknown. Explorative: 14 PASS, 0 FAIL, 0 N/A, 5,053 Unknown. 120 tests/h (down from 176), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-19 15:39.</desc>
+<desc id="d">Novice: 4,787 PASS, 0 FAIL, 16 N/A, 264 Unknown. Average: 4,463 PASS, 2 FAIL, 14 N/A, 588 Unknown. Expert: 1,858 PASS, 4 FAIL, 14 N/A, 3,191 Unknown. Explorative: 14 PASS, 0 FAIL, 0 N/A, 5,053 Unknown. 120 tests/h (down from 176), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-19 15:39.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -61,16 +61,16 @@
 <text x="663" y="182.5" font-size="13" text-anchor="end" class="num ink">14</text>
 <text x="760" y="182.5" font-size="13" text-anchor="end" class="num ink">588</text>
 <text x="20" y="226.5" font-size="13" class="ink">Expert</text>
-<rect x="116.0" y="208" width="116.9" height="28" rx="4.0" class="PASS"/>
+<rect x="116.0" y="208" width="117.0" height="28" rx="4.0" class="PASS"/>
 <text x="124.0" y="226.5" font-size="12" font-weight="600" class="num on-PASS">37%</text>
-<rect x="234.9" y="208" width="2.0" height="28" rx="1.0" class="FAIL"/>
-<rect x="238.9" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
-<rect x="242.9" y="208" width="198.1" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="250.9" y="226.5" font-size="12" font-weight="600" class="num on-UNKNOWN">63%</text>
-<text x="520" y="226.5" font-size="13" text-anchor="end" class="num ink">1,857</text>
+<rect x="235.0" y="208" width="2.0" height="28" rx="1.0" class="FAIL"/>
+<rect x="239.0" y="208" width="2.0" height="28" rx="1.0" class="NA"/>
+<rect x="243.0" y="208" width="198.0" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="251.0" y="226.5" font-size="12" font-weight="600" class="num on-UNKNOWN">63%</text>
+<text x="520" y="226.5" font-size="13" text-anchor="end" class="num ink">1,858</text>
 <text x="593" y="226.5" font-size="13" text-anchor="end" class="num ink">4</text>
 <text x="663" y="226.5" font-size="13" text-anchor="end" class="num ink">14</text>
-<text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">3,192</text>
+<text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">3,191</text>
 <text x="20" y="270.5" font-size="13" class="ink">Explorative</text>
 <rect x="116.0" y="252" width="2.0" height="28" rx="1.0" class="PASS"/>
 <rect x="120.0" y="252" width="321.0" height="28" rx="4.0" class="UNKNOWN"/>
