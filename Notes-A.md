@@ -1794,6 +1794,10 @@ aspell-sv-0.51-0/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 Audacious-3.2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="audacious-average"></a>audacious · Average
+
+Audacious-3.2/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="audacious-expert"></a>audacious · Expert
 
 Audacious-3.2/Install, InstallerLG d20775f. Both end alike with nothing installed.
