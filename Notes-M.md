@@ -368,6 +368,10 @@ Install-CINEMA-HD, InstallerLG 7373e1d. Both end alike with nothing installed. C
 
 Install-CINEMA-HD, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="maxon-magic-v3-0-average"></a>Maxon Magic v3.0 · Average
+
+Install-MM-HD, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14). Commodore's run is 20261219-011432-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="gfx-3d-maxoncinema3_d-novice"></a>MaxonCINEMA3_D · Novice
 
 MaxonC4D_3-DEMO/INSTALL-MC4D-Demo, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 125: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
