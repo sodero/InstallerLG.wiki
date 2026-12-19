@@ -104,6 +104,10 @@ XiPaint-Italiano/Installa traduzione, InstallerLG d4ad6bc. The script copies int
 
 X1kTemp/Setup, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="x1ktemp-average"></a>x1ktemp · Average
+
+X1kTemp/Setup, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-arc-xad_lha-novice"></a>xad_lha · Novice
 
 xad_lha/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
