@@ -438,6 +438,10 @@ ProPassWord/Install_PPW, InstallerLG de3896e. Both end alike with nothing instal
 
 Install.english, InstallerLG e467770. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="protracker-v3-32-average"></a>ProTracker v3.32 · Average
+
+Install.english, InstallerLG d20775f. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "ProTracker" in line 47.".
+
 ### <a name="protracker-v3-33-novice"></a>ProTracker v3.33 · Novice
 
 Install.english, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 8: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
