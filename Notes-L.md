@@ -176,6 +176,10 @@ InstalacjaHD, InstallerLG d108431. The only differences are icons for a (copyfil
 
 HD_Install, InstallerLG 43e727d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "LEXIKA:Lexika" in line 59.".
 
+### <a name="biz-dbase-lex_demo-expert"></a>Lex_Demo · Expert
+
+HD_Install, InstallerLG d108431. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "LEXIKA:Lexika" in line 59.".
+
 ### <a name="dev-misc-lib-install-novice"></a>Lib-Install · Novice
 
 Lib-Install/Lib-Install, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
