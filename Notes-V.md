@@ -152,6 +152,10 @@ Vim/Vim installer, InstallerLG d20775f. Both end alike with nothing installed. C
 
 Vim/Vim installer, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "uninstal.txt" in line 31.".
 
+### <a name="vim_8-1-i386-aros_81347-average"></a>Vim_8.1-i386-aros_81347 · Average
+
+Vim/Vim installer, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "vim" in line 31.".
+
 ### <a name="vim_8-1-mos_81342-novice"></a>Vim_8.1-mos_81342 · Novice
 
 Vim/Vim installer, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "uninstal.txt" in line 31.".
