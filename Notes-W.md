@@ -264,6 +264,10 @@ WildSMEG12/First_Time_Install, InstallerLG d20775f. Both end alike with nothing 
 
 WildStreets/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-wildstreetswhd-average"></a>wildstreetswhd · Average
+
+WildStreets/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-misc-winarng068b-novice"></a>winarng068b · Novice
 
 winarrange0.68beta/Install_English, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WinArrange_E.dvi" in line 140.".
