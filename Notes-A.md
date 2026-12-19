@@ -1146,6 +1146,10 @@ AWeb_APL_060/Install, InstallerLG 43e727d. Both end alike with nothing installed
 
 AWeb_APL_060/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-www-aweb_apl34_full_060-explorative"></a>AWeb_APL34_full_060 · Explorative
+
+AWeb_APL_060/Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-www-aweb_apl34_full_mos-novice"></a>AWeb_APL34_full_MOS · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/courier.font (content 1824 -> 1824 bytes; known: the same font sizes in another order); changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); changed System:Fonts/times.font (content 1824 -> 1824 bytes; known: the same font sizes in another order).
