@@ -604,6 +604,10 @@ hsc/hsc-Tschak, InstallerLG 75ed5d2. Both finish (rc 0) but leave different resu
 
 hsc/hsc-Tschak, InstallerLG c7cbab5. Changed Work:hsc.project and Work:Makefile (same sizes): hsc's own tools, which the script runs, write the date and time into them (hscpitt's "# updated:" line, hscdepp's dependencies line). As at Novice (2026-12-12). PASS set by the user 2026-12-18 (issue #103: "It's a PASS").
 
+### <a name="text-hyper-hsc-expert"></a>hsc · Expert
+
+hsc/hsc-Tschak, InstallerLG d108431. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed Work:hsc.project (content 188 -> 188 bytes); changed Work:Makefile (content 807 -> 807 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="comm-bbs-hsdisk1-novice"></a>hsdisk1 · Novice
 
 InstallerScript, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 35.".
