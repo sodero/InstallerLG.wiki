@@ -1120,6 +1120,10 @@ hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 hw4cubic/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="dev-hwood-cubicide_hw90-expert"></a>CubicIDE_HW90 · Expert
+
+hw4cubic/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-cubicide_hw91-novice"></a>CubicIDE_HW91 · Novice
 
 hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
