@@ -962,6 +962,10 @@ StudioV2.13_Part_II/Install-StudioUpdate, InstallerLG d20775f. Both end alike wi
 
 StudioV2.13_Part_I/Install-StudioUpdate, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StudioDisk_1:lx" in line 345.".
 
+### <a name="driver-print-studioup213-i-average"></a>StudioUp213-I · Average
+
+StudioV2.13_Part_I/Install-StudioUpdate, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StudioDisk_1:lx" in line 345.".
+
 ### <a name="driver-print-studioup213iii-novice"></a>StudioUp213III · Novice
 
 StudioV2.13_Part_III/Install-StudioUpdate, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StudioDisk_1:lx" in line 356.".
