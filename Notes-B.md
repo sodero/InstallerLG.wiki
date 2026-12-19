@@ -108,6 +108,10 @@ BOGL/BOGL.install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 BOGL/BOGL.install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-blank-bogl-expert"></a>BOGL · Expert
+
+BOGL/BOGL.install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="game-2play-bombv1_2-average"></a>BOMBv1_2 · Average
 
 InstallBOMB, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
