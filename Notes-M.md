@@ -196,6 +196,10 @@ install-mm, InstallerLG d20775f. Both end alike with nothing installed. Commodor
 
 MOSNet-Base/Install_MOSNet, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="comm-tcp-mosnet-base-expert"></a>MOSNet-Base · Expert
+
+MOSNet-Base/Install_MOSNet, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-mosnet-server-novice"></a>MOSNet-Server · Novice
 
 MOSNet-Server/Install_Server, InstallerLG 75ed5d2. Both end alike with nothing installed.
