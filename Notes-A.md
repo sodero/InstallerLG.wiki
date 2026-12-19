@@ -1356,6 +1356,10 @@ InstallAW, InstallerLG d108431. The only differences are icons for a (copyfiles)
 
 InstallAW, InstallerLG 236e30a. Both end alike with nothing installed.
 
+### <a name="anim-workshop-v1-03-pretend"></a>ANIM Workshop v1.03 · Pretend
+
+InstallAW, InstallerLG 7128ffa. Both end alike with nothing installed.
+
 ### <a name="text-edit-ansi-draw_v097-novice"></a>ANSI-Draw_v097 · Novice
 
 ANSI-Draw/HD-Install, InstallerLG 570290d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
