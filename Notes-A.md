@@ -1528,6 +1528,10 @@ APrint/Install_Eng, InstallerLG 7128ffa. The script copies into System:Libs/comp
 
 ARC/Install/Install_ARC, InstallerLG 7128ffa. Both end alike with nothing installed.
 
+### <a name="util-misc-arc32-pretend"></a>ARC32 · Pretend
+
+ARC/Install/Install_ARC, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="util-arc-archandler2_0c-novice"></a>ARCHandler2_0c · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Tools/ARCHandler.info (content 1360 -> 1360 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
