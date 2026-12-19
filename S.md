@@ -5,7 +5,7 @@
 | [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-net-sana2meter-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 37.11 |
 | SAS C Compiler v6.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | SAS C Compiler v6.50 (1993-10-01)(SAS Institute) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| SAS C Compiler v6.50 (1993-10-31)(SAS Institute) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| SAS C Compiler v6.50 (1993-10-31)(SAS Institute) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | SAS C v6.50 19xx | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [SCANdalItaCat](http://aminet.net/driver/other/SCANdalItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.0 |
 | SCSI Tool Disk v1.3 (1995-05)(Phase 5)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
