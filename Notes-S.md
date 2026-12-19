@@ -1326,6 +1326,10 @@ SWOSTED_3.2/Install_3.2, InstallerLG d20775f. The only differences are icons for
 
 Sylpheed-3.7.0/Install, InstallerLG 5f12afb. Both end alike with nothing installed.
 
+### <a name="comm-mail-sylpheed-average"></a>sylpheed · Average
+
+Sylpheed-3.7.0/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-systeminfo1_2-novice"></a>systeminfo1_2 · Novice
 
 Install.script, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "systeminfo" in line 44.".
