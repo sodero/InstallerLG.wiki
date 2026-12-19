@@ -148,6 +148,10 @@ TBASE/TeleBASE.install, InstallerLG 65fa058. The only differences are icons for 
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="telegazeta-v1-39-average"></a>TeleGazeta v1.39 · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="telegazeta-v1-57-novice"></a>TeleGazeta v1.57 · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
