@@ -152,6 +152,10 @@ BWS_Scalos/Scalos_Info/Install, InstallerLG 75ed5d2. Both end alike with nothing
 
 BWS_Scalos/Scalos_Info/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-wb-bws_scalos-expert"></a>BWS_Scalos · Expert
+
+BWS_Scalos/Scalos_Info/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Information.module" in line 57.".
+
 ### <a name="util-virus-bx5-23b-novice"></a>BX5.23b · Novice
 
 BootX5.23b/Installer.script, InstallerLG 0092bb1. The script copies into Work:Utilities, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BootX" in line 93.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Utilities (dir ----rwed); only in B Work:Utilities/.info (564 bytes ----rw-d); only in B Work:Utilities/BootX (79912 bytes ----rwed); only in B Work:Utilities/BootX.Alarm (6450 bytes ----rwed); only in B Work:Utilities/BootX.Alarm.info (372 bytes ----rwed); only in B Work:Utilities/BootX.BBLib (3188 bytes ----rwed); only in B Work:Utilities/BootX.BBLib.info (712 bytes ----rwed); only in B Work:Utilities/BootX.Brain (32868 bytes ----rwed); only in B Work:Utilities/BootX.Brain.info (712 bytes ----rwed); only in B Work:Utilities/BootX.doc (92806 bytes ----rwed); only in B Work:Utilities/BootX.doc.info (582 bytes ----rwed); only in B Work:Utilities/BootX.Guide (87587 bytes ----rwed); only in B Work:Utilities/BootX.Guide.info (471 bytes ----rwed); only in B Work:Utilities/BootX.info (725 bytes ----rwed); only in B Work:Utilities/BootX.Recog (33488 bytes ----rwed); only in B Work:Utilities/BootX.Recog.info (712 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
