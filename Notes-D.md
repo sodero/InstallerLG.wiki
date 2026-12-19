@@ -1236,6 +1236,10 @@ Install_DosControl, InstallerLG d20775f. Both finish (rc 0) but leave different 
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:DosControl.info (content 661 -> 661 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="doscontrol-v6-0m-expert"></a>DosControl v6.0m · Expert
+
+Install_DosControl, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Tools.info (content 1236 -> 1197 bytes; protection ----rw-d -> ----rwed); only in B System:Tools/Archiv.bat (570 bytes ----rwed); only in B System:Tools/DC60_config (dir ----rwed); only in B System:Tools/DC60_config.info (2723 bytes ----rwed); only in B System:Tools/DC60_config/DC60_Config.guide (27111 bytes ----rwed); only in B System:Tools/DC60_config/DC60_Config.guide.info (1835 bytes ----rwed); only in B System:Tools/DC60_config/DC60_config.readme (1210 bytes ----rwed); only in B System:Tools/DC60_config/DC_6 (dir ----rwed); only in B System:Tools/DC60_config/DC_6/DC_6.0.Export (2091 bytes ----rwed); only in B System:Tools/DC60_config/DC_6/DC_6.0.FileID (6853 bytes ----rwed); and 52 more.
+
 ### <a name="util-dir-doscontrol60-novice"></a>DosControl60 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:DosControl.info (content 661 -> 661 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
