@@ -140,7 +140,7 @@
 | [rasm_os4](http://aminet.net/dev/cross/rasm_os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.3 |
 | [raystorm_020](http://aminet.net/gfx/3d/raystorm_020.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [raystorm_040](http://aminet.net/gfx/3d/raystorm_040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [raystorm_060](http://aminet.net/gfx/3d/raystorm_060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [raystorm_881](http://aminet.net/gfx/3d/raystorm_881.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [raystorm_exam](http://aminet.net/gfx/3d/raystorm_exam.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#gfx-3d-raystorm_exam-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [raystorm_patch](http://aminet.net/gfx/3d/raystorm_patch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#gfx-3d-raystorm_patch-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
