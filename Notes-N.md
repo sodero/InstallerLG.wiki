@@ -156,6 +156,10 @@ NetSurf/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 NetSurf/Install, InstallerLG e467770. Both end alike with nothing installed.
 
+### <a name="netsurf_039-average"></a>netsurf_039 · Average
+
+NetSurf/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="netsurf_38-novice"></a>netsurf_38 · Novice
 
 NetSurf/Install, InstallerLG e467770. Both end alike with nothing installed.
