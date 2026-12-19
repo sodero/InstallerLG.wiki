@@ -92,6 +92,10 @@ mt-program/Install, InstallerLG 0092bb1. Both end alike with nothing installed. 
 
 mt-program/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="game-think-fbn-soii-expert"></a>FBN-SoII · Expert
+
+mt-program/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MT-Program:Fonts/" in line 16.".
+
 ### <a name="comm-misc-fenstarter-novice"></a>FENStarter · Novice
 
 AmiTCP-4.0/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
