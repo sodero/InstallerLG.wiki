@@ -148,6 +148,10 @@ Install_Prometheus, InstallerLG d20775f. The only differences are icons for a (c
 
 Install.PMU, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="misc-misc-pmu-average"></a>PMU · Average
+
+Install.PMU, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="dev-misc-pmanager-novice"></a>PManager · Novice
 
 PManager_Install/Install, InstallerLG 75ed5d2. Both end alike and leave the same results.
