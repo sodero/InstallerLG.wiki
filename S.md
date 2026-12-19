@@ -441,7 +441,7 @@
 | [sq102105](http://aminet.net/driver/media/sq102105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-media-sq102105-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [sq105107](http://aminet.net/driver/media/sq105107.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-media-sq105107-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [srec](http://aminet.net/gfx/misc/srec.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-09</sub> | Unknown | 2.6 |
-| [ssh2fs.i386-aros](http://aminet.net/disk/misc/ssh2fs.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 53.1 |
+| [ssh2fs.i386-aros](http://aminet.net/disk/misc/ssh2fs.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 53.1 |
 | [ssh2fs.m68k-amigaos](http://aminet.net/disk/misc/ssh2fs.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 53.1 |
 | [sspeed26](http://aminet.net/util/moni/sspeed26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [ssutils](http://aminet.net/util/misc/ssutils.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-misc-ssutils-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
