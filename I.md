@@ -201,7 +201,7 @@
 | [ign-addon-ods](http://aminet.net/biz/spread/ign-AddOn-ODS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-spread-ign-addon-ods-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#biz-spread-ign-addon-ods-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown | 0.40 |
 | [ignition-1.0beta1](http://aminet.net/biz/spread/ignition-1.0beta1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-spread-ignition-1-0beta1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown | Beta 1 |
 | [ignition](http://aminet.net/biz/spread/ignition.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | 1.31 |
-| ignition_1.00beta6 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
+| ignition_1.00beta6 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | ignition_101 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
 | ignition_OS4_1.30 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
 | [imagdx241](http://aminet.net/gfx/misc/imagdx241.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown |
