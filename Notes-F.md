@@ -1372,6 +1372,10 @@ Install FinalWriter-030, InstallerLG 0092bb1. Both end alike with nothing instal
 
 Install FinalWriter-030, InstallerLG 59ce1b6. Both end alike with nothing installed.
 
+### <a name="text-fwrit-fw30int7-expert"></a>fw30int7 · Expert
+
+Install FinalWriter-030, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-fwrit-fw4030r2-novice"></a>fw4030r2 · Novice
 
 Install FinalWriter-030, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
