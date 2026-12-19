@@ -1672,6 +1672,10 @@ Install ASM-One V1.15, InstallerLG d20775f. Both end alike with nothing installe
 
 Install ASM-One V1.15, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "ASKBOOL: No help text specified in line 1499.".
 
+### <a name="asm-one-v1-15-1993-03-13-the-flame-arrows-update"></a>ASM-One v1.15 (1993-03-13)(The Flame Arrows) · Update
+
+Install ASM-One V1.15, InstallerLG 7128ffa. Both end alike with nothing installed.
+
 ### <a name="asm-one-v1-20-novice"></a>ASM-One v1.20 · Novice
 
 Install ASM-One V1.20, InstallerLG de3896e. Both end alike with nothing installed.
