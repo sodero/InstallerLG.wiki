@@ -1118,6 +1118,10 @@ MP3-2-HTML/Install_Deutsch, InstallerLG d20775f. Both end alike with nothing ins
 
 player-setup/Player-Setup, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing changed): with no MPEG card on the rig the player is MPEGA, and the (until (= FLAG_1 1)) loop at line 330 asks with (askfile (default "MPEGA.020")), which the rig does not have, and with an (askbool) without a default, which says no; at Novice neither is shown, so the loop never ends. Commodore's shows "Working on installation...", InstallerLG's user-level page stays drawn without its text while it loops, and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-dopus-mpegau_update-novice"></a>mpegau_update · Novice
+
+player-setup/Player-Setup, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing changed): with no MPEG card on the rig the player is MPEGA, and the (until (= FLAG_1 1)) loop at line 346 asks with (askfile (default "MPEGA.020")), which the rig does not have, and with an (askbool) without a default, which says no; at Novice neither is shown, so the loop never ends. Commodore's shows "Working on installation...", InstallerLG's user-level page stays drawn without its text while it loops, and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="util-cdity-mpls_v1_4_demo-novice"></a>mpls_v1_4_demo · Novice
 
 MPLS_Patch_v1.4_DEMO/Install MPLS Patch DEMO, InstallerLG 75ed5d2. Both end alike and leave the same results.
