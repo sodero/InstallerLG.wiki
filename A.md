@@ -396,7 +396,7 @@
 | [AiPS](http://aminet.net/misc/sci/AiPS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#game-2play-albatrosantics-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | PASS<br><sub>2026-12-19</sub> | 1.1 |
-| [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
+| [AlertPatch30](http://aminet.net/util/boot/AlertPatch30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [AlgoMusic2_4](http://aminet.net/mus/misc/AlgoMusic2_4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#mus-misc-algomusic2_4-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [AlgoMusic2_4u](http://aminet.net/mus/misc/AlgoMusic2_4u.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#mus-misc-algomusic2_4u-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#mus-misc-algomusic2_4u-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [Alkotest](http://aminet.net/util/misc/Alkotest.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 1.37 |
