@@ -42,7 +42,7 @@
 | [WastedTime](http://aminet.net/util/misc/WastedTime.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-misc-wastedtime-novice)</sup><br><sub>2026-12-15</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 2.0 |
 | WaveLink v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | WaveMaker v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [WeatherEx15](http://aminet.net/comm/tcp/WeatherEx15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [WebChat](http://aminet.net/util/rexx/WebChat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-rexx-webchat-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 1.0beta |
 | [WebFTP_DEMO](http://aminet.net/comm/tcp/WebFTP_DEMO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-tcp-webftp_demo-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | v1.315 |
 | [WebMaker1_1](http://aminet.net/text/hyper/WebMaker1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 1.1 |
