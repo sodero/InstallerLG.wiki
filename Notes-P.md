@@ -160,6 +160,10 @@ PManager_Install/Install, InstallerLG 75ed5d2. Both end alike and leave the same
 
 PP71B_68020/Install, InstallerLG 994aa38. Both end alike with nothing installed.
 
+### <a name="gfx-ppaint-pp71b_68020-average"></a>PP71B_68020 · Average
+
+PP71B_68020/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="gfx-ppaint-pp71b_680x0_in-novice"></a>PP71B_680x0_in · Novice
 
 Install, InstallerLG 994aa38. Both end alike with nothing installed.
