@@ -368,6 +368,10 @@ InstallerFX/Examples/InstallerFX Example, InstallerLG 0092bb1. Commodore's Insta
 
 InstallerFX/Examples/InstallerFX Example, InstallerLG c7cbab5. Commodore's Installer ran the script with line 13: (set @user-level 0) -> (user 0); line 32: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="util-misc-installerfx-expert"></a>InstallerFX · Expert
+
+InstallerFX/Examples/InstallerFX Example, InstallerLG d108431. Commodore's Installer ran the script with line 13: (set @user-level 0) -> (user 0); line 32: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-sys-installerlg-i386-aros-novice"></a>InstallerLG.i386-aros · Novice
 
 Install, InstallerLG 7373e1d. Both end alike with nothing installed.
