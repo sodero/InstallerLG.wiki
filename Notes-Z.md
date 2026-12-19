@@ -64,6 +64,10 @@ zlib125/Install-OS4, InstallerLG d20775f. Both end alike with nothing installed.
 
 zmime-1.5/zmime.inst, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "zmime1_5" in line 99.".
 
+### <a name="comm-mail-zmime1_5-average"></a>zmime1_5 · Average
+
+zmime-1.5/zmime.inst, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "zmime1_5" in line 99.".
+
 ### <a name="mus-play-zxssk_tnplug-novice"></a>zxssk_tnplug · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
