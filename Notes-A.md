@@ -680,6 +680,10 @@ AMarquee/Install_AMarquee, InstallerLG 43e727d. The only differences are icons f
 
 AMarquee/Install_AMarquee, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-net-amarquee50-explorative"></a>AMarquee50 · Explorative
+
+AMarquee/Install_AMarquee, InstallerLG d108431. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/AMARQUEED_MAXQUEUEDMESSAGES (content 1 -> 2 bytes); changed System:Prefs/Env-Archive/AMARQUEED_PINGRATE (content 1 -> 2 bytes); changed System:Prefs/Env-Archive/AMARQUEED_TOTALMAXCONN (content 10 -> 2 bytes); changed ENV:AMARQUEED_MAXQUEUEDMESSAGES (content 1 -> 2 bytes); changed ENV:AMARQUEED_PINGRATE (content 1 -> 2 bytes); changed ENV:AMARQUEED_TOTALMAXCONN (content 10 -> 2 bytes).
+
 ### <a name="comm-net-amarquee51-average"></a>AMarquee51 · Average
 
 AMarquee/Install_AMarquee, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
