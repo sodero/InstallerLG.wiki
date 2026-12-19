@@ -824,6 +824,10 @@ mULTI-tOP/mULTI-tOP.install, InstallerLG c1dbe55. Commodore's Installer ran the 
 
 FontForge-20120731-b/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="fontforge-average"></a>fontforge · Average
+
+FontForge-20120731-b/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="foundation_patch-novice"></a>foundation_patch · Novice
 
 foundation_patch/Foundation AmigaOS4 Patch Installer, InstallerLG 43e727d. Both end alike with nothing installed.
