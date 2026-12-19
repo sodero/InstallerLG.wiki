@@ -3052,6 +3052,10 @@ Installer, InstallerLG d20775f. Both end alike with nothing installed. Commodore
 
 atheros5000/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-net-atheros5000-expert"></a>atheros5000 · Expert
+
+atheros5000/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="game-patch-atlantishd-novice"></a>atlantishd · Novice
 
 AtlantisFix/Install_Atlantis, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Fate Of Atlantis disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-073404-pkg-commodore and 20261210-073547-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
