@@ -108,6 +108,10 @@ a-ua1.3demo-install/AUA-Install, InstallerLG d108431. Both end alike with nothin
 
 a-ua1.3demo-install/AUA-Install, InstallerLG ddd9643. Both end alike with nothing installed. The rig cancelled the request for volume "bbs" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-ambos-a-ua-pretend"></a>A-UA · Pretend
+
+a-ua1.3demo-install/AUA-Install, InstallerLG ddd9643. Both end alike with nothing installed. The rig cancelled the request for volume "bbs" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-media-a1200atapi_ita-update"></a>A1200Atapi_Ita · Update
 
 a1200-atapi_ita/Installa, InstallerLG ddd9643. Both end alike with nothing installed.
