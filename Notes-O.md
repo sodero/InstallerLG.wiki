@@ -116,6 +116,10 @@ opusmpega.sports/Install, InstallerLG 2e47acd. Both end alike with nothing insta
 
 opusmpega.sports/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.sports" in line 105.".
 
+### <a name="util-dir-ordering_v1-18-average"></a>Ordering_v1.18 · Average
+
+Ordering/Install_Ordering, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-misc-oc41pro-novice"></a>oc41pro · Novice
 
 ONline_Check41/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.".
