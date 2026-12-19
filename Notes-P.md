@@ -300,6 +300,10 @@ PPMC/Installation/Workbench2.1+/Install_PPMC, InstallerLG 7128ffa. The only diff
 
 PPShow/Install, InstallerLG 7128ffa. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="gfx-conv-ppt_dist-expert"></a>PPT_dist · Expert
+
+PPT/install, InstallerLG c4cd559. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="gfx-ppaint-ppaint7_update-novice"></a>PPaint7_Update · Novice
 
 PPaint7_Update/Install, InstallerLG 994aa38. Both end alike with nothing installed.
