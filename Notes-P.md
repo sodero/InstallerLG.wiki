@@ -366,6 +366,10 @@ Install-Demo, InstallerLG 75ed5d2. Both end alike and leave the same results. Co
 
 PowderInstall/Install, InstallerLG 3705439. Cannot be compared on the rig: a WHDLoad game installer. The script runs Which WHDLoad and aborts when WHDLoad is not found, which the rig has not got; with it, the game's disks would be asked for next, which the rig has not got either. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
 
+### <a name="power-player-v4-0-average"></a>Power Player v4.0 · Average
+
+PowerPlayer/Install-PowerPlayer, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="text-hyper-powerguide-upd-novice"></a>PowerGuide-Upd · Novice
 
 PowerGuide/AMINET15, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PowerGuide" in line 27.".
