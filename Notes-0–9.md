@@ -220,6 +220,10 @@ HD_Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodor
 
 4D-Demo/4D-BBS Install, InstallerLG ddd9643. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "4D-BBS_Install:BBS" in line 145.". The rig cancelled the request for volume "4D-BBS_Install" in both runs.
 
+### <a name="comm-bbs-4dv292s-pretend"></a>4Dv292s · Pretend
+
+4D-Demo/4D-BBS Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Envarc:4D-BBS" in line 142.". The rig cancelled the request for volume "4D-BBS_Install" in InstallerLG's run.
+
 ### <a name="dev-cross-64tass-i386-aros-update"></a>64tass.i386-aros · Update
 
 64tass/Install, InstallerLG ddd9643. Both end alike with nothing installed.
