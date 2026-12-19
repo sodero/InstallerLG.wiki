@@ -158,7 +158,7 @@
 | retroarchcores_installer | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown |
 | retroarchcores_installer_sam | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown |
 | [rexcat](http://aminet.net/util/rexx/rexcat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 2.3 |
-| [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#disk-cdrom-rexxcd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.4 |
+| [rexxcd](http://aminet.net/disk/cdrom/rexxcd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#disk-cdrom-rexxcd-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-R#disk-cdrom-rexxcd-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.4 |
 | rftg | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [rman-3.3.i386-aros](http://aminet.net/text/misc/rman-3.3.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.3 |
 | [rmh](http://aminet.net/util/rexx/rmh.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 23.2 |
