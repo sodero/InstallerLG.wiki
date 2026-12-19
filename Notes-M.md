@@ -570,7 +570,7 @@ HDInstall, InstallerLG d20775f. Both finish (rc 0) but leave different results (
 
 ### <a name="megalosound-v1-37-average"></a>MegaloSound v1.37 · Average
 
-HDInstall, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:C/.info (2811 bytes ----rwed); only in B Work:Megalosound/Bonus/.info (35 bytes ----rwed); only in B Work:Megalosound/Extras/.info (30 bytes ----rwed); only in B Work:Megalosound/Samples/.info (26 bytes ----rwed).
+HDInstall, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:C/.info (2811 bytes ----rwed); only in B Work:Megalosound/Bonus/.info (35 bytes ----rwed); only in B Work:Megalosound/Extras/.info (30 bytes ----rwed); only in B Work:Megalosound/Samples/.info (26 bytes ----rwed). Cause: a (copyfiles ... (pattern "#?") (infos)) of a drawer that holds a file named .info: InstallerLG copies it, Commodore's Installer 44.10 leaves it out here (it copied one in the probe of 2026-12-13); the other .info files only in A are destination icons as written (the .info rule, 2026-12-14). Counted as PASS: "#? is #?" (the user on issue #109, 2026-12-19; no InstallerLG change).
 
 ### <a name="megalosound-v1-39-average"></a>MegaloSound v1.39 · Average
 
