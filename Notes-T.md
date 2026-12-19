@@ -342,6 +342,10 @@ Install_TragicWB, InstallerLG 9493985. Both end alike with nothing installed. Co
 
 td3/Install-HD, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TD2:Routes" in line 95.".
 
+### <a name="game-misc-traindriver3-average"></a>TrainDriver3 · Average
+
+td3/Install-HD, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TD2:Routes" in line 95.".
+
 ### <a name="comm-fido-traplistprefs-novice"></a>TrapListPrefs · Novice
 
 TrapListPrefs/Install_TrapListPrefs, InstallerLG 65fa058. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
