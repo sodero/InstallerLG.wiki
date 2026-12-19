@@ -116,7 +116,7 @@
 | [Photocraft_m68k_1.0_RC2](http://aminet.net/gfx/edit/Photocraft_m68k_1.0_RC2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-photocraft_m68k_1-0_rc2-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#gfx-edit-photocraft_m68k_1-0_rc2-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Photogenics v1.0 rev 1.161 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Photogenics v1.1 rev 1.177 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| Photogenics v1.1 rev 1.177 Update | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Photogenics v1.1 rev 1.177 Update | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#photogenics-v1-1-rev-1-177-update-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Photogenics v1.1a rev 1.179 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#photogenics-v1-1a-rev-1-179-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Photogenics v1.2 rev 1.252 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-P#photogenics-v1-2-rev-1-252-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Photogenics v1.2a rev 1.307 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-P#photogenics-v1-2a-rev-1-307-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
