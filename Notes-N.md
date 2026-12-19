@@ -206,6 +206,10 @@ Broken script and archive. It doesn't work with the CBM installer (44.10) either
 
 ngl-MUIMineDZ-RMX/Faces/Install.script, InstallerLG 40c3fbf. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Images/#?" in line 45.".
 
+### <a name="game-data-ngl-muiminedz-rmx-average"></a>ngl-MUIMineDZ-RMX · Average
+
+ngl-MUIMineDZ-RMX/Faces/Install.script, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Images/#?" in line 45.".
+
 ### <a name="util-misc-nlwinner-novice"></a>nlwinner · Novice
 
 NL_Winner/NL_Extras/NL_Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NL_Winner:" in line 22.".
