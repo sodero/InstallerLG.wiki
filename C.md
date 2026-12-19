@@ -266,7 +266,7 @@
 | [cdxNetL_1b9](http://aminet.net/comm/tcp/cdxNetL_1b9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-tcp-cdxnetl_1b9-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#comm-tcp-cdxnetl_1b9-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-C#comm-tcp-cdxnetl_1b9-expert)</sup><br><sub>2026-12-19</sub> | 1.00b9-fix4 |
 | [cdxsizer](http://aminet.net/util/cdity/cdxsizer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-cdity-cdxsizer-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#util-cdity-cdxsizer-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-C#util-cdity-cdxsizer-expert)</sup><br><sub>2026-12-19</sub> | 3.20b |
 | [ced35it3](http://aminet.net/text/edit/ced35it3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.17 |
-| ced_pro | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| ced_pro | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-C#ced_pro-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | cfd.v20261115.OS3.20261115 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [cfd.v20261127](http://aminet.net/driver/media/cfd.v20261127.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 20261127 |
 | [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
