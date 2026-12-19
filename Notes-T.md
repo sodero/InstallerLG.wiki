@@ -224,6 +224,10 @@ Textra116/Textra Installer, InstallerLG d20775f. The only differences are icons 
 
 THORdeutsch/InstallLocales, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-thor-thorger2_4-average"></a>ThorGer2_4 · Average
+
+THORdeutsch/InstallLocales, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-misc-timeconnect-novice"></a>TimeConnect · Novice
 
 TC/Install/Install_TC, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:TC" in line 297.".
