@@ -177,7 +177,7 @@
 | [PowerPlayer-ff960](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff960/PowerPlayer.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [PowerSnap-ff968](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff968/PowerSnap.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [PowerSnap22a](http://aminet.net/util/cdity/PowerSnap22a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| PowerTablet Driver for Genius Newsketch v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| PowerTablet Driver for Genius Newsketch v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-P#powertablet-driver-for-genius-newsketch-v1-1-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | PowerUP and 060 Accelerator Disk - Install Disk v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | PowerUP and 060 Accelerator Disk - Install Disk v2.0b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | PowerUP and 060 Accelerator Disk - Install Disk v2.0d | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
