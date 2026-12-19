@@ -856,6 +856,10 @@ MadTVHD/Install_Game, InstallerLG 7c4dce4. Both Installers stop at the same poin
 
 magplip/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "magplip.device" in line 119.".
 
+### <a name="comm-net-magplip38-1-average"></a>magPLIP38.1 · Average
+
+magplip/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "magplip.device" in line 119.".
+
 ### <a name="util-boot-magicscrip-novice"></a>magicscrip · Novice
 
 MagicScripts/Install-Scripts, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "KillAll.sh" in line 86.".
