@@ -140,6 +140,10 @@ Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="text-misc-latin-expert"></a>Latin · Expert
+
+Install, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="game-role-legendelvesupd-novice"></a>LegendElvesUpd · Novice
 
 EricUpdate1.5/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
