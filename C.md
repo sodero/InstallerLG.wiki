@@ -45,7 +45,7 @@
 | [CP](http://aminet.net/misc/kids/CP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [CS-SCSI-Tools-31](http://aminet.net/driver/media/CS-SCSI-Tools-31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-media-cs-scsi-tools-31-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 3.1 |
 | [CV101](http://aminet.net/util/boot/CV101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-boot-cv101-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.01 |
-| [CVert](http://aminet.net/comm/irc/CVert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.2 (03.11.02) |
+| [CVert](http://aminet.net/comm/irc/CVert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.2 (03.11.02) |
 | CacheCDFS v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cachecdfs-v2-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | CacheCDFS v2.11 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cachecdfs-v2-11-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | CacheCDFS v2.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cachecdfs-v2-5-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
