@@ -28,7 +28,7 @@
 | [OpenURL-7.18](http://aminet.net/comm/www/OpenURL-7.18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2018-10-25</sub> | Unknown | 7.18 |
 | [OpusFTP](http://aminet.net/util/dopus/OpusFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#util-dopus-opusftp-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-O#util-dopus-opusftp-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [OpusMPEGA](http://aminet.net/util/dopus/OpusMPEGA.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 3.12 |
-| [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#util-dopus-opusmpega_star-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [OpusMPEGA_Star](http://aminet.net/util/dopus/OpusMPEGA_Star.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#util-dopus-opusmpega_star-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-O#util-dopus-opusmpega_star-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [OpusMPEGA_comm](http://aminet.net/util/dopus/OpusMPEGA_comm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#util-dopus-opusmpega_comm-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3.9 |
 | [OpusMPEGA_digi](http://aminet.net/util/dopus/OpusMPEGA_digi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#util-dopus-opusmpega_digi-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3.9 |
 | [OpusMPEGA_ferr](http://aminet.net/util/dopus/OpusMPEGA_ferr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#util-dopus-opusmpega_ferr-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |

@@ -72,6 +72,10 @@ opusftp/Install_OpusFTP, InstallerLG d20775f. Both end alike with nothing instal
 
 opusmpega.startrek/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.StarTrek" in line 105.".
 
+### <a name="util-dopus-opusmpega_star-average"></a>OpusMPEGA_Star · Average
+
+opusmpega.startrek/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.StarTrek" in line 105.".
+
 ### <a name="util-dopus-opusmpega_comm-novice"></a>OpusMPEGA_comm · Novice
 
 opusmpega.commodore/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.commodore" in line 105.".
