@@ -48,6 +48,10 @@ A-MaxIV/A-MaxInstall, InstallerLG 65fa058. The only differences are icons for a 
 
 A-MaxIV/A-MaxInstall, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="a-max-iv-v4-0-update"></a>A-Max IV v4.0 · Update
+
+A-MaxIV/A-MaxInstall, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="a-max-iv-v4-0-1993-readysoft-wb-emulator-novice"></a>A-Max IV v4.0 1993 ReadySoft WB emulator · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
