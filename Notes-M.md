@@ -124,6 +124,10 @@ install-mm, InstallerLG 7373e1d. Both end alike with nothing installed. Commodor
 
 install-mm, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 370.".
 
+### <a name="mus-edit-mmv8_complete-average"></a>MMV8_Complete · Average
+
+MusicMaker_V8/Install-MM, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/Catalogs/Deutsch.info (2811 bytes ----rwed); only in B System:MusicMaker/Sound-Demos/.info (170 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed).
+
 ### <a name="mmv8_disk_1-novice"></a>MMV8_Disk_1 · Novice
 
 install-mm, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 370.".
