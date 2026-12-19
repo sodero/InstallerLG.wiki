@@ -16,7 +16,7 @@
 | [NetCall20c](http://aminet.net/comm/fido/NetCall20c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-fido-netcall20c-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | [NetFS](http://aminet.net/comm/net/NetFS-revised.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.5 |
 | [NetGat13](http://aminet.net/comm/net/NetGat13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-net-netgat13-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-N#comm-net-netgat13-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.3 |
-| [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-net-netgt13a-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.3a |
+| [NetGt13a](http://aminet.net/comm/net/NetGt13a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-net-netgt13a-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-N#comm-net-netgt13a-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.3a |
 | [NetInfoItaCat](http://aminet.net/comm/tcp/NetInfoItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.1 |
 | [NetInfo](http://aminet.net/comm/irc/NetInfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 3.3 |
 | [NetMail-13](http://aminet.net/comm/mail/NetMail-13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.3 |
