@@ -260,7 +260,7 @@
 | [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#biz-spread-staram_plan881-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.31 |
 | [StarAm_Plan](http://aminet.net/biz/spread/StarAm_Plan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.31 |
 | [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | Unknown |
-| [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2022-08-20</sub> | Unknown | Unknown |
 | [StarGate2_2](http://aminet.net/comm/mail/StarGate2_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [StartMenu2](http://aminet.net/util/wb/StartMenu2.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | Unknown |
