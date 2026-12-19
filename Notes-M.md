@@ -20,6 +20,10 @@ M2IUPD5_78/UpDateM2I, InstallerLG 75ed5d2. Both end alike with nothing installed
 
 M2IUPD5_78/UpDateM2I, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-wb-m2iupd78-expert"></a>M2IUpd78 · Expert
+
+M2IUPD5_78/UpDateM2I, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-mabpatch103fix-novice"></a>MABPatch103FIX · Novice
 
 MAB_Patch103/Install-Patch, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
