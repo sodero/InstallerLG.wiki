@@ -2184,6 +2184,10 @@ AmiTEL.install, InstallerLG d20775f. The only differences are icons for a (copyf
 
 AmiTEL.install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-term-amitel310-average"></a>AmiTEL310 · Average
+
+AmiTEL.install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-term-amitel310-expert"></a>AmiTEL310 · Expert
 
 AmiTEL.install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:AmiTEL/AmiTEL.English.guide (76765 bytes ----rwed); only in A Work:AmiTEL/AmiTEL.English.guide.info (518 bytes ----rwed); only in B Work:AmiTEL/AmiTEL.guide (76765 bytes ----rwed); only in B Work:AmiTEL/AmiTEL.guide.info (518 bytes ----rwed).
