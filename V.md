@@ -171,4 +171,4 @@
 | [voktd](http://aminet.net/misc/edu/voktd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [volchange](http://aminet.net/util/cdity/volchange.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 1.10 |
 | [vscan31](http://aminet.net/util/virus/vscan31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
-| [vtx_dt](http://aminet.net/util/dtype/vtx_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#util-dtype-vtx_dt-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.6 |
+| [vtx_dt](http://aminet.net/util/dtype/vtx_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#util-dtype-vtx_dt-novice)</sup><br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.6 |
