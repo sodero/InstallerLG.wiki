@@ -22,7 +22,7 @@
 | [FKM302_Demo](http://aminet.net/biz/misc/FKM302_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [FLeagues](http://aminet.net/biz/dbase/FLeagues.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [FMdriverVHI](http://aminet.net/driver/video/FMdriverVHI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-F#driver-video-fmdrivervhi-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.25 |
-| [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.25 |
+| [FMdriver](http://aminet.net/driver/video/FMdriver.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.25 |
 | [FRequest](http://aminet.net/comm/bbs/FRequest.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-frequest-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-F#comm-bbs-frequest-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [FResample](http://aminet.net/util/libs/FResample.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.0 |
 | [FS_25thyear](http://aminet.net/game/data/FS_25thyear.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-data-fs_25thyear-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-F#game-data-fs_25thyear-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
