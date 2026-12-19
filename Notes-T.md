@@ -330,6 +330,10 @@ Tottogol/Install, InstallerLG 65fa058. Both end alike with nothing installed. Co
 
 Install_TragicWB, InstallerLG 994aa38. Commodore's Installer ran the script with line 93: (set @user-level 0) -> (user 0), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-boot-tragicwb-1-2-average"></a>TragicWB-1.2 · Average
+
+Install_TragicWB, InstallerLG d20775f. Commodore's Installer ran the script with line 93: (set @user-level 0) -> (user 0), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-boot-tragicwb-1-3-novice"></a>TragicWB-1.3 · Novice
 
 Install_TragicWB, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 10.".
