@@ -448,6 +448,10 @@ FileCheck/Install-FileCheck, InstallerLG 7c4dce4. Both end alike with nothing in
 
 FileCheck/Install-FileCheck, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-ifx-ifxgifb1-novice"></a>ifxgifb1 · Novice
+
+ImageFX_GIF/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the script loops (while tryagain) around an (askdir) for the drawer where ImageFX is installed, and goes round again until that drawer holds ImageFX and its ILBM loader and saver modules; otherwise it shows a (message), which Novice does not show. At Novice the askdir is not shown and gives its default, which holds no ImageFX on the rig, so neither Installer leaves the loop: Commodore's Installer 44.10 shows "Working on installation...", InstallerLG still its welcome page, where Proceed no longer reacts, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="gfx-ifx-ifxp21a-novice"></a>ifxp21a · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (while tryagain) around an (askdir) for the drawer where ImageFX is installed, and goes round again until that drawer holds ImageFX. At Novice the askdir is not shown and gives its default, which holds no ImageFX on the rig, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
