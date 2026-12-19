@@ -352,6 +352,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 InstallCanDo, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="cando-v2-51-expert"></a>CanDo v2.51 · Expert
+
+InstallCanDo, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="cando-v2-511-novice"></a>CanDo v2.511 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:CanDoReadMe.info (content 1287 -> 1283 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:Picasso96.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:Vim.info (content 744 -> 740 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
