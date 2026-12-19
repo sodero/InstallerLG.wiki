@@ -104,6 +104,10 @@ xad_rar/Install, InstallerLG d20775f. Both finish (rc 0) but leave different res
 
 xad_xfd/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-arc-xad_xfd-average"></a>xad_xfd · Average
+
+xad_xfd/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-arc-xad_xz-novice"></a>xad_xz · Novice
 
 xad_xz/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
