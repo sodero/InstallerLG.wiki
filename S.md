@@ -311,7 +311,7 @@
 | Studio Printer Utility v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#studio-printer-utility-v1-0-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Studio Professional v2.00 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#studio-professional-v2-00-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Studio Professional v2.03 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#studio-professional-v2-03-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
-| Studio Professional v2.04 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Studio Professional v2.04 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#studio-professional-v2-04-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Studio Professional v2.08 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Studio Professional v2.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Studio v1.15 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
