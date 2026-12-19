@@ -812,6 +812,10 @@ HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 8
 
 HDInstall, InstallerLG 3705439. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="final-data-r1-1-expert"></a>Final Data r1.1 · Expert
+
+HDInstall, InstallerLG d20775f. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="final-data-r2-novice"></a>Final Data r2 · Novice
 
 HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
