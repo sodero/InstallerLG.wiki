@@ -396,6 +396,10 @@ cgxv3_install, InstallerLG de3896e. Commodore's Installer ran the script with li
 
 cgxv3_install, InstallerLG 3705439. Commodore's Installer ran the script with line 30: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="driver-video-blizzardvision_install-expert"></a>BlizzardVision_install · Expert
+
+cgxv3_install, InstallerLG d20775f. Commodore's Installer ran the script with line 30: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-cdity-blocnotes39-novice"></a>BlocNotes39 · Novice
 
 BlocNotes/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "BlocNotes.guide" in line 54.".
