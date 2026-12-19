@@ -1130,6 +1130,10 @@ SummertimeGuard/Install-SummertimeGuard, InstallerLG d20775f. The only differenc
 
 ShellID/Install_ShellID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:ShellID" in line 53.".
 
+### <a name="comm-mebbs-shellid100-average"></a>shellid100 · Average
+
+ShellID/Install_ShellID, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:ShellID" in line 53.".
+
 ### <a name="util-dopus-show_opus5-novice"></a>show_opus5 · Novice
 
 show_opus5/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
