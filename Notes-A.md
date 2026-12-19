@@ -2666,6 +2666,10 @@ ArcDir/Install ArcDir, InstallerLG d20775f. Both end alike with nothing installe
 
 Install_Newsed&Arfir, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "amitcp:bin" in line 16.".
 
+### <a name="comm-tcp-arfnewsbp1-average"></a>ArfNewsBP1 · Average
+
+Install_Newsed&Arfir, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "amitcp:bin" in line 16.".
+
 ### <a name="comm-tcp-arfnewsbp1-expert"></a>ArfNewsBP1 · Expert
 
 Install_Newsed&Arfir, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "amitcp:bin" in line 16.".
