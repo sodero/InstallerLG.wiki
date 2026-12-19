@@ -127,7 +127,7 @@
 | ScreamerNet v3.42b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ScreenFool30](http://aminet.net/util/misc/ScreenFool30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [ScreenMaster](http://aminet.net/util/wb/ScreenMaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-screenmaster-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 1.0 |
-| [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.1 |
+| [ScreenMugShot](http://aminet.net/gfx/misc/ScreenMugShot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [ScreenSelect](http://aminet.net/util/cdity/ScreenSelect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-cdity-screenselect-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown |
 | [ScreenSurfV24](http://aminet.net/util/cdity/ScreenSurfV24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [ScreenTab](http://aminet.net/util/cdity/ScreenTab.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
