@@ -25,7 +25,7 @@
 | [Background](http://aminet.net/util/wb/Background.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-B#util-wb-background-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [BackupRestore](http://aminet.net/disk/bakup/BackupRestore.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | v3.20 |
 | [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-think-ballmasterupd-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-B#game-think-ballmasterupd-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 3.4 (29-Mar-97) |
 | [BarNone](http://aminet.net/util/wb/BarNone.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.3 |
