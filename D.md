@@ -232,7 +232,7 @@
 | DiskSalv v2 rev11.31 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [DiskSalv2-ff891](https://ftp.funet.fi/pub/amiga/fish/801-900/ff891/DiskSalv2.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-04</sub> | PASS<br><sub>2026-12-19</sub> | 1.0 |
-| [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-04</sub> | Unknown | 4 (13.6) |
+| [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-04</sub> | PASS<br><sub>2026-12-19</sub> | 4 (13.6) |
 | [DiskSqueeze](http://aminet.net/util/arc/DiskSqueeze.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | Unknown |
 | [Diskspr3](http://aminet.net/disk/misc/Diskspr3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-D#disk-misc-diskspr3-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 0.2 |
