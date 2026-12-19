@@ -258,7 +258,7 @@
 | [StandardMagicWB](http://aminet.net/pix/mwb/StandardMagicWB.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 1.7.5 |
 | Star Driver Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [StarAm_Plan881](http://aminet.net/biz/spread/StarAm_Plan881.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#biz-spread-staram_plan881-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.31 |
-| [StarAm_Plan](http://aminet.net/biz/spread/StarAm_Plan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.31 |
+| [StarAm_Plan](http://aminet.net/biz/spread/StarAm_Plan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.31 |
 | [StarBase_CLI](http://aminet.net/biz/dbase/StarBase_CLI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | Unknown |
 | [StarBase_SCR](http://aminet.net/biz/dbase/StarBase_SCR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [Starfield Blanker](http://ultragelb.com/releases/Starfield.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2022-08-20</sub> | Unknown | Unknown |
