@@ -127,7 +127,7 @@
 | [Euterpe](http://aminet.net/mus/midi/Euterpe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [EvilsDoom_demo](http://aminet.net/game/demo/EvilsDoom_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.1 |
 | [ExChangeV200](http://aminet.net/util/cdity/ExChangeV200.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-cdity-exchangev200-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-E#util-cdity-exchangev200-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 40.2 |
+| [ExeDT402](http://aminet.net/util/dtype/ExeDT402.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 40.2 |
 | [ExeDataTypeItaCat](http://aminet.net/util/dtype/ExeDataTypeItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.2 |
 | [Execute_101NoL](http://aminet.net/util/sys/Execute_101NoL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-sys-execute_101nol-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#util-sys-execute_101nol-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Execute_101](http://aminet.net/util/sys/Execute_101.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
