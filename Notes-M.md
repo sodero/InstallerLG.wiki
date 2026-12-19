@@ -994,6 +994,10 @@ MQwkID/Install_MQwkID, InstallerLG 7c4dce4. Both end alike with nothing installe
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:mris/mris.info (content 1087 -> 1087 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="text-show-muchmore46-average"></a>muchmore46 · Average
+
+muchmore46/Install_MuchMore, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="dev-mui-mui36loc-novice"></a>mui36loc · Novice
 
 mui36loc/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.

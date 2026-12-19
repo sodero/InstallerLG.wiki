@@ -425,7 +425,7 @@
 | [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [muBackdrop10](http://aminet.net/util/wb/muBackdrop10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown |
-| [muchmore46](http://aminet.net/text/show/muchmore46.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [muchmore46](http://aminet.net/text/show/muchmore46.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-M#text-show-muchmore46-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [mui20usr](http://aminet.net/dev/mui/mui20usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.0 |
 | [mui36loc](http://aminet.net/dev/mui/mui36loc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-mui-mui36loc-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [mui36loc](http://aminet.net/util/libs/mui36loc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-libs-mui36loc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
