@@ -1388,6 +1388,10 @@ bsp_autopoint/Bsp_AutoPOINT/InstallAutoPOINT, InstallerLG d20775f. Both end alik
 
 bsp_autopoint/Bsp_AutoPOINT/InstallAutoPOINT, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="comm-ambos-ap_developer-update"></a>AP_Developer · Update
+
+bsp_autopoint/Bsp_AutoPOINT/InstallAutoPOINT, InstallerLG ceb2c29. Both end alike with nothing installed. The rig cancelled the request for volume "bbs" in both runs.
+
 ### <a name="comm-ambos-ap_updownload-novice"></a>AP_UpDownload · Novice
 
 AP_UpDownload/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alike with nothing installed.
