@@ -106,7 +106,7 @@
 | [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-boot-tragicwb-1-2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.2 |
 | [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-boot-tragicwb-1-3-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.3 |
 | [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#game-misc-traindriver3-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 3.107 |
-| [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | 1.0 |
 | TrapFAX v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-fido-traplistprefs-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown |
