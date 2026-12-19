@@ -147,7 +147,7 @@
 | [raystorm_ppc](http://aminet.net/gfx/3d/raystorm_ppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [rc-ftpd](http://aminet.net/comm/tcp/rc-ftpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2019-09-09</sub> | Unknown | Unknown |
 | [rdogz](http://aminet.net/game/shoot/rdogz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | Unknown |
-| [rebound](http://aminet.net/game/actio/rebound.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [rebound](http://aminet.net/game/actio/rebound.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | recentdock | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | redeth | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#gfx-3d-refdemo1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
