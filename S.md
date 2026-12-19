@@ -100,7 +100,7 @@
 | [Savvy](http://aminet.net/comm/net/Savvy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 1.0 |
 | Scala InfoChannel IC400 v48.3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#scala-infochannel-ic400-v48-3-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Scala InfoChannel IC500 v51.27 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#scala-infochannel-ic500-v51-27-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
-| Scala MPEG Decoder MD100 EX | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Scala MPEG Decoder MD100 EX | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#scala-mpeg-decoder-md100-ex-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Scala Multimedia MM200 v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Scala Multimedia MM300 (1993)(Scala AS) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#scala-multimedia-mm300-1993-scala-as-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Scala Multimedia MM300 (1993)(Scala AS)(NO) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#scala-multimedia-mm300-1993-scala-as-no-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
