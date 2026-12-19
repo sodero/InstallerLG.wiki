@@ -502,6 +502,10 @@ PureBasic/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. C
 
 PureBasic_Update_2.32/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="dev-basic-purebasic_upd2-average"></a>PureBasic_Upd2 · Average
+
+PureBasic_Update_2.32/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="dev-basic-purebasic_upd-novice"></a>PureBasic_Upd · Novice
 
 PureBasic_Update1.60/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
