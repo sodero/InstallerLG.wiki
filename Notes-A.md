@@ -1464,6 +1464,10 @@ ARC/Install/Install_ARC, InstallerLG 7128ffa. Both end alike with nothing instal
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Tools/ARCHandler.info (content 1360 -> 1360 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-arc-archandler2_0c-update"></a>ARCHandler2_0c · Update
+
+ARCHandler/Install, InstallerLG 7128ffa. Both end alike with nothing installed.
+
 ### <a name="util-moni-artm2_04-average"></a>ARTM2_04 · Average
 
 ARTM/Install_ARTM, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
