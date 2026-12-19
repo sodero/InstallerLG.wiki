@@ -722,6 +722,10 @@ xmp-tnplug/Install, InstallerLG 0092bb1. Both end alike with nothing installed. 
 
 xmp-tnplug/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-misc-tv-prog-explorative"></a>tv-prog · Explorative
+
+TVprogram/Install_TV, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TV" in line 710.".
+
 ### <a name="util-wb-tv-prog-explorative"></a>tv-prog · Explorative
 
 tvprogram/Install_TV, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TV" in line 502.".
