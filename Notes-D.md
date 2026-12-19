@@ -1184,6 +1184,10 @@ Update_Dopus511, InstallerLG 75ed5d2. Both end alike with nothing installed. Com
 
 Update_Dopus511, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-dopus-dopus511d-expert"></a>Dopus511D · Expert
+
+Update_Dopus511, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-dopus-dopus511-novice"></a>Dopus511 · Novice
 
 LhADir/Install LhADir, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
