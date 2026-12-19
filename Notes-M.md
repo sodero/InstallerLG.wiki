@@ -32,6 +32,10 @@ MAB_Patch104/Install-Patch, InstallerLG 0092bb1. Both end alike with nothing ins
 
 MAB_Patch104/Install-Patch, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-blank-mblank-novice"></a>MBlank · Novice
+
+MBlank.install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after the welcome page the script loops on an (askdir) until the chosen drawer exists; at Novice level the (askdir) is not shown and returns its default "Select a path:", which does not exist, so the loop never ends. Commodore's leaves its welcome page ghosted, InstallerLG's leaves it drawn. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="dev-mui-mcc-install-novice"></a>MCC-Install · Novice
 
 MCC-Install/MCC-Install, InstallerLG 5f12afb. Both end alike with nothing installed.
