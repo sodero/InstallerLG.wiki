@@ -272,7 +272,7 @@
 | [cgklindx](http://aminet.net/disk/cdrom/cgklindx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [cgxmode-frcat](http://aminet.net/driver/video/cgxmode-frcat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 8.0 |
 | [cgxv42_r1](http://aminet.net/driver/video/cgxv42_r1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#driver-video-cgxv42_r1-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
-| [chimicad](http://aminet.net/misc/sci/chimicad.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.24 (revised and bugs free) |
+| [chimicad](http://aminet.net/misc/sci/chimicad.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.24 (revised and bugs free) |
 | [chktex](http://aminet.net/text/tex/chktex.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.5 |
 | [cim_v3](http://aminet.net/comm/misc/cim_v3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 3.741 |
 | [civhack](http://aminet.net/game/edit/civhack.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-edit-civhack-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-C#game-edit-civhack-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
