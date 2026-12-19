@@ -170,6 +170,10 @@ rndpic/Module-Install, InstallerLG d20775f. Both end alike with nothing installe
 
 RoboticsDP/Install, InstallerLG 43e727d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "clib.info" in line 224.".
 
+### <a name="dev-c-roboticsdp-average"></a>RoboticsDP · Average
+
+RoboticsDP/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "clib.info" in line 224.".
+
 ### <a name="util-wb-runner12-novice"></a>Runner12 · Novice
 
 Both stop at the same point with the same files. At its end the script starts the program it installed, (run "Runner") (line 306), which stays running (its screen title "Runner Waiting..."), so neither Installer gets to the end before the run times out (100 s).
