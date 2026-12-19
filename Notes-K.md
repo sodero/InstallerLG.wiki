@@ -243,3 +243,7 @@ Kult/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Co
 ### <a name="game-patch-kulthd-average"></a>kulthd · Average
 
 Kult/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="game-patch-kulthd-expert"></a>kulthd · Expert
+
+Kult/Install, InstallerLG d108431. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
