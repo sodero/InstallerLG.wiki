@@ -1526,6 +1526,10 @@ DungeonMasterHD/Install_Game, InstallerLG 75ed5d2. Both end alike with nothing i
 
 DungeonMasterHD/Install_Game, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="disk-misc-dopus-1541-expert"></a>dopus-1541 · Expert
+
+DOpus-1541/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="dopus422-novice"></a>dopus422 · Novice
 
 InstallOpus, InstallerLG 45635d4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:.info (564 bytes ----rw-d); only in B System:C/DOpus_Disk (27620 bytes ----rwed); only in B System:C/DOpus_Icon (11592 bytes --p-rwed); only in B System:C/DOpus_Print (21956 bytes ----rwed); only in B System:C/DOpusRT (5080 bytes ----rwed); only in B System:ConfigOpus (135968 bytes ----rwed); only in B System:ConfigOpus.info (1718 bytes ----rw-d); only in B System:DirectoryOpus (273256 bytes ----rwed); only in B System:DirectoryOpus.info (1722 bytes ----rw-d); only in B System:Libs/DOpus.Library (63476 bytes ----rwed); only in B System:Libs/InovaMusic.Library (34208 bytes ----rwed); only in B System:Libs/PowerPacker.Library (6036 bytes ----rwed); only in B System:S/ConfigOpus.HLP (40508 bytes ----rwed); only in B System:S/DirectoryOpus.HLP (29553 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 504.". Cause: the script's boot-floppy branch uses the variable of the install drawer, which only its hard-drive branch sets. Commodore's Installer 43.3 stops there before anything is copied; InstallerLG goes on and installs the floppy version to Sys:. PASS by design: InstallerLG takes an unset variable as an empty string where Commodore's Installer stops (the user, 2026-12-08). Counted as PASS (the user's decision, 2026-12-12).
