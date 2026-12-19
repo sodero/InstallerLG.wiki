@@ -1710,6 +1710,10 @@ aspell6-fi-0.7-0/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 aspell-fr-0.50-3/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="aspell-dict_fra-average"></a>aspell-dict_fra · Average
+
+aspell-fr-0.50-3/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="aspell-dict_fra-expert"></a>aspell-dict_fra · Expert
 
 aspell-fr-0.50-3/Install, InstallerLG d20775f. Both end alike with nothing installed.
