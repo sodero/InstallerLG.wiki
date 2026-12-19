@@ -72,6 +72,10 @@ TIFF40.1/Install, InstallerLG d20775f. The only differences are icons for a (cop
 
 TrapListPrefs/Install_TrapListPrefs, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="comm-misc-tnet-avon-average"></a>TNet-Avon · Average
+
+TNet-Avon/Install-Lib/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="text-tex-tpp500-novice"></a>TPP500 · Novice
 
 TPP/Install/Install_TPP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "TeX:macros/latex" in line 453.".
