@@ -78,7 +78,7 @@
 | [BootMan11](http://aminet.net/util/boot/BootMan11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-B#util-boot-bootman11-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [BootManager](http://aminet.net/util/boot/BootManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.2 |
 | [BootScreen22](http://aminet.net/util/boot/BootScreen22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| BootUte v2.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| BootUte v2.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [BootX-ff641](https://ftp.funet.fi/pub/amiga/fish/601-700/ff641/BootX.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-B#ftp-funet-fi-pub-amiga-fish-601-700-ff641-bootx-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [BootX-ff703](https://ftp.funet.fi/pub/amiga/fish/701-800/ff703/BootX.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-B#ftp-funet-fi-pub-amiga-fish-701-800-ff703-bootx-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [BootX_V5.23](http://aminet.net/util/virus/BootX_V5.23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#util-virus-bootx_v5-23-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#util-virus-bootx_v5-23-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
