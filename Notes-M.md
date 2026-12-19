@@ -8,6 +8,10 @@ M2IUPD5_76/UpDateM2I, InstallerLG 75ed5d2. Both end alike with nothing installed
 
 M2IUPD5_76/UpDateM2I, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-wb-m2iupd76-expert"></a>M2IUpd76 · Expert
+
+M2IUPD5_76/UpDateM2I, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="util-wb-m2iupd78-novice"></a>M2IUpd78 · Novice
 
 M2IUPD5_78/UpDateM2I, InstallerLG 75ed5d2. Both end alike with nothing installed.
