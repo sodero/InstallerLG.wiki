@@ -2386,6 +2386,10 @@ amygate1.1pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/
 
 amygate1.1pl/Install, InstallerLG 3705439. The script copies into System:Locale/Catalogs/Polski, which the rig does not have. Commodore's Installer 44.10 neither creates nor copies into them, with no error, and ends; InstallerLG creates them and installs there. Those drawers and what is in them are all that differ (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/amygate.catalog (6644 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07, which holds when Commodore's says nothing too: AF-ArTKanoidSkin, 2026-12-14).
 
+### <a name="comm-net-amygate1-1pl-expert"></a>Amygate1.1PL · Expert
+
+amygate1.1pl/Install, InstallerLG d20775f. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "amygate.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/amygate.catalog (6644 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="gfx-ppaint-animgif_update-novice"></a>AnimGIF_Update · Novice
 
 AnimGIF_Update/Install, InstallerLG 570290d. Both end alike with nothing installed.
