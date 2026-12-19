@@ -1662,6 +1662,10 @@ aspell6-pt_PT-20070206-0/Install, InstallerLG d20775f. Both end alike with nothi
 
 aspell-da-0.50.1-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="aspell-dict_dan-average"></a>aspell-dict_dan · Average
+
+aspell-da-0.50.1-0/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="aspell-dict_dan-expert"></a>aspell-dict_dan · Expert
 
 aspell-da-0.50.1-0/Install, InstallerLG d20775f. Both end alike with nothing installed.
