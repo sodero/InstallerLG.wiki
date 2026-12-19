@@ -2466,6 +2466,10 @@ InstallAquaSim/AquaSimInstaller, InstallerLG 0092bb1. Both finish (rc 0) but lea
 
 InstallAquaSim/AquaSimInstaller, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed RAM:AQUA/Aquaria/SamplAquarium.aqm (content 454 -> 454 bytes); changed RAM:T/TempAquarium (content 454 -> 454 bytes). Cause, as at Novice: the differing files are written by the package's own program, which the script starts, not by the installer. Counted as PASS: files written by programs (the rule of 2026-12-09; the user, 2026-12-16).
 
+### <a name="misc-sci-aquasim1_0-expert"></a>AquaSim1_0 · Expert
+
+InstallAquaSim/AquaSimInstaller, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed RAM:AQUA/Aquaria/SamplAquarium.aqm (content 454 -> 454 bytes); changed RAM:T/TempAquarium (content 454 -> 454 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-dopus-arcdir-novice"></a>ArcDir · Novice
 
 ArcDir/Install ArcDir, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
