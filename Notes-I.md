@@ -782,6 +782,10 @@ infoDataType/Install, InstallerLG d108431. The only differences are icons for a 
 
 InfoID/Install_InfoID, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "InfoID" in line 17.".
 
+### <a name="comm-mebbs-infoid100-expert"></a>infoid100 · Expert
+
+InfoID/Install_InfoID, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "InfoID" in line 17.".
+
 ### <a name="iodbc-novice"></a>iodbc · Novice
 
 iODBC/Install, InstallerLG 43e727d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "libiodbc.so" in line 67.".
