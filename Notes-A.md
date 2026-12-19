@@ -592,6 +592,10 @@ HD-Installation, InstallerLG 43e727d. Both end alike with nothing installed.
 
 HD-Installation, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Oldtimer1:Oldtimer.inf" in line 21.".
 
+### <a name="misc-amag-am9506_4b-explorative"></a>AM9506_4b · Explorative
+
+HD-Installation, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Oldtimer1:Oldtimer.inf" in line 21.".
+
 ### <a name="misc-amag-am9509_6a-novice"></a>AM9509_6a · Novice
 
 HotHelp 3, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "HotHelpInstall2_1:Tools/LhA" in line 315.".
