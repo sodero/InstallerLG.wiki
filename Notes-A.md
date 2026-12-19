@@ -3044,6 +3044,10 @@ Installer, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore
 
 Installer, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-tcp-aswpop12a-expert"></a>aswpop12a · Expert
+
+Installer, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:aswpop" in line 32.".
+
 ### <a name="driver-net-atheros5000-novice"></a>atheros5000 · Novice
 
 atheros5000/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
