@@ -1038,6 +1038,10 @@ ALS/Install ALS, InstallerLG 75ed5d2. Both finish (rc 0) but leave different res
 
 MP3-2-HTML/Install_English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 19.".
 
+### <a name="mus-misc-mp32html-average"></a>mp32html · Average
+
+MP3-2-HTML/Install_English, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 19.".
+
 ### <a name="mus-misc-mp32html_deu-novice"></a>mp32html_deu · Novice
 
 MP3-2-HTML/Install_Deutsch, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 20.".
