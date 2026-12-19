@@ -120,10 +120,6 @@ xad_libarchive/Install, InstallerLG 0092bb1. Both end alike with nothing install
 
 xad_libarchive/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
-### <a name="util-arc-xad_rar-average"></a>xad_rar · Average
-
-xad_rar/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Libs/xad/RAR (content 122956 -> 572708 bytes).
-
 ### <a name="util-arc-xad_xfd-novice"></a>xad_xfd · Novice
 
 xad_xfd/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
