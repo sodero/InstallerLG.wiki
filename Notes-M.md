@@ -1006,6 +1006,10 @@ mui36loc/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 mui36loc/Install, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="util-libs-mui36loc-average"></a>mui36loc · Average
+
+mui36loc/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-muibwmiamipane-novice"></a>muibwmiamipane · Novice
 
 MUI_BW.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI_BW.MiamiPanel" in line 94.".
