@@ -126,7 +126,7 @@
 | [VisualPrefs_HU](http://aminet.net/util/wb/VisualPrefs_HU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [VitalConnect](http://aminet.net/comm/misc/VitalConnect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.4 |
 | [VoiceShell](http://aminet.net/util/misc/VoiceShell.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#util-misc-voiceshell-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 1.33 |
-| [VoiceShell-ff913](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff913/VoiceShell.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| [VoiceShell-ff913](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff913/VoiceShell.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Voimariini](http://aminet.net/text/hyper/Voimariini.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#text-hyper-voimariini-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-V#text-hyper-voimariini-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.08 |
 | [Voyager](http://aminet.net/comm/www/Voyager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | 2.70 |
 | [v2eth](http://aminet.net/driver/net/v2eth.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
