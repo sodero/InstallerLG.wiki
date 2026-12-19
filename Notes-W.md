@@ -256,6 +256,10 @@ wfmhcybergfx_r3d/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 WildSMEG12/First_Time_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 66.".
 
+### <a name="dev-cross-wildsmeg-average"></a>wildsmeg · Average
+
+WildSMEG12/First_Time_Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 66.".
+
 ### <a name="game-patch-wildstreetswhd-novice"></a>wildstreetswhd · Novice
 
 WildStreets/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
