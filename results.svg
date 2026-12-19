@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-19 21:26</title>
-<desc id="d">Novice: 4,787 PASS, 0 FAIL, 17 N/A, 263 Unknown. Average: 4,509 PASS, 0 FAIL, 15 N/A, 543 Unknown. Expert: 2,556 PASS, 0 FAIL, 15 N/A, 2,496 Unknown. Explorative: 217 PASS, 0 FAIL, 0 N/A, 4,850 Unknown. Update: 37 PASS, 0 FAIL, 0 N/A, 5,030 Unknown. Pretend: 29 PASS, 0 FAIL, 0 N/A, 5,038 Unknown. 184 tests/h (up from 165), success rate 100% (up from 99.9%), 1 hour to 2026-12-19 21:25.</desc>
+<desc id="d">Novice: 4,787 PASS, 0 FAIL, 17 N/A, 263 Unknown. Average: 4,509 PASS, 0 FAIL, 15 N/A, 543 Unknown. Expert: 2,556 PASS, 0 FAIL, 15 N/A, 2,496 Unknown. Explorative: 218 PASS, 0 FAIL, 0 N/A, 4,849 Unknown. Update: 37 PASS, 0 FAIL, 0 N/A, 5,030 Unknown. Pretend: 29 PASS, 0 FAIL, 0 N/A, 5,038 Unknown. 184 tests/h (up from 165), success rate 100% (up from 99.9%), 1 hour to 2026-12-19 21:25.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -70,13 +70,13 @@
 <text x="663" y="226.5" font-size="13" text-anchor="end" class="num ink">15</text>
 <text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">2,496</text>
 <text x="20" y="270.5" font-size="13" class="ink">Explorative</text>
-<rect x="116.0" y="252" width="13.8" height="28" rx="4.0" class="PASS"/>
-<rect x="131.8" y="252" width="309.2" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="139.8" y="270.5" font-size="12" font-weight="600" class="num on-UNKNOWN">96%</text>
-<text x="520" y="270.5" font-size="13" text-anchor="end" class="num ink">217</text>
+<rect x="116.0" y="252" width="13.9" height="28" rx="4.0" class="PASS"/>
+<rect x="131.9" y="252" width="309.1" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="139.9" y="270.5" font-size="12" font-weight="600" class="num on-UNKNOWN">96%</text>
+<text x="520" y="270.5" font-size="13" text-anchor="end" class="num ink">218</text>
 <text x="593" y="270.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="663" y="270.5" font-size="13" text-anchor="end" class="num ink2">0</text>
-<text x="760" y="270.5" font-size="13" text-anchor="end" class="num ink">4,850</text>
+<text x="760" y="270.5" font-size="13" text-anchor="end" class="num ink">4,849</text>
 <text x="20" y="314.5" font-size="13" class="ink">Update</text>
 <rect x="116.0" y="296" width="2.4" height="28" rx="1.2" class="PASS"/>
 <rect x="120.4" y="296" width="320.6" height="28" rx="4.0" class="UNKNOWN"/>
