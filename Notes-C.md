@@ -208,6 +208,10 @@ Install_SCSI, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "CheckVal.guide" in line 54.".
 
+### <a name="util-boot-cv101-expert"></a>CV101 · Expert
+
+Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "CheckVal.guide" in line 54.".
+
 ### <a name="cachecdfs-v2-0-novice"></a>CacheCDFS v2.0 · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script runs FindCD, CacheCDFS's own program, whose window waits for a CD device and unit to be picked (it finds none to offer: the rig has no CD drive), under both Installers, until the rig's timeout.
