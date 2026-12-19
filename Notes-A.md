@@ -2188,6 +2188,10 @@ SMail/install-smail, InstallerLG 7c4dce4. Both end alike and leave the same resu
 
 SMail/install-smail, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="comm-mail-amigasmail3-29-expert"></a>AmigaSmail3-29 · Expert
+
+SMail/install-smail, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "smail" in line 394.".
+
 ### <a name="comm-www-aminet-awnp-average"></a>Aminet.awnp · Average
 
 Aminet.awnp/Install-Aminet.awnp, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/DOSDrivers/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/DOSDrivers/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
