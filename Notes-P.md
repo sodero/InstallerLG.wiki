@@ -586,6 +586,10 @@ Install_Protext, InstallerLG d20775f. Both Installers stop at the same point and
 
 Install_Protext, InstallerLG d20775f. Both Installers stop at the same point and leave the disk as it was: the script loops over its choice of install drawer until a free-space check passes. Its question there is an (askbool) with no default, which Novice does not show and answers 0, so the script asks for the drawer again with an (askdir), which Novice does not show either and which gives the same default; the free-space check then sends it round again, so neither Installer leaves the loop or writes anything. Commodore's keeps its welcome page up with the buttons ghosted, InstallerLG leaves its welcome page drawn and does not answer Proceed, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="protext-v6-11-1993-arnor-disk-1-of-4-program-novice"></a>Protext v6.11 1993 Arnor Disk 1 of 4 Program · Novice
+
+Install_Protext, InstallerLG d20775f. Both Installers stop at the same point and leave the disk as it was: the script loops over its choice of install drawer until a free-space check passes. Its question there is an (askbool) with no default, which Novice does not show and answers 0, so the script asks for the drawer again with an (askdir), which Novice does not show either and which gives the same default; the free-space check then sends it round again, so neither Installer leaves the loop or writes anything. Commodore's keeps its welcome page up with the buttons ghosted, InstallerLG leaves its welcome page drawn and does not answer Proceed, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="mus-edit-protracker3-61-novice"></a>Protracker3.61 · Novice
 
 Install-Protracker/ProtrackerEngl-Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
