@@ -562,6 +562,10 @@ Python1.4/install_python, InstallerLG d20775f. Both end alike with nothing insta
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 72.".
 
+### <a name="comm-bbs-p_hc19f-average"></a>p_hc19f · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 72.".
+
 ### <a name="util-dopus-parent-novice"></a>parent · Novice
 
 Parent/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "parent.module" in line 149.".
