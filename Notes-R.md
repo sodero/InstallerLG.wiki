@@ -269,3 +269,7 @@ Roland.JV80/Install, InstallerLG d20775f. The script copies into Work:PlugIns, a
 ### <a name="util-wb-runargs-novice"></a>runargs · Novice
 
 RunArgs/Install, InstallerLG 2e47acd. Both end alike with nothing installed.
+
+### <a name="util-wb-runargs-average"></a>runargs · Average
+
+RunArgs/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/wbstart.library (1760 bytes ----rwed).
