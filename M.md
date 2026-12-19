@@ -262,7 +262,7 @@
 | [MiamiDx10cmain](http://aminet.net/comm/tcp/MiamiDx10cmain.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-miamidx10cmain-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3.2b2 |
 | [MiamiSSL11](http://aminet.net/comm/tcp/MiamiSSL11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-miamissl11-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.1 |
 | [MiamiSSL221](http://aminet.net/comm/tcp/MiamiSSL221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-miamissl221-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | 2.21 |
-| [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [MicroBase504de](http://aminet.net/biz/dbase/MicroBase504de.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MicroBase504en](http://aminet.net/biz/dbase/MicroBase504en.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-08</sub> | Unknown | Unknown |
 | [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | Unknown |
