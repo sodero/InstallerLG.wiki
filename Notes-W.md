@@ -312,6 +312,10 @@ winarrange0.68beta/Install_English, InstallerLG de3896e. Both end alike and leav
 
 winarrange0.68beta/Install_English, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WinArrange_E.dvi" in line 140.".
 
+### <a name="util-cli-wkutils-novice"></a>wkutils · Novice
+
+wkutils/Install.script, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the commands and the guide, the script runs its demonstration script (the default answer); the driver answers its first reqtools requester, and the second, a Yes/No question, waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="util-dtype-wmfdt-novice"></a>wmfdt · Novice
 
 WmfDT/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
