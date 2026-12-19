@@ -634,6 +634,10 @@ MLGate/Installation, InstallerLG d20775f. Both end alike with nothing installed.
 
 SkyMoveBin1_5/Installation, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools/SkyMoveBin" in line 18.".
 
+### <a name="comm-bbs-skymovebin-average"></a>SkyMoveBin · Average
+
+SkyMoveBin1_5/Installation, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools/SkyMoveBin" in line 18.".
+
 ### <a name="comm-bbs-skypollkosten-novice"></a>SkyPollKosten · Novice
 
 SkyPollKosten/Installation, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.".
