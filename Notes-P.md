@@ -222,6 +222,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
 
+### <a name="personal-paint-v6-4-1995-cloanto-m3-average"></a>Personal Paint v6.4 (1995)(Cloanto)(M3) · Average
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
+
 ### <a name="misc-sci-petitchimiste-novice"></a>PetitChimiste · Novice
 
 PetitChimiste_V2.1/Install-PetitChimiste, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
