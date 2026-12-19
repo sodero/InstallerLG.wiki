@@ -96,6 +96,10 @@ opusmpega.digital/Install, InstallerLG d20775f. Both end alike with nothing inst
 
 opusmpega.ferrari/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_Image.ferrari" in line 131.".
 
+### <a name="util-dopus-opusmpega_ferr-average"></a>OpusMPEGA_ferr · Average
+
+opusmpega.ferrari/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_Image.ferrari" in line 131.".
+
 ### <a name="util-dopus-opusmpega_sket-novice"></a>OpusMPEGA_sket · Novice
 
 opusmpega.sketch/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_Image.Sketch" in line 132.".
