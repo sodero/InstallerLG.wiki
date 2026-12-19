@@ -43,7 +43,7 @@
 | [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-pgs_comp-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#gfx-edit-pgs_comp-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | PLATOTerm v0.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PLog](http://aminet.net/comm/amiex/PLog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-amiex-plog-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-15</sub> | Unknown | Unknown |
-| [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#comm-bbs-pmbs22dm-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PMU](http://aminet.net/misc/misc/PMU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-misc-pmu-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | freeware ,demo only, but you can |
 | [PManager](http://aminet.net/dev/misc/PManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#dev-misc-pmanager-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | 2.92 |
 | [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |

@@ -140,6 +140,10 @@ Companion_Release/InstallMe, InstallerLG d20775f. Both end alike with nothing in
 
 PLog/AmiTCP-Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PLogStart" in line 47.".
 
+### <a name="comm-bbs-pmbs22dm-average"></a>PMBS22dm · Average
+
+Install_Prometheus, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Devs/.info; System:L/.info; System:Libs/.info; System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Devs/.info (2811 bytes ----rwed); only in A System:L/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="misc-misc-pmu-novice"></a>PMU · Novice
 
 Install.PMU, InstallerLG 7c4dce4. Both end alike and leave the same results.
