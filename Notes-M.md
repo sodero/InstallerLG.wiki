@@ -1416,6 +1416,10 @@ magplip/Install, InstallerLG ddd9643. Both end alike with nothing installed. Com
 
 MagicParNET1.3/Installation, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:System/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:System/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-net-magicparnet-expert"></a>magicparnet · Expert
+
+MagicParNET1.3/Installation, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:System/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:System/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-boot-magicscrip-novice"></a>magicscrip · Novice
 
 MagicScripts/Install-Scripts, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "KillAll.sh" in line 86.".
