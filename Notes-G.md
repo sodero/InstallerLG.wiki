@@ -684,6 +684,10 @@ Gimp-2.6.11-color-plugins/Install, InstallerLG 43e727d. Both end alike with noth
 
 Gimp-2.6.11-color-plugins/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="gimp-color-plugins-expert"></a>gimp-color-plugins · Expert
+
+Gimp-2.6.11-color-plugins/Install, InstallerLG d130bf7. Both end alike with nothing installed.
+
 ### <a name="gimp-filters-1-novice"></a>gimp-filters-1 · Novice
 
 Gimp-2.6.11-filter-plugins-1/Install, InstallerLG 43e727d. Both end alike with nothing installed.
