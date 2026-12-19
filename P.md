@@ -255,7 +255,7 @@
 | [pdhfic_aros](http://aminet.net/gfx/conv/pdhfic_aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.3 |
 | [pdhfic_os4](http://aminet.net/gfx/conv/pdhfic_os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 3.2 |
 | [pdreamhd](http://aminet.net/game/patch/pdreamhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-patch-pdreamhd-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#game-patch-pdreamhd-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [perl571](http://aminet.net/dev/gg/perl571.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 5.7.1 |
+| [perl571](http://aminet.net/dev/gg/perl571.lha) | Unknown<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | 5.7.1 |
 | perl_amiga_camd | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-P#perl_amiga_camd-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown |
 | [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-pgs12-12a-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
@@ -317,7 +317,7 @@
 | [polyglot](http://aminet.net/misc/edu/polyglot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#misc-edu-polyglot-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.25 (07.01.98) |
 | [populoushd](http://aminet.net/game/patch/populoushd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#game-patch-populoushd-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-P#game-patch-populoushd-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [popupmagic](http://aminet.net/comm/irc/popupmagic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-irc-popupmagic-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | .5 Beta Release |
-| [porticus170](http://aminet.net/comm/fido/porticus170.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Unknown |
+| [porticus170](http://aminet.net/comm/fido/porticus170.lha) | Unknown<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
 | [portlist.i386-aros](http://aminet.net/util/shell/portlist.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 50.2 |
 | [posinstall](http://aminet.net/misc/os/posinstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-os-posinstall-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | powerpacker_library | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-P#powerpacker_library-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
@@ -325,9 +325,9 @@
 | [powerup](https://os4depot.net/share/library/powerup.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-P#os4depot-net-share-library-powerup-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 47.2 |
 | ppa | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [ppc-amigaos-ahidev](http://aminet.net/driver/audio/ppc-amigaos-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6.0 |
-| [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 6.0 |
+| [ppc-amigaos-ahiusr](http://aminet.net/driver/audio/ppc-amigaos-ahiusr.lha) | Unknown<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | 6.0 |
 | [ppc-morphos-ahidev](http://aminet.net/driver/audio/ppc-morphos-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 6.0 |
-| [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 6.0 |
+| [ppc-morphos-ahiusr](http://aminet.net/driver/audio/ppc-morphos-ahiusr.lha) | Unknown<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | 6.0 |
 | [ppclibemu](http://aminet.net/util/libs/ppclibemu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.9d |
 | [ppcrack.i386-aros](http://aminet.net/util/crypt/ppcrack.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0a |
 | [pphone22](http://aminet.net/biz/dbase/pphone22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
