@@ -220,6 +220,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 webpdt/Install.script, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="util-dtype-webpdt-mos-average"></a>webpdt-MOS · Average
+
+webpdt/Install.script, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-dtype-webpdt-os4-novice"></a>webpdt-OS4 · Novice
 
 webpdt/Install.script, InstallerLG de3896e. Both end alike with nothing installed.
