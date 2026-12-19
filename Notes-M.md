@@ -224,6 +224,10 @@ install-mm, InstallerLG 7373e1d. Both end alike with nothing installed. Commodor
 
 install-mm, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 370.".
 
+### <a name="mmv8_disk_1-expert"></a>MMV8_Disk_1 · Expert
+
+install-mm, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 370.".
+
 ### <a name="mmv8_disk_1_303-novice"></a>MMV8_Disk_1_303 · Novice
 
 install-mm, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 371.".
