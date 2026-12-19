@@ -2526,6 +2526,10 @@ ArtStudioDemo/Install_ArtStudio, InstallerLG 0092bb1. Both end alike with nothin
 
 ArtStudioDemo/Install_ArtStudio, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="gfx-misc-artstudiodemo1-expert"></a>ArtStudioDemo1 · Expert
+
+ArtStudioDemo/Install_ArtStudio, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "ArtStudio:ArtStudio" in line 176.".
+
 ### <a name="gfx-misc-artstudiodemo-novice"></a>ArtStudioDemo · Novice
 
 ArtStudioDemo/Install_ArtStudio, InstallerLG 0092bb1. Both end alike with nothing installed.
