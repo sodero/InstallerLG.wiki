@@ -162,7 +162,7 @@
 | rftg | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [rman-3.3.i386-aros](http://aminet.net/text/misc/rman-3.3.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.3 |
 | [rmh](http://aminet.net/util/rexx/rmh.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 23.2 |
-| [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.0 |
+| [robodocbuilder](http://aminet.net/dev/misc/robodocbuilder.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.0 |
 | [rolandjv1080](http://aminet.net/mus/midi/rolandjv1080.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#mus-midi-rolandjv1080-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.347 |
 | [rolandjv80](http://aminet.net/mus/midi/rolandjv80.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#mus-midi-rolandjv80-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.85 |
 | [root-handler](http://aminet.net/disk/misc/root-handler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 39.1 |
