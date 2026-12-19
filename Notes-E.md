@@ -92,6 +92,10 @@ Nederlands/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. 
 
 Norsk/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="mus-play-ep_norsk-expert"></a>EP_Norsk · Expert
+
+Norsk/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="mus-play-ep_polski-novice"></a>EP_Polski · Novice
 
 Polski/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
