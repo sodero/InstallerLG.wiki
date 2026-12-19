@@ -1172,6 +1172,10 @@ Part 1 of 2, CyberAVI_QT_Src/distrib/Install CyberAVI: PASS. Both end alike and 
 
 Part 2 of 2, CyberAVI_QT_Src/distrib/Install CyberQT: PASS. Both end alike and leave the same results.
 
+### <a name="util-time-cyberclock-expert"></a>CyberClock · Expert
+
+CyberClock/Install CyberClock, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/english/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/english/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-time-cyberclock_ces-average"></a>CyberClock_ces · Average
 
 CyberClock/Install CyberClock, InstallerLG 3705439. Both end alike with nothing installed.
