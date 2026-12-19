@@ -172,7 +172,7 @@
 | [DeliSid4Amiga](http://aminet.net/mus/play/DeliSid4Amiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [DeliTracker232](http://aminet.net/mus/play/DeliTracker232.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-D#mus-play-delitracker232-average)</sup><br><sub>2026-12-16</sub> | Unknown | V2.32 (06-Aug-00) |
 | Deluxe Music 2 | Unknown | Unknown | PASS<sup>[*](Notes-D#deluxe-music-2-average)</sup><br><sub>2019-11-11</sub> | Unknown | Unknown |
-| [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.43 |
+| [DepthMenu](http://aminet.net/util/cdity/DepthMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.43 |
 | [DesignerV1_55](http://aminet.net/dev/gui/DesignerV1_55.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-D#dev-gui-designerv1_55-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Detris](http://aminet.net/game/wb/Detris.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 3.2beta3 |
 | [DevInfosItaCat](http://aminet.net/util/misc/DevInfosItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.3 |
