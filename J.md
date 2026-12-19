@@ -3,7 +3,7 @@
 | J4th1of3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-J#j4th1of3-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-J#j4th1of3-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [JFIFdt44](http://aminet.net/util/dtype/JFIFdt44.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-J#util-dtype-jfifdt44-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | 44.19 |
 | [JKFFDisp](http://aminet.net/util/sys/JKFFDisp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-J#util-sys-jkffdisp-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | 1.13 |
-| [JLE](http://aminet.net/misc/misc/JLE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | Unknown |
+| [JLE](http://aminet.net/misc/misc/JLE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2020-08-21</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 46.4 |
 | [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 43.6a |
