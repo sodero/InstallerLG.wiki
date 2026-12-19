@@ -562,6 +562,10 @@ TouchDevice/Install, InstallerLG 43e727d. The script copies into System:Devs/USB
 
 demoinstall, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="demo-tp95-tp5-emb1-dms-average"></a>tp5-emb1.dms · Average
+
+demoinstall, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-trsi-dd1-novice"></a>trsi-dd1 · Novice
 
 DD/INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

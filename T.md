@@ -195,7 +195,7 @@
 | [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.1 |
 | topapp | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-T#topapp-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | touchdevice | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-T#touchdevice-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [tp5-emb1.dms](http://aminet.net/demo/tp95/tp5-emb1.dms) | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#demo-tp95-tp5-emb1-dms-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [tp5-emb1.dms](http://aminet.net/demo/tp95/tp5-emb1.dms) | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#demo-tp95-tp5-emb1-dms-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-T#demo-tp95-tp5-emb1-dms-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [tpaint](http://aminet.net/gfx/edit/tpaint.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [tracks2](http://aminet.net/mus/edit/tracks2.lha) | Unknown | Unknown | Unknown | Unknown | Unknown |
 | [transacheat](http://aminet.net/game/edit/transacheat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
