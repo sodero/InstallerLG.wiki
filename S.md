@@ -90,7 +90,7 @@
 | SWO_28_Amiga | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [SWSyncTool_FR](http://aminet.net/disk/bakup/SWSyncTool_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.8 |
 | [SWitch_new](http://aminet.net/util/cdity/SWitch_new.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.3 |
-| [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-11</sub> | Unknown | 14.5 (01.01.2001) |
+| [Safe14_5](http://aminet.net/util/virus/Safe14_5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-virus-safe14_5-novice)</sup><br><sub>2026-12-19</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 14.5 (01.01.2001) |
 | [Safe](http://aminet.net/util/virus/Safe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-virus-safe-novice)</sup><br><sub>2026-12-11</sub> | FAIL<sup>[*](Notes-S#util-virus-safe-average)</sup><br><sub>2026-12-19</sub> | Unknown | 18.0 (20.06.2002) |
 | [SamClock_2.0](http://aminet.net/util/time/SamClock_2.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-time-samclock_2-0-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown |
 | [SamX26](http://aminet.net/mus/midi/SamX26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.6 |
