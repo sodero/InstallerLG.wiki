@@ -469,7 +469,7 @@
 | [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-mail-amigasmail3-29-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#comm-mail-amigasmail3-29-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [AmigaTEd48](http://aminet.net/text/edit/AmigaTEd48.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [AmigaTNC](http://aminet.net/comm/misc/AmigaTNC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.3 |
-| [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.4 |
+| [AmigaTNCdevel](http://aminet.net/comm/misc/AmigaTNCdevel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 1.4 |
 | [AmigaTalk](http://aminet.net/dev/lang/AmigaTalk.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-06</sub> | Unknown | V2.7 |
 | [AmigaTrainer23](http://aminet.net/misc/edu/AmigaTrainer23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AmigaWorld520](http://aminet.net/misc/edu/AmigaWorld520.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 5.20 |
