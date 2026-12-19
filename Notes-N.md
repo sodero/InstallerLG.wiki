@@ -124,6 +124,10 @@ Install, InstallerLG d20775f. The script copies into System:Devs/networks, a dra
 
 2.3/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "AmiTCP:" in line 40.".
 
+### <a name="comm-tcp-nc23-average"></a>nc23 · Average
+
+2.3/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "AmiTCP:" in line 40.".
+
 ### <a name="dev-lib-neon-novice"></a>neon · Novice
 
 neon-0.29.6/Install-OS4, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".

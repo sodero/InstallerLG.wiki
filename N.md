@@ -55,7 +55,7 @@
 | [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.5 |
 | [nc21](http://aminet.net/comm/tcp/nc21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-tcp-nc21-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-N#comm-tcp-nc21-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [nc22](http://aminet.net/comm/tcp/nc22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-tcp-nc22-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-N#comm-tcp-nc22-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [nc23](http://aminet.net/comm/tcp/nc23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-tcp-nc23-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [nc23](http://aminet.net/comm/tcp/nc23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-tcp-nc23-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-N#comm-tcp-nc23-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [neon](http://aminet.net/dev/lib/neon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#dev-lib-neon-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 0.29.6 |
 | [netinfo](http://aminet.net/comm/tcp/netinfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-tcp-netinfo-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-01</sub> | Unknown | 2.11 |
 | [netinput37.3](http://aminet.net/comm/tcp/netinput37.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-tcp-netinput37-3-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
