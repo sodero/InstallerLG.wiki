@@ -49,7 +49,7 @@
 | [SN_Run31](http://aminet.net/comm/cnet/SN_Run31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_run31-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-23</sub> | Unknown | Unknown |
 | [SN_UoM13](http://aminet.net/comm/cnet/SN_UoM13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_uom13-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-23</sub> | Unknown | Unknown |
 | [SOpt](http://aminet.net/dev/basic/SOpt.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 2.28 |
-| [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.01 |
+| [SP-ProjectMan](http://aminet.net/dev/misc/SP-ProjectMan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.01 |
 | SPIMasterBus Installer v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | SPIMasterBus Installer v1.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [SPLibUsr](http://aminet.net/mus/play/SPLibUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
