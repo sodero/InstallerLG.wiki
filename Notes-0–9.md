@@ -68,6 +68,10 @@ HfMounterMUI/Install, InstallerLG d130bf7. The only differences are icons for a 
 
 HfMounterMUI/Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="disk-misc-2b_hfmountermu-pretend"></a>2b_HfMounterMu · Pretend
+
+HfMounterMUI/Install, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="dev-debug-2b_libsnooper-update"></a>2b_LibSnooper · Update
 
 Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "TACKON: String argument expected in line 134.".
