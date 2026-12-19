@@ -1092,6 +1092,10 @@ diskspare3.3/crunchdisk/Install, InstallerLG 3705439. The only differences are i
 
 diskspare3.3/crunchdisk/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-cli-displaybeeeep-expert"></a>DisplayBeeeep · Expert
+
+DisplayBeep/Install/Install_DisplayBeep, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="distant-suns-v4-2-novice"></a>Distant Suns v4.2 · Novice
 
 Install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: it sets @default-dest to "" and repeats (askdir (default @default-dest)) while the answer is "", so every Proceed gives "" and the question comes back (seven times on each side). Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
