@@ -192,6 +192,10 @@ DOSBox/AHI/Install AHI, InstallerLG d20775f. The only differences are icons for 
 
 HDInstall, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="draw-2000-v2-62-expert"></a>DRAW 2000 v2.62 · Expert
+
+HDInstall, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="dv-lab-digital-video-laboratory-v0-79-novice"></a>DV Lab - Digital Video Laboratory v0.79 · Novice
 
 Both stop at the same point and leave the same results: as in ASDG's CygnusEd script, it loops (while (<> continueOn 1)) around its drawer question and an (askbool) asking whether the drawer it shows is the right one with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
