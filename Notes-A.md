@@ -1108,6 +1108,10 @@ psion/Install-AmigaNCP, InstallerLG 236e30a. Both end alike with nothing install
 
 png_dt/Install-PNG, InstallerLG 236e30a. Both end alike with nothing installed.
 
+### <a name="misc-amag-am9509_2-pretend"></a>AM9509_2 · Pretend
+
+png_dt/Install-PNG, InstallerLG 236e30a. Both end alike with nothing installed.
+
 ### <a name="misc-amag-am9509_3b-update"></a>AM9509_3b · Update
 
 png_datatype/Install-PNG, InstallerLG 236e30a. Both end alike with nothing installed.
