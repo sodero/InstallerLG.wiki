@@ -716,6 +716,10 @@ MatrixStorm/Install-MatrixStorm, InstallerLG 75ed5d2. Both end alike with nothin
 
 MatrixStorm/Install-MatrixStorm, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-blank-matrixstorm-expert"></a>MatrixStorm · Expert
+
+MatrixStorm/Install-MatrixStorm, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-maxs-maxmanagerdemo-novice"></a>MaxManagerDemo · Novice
 
 MaxManagerDemo/Install/InstallMaxManager, InstallerLG d4ad6bc. Both end alike with nothing installed.
