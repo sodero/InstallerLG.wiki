@@ -416,7 +416,7 @@
 | [smb2fs.i386-aros](http://aminet.net/disk/misc/smb2fs.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 53.10 |
 | [smb2fs.m68k-amigaos](http://aminet.net/disk/misc/smb2fs.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 53.10 |
 | [smb2fs.x86_64-aros](http://aminet.net/disk/misc/smb2fs.x86_64-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 53.10 |
-| [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.05 |
+| [smbcn105](http://aminet.net/comm/tcp/smbcn105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.05 |
 | [smbconnect](http://aminet.net/comm/net/smbconnect.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-S#comm-net-smbconnect-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 0.1 |
 | [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_aul11-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-29</sub> | Unknown | Unknown |
 | [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_nut23-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2023-01-28</sub> | Unknown | Unknown |
