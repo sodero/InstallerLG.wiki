@@ -200,7 +200,7 @@
 | [tracks2](http://aminet.net/mus/edit/tracks2.lha) | Unknown | Unknown | Unknown | Unknown | Unknown |
 | [transacheat](http://aminet.net/game/edit/transacheat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [translator42](http://aminet.net/util/libs/translator42.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [trms20e](http://aminet.net/comm/term/trms20e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
