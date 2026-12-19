@@ -2,7 +2,7 @@
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
 | [T-Net](http://aminet.net/comm/misc/T-Net.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.3 |
 | [T1Engine2.0PL](http://aminet.net/util/libs/T1Engine2.0PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-libs-t1engine2-0pl-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
-| [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.26 |
+| [TA1_26](http://aminet.net/comm/bbs/TA1_26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.26 |
 | [TAFileTagger](http://aminet.net/comm/bbs/TAFileTagger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-tafiletagger-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | TAFileTagger 1.1.6 |
 | [TB-303](http://aminet.net/mus/misc/TB-303.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown |
 | [TB3.4](http://aminet.net/util/misc/TB3.4.lha) | Unknown | Unknown | Unknown | Unknown | Unknown |
