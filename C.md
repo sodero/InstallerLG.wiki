@@ -284,7 +284,7 @@
 | [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dtype-clidt_39-4-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-C#util-dtype-clidt_39-4-average)</sup><br><sub>2026-12-16</sub> | Unknown | 39.4 |
 | [clipboard](http://aminet.net/util/dopus/clipboard.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-clipboard-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-C#util-dopus-clipboard-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [clipper](http://aminet.net/util/wb/clipper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | 5.6 (09/04/2000) |
-| [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [cnet4demo](http://aminet.net/comm/cnet/cnet4demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-cnet-cnet4demo-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [cnet5demo](http://aminet.net/comm/cnet/cnet5demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [cnmp_10b](http://aminet.net/comm/cnet/cnmp_10b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-cnet-cnmp_10b-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown |
