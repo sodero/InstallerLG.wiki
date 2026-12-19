@@ -436,7 +436,7 @@
 | [sphere32](http://aminet.net/game/think/sphere32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.2 DEMO |
 | [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.9se |
 | [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.4 |
-| [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [sq101105](http://aminet.net/driver/media/sq101105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-media-sq101105-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [sq102105](http://aminet.net/driver/media/sq102105.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-media-sq102105-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [sq105107](http://aminet.net/driver/media/sq105107.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-media-sq105107-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
