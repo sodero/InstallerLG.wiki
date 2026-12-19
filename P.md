@@ -151,7 +151,7 @@
 | [Plugged](http://aminet.net/disk/cdrom/Plugged.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#disk-cdrom-plugged-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | 1.0 |
 | [Plumage](http://aminet.net/util/wb/Plumage.lha) | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.49 (preview) |
 | Plumage.OS3.0.48-preview | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [Plumage_68k_0.50](http://aminet.net/util/wb/Plumage_68k_0.50.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 0.50 (preview) |
+| [Plumage_68k_0.50](http://aminet.net/util/wb/Plumage_68k_0.50.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.50 (preview) |
 | [PlusEd21](http://aminet.net/text/edit/PlusEd21.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-18</sub> | Unknown | Unknown |
 | [PoPl4_1](http://aminet.net/mus/play/PoPl4_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-03</sub> | Unknown | 1.0 |
