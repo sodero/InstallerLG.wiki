@@ -768,6 +768,10 @@ ANSIshell/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. C
 
 ANSIshell/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/ANSIshell" in line 5.".
 
+### <a name="comm-misc-ansishll-explorative"></a>ANSIshll · Explorative
+
+ANSIshell/Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-ambos-aponlinestatus-novice"></a>APOnlineStatus · Novice
 
 OnlineStatus_Install/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alike with nothing installed.
