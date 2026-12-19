@@ -94,7 +94,7 @@
 | [LumiTGA](http://aminet.net/util/dtype/LumiTGA.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 47.1 |
 | [LumiTorrent](http://aminet.net/comm/net/LumiTorrent.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [LumiWeather](http://aminet.net/comm/misc/LumiWeather.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#comm-misc-lumiweather-novice)</sup><br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.4 |
-| [LumiWebP](http://aminet.net/util/dtype/LumiWebP.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 50.1 |
+| [LumiWebP](http://aminet.net/util/dtype/LumiWebP.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 50.1 |
 | [LumiZip](http://aminet.net/util/arc/LumiZip.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-arc-lumizip-novice)</sup><br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 1.0 |
 | [Luminus10](http://aminet.net/text/edit/Luminus10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 1.0 |
 | [Lupa](http://aminet.net/util/cdity/Lupa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-cdity-lupa-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-L#util-cdity-lupa-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | 1.1.12 |
