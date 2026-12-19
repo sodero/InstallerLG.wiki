@@ -194,7 +194,7 @@
 | [idpfc400](http://aminet.net/comm/bbs/idpfc400.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#comm-bbs-idpfc400-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#comm-bbs-idpfc400-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown | 4.00 |
 | [iecutil](http://aminet.net/misc/emu/iecutil.lha) | Unknown<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Second version |
 | [iffDT402](http://aminet.net/util/dtype/iffDT402.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 40.2 |
-| [ifr11](http://aminet.net/comm/misc/ifr11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown |
+| [ifr11](http://aminet.net/comm/misc/ifr11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [ifxgifb1](http://aminet.net/gfx/ifx/ifxgifb1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-ifx-ifxgifb1-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ifxp21a](http://aminet.net/gfx/ifx/ifxp21a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-ifx-ifxp21a-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ign-AddOn-XLSX](http://aminet.net/biz/spread/ign-AddOn-XLSX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-spread-ign-addon-xlsx-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-I#biz-spread-ign-addon-xlsx-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown | 0.12 |
