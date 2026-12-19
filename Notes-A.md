@@ -300,6 +300,10 @@ ADHelp10/Install ADHelp, InstallerLG d20775f. Both end alike and leave the same 
 
 ADHelp10/Install ADHelp, InstallerLG c7cbab5. Both end alike and leave the same results.
 
+### <a name="dev-misc-adhelp10-update"></a>ADHelp10 · Update
+
+ADHelp10/Install ADHelp, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gcc:man" in line 491.". The rig cancelled the request for volume "AUTODOCS", volume "INCLUDE", volume "sc" and volume "gcc" in both runs.
+
 ### <a name="comm-mail-admail-novice"></a>ADMail · Novice
 
 Install_ADMail, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "ADMail.config" in line 353.".
