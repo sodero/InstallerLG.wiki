@@ -489,7 +489,7 @@
 | [AmyBoardBin](http://aminet.net/game/board/AmyBoardBin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 330.5 |
 | [AmyBoardDiffs](http://aminet.net/game/board/AmyBoardDiffs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 330.5 |
 | [Amygate1.1PL](http://aminet.net/comm/net/Amygate1.1PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-amygate1-1pl-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#comm-net-amygate1-1pl-average)</sup><br><sub>2026-12-15</sub> | Unknown | 1.0 |
-| [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
+| [AnimConvert](http://aminet.net/gfx/conv/AnimConvert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [AnimGIF_Update](http://aminet.net/gfx/ppaint/AnimGIF_Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#gfx-ppaint-animgif_update-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#gfx-ppaint-animgif_update-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AnimatED1_50](http://aminet.net/gfx/edit/AnimatED1_50.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [AnimatED1_52](http://aminet.net/gfx/edit/AnimatED1_52.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
