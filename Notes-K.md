@@ -44,6 +44,10 @@ KFracPlus/Install_KFracPlus.script, InstallerLG de3896e. Both end alike with not
 
 KRSNAke/Install KRSNAke, InstallerLG 75ed5d2. Both end alike and leave the same results.
 
+### <a name="game-wb-krsnake-expert"></a>KRSNAke · Expert
+
+KRSNAke/Install KRSNAke, InstallerLG d108431. Both end alike and leave the same results.
+
 ### <a name="game-shoot-kens-labyrinth-novice"></a>Kens-Labyrinth · Novice
 
 Kens-Labyrinth/Install, InstallerLG 570290d. Both end alike and leave the same results.
