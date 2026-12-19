@@ -410,6 +410,10 @@ PreludeSoftwareBundleV4/Install Prelude Bundle, InstallerLG de3896e. Both end al
 
 PrismaRecSkins/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="mus-edit-prismarecskins-average"></a>PrismaRecSkins · Average
+
+PrismaRecSkins/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-bbs-proguidelist-novice"></a>ProGuideList · Novice
 
 ProGuideList/Install_PGL, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "FOREACH: Can't examine file or drawer "Prometheus:doks/" in line 319.".
