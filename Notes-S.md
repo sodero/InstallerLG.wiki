@@ -842,6 +842,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 SPaint1.2_install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="spectrapaint-v1-2-upgrade-disk-average"></a>SpectraPaint v1.2 - Upgrade Disk · Average
+
+SPaint1.2_install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "EGS" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-2play-speedbreak-novice"></a>SpeedBreak · Novice
 
 SpeedBreak/Install_SpeedBreak, InstallerLG 75ed5d2. Both end alike with nothing installed.
