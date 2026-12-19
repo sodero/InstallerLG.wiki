@@ -84,6 +84,10 @@ MCP/Install_MCP, InstallerLG d20775f. The only differences are icons for a (copy
 
 MCP133b1/MCP-Install.english, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/fred/data (content 486 -> 486 bytes). Commodore's log ends with "Script aborted in line 0.". Not counted, known differences (the user, 2026-12-08): RAM:T/fred.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). Cause: T:fred/data is the output of the Info command that the test script runs, which lists the free space of RAM: among others; that depends on the memory each installer uses, not on what it installs. Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="util-cdity-mcp133b1-average"></a>MCP133b1 · Average
+
+MCP133b1/MCP-Install.english, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "Script aborted in line 0." there too, and that cell is PASS by the user's decision (see its note): changed RAM:T/fred/data (content 509 -> 509 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="comm-mail-mimehandlerii-novice"></a>MIMEhandlerII · Novice
 
 MIMEhandlerII/MIMEhandlerII.install, InstallerLG 0812e2e. Both end alike with nothing installed.
