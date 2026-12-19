@@ -1052,6 +1052,10 @@ FramsticksInstall/Install, InstallerLG d20775f. Both end alike with nothing inst
 
 Both Installers stop at the same point with the same changes: the package's C/hUnpack crashes while unpacking effects/nebula01.neb (Software Failure, error 8000000B, the line-F trap: a floating-point instruction, and the rig's A1200 has no FPU), and the run times out. Both stop at the same point: PASS (the user, 2026-12-10). InstallerLG's run was taken from its first try; the rig's retry never booted.
 
+### <a name="util-libs-freedom-expert"></a>Freedom · Expert
+
+Freedom/Install Freedom Library, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/freedom.library (80752 bytes ----rwed).
+
 ### <a name="text-misc-french-novice"></a>French · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
