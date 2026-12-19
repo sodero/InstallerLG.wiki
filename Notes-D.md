@@ -1260,6 +1260,10 @@ DWaRFx-TNG/InstallDFX, InstallerLG 7c4dce4. Both end alike with nothing installe
 
 DWaRFx-TNG/InstallDFX, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DWaRFx.Guide" in line 126.".
 
+### <a name="comm-tcp-dwarfx-expert"></a>Dwarfx · Expert
+
+DWaRFx-TNG/InstallDFX, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DWaRFx.Guide" in line 126.".
+
 ### <a name="util-dir-dzdir-novice"></a>DzDir · Novice
 
 DzDir/Install_DzDir, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 17.".
