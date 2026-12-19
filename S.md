@@ -11,7 +11,7 @@
 | SCSI Tool Disk v1.3 (1995-05)(Phase 5)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | SCSI Tool Disk v1.3 (1996-04)(Phase 5)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | SCSI Tool Disk v2.2b (1997-01-10)(Phase 5)(DE)(de-en) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-S#scsi-tool-disk-v2-2b-1997-01-10-phase-5-de-de-en-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| SCSI Tool Disk v2.2b (1997-01-17)(Phase 5)(DE)(de-en) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| SCSI Tool Disk v2.2b (1997-01-17)(Phase 5)(DE)(de-en) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-S#scsi-tool-disk-v2-2b-1997-01-17-phase-5-de-de-en-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | SCSI Tool Disk v2.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [SCSIBenchItaCat](http://aminet.net/util/moni/SCSIBenchItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [SCSIBench](http://aminet.net/util/moni/SCSIBench.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
