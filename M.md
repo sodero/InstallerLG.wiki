@@ -198,7 +198,7 @@
 | Maxon C++ v1.01.6 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#maxon-c-v1-01-6-novice)</sup><br><sub>2026-12-13</sub> | FAIL<sup>[*](Notes-M#maxon-c-v1-01-6-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Maxon Cinema 4D Professional v2.1 (1995)(MAXON Computer) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Maxon Cinema 4D Professional v2.1 (1995)(MAXON Computer)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| Maxon Cinema 4D Professional v2.1 (demo) (1995)(MAXON Computer) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#maxon-cinema-4d-professional-v2-1-demo-1995-maxon-computer-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| Maxon Cinema 4D Professional v2.1 (demo) (1995)(MAXON Computer) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#maxon-cinema-4d-professional-v2-1-demo-1995-maxon-computer-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-M#maxon-cinema-4d-professional-v2-1-demo-1995-maxon-computer-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Maxon Cinema 4D Professional v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#maxon-cinema-4d-professional-v3-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Maxon Cinema 4D Professional v3.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#maxon-cinema-4d-professional-v3-1-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Maxon Cinema 4D v1.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
