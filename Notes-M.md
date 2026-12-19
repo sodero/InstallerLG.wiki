@@ -324,6 +324,10 @@ MagicExpansion/Install/Install_ME12_English, InstallerLG d20775f. Both end alike
 
 Magic2Morph/Install, InstallerLG d4ad6bc. PASS by design. The script copies with (source @source), and @source is no Installer variable, so it is never set. Commodore's Installer 43.3 stops at once with "SOURCE: String argument expected in line 7" and installs nothing; InstallerLG takes the unset variable as "", the script's own drawer, and installs C:Magic2Morph and ENVARC:Magic2Morph.template from the (choices). InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08).
 
+### <a name="util-wb-magic2morph-average"></a>Magic2Morph · Average
+
+Magic2Morph/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/Magic2Morph (47552 bytes ----rwed); only in B System:Prefs/Env-Archive/Magic2Morph.template (84 bytes ----rwed). Commodore's log ends with "SOURCE: String argument expected in line 7.".
+
 ### <a name="util-wb-magica2024_1_1-novice"></a>MagicA2024_1_1 · Novice
 
 MagicA2024/MagicA2024-Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicA2024.info" in line 49.".
