@@ -630,6 +630,10 @@ ttviewer/Viewer.install, InstallerLG 75ed5d2. Commodore's Installer ran the scri
 
 ttviewer/Viewer.install, InstallerLG d20775f. Commodore's Installer ran the script with line 45: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="text-edit-ttxdemo-average"></a>ttxdemo · Average
+
+Install TurboText 2.0, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TurboText:Support" in line 1020.".
+
 ### <a name="mus-play-tunenet_xmp-novice"></a>tunenet_xmp · Novice
 
 xmp-tnplug/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
