@@ -1194,6 +1194,10 @@ SN_XFerTracker/Install_XFT, InstallerLG d20775f. Both end alike with nothing ins
 
 socklink/socklink_install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:bin" in line 53.".
 
+### <a name="comm-tcp-socklink100-average"></a>socklink100 · Average
+
+socklink/socklink_install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:bin" in line 53.".
+
 ### <a name="comm-tcp-socksproxy-novice"></a>socksproxy · Novice
 
 SOCKS Proxy/Install SOCKS Proxy, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
