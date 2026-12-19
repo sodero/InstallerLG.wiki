@@ -180,6 +180,10 @@ xpkSQSH/Install, InstallerLG de3896e. Both finish (rc 0) but leave different res
 
 xpkSQSH/Install, InstallerLG d20775f. The script copies into System:Libs/Compressors, which the rig does not have. Commodore's Installer 44.10 neither creates nor copies into them, with no error, and ends; InstallerLG creates them and installs there. Those drawers and what is in them are all that differ (only in B System:Libs/Compressors (dir ----rwed); only in B System:Libs/Compressors/xpkSQSH.library (7180 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07, which holds when Commodore's says nothing too: AF-ArTKanoidSkin, 2026-12-14).
 
+### <a name="util-pack-xpk_user-average"></a>xpk_User · Average
+
+xpk_User/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:System/MUI/Locale/Catalogs/dansk/xpkmaster.catalog (1660 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed).
+
 ### <a name="util-dtype-xpm-dt-novice"></a>xpm-dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/XPM.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
