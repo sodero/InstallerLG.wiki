@@ -282,6 +282,10 @@ TimeGuardian_1,2a/TGinstall, InstallerLG d20775f. Both end alike and leave the s
 
 Install-Toolkit, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed pkg:ToasterToolkit.info (content 632 -> 628 bytes); only in B assign TTKTPE2: TTK1:ToasterToolkit/ToasterProjectEditor; only in B assign TTKTPE1: TTK1:ToasterToolkit/ToasterProjectEditor. Commodore's log ends with "COPYFILES: Couldn't copy file "Config.info" in line 30.". Cause (from the script and the comparison): the script copies drawers of its own disk to a destination taken from an environment variable, which here is that disk, so at line 30 source and destination are the same file under the same name. Commodore's Installer opens the destination as a new file while the source is open, which fails, and stops. InstallerLG skips a copy whose source and destination are the same path (on purpose) and goes on: it sets the icon's tool types and makes the two assigns, then stops at a later copy of the same drawer under two assign names. Counted as PASS (the user's decision, 2026-12-14: keep the skip).
 
+### <a name="toaster-toolkit-4000-average"></a>Toaster Toolkit 4000 · Average
+
+Install-Toolkit, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "COPYFILES: Couldn't copy file "Config.info" in line 30." there too, and that cell is PASS by the user's decision (see its note): changed pkg:ToasterToolkit.info (content 632 -> 628 bytes); only in B assign TTKTPE2: TTK1:ToasterToolkit/ToasterProjectEditor; only in B assign TTKTPE1: TTK1:ToasterToolkit/ToasterProjectEditor. PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-wb-toolmanagerbin-novice"></a>ToolManagerBin · Novice
 
 ToolManager/Install/Install_ToolManager, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
