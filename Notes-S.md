@@ -1334,6 +1334,10 @@ SOCKS Proxy/Install SOCKS Proxy, InstallerLG d4ad6bc. Both end alike with nothin
 
 sodipodi-0.34r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="sodipodi-average"></a>sodipodi · Average
+
+sodipodi-0.34r2/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-sys-sort1_80-novice"></a>sort1_80 · Novice
 
 sort1.80e/English/Install_Sort, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "sort.guide" in line 99.".
