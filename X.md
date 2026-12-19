@@ -10,7 +10,7 @@
 | [XIT](http://aminet.net/util/pack/XIT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-pack-xit-novice)</sup><br><sub>2026-12-15</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | 1.0 |
 | [XLabProcess](http://aminet.net/gfx/misc/XLabProcess.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | V1.24a |
 | [XModule34](http://aminet.net/mus/edit/XModule34.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | Unknown |
-| [XMouseD](http://aminet.net/driver/input/XMouseD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 1.0 |
+| [XMouseD](http://aminet.net/driver/input/XMouseD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-X#driver-input-xmoused-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [XOpa1_95](http://aminet.net/util/moni/XOpa1_95.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-moni-xopa1_95-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [XOpa1_96](http://aminet.net/util/moni/XOpa1_96.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-moni-xopa1_96-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [XPKDT-1.0B](http://aminet.net/util/dtype/XPKDT-1.0B.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
