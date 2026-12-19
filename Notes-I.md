@@ -420,6 +420,10 @@ Install, InstallerLG 7373e1d. Both end alike with nothing installed.
 
 Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-sys-installerlg-ppc-morphos-expert"></a>InstallerLG.ppc-morphos · Expert
+
+Install, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="util-sys-installerlg-src-novice"></a>InstallerLG.src · Novice
 
 InstallerLG-1.0.3/dist/InstallerLG installer, InstallerLG 570290d. Both end alike with nothing installed.
