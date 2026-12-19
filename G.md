@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
-| [GALer21](http://aminet.net/driver/other/GALer21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#driver-other-galer21-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| [GALer21](http://aminet.net/driver/other/GALer21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#driver-other-galer21-novice)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#driver-other-galer21-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [GBCookie](http://aminet.net/util/blank/GBCookie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#util-blank-gbcookie-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-G#util-blank-gbcookie-average)</sup><br><sub>2026-12-16</sub> | Unknown | 2.0 |
 | [GBDK-2.1](http://aminet.net/dev/cross/GBDK-2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.1.0-1 |
 | [GBLvshuf](http://aminet.net/util/blank/GBLvshuf.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#util-blank-gblvshuf-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-G#util-blank-gblvshuf-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.2 |
