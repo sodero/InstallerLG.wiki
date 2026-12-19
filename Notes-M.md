@@ -424,6 +424,10 @@ TCP-IP-Master.dir/Install_Master_D, InstallerLG d6bb9f9. PASS by design. With no
 
 TCP-IP-Master.dir/Install_Master_D, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed pkg:TCP-IP-Master.dir/TCP-IP-Master.info (content 4009 -> 3252 bytes); only in B pkg:TCP-IP-Master.dir/TCP-IP-Master1.771 (41400 bytes ----rwed); only in B pkg:TCP-IP-Master.dir/TCP-IP-Master1.771.info (4009 bytes ----rwed).
 
+### <a name="masteriso-v1-26-average"></a>MasterISO v1.26 · Average
+
+Install-MasterISO, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:MasterISO/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:MasterISO/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="misc-math-mathscript32-novice"></a>MathScript32 · Novice
 
 Both stop at the same point and leave the same results: the script's P_ReplaceInit loops (until (= #leave 1)) around an (askdir) for the FinalWriter drawer, and leaves only when that drawer holds FWFiles/init.ps; otherwise it shows a (message), which Novice does not show. At Novice the askdir is not shown and gives @default-dest, which holds no FinalWriter, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
