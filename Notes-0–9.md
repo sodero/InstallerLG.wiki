@@ -192,6 +192,10 @@ HD_Install, InstallerLG 65fa058. Both end alike with nothing installed.
 
 HD_Install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="demo-aga-3ad_mus2-dms-update"></a>3ad_mus2.dms · Update
+
+HD_Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Musical_Sensation:Musical_Sensation/Music" in line 98.". The rig cancelled the request for volume "Musical_Sensation" in both runs.
+
 ### <a name="comm-bbs-4dv292s-novice"></a>4Dv292s · Novice
 
 4D-Demo/4D-BBS Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "4D-BBS_Install:BBS" in line 145.".
