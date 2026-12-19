@@ -596,6 +596,10 @@ Grunch/Grunch.install, InstallerLG d20775f. Commodore's Installer fails with a S
 
 GuideToTeX/Install/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "Can't open file "TEX:config/GuideToDVI.config" in line 522.".
 
+### <a name="text-hyper-guidetotex-expert"></a>GuideToTeX · Expert
+
+GuideToTeX/Install/Install, InstallerLG 5f6137c. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="driver-other-gagedrv_demo-novice"></a>gagedrv_demo · Novice
 
 Install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "gage_xxx.doc" in line 95.".
