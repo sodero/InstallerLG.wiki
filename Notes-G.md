@@ -508,6 +508,10 @@ Gimp-2.6.11-loaders-1/Install, InstallerLG d20775f. Both end alike with nothing 
 
 Gimp-2.6.11-loaders-2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="gimp-loaders-2-average"></a>gimp-loaders-2 · Average
+
+Gimp-2.6.11-loaders-2/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="gimp-plugin-pack-novice"></a>gimp-plugin-pack · Novice
 
 Gimp-2.6.11-plugin-pack/Install, InstallerLG 43e727d. Both end alike with nothing installed.
