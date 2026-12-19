@@ -372,7 +372,7 @@
 | [mathx132](http://aminet.net/misc/math/mathx132.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [maud_dt](http://aminet.net/util/dtype/maud_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 52.1 |
 | [mauddt41](http://aminet.net/util/dtype/mauddt41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [mbench](http://aminet.net/util/wb/mbench.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.0 |
+| [mbench](http://aminet.net/util/wb/mbench.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [mcdplay](http://aminet.net/disk/cdrom/mcdplay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#disk-cdrom-mcdplay-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [mcxp335](http://aminet.net/util/cdity/mcxp335.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [mcxp337](http://aminet.net/util/cdity/mcxp337.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
