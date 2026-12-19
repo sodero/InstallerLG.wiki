@@ -220,6 +220,10 @@ iconian/install, InstallerLG d108431. The only differences are icons for a (copy
 
 idb/Install-IdB, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "lockcolors.guide" in line 164.".
 
+### <a name="gfx-misc-idb-expert"></a>IdB · Expert
+
+idb/Install-IdB, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-libs-identifydev-novice"></a>IdentifyDev · Novice
 
 Identify/examples/InstallIfy, InstallerLG 0812e2e. Both end alike with nothing installed.
