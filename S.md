@@ -143,7 +143,7 @@
 | [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-S#text-hyper-searchguide-average)</sup><br><sub>2026-12-19</sub> | Unknown | 0.8.2.3 |
 | Secal v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.00 |
-| [Sensei](http://aminet.net/driver/other/Sensei.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.6 |
+| [Sensei](http://aminet.net/driver/other/Sensei.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#driver-other-sensei-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.6 |
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-22</sub> | Unknown | V1.1 |
 | Sequencer 32 Professional | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | SerNet | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sernet-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
