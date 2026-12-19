@@ -1016,6 +1016,10 @@ etherbridge-installation/Install, InstallerLG d20775f. Both end alike with nothi
 
 Euph0ria-1.2/Install-Euph0ria, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="mus-play-euph0ria-1-2-expert"></a>euph0ria-1.2 · Expert
+
+Euph0ria-1.2/Install-Euph0ria, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-cdity-event12-novice"></a>event12 · Novice
 
 Event!/Install Event!, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/Catalogs/dansk (dir ----rwed); only in B System:Locale/Catalogs/dansk/event!.catalog (2880 bytes ----rwed); only in B System:Locale/Catalogs/deutsch (dir ----rwed); only in B System:Locale/Catalogs/deutsch/event!.catalog (3102 bytes ----rwed); only in B System:Utilities/guides (dir ----rwed); only in B System:Utilities/guides.info (2811 bytes ----rwed); only in B System:Utilities/guides/Event!.guide (80229 bytes ----rwed); only in B System:Utilities/guides/Event!.guide.info (517 bytes ----rwed); changed System:WBStartup/Event!.info (content 571 -> 587 bytes). Commodore's log ends with "CONFIRM: Integer or string argument expected in line 326.". Cause: line 326 is a (copyfiles) with (confirm average), and the script never sets a variable named average (it means the user level). The catalogs, the guide and the GUIDE tool type in Event!.info, all only in B, come after that line; nothing before it differs. Counted as PASS: an unset variable where Commodore's Installer wants a value; it stops there, InstallerLG goes on (the user's decisions of 2026-12-08, 2026-12-12 and 2026-12-13; set by the user 2026-12-14).
