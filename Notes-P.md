@@ -208,6 +208,10 @@ CompanionUpd/Update_Companion, InstallerLG 75ed5d2. Both end alike with nothing 
 
 CompanionUpd/Update_Companion, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="gfx-edit-pgs_compupd-expert"></a>PGS_CompUpd · Expert
+
+CompanionUpd/Update_Companion, InstallerLG c4cd559. Both end alike with nothing installed. The rig cancelled the request for volume "Photogenics" in both runs.
+
 ### <a name="gfx-edit-pgs_comp-novice"></a>PGS_Comp · Novice
 
 Companion_Release/InstallMe, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmigaScreen.gio" in line 128.".
