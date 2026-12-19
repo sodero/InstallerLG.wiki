@@ -1622,6 +1622,10 @@ magic-exchange/Install-Exchange, InstallerLG d6bb9f9. The script copies into Wor
 
 magic-exchange/Install-Exchange, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "COPYFILES: Couldn't create directory "Work:Documentation/" in line 62." there too, and that cell is PASS by the user's decision (see its note): only in B System:S/MagicCx.rexx (2183 bytes ----rwed); only in B System:S/MagicEx.rexx (1735 bytes ----rwed); only in B Work:Documentation (dir ----rwed); only in B Work:Documentation/Exchange.guide (6559 bytes ----rwed); only in B Work:Documentation/Exchange.guide.info (1857 bytes ----rwed); only in B Work:WbStartup (dir ----rwed); only in B Work:WbStartup/Exchange (16904 bytes ----rwed); only in B Work:WbStartup/Exchange.info (1716 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-cdity-mexch127-expert"></a>mexch127 · Expert
+
+magic-exchange/Install-Exchange, InstallerLG ddd9643. The script copies into Work:Documentation, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Exchange.guide" in line 62.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:S/MagicCx.rexx (2183 bytes ----rwed); only in B System:S/MagicEx.rexx (1735 bytes ----rwed); only in B Work:Documentation (dir ----rwed); only in B Work:Documentation/Exchange.guide (6559 bytes ----rwed); only in B Work:Documentation/Exchange.guide.info (1857 bytes ----rwed); only in B Work:WbStartup (dir ----rwed); only in B Work:WbStartup/Exchange (16904 bytes ----rwed); only in B Work:WbStartup/Exchange.info (1716 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="disk-misc-mfs21-novice"></a>mfs21 · Novice
 
 MFS/MFS-install, InstallerLG 0092bb1. Both end alike and leave the same results.
