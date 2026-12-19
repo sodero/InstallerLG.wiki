@@ -1304,6 +1304,10 @@ Dune_Greek/Install_Translation, InstallerLG d20775f. Both end alike with nothing
 
 Dune_Greek/Install_Translation, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="game-strat-dungeonkeeper-novice"></a>Dungeonkeeper · Novice
+
+Dungeonkeeper_Install/Install, InstallerLG d20775f (uae_test_rig runs 20261219-033149 and 20261219-033518). At Novice the script's three (askdir)s give their default, Work:, and line 386 copies the data drawer (#fxdata, then Work:) to Work:Dungeonkeeper with (all). Commodore's Installer 44.10 copies Work: into its own copy, about 287 drawers deep, until the run times out; InstallerLG copies Work: into Work:Dungeonkeeper once and finishes. The script's defaults are wrong for this install; InstallerLG ends where 44.10 cannot. Counted as PASS (the user's decision on issue #129, 2026-12-19).
+
 ### <a name="text-misc-dutch-novice"></a>Dutch · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
