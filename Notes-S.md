@@ -586,6 +586,10 @@ simplefind3pl/Install, InstallerLG d20775f. The script copies into System:Locale
 
 SCDPlayer/Install, InstallerLG d4ad6bc. PASS by design. Line 284 is (copyfiles (source "SCDPLyrics.rexx") (dest #toal_dir) ...), and #toal_dir, a typo for #total_dir, is never set. Commodore's Installer 43.3 stops there with "DEST: String argument expected in line 284."; InstallerLG takes the unset variable without an error and goes on, so only it installs C:Delay and, in Work:SCDPlayer, the guides, catalogs, images and ARexx scripts. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). As in Netface.
 
+### <a name="disk-cdrom-skandalfocdp-average"></a>SkandalfoCDP · Average
+
+SCDPlayer/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/Delay (2140 bytes ----rwed); only in B Work:SCDPlayer/Catalogs (dir ----rwed); only in B Work:SCDPlayer/Catalogs.info (1743 bytes ----rwed); only in B Work:SCDPlayer/Catalogs/dansk (dir ----rwed); only in B Work:SCDPlayer/Catalogs/dansk.info (1590 bytes ----rwed); only in B Work:SCDPlayer/Catalogs/dansk/scdp.catalog (2936 bytes ----rwed); only in B Work:SCDPlayer/Catalogs/dansk/scdp.catalog.info (1230 bytes ----rwed); only in B Work:SCDPlayer/Catalogs/deutsch (dir ----rwed); only in B Work:SCDPlayer/Catalogs/deutsch.info (1587 bytes ----rwed); only in B Work:SCDPlayer/Catalogs/deutsch/scdp.catalog (3166 bytes ----rwed); and 60 more. Commodore's log ends with "DEST: String argument expected in line 284.".
+
 ### <a name="comm-bbs-skychat-novice"></a>SkyChat · Novice
 
 SkyChat3_1/Installation, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools" in line 19.".
