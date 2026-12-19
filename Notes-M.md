@@ -496,6 +496,10 @@ Magic2Morph/Install, InstallerLG d4ad6bc. PASS by design. The script copies with
 
 Magic2Morph/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/Magic2Morph (47552 bytes ----rwed); only in B System:Prefs/Env-Archive/Magic2Morph.template (84 bytes ----rwed). Commodore's log ends with "SOURCE: String argument expected in line 7.". Cause, as at Novice: a variable the script never sets; Commodore's Installer 44.10 stops there, InstallerLG takes it as empty and installs, the same files as at Novice. Counted as PASS: the unset-variable rule (2026-12-08/12/13), carried from Novice (#104) (issue #108).
 
+### <a name="util-wb-magic2morph-expert"></a>Magic2Morph · Expert
+
+Magic2Morph/Install, InstallerLG ddd9643. The differences are the ones of the Average cell, the same files the same way, with Commodore's log ending "SOURCE: String argument expected in line 7." there too, and that cell is PASS by the user's decision (see its note): only in B System:C/Magic2Morph (47552 bytes ----rwed); only in B System:Prefs/Env-Archive/Magic2Morph.template (84 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-wb-magica2024_1_1-novice"></a>MagicA2024_1_1 · Novice
 
 MagicA2024/MagicA2024-Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicA2024.info" in line 49.".
