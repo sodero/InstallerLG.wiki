@@ -1356,6 +1356,10 @@ msql-2.0.10.1/msql_update, InstallerLG d20775f. Both end alike with nothing inst
 
 msql-2.0.10.1/msql_update, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-amiex-multi-check-expert"></a>mULTI-cHECK · Expert
+
+MCHECK/Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="driver-input-mackbd-novice"></a>mackbd · Novice
 
 MacKbd/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the keymaps, the script runs SYS:Prefs/Input so that the user can pick the Mac keymap and save, and Input Preferences waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
