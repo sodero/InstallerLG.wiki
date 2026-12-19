@@ -3186,6 +3186,10 @@ AmigaWriter-Filter/Install, InstallerLG 43e727d. Both end alike with nothing ins
 
 AmigaWriter-Filter/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-dtp-aw-filter11-explorative"></a>AW-Filter11 · Explorative
+
+AmigaWriter-Filter/Install, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-dtp-aw2-20-patch-novice"></a>AW2.20-Patch · Novice
 
 AmigaWriterPatch2.20/AW-Patch Install-Script, InstallerLG 0092bb1. Both end alike with nothing installed.
