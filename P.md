@@ -238,7 +238,7 @@
 | [Python152](http://aminet.net/dev/lang/Python152.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#dev-lang-python152-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Python16](http://aminet.net/dev/lang/Python16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#dev-lang-python16-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Python20](http://aminet.net/dev/lang/Python20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | Unknown |
-| [Python_14](http://aminet.net/dev/lang/Python_14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.4 |
+| [Python_14](http://aminet.net/dev/lang/Python_14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#dev-lang-python_14-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.4 |
 | [p_hc19f](http://aminet.net/comm/bbs/p_hc19f.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-bbs-p_hc19f-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [palis102](http://aminet.net/dev/misc/palis102.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | 1.02 |
 | [parent](http://aminet.net/util/dopus/parent.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-dopus-parent-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.1 |
