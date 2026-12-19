@@ -341,7 +341,7 @@
 | [proasm174](http://aminet.net/dev/asm/proasm174.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [proasm192](http://aminet.net/dev/asm/proasm192.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown |
 | [progargs1_2](http://aminet.net/util/libs/progargs1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
-| [proged24](http://aminet.net/text/edit/proged24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [proged24](http://aminet.net/text/edit/proged24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [propoint224](http://aminet.net/comm/bbs/propoint224.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-bbs-propoint224-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [protris](http://aminet.net/game/wb/protris.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown |
 | [prt42_50](http://aminet.net/text/print/prt42_50.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 42.50 |
