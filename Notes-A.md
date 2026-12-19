@@ -1782,6 +1782,10 @@ aspell-es-0.50-2/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 aspell-sv-0.51-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="aspell-dict_swe-average"></a>aspell-dict_swe · Average
+
+aspell-sv-0.51-0/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="aspell-dict_swe-expert"></a>aspell-dict_swe · Expert
 
 aspell-sv-0.51-0/Install, InstallerLG d20775f. Both end alike with nothing installed.
