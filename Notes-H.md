@@ -68,6 +68,10 @@ Installer, InstallerLG e90b872. Both end alike with nothing installed.
 
 Installer, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="comm-www-hlhandler110-expert"></a>HLHandler110 · Expert
+
+Installer, InstallerLG d130bf7. Both end alike with nothing installed.
+
 ### <a name="comm-maxs-hmax200e-novice"></a>HMAX200e · Novice
 
 HYDRA/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.".
