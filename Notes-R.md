@@ -156,7 +156,7 @@ Ref4Demo/Ref4_Demo-Installation, InstallerLG d20775f. Both end alike and leave t
 
 ### <a name="util-misc-reminder-1-20-average"></a>Reminder-1.20 · Average
 
-Reminder/Install-Reminder, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Utilities/Reminder.info (content 830 -> 843 bytes); changed System:WBStartup/ReminderCheck.info (content 643 -> 656 bytes).
+Reminder/Install-Reminder, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Utilities/Reminder.info (content 830 -> 843 bytes); changed System:WBStartup/ReminderCheck.info (content 643 -> 656 bytes). Cause: (askfile ... (default "S:Reminder.data")), written as a tool type into both icons: 44.10 gives "S:", InstallerLG the default (13 bytes longer). Counted as PASS: 44.10's (askfile) splits a default at its last '/' (without one the name after ':' is lost, "S:Startup-Sequence" -> "S:"; "X:/name" -> "X:name"; the test machine's probe tests/probes/askfile-split), a quirk the user considers a 44.10 bug; InstallerLG returns the default as given (the user on issue #118, 2026-12-19).
 
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff945-reminder-average"></a>Reminder-ff945 · Average
 
