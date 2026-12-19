@@ -2894,6 +2894,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 ADDemo/Install1/Install ADash, InstallerLG 65fa058. Both end alike and leave the same results.
 
+### <a name="util-blank-adshdemo-average"></a>adshdemo · Average
+
+ADDemo/Install1/Install ADash, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="util-blank-adshdemo-expert"></a>adshdemo · Expert
 
 ADDemo/Install1/Install ADash, InstallerLG d20775f. Both end alike and leave the same results.
