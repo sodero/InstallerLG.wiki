@@ -306,6 +306,10 @@ ToolPaket01/MaReg_V1.1/Install, InstallerLG d20775f. Both end alike with nothing
 
 ToolType/Install_ToolType, InstallerLG 43e727d. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff934-tooltype-average"></a>ToolType-ff934 · Average
+
+ToolType/Install_ToolType, InstallerLG d20775f. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff994-tooltype-novice"></a>ToolType-ff994 · Novice
 
 ToolType/Install_ToolType, InstallerLG 43e727d. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
