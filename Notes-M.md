@@ -400,6 +400,10 @@ Script contains a bug that makes MorphOS crash when using the CBM installer (44.
 
 MiamiCzech_Install/Install_Czech, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-tcp-miami32b-cze-average"></a>Miami32b-cze · Average
+
+MiamiCzech_Install/Install_Czech, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-tcp-miami32b-deu-novice"></a>Miami32b-deu · Novice
 
 MiamiDeutsch_Install/Installieren_Deutsch, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
