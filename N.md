@@ -53,7 +53,7 @@
 | Nucleus Menu Designer v1.0a | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Nucleus Menu Designer v1.1a | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [nVmDIZ](http://aminet.net/comm/misc/nVmDIZ.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.5 |
-| [nc21](http://aminet.net/comm/tcp/nc21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-tcp-nc21-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [nc21](http://aminet.net/comm/tcp/nc21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-tcp-nc21-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-N#comm-tcp-nc21-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [nc22](http://aminet.net/comm/tcp/nc22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-tcp-nc22-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [nc23](http://aminet.net/comm/tcp/nc23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-tcp-nc23-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [neon](http://aminet.net/dev/lib/neon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#dev-lib-neon-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 0.29.6 |
