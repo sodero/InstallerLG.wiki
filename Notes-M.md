@@ -1074,6 +1074,10 @@ MUI.MiamiPanel/Install, InstallerLG d20775f. Both end alike with nothing install
 
 MUIPictureCatalog/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIPictureCatalog" in line 75.".
 
+### <a name="text-dtp-muipiccatalog-average"></a>muipiccatalog · Average
+
+MUIPictureCatalog/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIPictureCatalog" in line 75.".
+
 ### <a name="comm-bbs-muita-novice"></a>muita · Novice
 
 MUI-TransAmiga-Cfg Instal, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUITACfg.info" in line 17.".
