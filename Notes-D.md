@@ -8,6 +8,10 @@ INSTALL, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's
 
 INSTALL, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="d-access-v2-0-expert"></a>D-Access v2.0 · Expert
+
+INSTALL, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="driver-input-dcekeyfix-average"></a>DCEKeyFix · Average
 
 README isn't shown. Only images are supported by (showmedia)
