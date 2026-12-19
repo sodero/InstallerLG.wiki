@@ -676,6 +676,10 @@ Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="biz-dbase-datasat-e-expert"></a>DataSAT-E · Expert
+
+Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 36.".
+
 ### <a name="biz-dbase-datasatpro-r-novice"></a>DataSATPro-r · Novice
 
 DataSAT-Pro-1.1/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.".
