@@ -48,7 +48,7 @@
 | [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.2a |
 | [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.38 / 39.15 |
 | [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 53.7 |
-| [xfile](http://aminet.net/comm/xeno/xfile.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#comm-xeno-xfile-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [xfile](http://aminet.net/comm/xeno/xfile.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#comm-xeno-xfile-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-X#comm-xeno-xfile-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [XLToolKitGui] (http://aminet.net/gfx/misc/XLToolKitGUI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2021-09-15</sub> | Unknown | 1.1 |
 | [xircomce2](http://aminet.net/driver/net/xircomce2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [xmp](http://aminet.net/mus/play/xmp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#mus-play-xmp-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | 4.1 (XMP 3.9.0) |
