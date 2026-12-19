@@ -24,6 +24,10 @@ UFSHD/Install, InstallerLG 3705439. Cannot be compared on the rig: a WHDLoad gam
 
 UFT-Istec/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-misc-uft-istec_usr-average"></a>UFT-Istec_usr · Average
+
+UFT-Istec/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-ums-ums109_1-novice"></a>UMS109_1 · Novice
 
 Install-UMS, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Work:user/libs/amigaguide.library" in line 146.".
