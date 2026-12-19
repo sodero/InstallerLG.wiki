@@ -113,7 +113,7 @@
 | [PhotoCD-DT](http://aminet.net/util/dtype/PhotoCD-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 47.1 |
 | [PhotoFolio1_2](http://aminet.net/gfx/show/PhotoFolio1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-show-photofolio1_2-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#gfx-show-photofolio1_2-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | PhotoWorkX v1.71 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-P#photoworkx-v1-71-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [Photocraft_m68k_1.0_RC2](http://aminet.net/gfx/edit/Photocraft_m68k_1.0_RC2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-photocraft_m68k_1-0_rc2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [Photocraft_m68k_1.0_RC2](http://aminet.net/gfx/edit/Photocraft_m68k_1.0_RC2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-photocraft_m68k_1-0_rc2-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#gfx-edit-photocraft_m68k_1-0_rc2-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Photogenics v1.0 rev 1.161 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Photogenics v1.1 rev 1.177 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Photogenics v1.1 rev 1.177 Update | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
