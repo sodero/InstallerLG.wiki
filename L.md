@@ -6,7 +6,7 @@
 | [LCR](http://aminet.net/comm/misc/LCR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#comm-misc-lcr-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-L#comm-misc-lcr-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [LControl-ita](http://aminet.net/util/misc/LControl-ita.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [LDBA1.30](http://aminet.net/misc/emu/LDBA1.30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#misc-emu-ldba1-30-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-L#misc-emu-ldba1-30-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | 1.30 |
-| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-arc-lharchie-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 3.20 |
+| [LHArchie](http://aminet.net/util/arc/LHArchie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#util-arc-lharchie-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.20 |
 | LHArchiver_1.11 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [LHArchiver_MOS](http://aminet.net/util/arc/LHArchiver_MOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 1.15 |
 | [LHArchiver_OS3](http://aminet.net/util/arc/LHArchiver_OS3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 1.15 |
