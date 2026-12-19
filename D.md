@@ -274,7 +274,7 @@
 | [Dungeonkeeper](http://aminet.net/game/strat/Dungeonkeeper.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.4.0.0 |
 | [Dutch](http://aminet.net/text/misc/Dutch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#text-misc-dutch-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-D#text-misc-dutch-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-irc-dwarfxnw-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-D#comm-irc-dwarfxnw-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.5 |
-| [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-tcp-dwarfx-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-tcp-dwarfx-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#comm-tcp-dwarfx-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [DzDir](http://aminet.net/util/dir/DzDir.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dir-dzdir-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2.0 |
 | [d64.i386-aros](http://aminet.net/util/conv/d64.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-conv-d64-i386-aros-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 0.2 |
 | [dCN_LV10](http://aminet.net/comm/bbs/dCN_LV10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dcn_lv10-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | v1.0 |
