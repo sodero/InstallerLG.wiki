@@ -44,7 +44,7 @@
 | [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#game-patch-onescaprtg-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 1.06 |
 | [openpci-rtl8029](http://aminet.net/driver/net/openpci-rtl8029.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#driver-net-openpci-rtl8029-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2.0 |
 | [openpci68k](http://aminet.net/driver/other/openpci68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 40.16.1 |
-| [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [opentriton-usr](http://aminet.net/dev/gui/opentriton-usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [ops-boot](http://aminet.net/util/boot/ops-boot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | v1.0 - first public release |
 | [opstealthhd](http://aminet.net/game/patch/opstealthhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#game-patch-opstealthhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [orexx](http://aminet.net/mus/play/orexx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
