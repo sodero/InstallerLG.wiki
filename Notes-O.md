@@ -68,6 +68,10 @@ OneLine/Install_OneLine, InstallerLG d4ad6bc. Both end alike with nothing instal
 
 OneLine/Install_OneLine, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:OneLine/Fonts/" in line 69.".
 
+### <a name="text-misc-oneline-expert"></a>OneLine · Expert
+
+OneLine/Install_OneLine, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:OneLine/Fonts/" in line 69.".
+
 ### <a name="text-misc-oneline_mui-novice"></a>OneLine_MUI · Novice
 
 OneLine14/Install_OneLine, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:OneLine14/OneLine" in line 72.".
