@@ -223,7 +223,7 @@
 | Protext v6.10 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Protext v6.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Protext v6.11 1993 Arnor Disk 1 of 4 Program | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#mus-edit-protracker3-61-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | V3.61 |
+| [Protracker3.61](http://aminet.net/mus/edit/Protracker3.61.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#mus-edit-protracker3-61-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#mus-edit-protracker3-61-average)</sup><br><sub>2026-12-19</sub> | Unknown | V3.61 |
 | [Publican](http://aminet.net/util/misc/Publican.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.6 |
 | [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#dev-basic-purebas_up2-00-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.00 |
