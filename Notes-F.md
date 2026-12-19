@@ -1112,6 +1112,10 @@ funfont2.3/INSTALL, InstallerLG 0092bb1. Both end alike and leave the same resul
 
 funfont2.3/INSTALL, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="comm-irc-funfont2-3-expert"></a>FunFont2.3 · Expert
+
+funfont2.3/INSTALL, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "Amirc:" in line 33.".
+
 ### <a name="game-edit-f1gp-sav-novice"></a>f1gp-sav · Novice
 
 F1GP-SaveEd/HD_Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
