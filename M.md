@@ -417,7 +417,7 @@
 | [mplspatch_1_85](http://aminet.net/util/cdity/mplspatch_1_85.lha) | PASS<sup>[*](Notes-M#util-cdity-mplspatch_1_85-syntax)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [mprefsbs](http://aminet.net/util/boot/mprefsbs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.00 |
 | [mqwkid100](http://aminet.net/comm/mebbs/mqwkid100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mebbs-mqwkid100-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
-| [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.2 |
+| [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.2 |
 | [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#game-misc-mris1_1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.1 |
 | [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
