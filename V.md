@@ -145,7 +145,7 @@
 | vbcc_bin_powerup_09g | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-V#vbcc_bin_powerup_09g-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-V#vbcc_bin_powerup_09g-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [vbcc_bin_warpos](http://aminet.net/dev/c/vbcc_bin_warpos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#dev-c-vbcc_bin_warpos-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-V#dev-c-vbcc_bin_warpos-average)</sup><br><sub>2026-12-19</sub> | Unknown | 0.9h patch 2 |
 | vbcc_bin_warpos_09f | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-V#vbcc_bin_warpos_09f-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-V#vbcc_bin_warpos_09f-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| vbcc_bin_warpos_09g | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-V#vbcc_bin_warpos_09g-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| vbcc_bin_warpos_09g | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-V#vbcc_bin_warpos_09g-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-V#vbcc_bin_warpos_09g-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | vbcc_libs | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-V#vbcc_libs-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [vbcc_target_m68k-amiga](http://aminet.net/dev/c/vbcc_target_m68k-amiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#dev-c-vbcc_target_m68k-amiga-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 0.9h patch3 |
 | vbcc_target_m68k-amigaos | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-V#vbcc_target_m68k-amigaos-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
