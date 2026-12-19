@@ -188,7 +188,7 @@
 | [CrossMAC103](http://aminet.net/misc/emu/CrossMAC103.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
 | [CrossMAC104](http://aminet.net/misc/emu/CrossMAC104.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
 | [CrossMAC105](http://aminet.net/misc/emu/CrossMAC105.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
-| [Crypt-O-Mat](http://aminet.net/util/crypt/Crypt-O-Mat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [Crypt-O-Mat](http://aminet.net/util/crypt/Crypt-O-Mat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [CubicIDE_HW100](http://aminet.net/dev/hwood/CubicIDE_HW100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-hwood-cubicide_hw100-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#dev-hwood-cubicide_hw100-average)</sup><br><sub>2026-12-16</sub> | Unknown | 10.0 |
 | [CubicIDE_HW110](http://aminet.net/dev/hwood/CubicIDE_HW110.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-hwood-cubicide_hw110-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#dev-hwood-cubicide_hw110-average)</sup><br><sub>2026-12-16</sub> | Unknown | 11.0 |
 | CubicIDE_HW71 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cubicide_hw71-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#cubicide_hw71-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
