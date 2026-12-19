@@ -1224,6 +1224,10 @@ INSTALL2_0, InstallerLG ddd9643. Commodore's Installer ran the script with line 
 
 MsqlLib/install_script, InstallerLG d20775f. Both end alike and leave the same results.
 
+### <a name="biz-dbase-msqllib-expert"></a>MsqlLib · Expert
+
+MsqlLib/install_script, InstallerLG ddd9643. Both end alike and leave the same results. The rig cancelled the request for volume "include" in both runs.
+
 ### <a name="util-misc-mumu10-novice"></a>MuMu10 · Novice
 
 MuMu/Install MuMu, InstallerLG d4ad6bc. Both end alike with nothing installed.
