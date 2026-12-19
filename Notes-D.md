@@ -848,6 +848,10 @@ Editor1.6/InstallEditor, InstallerLG d4ad6bc. Both end alike with nothing instal
 
 Editor1.6/InstallEditor, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="game-misc-diamondedit1_6-expert"></a>DiamondEdit1_6 · Expert
+
+Editor1.6/InstallEditor, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="game-misc-diamondgfx1_1-novice"></a>DiamondGfx1_1 · Novice
 
 Gfx1.1/InstallGfx, InstallerLG d4ad6bc. Both end alike with nothing installed.
