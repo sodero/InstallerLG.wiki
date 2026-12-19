@@ -305,7 +305,7 @@
 | [MoronCX10](http://aminet.net/util/cdity/MoronCX10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | Morph Plus | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [Mostra2V15](http://aminet.net/gfx/show/Mostra2V15.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Unknown |
-| [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [MotoWB-1.1](http://aminet.net/util/wb/MotoWB-1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | MovieGuide Pro v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#movieguide-pro-v1-0-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-M#movieguide-pro-v1-0-average)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown |
 | MovieGuide Pro v1.02 - Update Disk | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#movieguide-pro-v1-02-update-disk-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | MovieGuide Pro v1.1 - Update Disk | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#movieguide-pro-v1-1-update-disk-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
