@@ -436,6 +436,10 @@ installer data/Maps Installer, InstallerLG 43e727d. Both end alike with nothing 
 
 installer data/Maps Installer, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="h2_extramaps-expert"></a>h2_extramaps · Expert
+
+installer data/Maps Installer, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="comm-maxs-h_max_222-novice"></a>h_max_222 · Novice
 
 hydra/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.".
