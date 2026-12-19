@@ -192,6 +192,10 @@ MegaBook_Install/Install, InstallerLG ddd9643. Both end alike with nothing insta
 
 AAText/Install-AAText, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="util-wb-aatext-update"></a>AAText · Update
+
+AAText/Install-AAText, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="aatext-os3-0-45-explorative"></a>AAText.OS3.0.45 · Explorative
 
 AAText/Install-AAText, InstallerLG d108431. Both end alike with nothing installed.
