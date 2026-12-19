@@ -844,6 +844,10 @@ INSTALL-MaxonPASCAL-HD, InstallerLG d20775f. Both Installers stop at the same po
 
 MaxonC4D_3-DEMO/INSTALL-MC4D-Demo, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 125: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="gfx-3d-maxoncinema3_d-expert"></a>MaxonCINEMA3_D · Expert
+
+MaxonC4D_3-DEMO/INSTALL-MC4D-Demo, InstallerLG ddd9643. Commodore's Installer ran the script with line 125: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="mediapoint-v3-5-average"></a>MediaPoint v3.5 · Average
 
 MediaPoint_Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/.info; System:Libs/.info; RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed); only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14). Commodore's run is 20261219-011842-pkg-commodore, from an earlier round with the same package, settings and rig.
