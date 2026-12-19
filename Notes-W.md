@@ -102,7 +102,7 @@ Both write System:Prefs/Env-Archive/OpenURL.prefs and ENV:OpenURL.prefs, and the
 
 ### <a name="comm-tcp-webvision22a-average"></a>WebVision22a · Average
 
-WebVision/Install WebVision, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/OpenURL.prefs (content 4758 -> 4758 bytes); changed ENV:OpenURL.prefs (content 4758 -> 4758 bytes).
+WebVision/Install WebVision, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/OpenURL.prefs (content 4758 -> 4758 bytes); changed ENV:OpenURL.prefs (content 4758 -> 4758 bytes). Cause, as at Novice: OpenURL.prefs is written by the OpenURL prefs program the script runs (3 bytes differ, the same size; two runs of Commodore's Installer differ the same way), not a file the script installs. Counted as PASS: files written by programs (issue #121).
 
 ### <a name="comm-bbs-werbemakerv2-novice"></a>WerbemakerV2 · Novice
 
