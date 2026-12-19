@@ -388,6 +388,10 @@ Install, InstallerLG 9493985. Both stop at the same point and leave the same res
 
 Canal/HD_Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="misc-misc-canal_calc-expert"></a>Canal_Calc · Expert
+
+Canal/HD_Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="gfx-edit-candypro103b-novice"></a>CandyPro103b · Novice
 
 Install_CandyFactoryPro, InstallerLG 0092bb1. Both end alike and leave the same results.
