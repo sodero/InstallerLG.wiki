@@ -416,7 +416,7 @@ PASS by design (the user's decision 2026-12-12): "%ld" given a string has no def
 
 ### <a name="util-virus-safe-average"></a>Safe · Average
 
-Safe18.0/InstallSafe, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 935 -> 926 bytes).
+Cause, as at Novice: S:User-Startup's line comes from (startup "Safe" (command ("%s%s%s%s%ld" ... PAR4))) with PAR4 the empty string: Commodore's Installer 44.10 writes the string's address ("C:Safe1077391826"), InstallerLG "C:Safe0"; the 9 bytes of difference are those digits. Counted as PASS by design (2026-12-12) (issue #117).
 
 ### <a name="util-time-samclock_2-0-novice"></a>SamClock_2.0 · Novice
 
