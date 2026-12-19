@@ -69,7 +69,7 @@
 | [LumiBMP](http://aminet.net/util/dtype/LumiBMP.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 47.1 |
 | [LumiFTP](http://aminet.net/comm/tcp/LumiFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#comm-tcp-lumiftp-novice)</sup><br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.3 |
 | [LumiGIF](http://aminet.net/util/dtype/LumiGIF.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 47.1 |
-| [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-L#comm-net-lumigram-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 0.5 |
+| [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-L#comm-net-lumigram-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.5 |
 | LumiGram.OS3.0.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | LumiGram.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | LumiGram.OS3.0.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
