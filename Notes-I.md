@@ -514,6 +514,18 @@ Part 6 of 7, InstallerNG/examples/stringformat.installer: PASS. InstallerNG/exam
 
 Part 7 of 7, InstallerNG/examples/sysinfo.installer: PASS. InstallerNG/examples/sysinfo.installer, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="util-misc-installer-novice"></a>Installer · Novice
+
+Not an installable package: this archive is the source of AROS's Installer (version 43.3), and its only scripts, Installer/test.script and test.script_simple, are the Installer's own tests (Syntax PASS comes from them). The PASS this cell held (Novice 2026-12-15, Average and Expert 2026-12-19) was util/sys/Installer.lha's, from its Installer/Install, which the test machine unpacked for both links (fixed 2026-12-19, rig 0d30909). N/A set by the user 2026-12-19 (issue #135: "1: N/A").
+
+### <a name="util-misc-installer-average"></a>Installer · Average
+
+Not an installable package: this archive is the source of AROS's Installer (version 43.3), and its only scripts, Installer/test.script and test.script_simple, are the Installer's own tests (Syntax PASS comes from them). The PASS this cell held (Novice 2026-12-15, Average and Expert 2026-12-19) was util/sys/Installer.lha's, from its Installer/Install, which the test machine unpacked for both links (fixed 2026-12-19, rig 0d30909). N/A set by the user 2026-12-19 (issue #135: "1: N/A").
+
+### <a name="util-misc-installer-expert"></a>Installer · Expert
+
+Not an installable package: this archive is the source of AROS's Installer (version 43.3), and its only scripts, Installer/test.script and test.script_simple, are the Installer's own tests (Syntax PASS comes from them). The PASS this cell held (Novice 2026-12-15, Average and Expert 2026-12-19) was util/sys/Installer.lha's, from its Installer/Install, which the test machine unpacked for both links (fixed 2026-12-19, rig 0d30909). N/A set by the user 2026-12-19 (issue #135: "1: N/A").
+
 ### <a name="interbase-pro-novice"></a>InterBase Pro · Novice
 
 Install InterBase, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
