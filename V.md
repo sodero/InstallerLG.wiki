@@ -11,7 +11,7 @@
 | [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#util-misc-vmm_v3_3a-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [VS122](http://aminet.net/util/misc/VS122.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#util-misc-vs122-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown |
 | [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.0 |
+| [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.0 |
 | [ValCalc](http://aminet.net/misc/math/ValCalc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#misc-math-valcalc-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown |
 | [VarIOUsr](http://aminet.net/driver/other/VarIOUsr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#driver-other-variousr-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 37.20 |
 | [Vark15](http://aminet.net/util/wb/Vark15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#util-wb-vark15-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
