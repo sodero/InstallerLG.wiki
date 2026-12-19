@@ -408,6 +408,10 @@ ADProRunner/Install ADProRunner, InstallerLG c7cbab5. Both end alike with nothin
 
 ADProRunner/Install ADProRunner, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ADProRunner" in line 31.". The rig cancelled the request for volume "ADPro" in both runs.
 
+### <a name="gfx-misc-adprorunner1_8-pretend"></a>ADProRunner1_8 · Pretend
+
+ADProRunner/Install ADProRunner, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="dev-misc-adv141-update"></a>ADV141 · Update
 
 AutodocViewer141/Install, InstallerLG ddd9643. Both end alike with nothing installed.
