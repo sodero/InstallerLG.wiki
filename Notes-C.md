@@ -440,6 +440,10 @@ Install-driver, InstallerLG de3896e. Both end alike with nothing installed. Comm
 
 Install-driver, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="driver-print-canon31-expert"></a>Canon31 · Expert
+
+Install-driver, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Driver:CanonBJC-600.000" in line 19.".
+
 ### <a name="driver-print-canonst216up-novice"></a>CanonSt216Up · Novice
 
 CanonStudio_Update_V2.16/Install-CanonStudio, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
