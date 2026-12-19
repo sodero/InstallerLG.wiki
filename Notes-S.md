@@ -92,6 +92,10 @@ Bounce-GL_PPC/Bounce-Script, InstallerLG de3896e. Both end alike with nothing in
 
 Bounce-GL_PPC/Bounce-Script, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-libs-sm_morph3d_68k-novice"></a>SM_Morph3D_68k · Novice
+
+Morph-GL_68K/Morph3D-Script, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after setting the MESA variables the script starts the Morph3d demo, which fails with a Software Failure (error 8000000B) in both runs, so the script does not go on. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="util-libs-sm_morph3d_ppc-novice"></a>SM_Morph3D_PPC · Novice
 
 Morph-GL_PPC/Morph3D-Script, InstallerLG de3896e. Both end alike with nothing installed.
