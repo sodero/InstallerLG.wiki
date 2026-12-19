@@ -1132,6 +1132,10 @@ hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 hw4cubic/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="dev-hwood-cubicide_hw91-expert"></a>CubicIDE_HW91 · Expert
+
+hw4cubic/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-dopus-cutnpaste34-novice"></a>CutNPaste34 · Novice
 
 CutNPaste/Install Cut'n'Paste, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
