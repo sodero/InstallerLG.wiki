@@ -180,6 +180,10 @@ Install Wordworth 7, InstallerLG d20775f. Both Installers stop at the same point
 
 Both stop at the same point and leave the same disk, PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). On InstallerLG 3705439 both wait at the language step's disk request (line 4559) for the Locale floppy, which the rig has not got, and neither has changed anything. InstallerLG now wants a real disk there and no longer takes the LOCALE: assign for it, as Commodore's 44.10 (the user, 2026-12-15).
 
+### <a name="world-construction-set-v1-1-novice"></a>World Construction Set v1.1 · Novice
+
+InstallWCS, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating the program drawer, the unpacking program the script copies to RAM: and runs fails with a Software Failure requester in both runs, and the script waits for it there. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="game-patch-wormsshell-novice"></a>WormsShell · Novice
 
 Install_WormsShell, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Insert Worms disk 1", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-162459-pkg-commodore and 20261210-162702-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
