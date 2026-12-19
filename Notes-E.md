@@ -104,6 +104,10 @@ Russian/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Com
 
 Srpski/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-etw-20-201p-novice"></a>ETW-20-201p · Novice
+
+Update-ETW, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at NOVICE the patch script's (askdir) for the drawer of an installed ETW 2.0 takes its default, finds no game there and asks again in an endless (while) loop, its (message) saying so not being shown at NOVICE; Commodore's shows "Working on installation...", InstallerLG's welcome page stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="biz-dbase-ev30f-average"></a>EV30F · Average
 
 EasyVideo/Install-EasyVideo, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info; System:Prefs/Env-Archive/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
