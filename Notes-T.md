@@ -478,6 +478,10 @@ TyxX1_1/Installation, InstallerLG d20775f. Both end alike with nothing installed
 
 TabbyControl/Install-TABBY, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TabbyControl:" in line 31.".
 
+### <a name="driver-input-tabbycontrol-average"></a>tabbycontrol · Average
+
+TabbyControl/Install-TABBY, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TabbyControl:" in line 31.".
+
 ### <a name="game-patch-tangramhd-novice"></a>tangramhd · Novice
 
 Tangram/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TANGRAM:" in line 76.".
