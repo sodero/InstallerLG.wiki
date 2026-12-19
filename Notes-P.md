@@ -184,6 +184,10 @@ PGPgoesMUI20/Install/Install, InstallerLG c4cd559. The only differences are icon
 
 3.0iUpdate/Install-PageStream3.0i, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-dtp-pgs3id1-expert"></a>PGS3ID1 · Expert
+
+3.0iUpdate/Install-PageStream3.0i, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "PageStream3", volume "SoftLogik" and volume "softlogik" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-dtp-pgsunifilter22-novice"></a>PGSUniFilter22 · Novice
 
 PageStream_Filter/Install-Filter, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
