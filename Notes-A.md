@@ -2586,10 +2586,6 @@ assignprefs/install assignprefs, InstallerLG d20775f. The only differences are i
 
 install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
-### <a name="comm-misc-atoz-expert"></a>AtoZ · Expert
-
-AtoZ/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:AtoZ/AtoZ.info (content 1720 -> 1673 bytes).
-
 ### <a name="util-blank-auror15a-novice"></a>Auror15a · Novice
 
 Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Aurora_Install:Libs" in line 75.".
