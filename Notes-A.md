@@ -2514,6 +2514,10 @@ ArtStudioProDisk/Install_ArtStudio, InstallerLG 0092bb1. Both end alike and leav
 
 ArtStudioProDisk/Install_ArtStudio, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="gfx-misc-artproup32-expert"></a>ArtProUp32 · Expert
+
+ArtStudioProDisk/Install_ArtStudio, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="gfx-misc-artstudiodemo1-novice"></a>ArtStudioDemo1 · Novice
 
 ArtStudioDemo/Install_ArtStudio, InstallerLG 0092bb1. Both end alike with nothing installed.
