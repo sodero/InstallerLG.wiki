@@ -454,6 +454,10 @@ UpdateTwist2, InstallerLG d20775f. Both end alike with nothing installed.
 
 UpdateTwist2, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="biz-dbase-twst211221-average"></a>Twst211221 · Average
+
+UpdateTwist2, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-twst212221-novice"></a>Twst212221 · Novice
 
 UpdateTwist2, InstallerLG 75ed5d2. Both end alike with nothing installed.
