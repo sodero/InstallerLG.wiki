@@ -200,6 +200,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's
 
 Install_TelExpress, InstallerLG de3896e. Commodore's Installer ran the script with line 29: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="biz-dbase-telexpress2xs-average"></a>TelExpress2xs · Average
+
+Install_TelExpress, InstallerLG ddd9643. Commodore's Installer ran the script with line 29: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-cdity-telebase2-6-novice"></a>TeleBase2.6 · Novice
 
 TBASE/TeleBASE.install, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info; System:WBStartup/.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed); only in A System:WBStartup/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
