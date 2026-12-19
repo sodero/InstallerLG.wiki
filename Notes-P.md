@@ -542,6 +542,10 @@ Install-PCP, InstallerLG d20775f. Both Installers stop at the same point and lea
 
 Install-PCP, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script makes its default drawer, then loops asking where to install, closing each round with a confirming (askbool) that has no default. At Novice that question is not shown and answers 0 (No), so neither Installer leaves the loop: Commodore's shows its working page, InstallerLG leaves its welcome page drawn and does not answer Proceed while it loops, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="professional-conversion-pack-v2-5-0-novice"></a>Professional Conversion Pack v2.5.0 · Novice
+
+Install-PCP, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script makes its default drawer, then loops asking where to install, closing each round with a confirming (askbool) that has no default. At Novice that question is not shown and answers 0 (No), so neither Installer leaves the loop: Commodore's shows its working page, InstallerLG leaves its welcome page drawn and does not answer Proceed while it loops, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="professional-page-v4-1-update-novice"></a>Professional Page v4.1 Update · Novice
 
 PPage4.1 Upgrade, InstallerLG 3de4d57. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

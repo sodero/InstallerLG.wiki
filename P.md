@@ -210,7 +210,7 @@
 | [ProcessManager](http://aminet.net/util/wb/ProcessManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 1.0 |
 | Professional Conversion Pack v2.3.0b | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#professional-conversion-pack-v2-3-0b-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Professional Conversion Pack v2.3.0c | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#professional-conversion-pack-v2-3-0c-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
-| Professional Conversion Pack v2.5.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Professional Conversion Pack v2.5.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#professional-conversion-pack-v2-5-0-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Professional Draw v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Professional Page v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Professional Page v4.0 1993 Gold Disk Disk 1 of 4 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
