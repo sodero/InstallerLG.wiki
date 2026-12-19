@@ -1734,6 +1734,10 @@ Dtr!Drop/Install_Dtr!Drop, InstallerLG d20775f. Both end alike with nothing inst
 
 Extra_Large_Maps/Install_XL_Planet_Maps, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="du_xl_maps-average"></a>du_xl_maps · Average
+
+Extra_Large_Maps/Install_XL_Planet_Maps, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="du_xl_maps-expert"></a>du_xl_maps · Expert
 
 Extra_Large_Maps/Install_XL_Planet_Maps, InstallerLG d20775f. Both end alike with nothing installed.
