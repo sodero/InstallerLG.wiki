@@ -254,6 +254,10 @@ NovaDock/Install, InstallerLG d20775f. The only differences are icons for a (cop
 
 nsbmp_dt/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DEVS:DataTypes/BMP" in line 3.".
 
+### <a name="util-dtype-nsbmp_dt-average"></a>nsbmp_dt · Average
+
+nsbmp_dt/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DEVS:DataTypes/BMP" in line 3.".
+
 ### <a name="disk-misc-ntfs3g-m68k-amigaos-novice"></a>ntfs3g.m68k-amigaos · Novice
 
 ntfs3g/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
