@@ -904,6 +904,10 @@ HDInstall, InstallerLG ddd9643. The differences are the ones of the Average cell
 
 Menu-LZX&LHA/Install_Menu-LZX&LHA, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-arc-menu-lzx_lha-expert"></a>Menu-Lzx_Lha · Expert
+
+Menu-LZX&LHA/Install_Menu-LZX&LHA, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="merlin-install-v1-36-novice"></a>Merlin Install v1.36 · Novice
 
 Install-System, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after its closing message the script's last step opens the package's read-me in the text editor Ed, which waits for its user in both runs until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
