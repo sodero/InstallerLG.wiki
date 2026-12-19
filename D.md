@@ -135,7 +135,7 @@
 | [DVD-RAM](http://aminet.net/disk/misc/DVD-RAM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 0.94 |
 | [DW2ReleaseUpd1](http://aminet.net/util/dir/DW2ReleaseUpd1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dir-dw2releaseupd1-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#util-dir-dw2releaseupd1-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DaLastAlert3](http://aminet.net/util/moni/DaLastAlert3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [DaLastAlert3d](http://aminet.net/util/moni/DaLastAlert3d.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [DaUUDir111](http://aminet.net/util/arc/DaUUDir111.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-D#util-arc-dauudir111-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.11 |
 | [DalHelper](http://aminet.net/comm/irc/DalHelper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DamoclesHD](http://aminet.net/game/patch/DamoclesHD.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.1 |
