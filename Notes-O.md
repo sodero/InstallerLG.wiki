@@ -112,6 +112,10 @@ opusmpega.sketch/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 opusmpega.sports/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.sports" in line 105.".
 
+### <a name="util-dopus-opusmpega_spor-average"></a>OpusMPEGA_spor · Average
+
+opusmpega.sports/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.sports" in line 105.".
+
 ### <a name="comm-misc-oc41pro-novice"></a>oc41pro · Novice
 
 ONline_Check41/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.".
