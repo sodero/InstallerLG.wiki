@@ -1106,6 +1106,10 @@ powerpacker_library/Install, InstallerLG 43e727d. The only differences are icons
 
 PowerUP_OS4/Install, InstallerLG 3705439. Cannot be compared on the rig: an AmigaOS 4 package with no 68k program. The script aborts at its start when exec is older than version 50 (AmigaOS 4), as on the rig's 3.9. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
 
+### <a name="os4depot-net-share-library-powerup-average"></a>powerup · Average
+
+PowerUP_OS4/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-bbs-ppoint29-novice"></a>ppoint29 · Novice
 
 ProPoint/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.".
