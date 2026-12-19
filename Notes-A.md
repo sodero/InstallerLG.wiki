@@ -120,6 +120,10 @@ A1200PlusNetworkDriver/Install, InstallerLG d108431. The script copies into Syst
 
 A1200PlusNetworkDriver/Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="a2386-pc-bridgeboard-install-disk-update"></a>A2386 PC Bridgeboard Install Disk · Update
+
+Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "TOOLTYPE: Icon name string argument expected in line 534.".
+
 ### <a name="a4091-scsi-controller-install-disk-novice"></a>A4091 SCSI Controller Install Disk · Novice
 
 A4091Setup/A4091Setup, InstallerLG e0927c1. Both end alike with nothing installed.
