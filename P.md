@@ -302,7 +302,7 @@
 | [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-P#misc-sci-pl_3_0-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [pl_pix](http://aminet.net/misc/sci/pl_pix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-sci-pl_pix-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#misc-sci-pl_pix-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [play16start](http://aminet.net/mus/play/play16start.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.5 |
-| [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-dopus-player3_0opus5-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [player3_0opus5](http://aminet.net/util/dopus/player3_0opus5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-dopus-player3_0opus5-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#util-dopus-player3_0opus5-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [playpac](http://aminet.net/game/misc/playpac.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.43 |
 | [plone](http://aminet.net/mus/play/plone.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#mus-play-plone-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [pm5_demo](http://aminet.net/gfx/misc/pm5_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
