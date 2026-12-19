@@ -64,6 +64,10 @@ A-MaxIV/A-MaxInstall, InstallerLG 65fa058. The only differences are icons for a 
 
 A-MaxIV/A-MaxInstall, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="a-max-iv-v4-0-1993-readysoft-wb-emulator-update"></a>A-Max IV v4.0 1993 ReadySoft WB emulator · Update
+
+A-MaxIV/A-MaxInstall, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="util-wb-a-start09-novice"></a>A-Start09 · Novice
 
 A-Start/A-StartInstall, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script starts its preferences program A-StartPrefs with run, which opens its window in front and waits for its user; the Installers' windows are behind it, InstallerLG's at its closing message. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
