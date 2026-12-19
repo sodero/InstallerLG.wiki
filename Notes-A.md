@@ -1482,6 +1482,10 @@ AHI/Install AHI, InstallerLG 43e727d. Both finish (rc 0) but leave different res
 
 AHI/Install AHI, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:AHI/Copyright (364 bytes ----rwed); only in B Work:AHI/Copyright.info (468 bytes ----rwed); only in B Work:AHI/docs.info (2811 bytes ----rwed); only in B Work:AHI/docs/ahi.doc (65297 bytes ----rwed); only in B Work:AHI/docs/ahi.guide (75989 bytes ----rwed); only in B Work:AHI/docs/ahi.html (79854 bytes ----rwed); only in B Work:AHI/docs/ahi_sub.doc (23055 bytes ----rwed); only in B Work:AHI/docs/ahi_sub.guide (26982 bytes ----rwed); only in B Work:AHI/docs/ahi_sub.html (27939 bytes ----rwed); only in B Work:AHI/docs/devguide.guide (51689 bytes ----rwed); and 179 more. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 2434.". Cause, as at Average: Commodore's Installer stops at line 2434 with "CONFIRM: Integer or string argument expected": the docs' (copyfiles) has (confirm average), where average is a variable the script never sets. InstallerLG takes the unset value, copies the docs and goes on; every difference comes from the steps from there on. An unset variable where Commodore's Installer wants a value: PASS by design (the user's decisions, 2026-12-08, 2026-12-12, 2026-12-13 and 2026-12-15; carried to Expert by the rule of issue #104; issue #107).
 
+### <a name="airprint-novice"></a>airprint · Novice
+
+Airprint_V0.36/Install_AirPrint, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the program drawer, its device and its printer driver, the script shows its closing message and then runs the system's printer preferences so that the user can pick the new driver, and that program's window waits for its user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="amaya-novice"></a>amaya · Novice
 
 Amaya11.3.1/Install, InstallerLG 43e727d. Both end alike with nothing installed.
