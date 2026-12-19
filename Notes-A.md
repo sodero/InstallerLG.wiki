@@ -472,6 +472,10 @@ Install2-Script, InstallerLG ddd9643. Both end alike with nothing installed.
 
 AudioEvolution/InstallAudioEvolution, InstallerLG 43e727d. Both end alike and leave the same results.
 
+### <a name="mus-misc-ae-2-0517-pretend"></a>AE.2.0517 · Pretend
+
+AudioEvolution/InstallAudioEvolution, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="gfx-arteff-ae2_patch3-novice"></a>AE2_Patch3 · Novice
 
 AE2_Patch3/AE251_AddOns/ArtEffect Install-Script, InstallerLG 7c4dce4. Both end alike with nothing installed.
