@@ -316,6 +316,10 @@ Disk1/Install_DLG, InstallerLG 7c4dce4. Both end alike and leave the same result
 
 Disk1/Install_DLG, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="comm-dlg-dlg_disk1-expert"></a>DLG_Disk1 · Expert
+
+Disk1/Install_DLG, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Disk2:DLG" in line 430.".
+
 ### <a name="mus-play-dmodp35b-novice"></a>DMODP35b · Novice
 
 DASModPlayer/Installation/Install-DASMP, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
