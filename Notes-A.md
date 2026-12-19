@@ -68,6 +68,10 @@ A1200PlusNetworkDriver/Install, InstallerLG c7cbab5. The script copies into Syst
 
 A4091Setup/A4091Setup, InstallerLG e0927c1. Both end alike with nothing installed.
 
+### <a name="a4091-scsi-controller-install-disk-average"></a>A4091 SCSI Controller Install Disk · Average
+
+A4091Setup/A4091Setup, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="a4091-scsi-controller-install-disk-commodore-1993-novice"></a>A4091 SCSI Controller Install Disk Commodore 1993 · Novice
 
 A4091Setup/A4091Setup, InstallerLG e0927c1. Both end alike with nothing installed.
