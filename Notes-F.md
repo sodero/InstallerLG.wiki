@@ -944,6 +944,10 @@ FinalExecute/Installation-Script, InstallerLG 570290d. Both finish (rc 0) but le
 
 FinalExecute/Installation-Script, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-wb-finalexe-expert"></a>FinalExe · Expert
+
+FinalExecute/Installation-Script, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="finalfax95-finalwriter-patch-for-68030-novice"></a>FinalFax95 & FinalWriter Patch for 68030 · Novice
 
 Install FinalWriter-030, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
