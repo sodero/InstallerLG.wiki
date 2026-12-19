@@ -224,6 +224,10 @@ muisearch1.3pl/Install, InstallerLG d20775f. The script copies into System:Local
 
 MUIbase/Install-MUIbase, InstallerLG 7373e1d. Both end alike with nothing installed.
 
+### <a name="muibase-4-0-average"></a>MUIbase-4.0 · Average
+
+MUIbase/Install-MUIbase, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="mavi-preview-1-novice"></a>MaVi Preview 1 · Novice
 
 install, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 64.".
