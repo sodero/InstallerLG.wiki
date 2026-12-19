@@ -4,6 +4,10 @@ Notes for the [U](U) table.
 
 UConv_PBMPGM_Kit/Install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "pnm2pbm" in line 106.".
 
+### <a name="gfx-conv-uconv_pbmpgm_k-average"></a>UConv_PBMPGM_K · Average
+
+UConv_PBMPGM_Kit/Install, InstallerLG d20775f. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "pnm2pbm" in line 106.".
+
 ### <a name="game-patch-ufoquicksav-novice"></a>UFOquicksav · Novice
 
 UFOInstall/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
