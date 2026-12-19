@@ -884,6 +884,10 @@ Sfx1.2/InstallSfx, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 Sfx1.2/InstallSfx, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="game-misc-diamondsfx1_2-expert"></a>DiamondSfx1_2 · Expert
+
+Sfx1.2/InstallSfx, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="game-misc-diamondtools17-novice"></a>DiamondTools17 · Novice
 
 This package has several install scripts and none is the main one: each of its 4 scripts runs on its own (the user, 2026-12-12): Editor1.1/InstallEditor, Gfx1.0/InstallGfx, Prefs1.1/InstallPrefs, Sfx1.0/InstallSfx. The cell is PASS only when every one is PASS.
