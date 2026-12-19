@@ -2022,6 +2022,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 AWeb_APL_MOS/Install, InstallerLG c4cd559. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): System:Fonts/courier.font (content 1824 -> 1824 bytes; known: the same font sizes in another order); System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); System:Fonts/times.font (content 1824 -> 1824 bytes; known: the same font sizes in another order).
 
+### <a name="game-board-abacus_fr-update"></a>Abacus_FR · Update
+
+Abacus_FR/Install_Catalog, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="accessx-v2-0-novice"></a>AccessX v2.0 · Novice
 
 AccessX-Installation, InstallerLG 45635d4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/OTI (2860 bytes ----rwed); only in B System:Devs/DOSDrivers/CD1 (144 bytes ----rwed); only in B System:Devs/DOSDrivers/CD1.info (481 bytes ----rwed); only in B System:L/cdrom-Handler (21600 bytes ----rwed); changed System:S/startup-sequence (name case System:S/Startup-Sequence -> System:S/startup-sequence; content 1274 -> 417 bytes); only in B System:S/Startup-Sequence.AccessX (1274 bytes -s--rw-d). Commodore's log ends with "CHOICES: Incompatible type in line 136.". Cause: the script sets its texts only for German, and one prompt variable never, so on the rig they are unset variables. Commodore's Installer 43.3 stops at the first one, before anything is installed; InstallerLG goes on and installs. PASS by design: InstallerLG takes an unset variable as an empty string where Commodore's Installer stops (the user, 2026-12-08). Counted as PASS (the user's decision, 2026-12-12).
