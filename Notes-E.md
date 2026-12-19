@@ -432,6 +432,10 @@ InstallerScript, InstallerLG 9493985. Both end alike and leave the same results.
 
 InstallerScript, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="emplant-mac-emulation-v4-2-expert"></a>Emplant MAC Emulation v4.2 · Expert
+
+InstallerScript, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:EMPLANT/c/" in line 130.".
+
 ### <a name="emplant-mac-emulation-v4-6-novice"></a>Emplant MAC Emulation v4.6 · Novice
 
 InstallerScript, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:MAC_EMU/c/" in line 131.".
