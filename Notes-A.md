@@ -1886,6 +1886,10 @@ Install_AmFinger, InstallerLG 65fa058. Both end alike with nothing installed. Co
 
 AmTerm/Install_AmTerm, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 210.".
 
+### <a name="comm-term-amterm11-expert"></a>AmTerm11 · Expert
+
+AmTerm/Install_AmTerm, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 210.".
+
 ### <a name="disk-bakup-amiback20ptchi-novice"></a>AmiBack20PtchI · Novice
 
 ab_install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 105: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Ami-Back:Libs2.0/AmigaGuide.library" in line 62.".
