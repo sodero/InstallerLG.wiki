@@ -1000,6 +1000,10 @@ Epistula Install/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 Escape-beta2/Install_Escape, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="game-think-escape-expert"></a>escape · Expert
+
+Escape-beta2/Install_Escape, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="driver-net-etherbridge-novice"></a>etherbridge · Novice
 
 etherbridge-installation/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
