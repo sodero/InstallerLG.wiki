@@ -116,6 +116,10 @@ Russian/Install, InstallerLG d20775f. Both end alike with nothing installed. Com
 
 Srpski/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="mus-play-ep_serbian-expert"></a>EP_Serbian · Expert
+
+Srpski/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="game-patch-etw-20-201p-novice"></a>ETW-20-201p · Novice
 
 Update-ETW, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at NOVICE the patch script's (askdir) for the drawer of an installed ETW 2.0 takes its default, finds no game there and asks again in an endless (while) loop, its (message) saying so not being shown at NOVICE; Commodore's shows "Working on installation...", InstallerLG's welcome page stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
