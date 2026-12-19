@@ -60,7 +60,7 @@ InstallerScript, InstallerLG d20775f. Both end alike with nothing installed. Com
 
 ### <a name="util-dtype-rsnd-dt-average"></a>RSND-DT · Average
 
-RSND-DT/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Classes/DataTypes/rsnd.datatype (6300 bytes ----rwed).
+RSND-DT/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Classes/DataTypes/rsnd.datatype (6300 bytes ----rwed). Cause: line 43, 44.10's (copylib) skips rsnd.datatype (no line for it in its log), whose RomTag is at 5968 of 6300 bytes, after the code; InstallerLG installs it. Counted as PASS (issue #83: "PASS with a note."; issue #114).
 
 ### <a name="game-patch-rtinstall-novice"></a>RTInstall · Novice
 
