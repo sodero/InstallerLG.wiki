@@ -308,7 +308,7 @@ RunArgs/Install, InstallerLG 2e47acd. Both end alike with nothing installed.
 
 ### <a name="util-wb-runargs-average"></a>runargs · Average
 
-RunArgs/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/wbstart.library (1760 bytes ----rwed).
+RunArgs/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/wbstart.library (1760 bytes ----rwed). Cause: lines 135-139, 44.10's (copylib) skips wbstart.library, which has no $VER and its RomTag at 1652 of 1760 bytes, after the code; InstallerLG installs it. Counted as PASS (issue #83: "PASS with a note."; issue #117).
 
 ### <a name="util-wb-rzreqstring427-average"></a>rzreqstring427 · Average
 
