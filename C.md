@@ -16,7 +16,7 @@
 | [CDB_106](http://aminet.net/misc/sci/CDB_106.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.06 |
 | CDBoot v1.04 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [CDCat22](http://aminet.net/disk/cdrom/CDCat22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [CDCat22_HU](http://aminet.net/disk/cdrom/CDCat22_HU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [CDCat30PL](http://aminet.net/disk/cdrom/CDCat30PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#disk-cdrom-cdcat30pl-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#disk-cdrom-cdcat30pl-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [CDCat30](http://aminet.net/disk/cdrom/CDCat30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [CDDBItaCat](http://aminet.net/comm/misc/CDDBItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-03</sub> | Unknown | 1.0 |
