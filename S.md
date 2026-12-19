@@ -156,7 +156,7 @@
 | [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [Shania](http://aminet.net/util/wb/Shania.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown |
-| [ShazzaN](http://aminet.net/gfx/show/ShazzaN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 1.0 |
+| [ShazzaN](http://aminet.net/gfx/show/ShazzaN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-shellbench-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 1.3 |
 | [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
