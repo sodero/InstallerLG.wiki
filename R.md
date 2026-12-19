@@ -61,7 +61,7 @@
 | [Reminder-1.20](http://aminet.net/util/misc/Reminder-1.20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [Reminder-ff945](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff945/Reminder.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [RemusItaCat](http://aminet.net/misc/os/RemusItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
-| [RemusItaCat](http://aminet.net/text/misc/RemusItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
+| [RemusItaCat](http://aminet.net/text/misc/RemusItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [Remus_FR](http://aminet.net/misc/os/Remus_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.81 |
 | [ReportPlus-OS4](http://aminet.net/util/misc/ReportPlus-OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 8.72 |
 | ReportPlus-OS4_712 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
