@@ -592,6 +592,10 @@ Install/Install (a Workbench 3.0 install script, Hungarian), InstallerLG 3705439
 
 MailArchiver/InstallMailArchiver, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-mail-mailarchiv38_3-expert"></a>MailArchiv38_3 · Expert
+
+MailArchiver/InstallMailArchiver, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-mail-maildemon4_11-novice"></a>MailDemon4_11 · Novice
 
 MailDemon/Install&Update, InstallerLG de3896e. The script asks for the install mode in a (while (= 1 1)) loop that ends only on its last choice; at NOVICE (askchoice) takes the default, a full install, every time, so both Installers install again and again until the timeout (400 s), each in the middle of the same copy. Same files on disk. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
