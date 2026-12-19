@@ -112,6 +112,10 @@ ACB_1.2_Light/SearchGuide/Install/Install_SearchGuide, InstallerLG c7cbab5. The 
 
 ADHelp10/Install ADHelp, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gcc:man" in line 491.".
 
+### <a name="dev-misc-adhelp10-average"></a>ADHelp10 · Average
+
+ADHelp10/Install ADHelp, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gcc:man" in line 491.".
+
 ### <a name="dev-misc-adhelp10-expert"></a>ADHelp10 · Expert
 
 ADHelp10/Install ADHelp, InstallerLG c7cbab5. Both end alike and leave the same results.
