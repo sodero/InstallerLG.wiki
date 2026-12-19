@@ -176,6 +176,10 @@ xpkLZ40/Install, InstallerLG 65fa058. Both end alike with nothing installed. Com
 
 xpkSQSH/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Libs/Compressors (dir ----rwed); only in B System:Libs/Compressors/xpkSQSH.library (7180 bytes ----rwed). Cause: (copylib) of xpkSQSH.library to LIBS:Compressors, an AmigaOS 4 file (PowerPC ELF) without a "$VER: " string. Commodore's Installer 43.3, AmigaOS 3 only, can't read its version, counts it as 0 and so installs nothing where no xpkSQSH.library is; InstallerLG reads the version from the file's RomTag and installs it. InstallerLG reads the versions of AmigaOS 4, AROS and MorphOS files on purpose (decision 2026-12-07). Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="util-pack-xpksqsh_os4-average"></a>xpkSQSH_OS4 · Average
+
+xpkSQSH/Install, InstallerLG d20775f. The script copies into System:Libs/Compressors, which the rig does not have. Commodore's Installer 44.10 neither creates nor copies into them, with no error, and ends; InstallerLG creates them and installs there. Those drawers and what is in them are all that differ (only in B System:Libs/Compressors (dir ----rwed); only in B System:Libs/Compressors/xpkSQSH.library (7180 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07, which holds when Commodore's says nothing too: AF-ArTKanoidSkin, 2026-12-14).
+
 ### <a name="util-dtype-xpm-dt-novice"></a>xpm-dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/XPM.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
