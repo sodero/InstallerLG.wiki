@@ -260,6 +260,10 @@ Install-E, InstallerLG d20775f. Both finish (rc 0) but leave different results (
 
 magellaniipl/Install, InstallerLG b1d5aa3. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOPUS5:Catalogs/" in line 20.".
 
+### <a name="util-dopus-magellaniipl-average"></a>MagellanIIPL · Average
+
+magellaniipl/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOPUS5:Catalogs/" in line 20.".
+
 ### <a name="magic-expansion-v1-3-novice"></a>Magic Expansion v1.3 · Novice
 
 Install/Install_ME13_English, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INCLUDE:libraries/" in line 61.".
