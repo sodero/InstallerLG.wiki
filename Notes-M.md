@@ -220,6 +220,10 @@ MOSNet-Usergroup/Install_Usergroup, InstallerLG ddd9643. Both end alike with not
 
 CD Player/Install, InstallerLG 75ed5d2. Both end alike and leave the same results.
 
+### <a name="disk-cdrom-mos_cdplayer-expert"></a>MOS_CDPlayer · Expert
+
+CD Player/Install, InstallerLG ddd9643. Both end alike and leave the same results.
+
 ### <a name="dev-gui-mpgui5xs-novice"></a>MPGui5xs · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 85.".
