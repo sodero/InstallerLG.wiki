@@ -76,6 +76,10 @@ XSearch/Install_XSearch, InstallerLG 43e727d. Both end alike with nothing instal
 
 XTrash/Install_XTrash, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:English/XTrash" in line 73.".
 
+### <a name="xenolink-z4-v1-90-novice"></a>XenoLink z4 v1.90 · Novice
+
+Xenolink_190_Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating the program's drawers and copying its first files, the script loops until a user name of the right length is entered; at Novice level neither Installer shows that question, the answer stays empty and the loop never ends, so both keep their last copy page on screen. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="xenolink-z4-v1-90-1994-03-xenomiga-technology-disk-1-of-2-cr-medellin-novice"></a>XenoLink z4 v1.90 1994-03 Xenomiga Technology Disk 1 of 2 cr Medellin · Novice
 
 Xenolink_190_Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating the program's drawers and copying its files, the script loops until a user name of the right length is entered; at Novice level neither Installer shows that question, the answer stays empty and the loop never ends, so both keep their last copy page on screen. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
