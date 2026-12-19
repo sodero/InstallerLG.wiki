@@ -440,6 +440,10 @@ Both stop at the same point and leave the same results: the script's P_ReplaceIn
 
 MatrixStorm/Install-MatrixStorm, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-blank-matrixstorm-average"></a>MatrixStorm · Average
+
+MatrixStorm/Install-MatrixStorm, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-maxs-maxmanagerdemo-novice"></a>MaxManagerDemo · Novice
 
 MaxManagerDemo/Install/InstallMaxManager, InstallerLG d4ad6bc. Both end alike with nothing installed.
