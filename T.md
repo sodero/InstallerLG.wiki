@@ -32,7 +32,7 @@
 | [TRX-Tools](http://aminet.net/util/rexx/TRX-Tools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [TSGuiItaCat](http://aminet.net/disk/misc/TSGuiItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.0 |
 | [TSMorph32](http://aminet.net/gfx/edit/TSMorph32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [TSMorph32s](http://aminet.net/gfx/edit/TSMorph32s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [TSO-II-V2.2](http://aminet.net/disk/optim/TSO-II-V2.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [TTEngineItaCat](http://aminet.net/util/libs/TTEngineItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 1.0 |
 | [TTimeDeluxe](http://aminet.net/comm/misc/TTimeDeluxe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.19 |
