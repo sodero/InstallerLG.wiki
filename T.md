@@ -177,7 +177,7 @@
 | [telser140](http://aminet.net/comm/tcp/telser140.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-telser140-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#comm-tcp-telser140-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [term_47a_pch](http://aminet.net/comm/term/term_47a_pch.lha) | PASS<sup>[*](Notes-T#comm-term-term_47a_pch-syntax)</sup><br><sub>2026-12-13</sub> | N/A | N/A | N/A | Unknown |
 | [term_47b_pch](http://aminet.net/comm/term/term_47b_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-term-term_47b_pch-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#comm-term-term_47b_pch-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-term-term_47c_pch-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [term_47c_pch](http://aminet.net/comm/term/term_47c_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-term-term_47c_pch-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#comm-term-term_47c_pch-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [termcomp13](http://aminet.net/comm/misc/termcomp13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [testdms.i386-aros](http://aminet.net/util/arc/testdms.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | texlive2025 | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-T#texlive2025-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
