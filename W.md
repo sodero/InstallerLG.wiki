@@ -81,7 +81,7 @@
 | Wordworth v4SE (1995)(Digita) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Wordworth v4SE (1995)(Digita)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Wordworth v5.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| Wordworth v7.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| Wordworth v7.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | FAIL<sup>[*](Notes-W#wordworth-v7-0-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Wordworth v7.0 1998 Digita International cr FTH Disk 1 of 4 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Workbench v2.1 rev 38.30 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Workbench v2.1 rev 38.35 | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | Unknown |
