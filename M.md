@@ -267,7 +267,7 @@
 | [MicroChart100](http://aminet.net/biz/misc/MicroChart100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-08</sub> | Unknown | Unknown |
 | [MicroPaint209](http://aminet.net/gfx/edit/MicroPaint209.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-14</sub> | Unknown | Unknown |
 | [MidiTracker](http://aminet.net/mus/midi/MidiTracker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.2 |
-| [MimePrefsItaCat](http://aminet.net/comm/misc/MimePrefsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
+| [MimePrefsItaCat](http://aminet.net/comm/misc/MimePrefsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [MinBar121](http://aminet.net/util/wb/MinBar121.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | $VERS:1.21 Compiled 04-Aug-1996 |
 | [Mine](http://aminet.net/game/think/Mine.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | [Mine-ff941](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff941/Mine.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
