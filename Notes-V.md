@@ -240,6 +240,10 @@ vbcc_bin_powerup/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 vbcc_bin_warpos/Install, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="dev-c-vbcc_bin_warpos-average"></a>vbcc_bin_warpos · Average
+
+vbcc_bin_warpos/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="vbcc_bin_warpos_09f-novice"></a>vbcc_bin_warpos_09f · Novice
 
 vbcc_bin_warpos/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
