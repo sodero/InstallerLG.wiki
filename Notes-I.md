@@ -476,6 +476,10 @@ ign-AddOn-ODS/ods-install-english, InstallerLG c7cbab5. Both end alike with noth
 
 ignition-Installation, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:ignition/ignition.info (content 872 -> 871 bytes). Cause: the (tooltype) at lines 369-378 makes several (settooltype) changes, in (if) branches of two each, such as ((settooltype "FONTS") (settooltype "(FONTS" "<dir>)")). Commodore's Installer 43.3 applies the (settooltype)s of one (tooltype) last first, and a tool type it empties is overwritten by the next new one; a model of its code in that order gives its icon of 872 bytes exactly. InstallerLG applies them in script order (871 bytes). Counted as PASS (the user's decision, 2026-12-09; the cause corrected 2026-12-12).
 
+### <a name="gfx-misc-imaged-novice"></a>imaged · Novice
+
+ImageDescriptor2.4/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the script runs ShowNI ("Available icons") for the user to pick the program's icon, and that program waits for its user in both runs until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="os4depot-net-share-graphics-edit-imagefx45-novice"></a>imagefx45 · Novice
 
 ImageFX45_OS4/Install, InstallerLG 3705439. Cannot be compared on the rig: an AmigaOS 4 package with no 68k program. The script aborts at its start when exec is older than version 50 (AmigaOS 4), as on the rig's 3.9. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
