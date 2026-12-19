@@ -1418,6 +1418,10 @@ StarDict-3.0.0r3/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 Theme Installer, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="stardockbig-average"></a>stardockbig · Average
+
+Theme Installer, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="text-print-stardriv-novice"></a>stardriv · Novice
 
 Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Star-Drivers:drivers/Star24Plus" in line 495.".
