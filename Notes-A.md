@@ -2742,6 +2742,10 @@ ArtStudioProDisk/Install_ArtStudio, InstallerLG d20775f. Both end alike and leav
 
 ArtStudioPatch/Install_ArtStudio, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="gfx-misc-artstudioupd-average"></a>ArtStudioUpd · Average
+
+ArtStudioPatch/Install_ArtStudio, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:ArtStudio" in line 68.".
+
 ### <a name="gfx-misc-artstudioupd-expert"></a>ArtStudioUpd · Expert
 
 ArtStudioPatch/Install_ArtStudio, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:ArtStudio" in line 68.".
