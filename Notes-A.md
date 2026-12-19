@@ -1564,6 +1564,10 @@ ARTM/Install_ARTM, InstallerLG d20775f. The only differences are icons for a (co
 
 ARTM/Install_ARTM, InstallerLG 7128ffa. Both end alike with nothing installed.
 
+### <a name="util-moni-artm2_04-pretend"></a>ARTM2_04 · Pretend
+
+ARTM/Install_ARTM, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="text-show-aread-novice"></a>ARead · Novice
 
 aread/Install, InstallerLG e90b872. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "ARead.guide" in line 31.".
