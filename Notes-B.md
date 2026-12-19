@@ -298,7 +298,7 @@ Beam68/Install, InstallerLG 3705439. Both finish (rc 0) but leave different resu
 
 ### <a name="beam68-os3-0-6-expert"></a>Beam68.OS3.0.6 · Expert
 
-Beam68/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Utilities/Beam68/Beam68.index (15355 bytes ----rwed); changed System:Utilities/Beam68/Beam68.index.bak (content 15355 -> 15355 bytes); only in B System:Utilities/Beam68/Beam68.index.new (15355 bytes ----rwed); only in B System:Utilities/Beam68/Beam68.index.old (15355 bytes ----rwed).
+Beam68/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Utilities/Beam68/Beam68.index (15355 bytes ----rwed); changed System:Utilities/Beam68/Beam68.index.bak (content 15355 -> 15355 bytes); only in B System:Utilities/Beam68/Beam68.index.new (15355 bytes ----rwed); only in B System:Utilities/Beam68/Beam68.index.old (15355 bytes ----rwed). Cause, as at Novice and Average: Beam68 writes its index files itself when the script starts it at the end. Counted as PASS: files written by programs the script runs (2026-12-09/12) (issue #114).
 
 ### <a name="whdload-de-games-beast3-novice"></a>Beast3 · Novice
 
