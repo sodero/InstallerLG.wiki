@@ -24,7 +24,7 @@
 | Quarterback v5.04 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-Q#quarterback-v5-04-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Quarterback v6.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-Q#quarterback-v6-0-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [QuickBrowser](http://aminet.net/text/hyper/QuickBrowser.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#text-hyper-quickbrowser-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
-| [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [QuickDOS](http://aminet.net/util/libs/QuickDOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-Q#util-libs-quickdos-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [QuickFile_3.27](http://aminet.net/biz/dbase/QuickFile_3.27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#biz-dbase-quickfile_3-27-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | V3.27 |
 | [QuickNote](http://aminet.net/text/edit/QuickNote.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 1.4a |
 | [Quid1.0](http://aminet.net/game/think/Quid1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-09-30</sub> | Unknown | 1.0 |
