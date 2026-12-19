@@ -88,6 +88,10 @@ A-MaxIV/A-MaxInstall, InstallerLG ddd9643. Both end alike with nothing installed
 
 A-Start/A-StartInstall, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script starts its preferences program A-StartPrefs with run, which opens its window in front and waits for its user; the Installers' windows are behind it, InstallerLG's at its closing message. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-wb-a-start09-pretend"></a>A-Start09 · Pretend
+
+A-Start/A-StartInstall, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="comm-ambos-a-ua-novice"></a>A-UA · Novice
 
 a-ua1.3demo-install/AUA-Install, InstallerLG 43e727d. Both end alike with nothing installed.
