@@ -1740,6 +1740,10 @@ Install ASM-One V1.15, InstallerLG ddd9643. Both end alike with nothing installe
 
 Install ASM-One V1.15, InstallerLG 7128ffa. Both end alike with nothing installed.
 
+### <a name="asm-one-v1-15-1993-03-11-the-flame-arrows-pretend"></a>ASM-One v1.15 (1993-03-11)(The Flame Arrows) · Pretend
+
+Install ASM-One V1.15, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="asm-one-v1-15-1993-03-13-the-flame-arrows-novice"></a>ASM-One v1.15 (1993-03-13)(The Flame Arrows) · Novice
 
 Install ASM-One V1.15, InstallerLG de3896e. Both end alike with nothing installed.
