@@ -1030,6 +1030,10 @@ Configure CD-ROM line 111 lacks a ')', so the (set #language ...) of line 108 ru
 
 MUI_CD_Player/MUI_CD_Player.install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="disk-cdrom-muicd-average"></a>muicd · Average
+
+MUI_CD_Player/MUI_CD_Player.install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-tcp-muimiamipanel-novice"></a>muimiamipanel · Novice
 
 MUI.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 94.".
