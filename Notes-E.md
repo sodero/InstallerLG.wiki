@@ -540,6 +540,10 @@ InstallerScript, InstallerLG e0927c1. Both end alike and leave the same results.
 
 InstallerScript, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="emplant-e586dx-v2-3-expert"></a>Emplant e586DX v2.3 · Expert
+
+InstallerScript, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 132.".
+
 ### <a name="util-time-engclock86-average"></a>EngClock86 · Average
 
 EngClock86/Install_EngClock, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
