@@ -308,6 +308,10 @@ installe, InstallerLG c7cbab5. Both end alike and leave the same results.
 
 GetMail/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68020.v4" in line 62.".
 
+### <a name="comm-tcp-getmailv1-average"></a>GetMailv1 · Average
+
+GetMail/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68020.v4" in line 62.".
+
 ### <a name="comm-www-getmailv1-novice"></a>GetMailv1 · Novice
 
 GetMail/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68020.v4" in line 62.".
