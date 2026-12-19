@@ -208,6 +208,10 @@ Install, InstallerLG 65fa058. Both end alike and leave the same results. Commodo
 
 Voimariini/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Voimariini" in line 34.".
 
+### <a name="text-hyper-voimariini-average"></a>Voimariini · Average
+
+Voimariini/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Voimariini" in line 34.".
+
 ### <a name="dev-c-vbcc_bin_powerup-novice"></a>vbcc_bin_powerup · Novice
 
 vbcc_bin_powerup/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
