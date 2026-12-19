@@ -204,6 +204,10 @@ a4000-atapi_ita/Installa, InstallerLG ddd9643. Both end alike with nothing insta
 
 MegaBook_Install/Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="biz-dbase-aaa_megabook-pretend"></a>AAA_MegaBook · Pretend
+
+MegaBook_Install/Install, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="util-wb-aatext-explorative"></a>AAText · Explorative
 
 AAText/Install-AAText, InstallerLG d108431. Both end alike with nothing installed.
