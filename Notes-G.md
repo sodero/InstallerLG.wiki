@@ -404,6 +404,10 @@ installe, InstallerLG c7cbab5. Both end alike and leave the same results.
 
 installe, InstallerLG 5f6137c. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Gestion2000:Gestion_2000" in line 34.".
 
+### <a name="util-wb-geticon-expert"></a>GetIcon · Expert
+
+GetIcon!/Install, InstallerLG 5f6137c. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-tcp-getmailv1-novice"></a>GetMailv1 · Novice
 
 GetMail/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68020.v4" in line 62.".
