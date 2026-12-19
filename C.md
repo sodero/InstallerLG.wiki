@@ -26,7 +26,7 @@
 | [CDVDFS-1.10-AmigaOS](http://aminet.net/disk/cdrom/CDVDFS-1.10-AmigaOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#disk-cdrom-cdvdfs-1-10-amigaos-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.10 (31.12.2024) |
 | [CD_MM_OPUS5](http://aminet.net/util/dopus/CD_MM_OPUS5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-cd_mm_opus5-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#util-dopus-cd_mm_opus5-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CDproV3.5](http://aminet.net/biz/dbase/CDproV3.5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-24</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.2 |
+| [CED_HTML](http://aminet.net/text/edit/CED_HTML.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.2 |
 | [CFME](http://aminet.net/game/edit/CFME.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CFNC](http://aminet.net/game/data/CFNC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-data-cfnc-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#game-data-cfnc-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [CGXBlanker](http://aminet.net/util/blank/CGXBlanker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.25 |
