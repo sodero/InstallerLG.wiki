@@ -12,6 +12,10 @@ P96Speed_1.2pl/Instalacja, InstallerLG d20775f. The script copies into System:Lo
 
 PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 0812e2e. Both end alike with nothing installed.
 
+### <a name="game-demo-pbdemoup01-average"></a>PBDemoUp01 · Average
+
+PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="game-demo-pbdemoup02-novice"></a>PBDemoUp02 · Novice
 
 PBDemoUpdate02/PuzzleBOBS_Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
