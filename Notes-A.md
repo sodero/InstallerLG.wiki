@@ -1972,6 +1972,10 @@ AmiFTP/Install_AmiFTP, InstallerLG 5f12afb. Both end alike and leave the same re
 
 AmiFTP/Install_AmiFTP, InstallerLG 43e727d. Both end alike and leave the same results.
 
+### <a name="comm-tcp-amiftp-expert"></a>AmiFTP · Expert
+
+AmiFTP/Install_AmiFTP, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="disk-bakup-amipc_1_26-novice"></a>AmiPC_1_26 · Novice
 
 AmiPC_BiBack_v1.26_DEMO/Version 68020+/Install_68020+, InstallerLG 75ed5d2. Both end alike with nothing installed.
