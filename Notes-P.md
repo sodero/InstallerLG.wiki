@@ -334,6 +334,10 @@ Install Photogenics, InstallerLG d20775f. Both end alike with nothing installed.
 
 Install Photogenics, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="photogenics-v2-0a-rev-1-338-average"></a>Photogenics v2.0a rev 1.338 · Average
+
+Install Photogenics, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="driver-video-picasso96_1-25-novice"></a>Picasso96_1.25 · Novice
 
 Picasso96Install/InstallPicasso96, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
