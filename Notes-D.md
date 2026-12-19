@@ -708,6 +708,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.".
 
+### <a name="biz-dbase-datasatpro-expert"></a>DataSATPro · Expert
+
+Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.".
+
 ### <a name="comm-misc-date_time-novice"></a>Date_Time · Novice
 
 Date&Time Install/Installation/Installconduit.script, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "conduits/date&time.conduit" in line 145.".
