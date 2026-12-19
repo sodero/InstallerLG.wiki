@@ -896,6 +896,10 @@ MAME/Install Mame, InstallerLG 7c4dce4. Both Installers stop at the same point: 
 
 mandt/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "man_dtc.doc" in line 82.".
 
+### <a name="util-wb-mandt_v39-4-average"></a>mandt_v39.4 · Average
+
+mandt/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "man_dtc.doc" in line 82.".
+
 ### <a name="game-patch-marble2hd-novice"></a>marble2hd · Novice
 
 MarbleMadness2/Install_MarbleMadness, InstallerLG 2e47acd. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MarbleMadness!:" in line 44.".
