@@ -148,6 +148,10 @@ MultiView/deutsch/Install MultiView, InstallerLG c7cbab5. Both end alike with no
 
 ImageFX32_Patch/Install_3.2, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at NOVICE the script's (askdir) for the drawer of an installed ImageFX takes its default, finds no ImageFX there and asks again in an endless (while) loop, its (message) saying so not being shown at NOVICE; Commodore's shows "Working on installation...", InstallerLG's welcome page stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="misc-emu-303emuv2-2-pretend"></a>303emuV2.2 · Pretend
+
+303emu2/Install_303emu2, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-3dtoolbox_v0-4-update"></a>3DToolbox_v0.4 · Update
 
 3DToolbox/Install, InstallerLG ddd9643. Both end alike with nothing installed.
