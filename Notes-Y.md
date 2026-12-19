@@ -76,6 +76,10 @@ Install-YAM line 796: unexpected end of file. One of the Greek texts set at line
 
 YamExpansion/InstallEng, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "yam:rexx/" in line 101.".
 
+### <a name="comm-yam-yamexpansion-average"></a>yamexpansion · Average
+
+YamExpansion/InstallEng, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "yam:rexx/" in line 101.".
+
 ### <a name="comm-mail-yuadmin-novice"></a>yuadmin · Novice
 
 YUAdmin/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "YUAdmin" in line 46.".
