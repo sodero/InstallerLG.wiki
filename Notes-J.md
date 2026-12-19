@@ -127,3 +127,7 @@ installers/Millenium/WarlockAvenger/Install-WarlockAvenger, InstallerLG 0092bb1.
 ### <a name="game-patch-jst_hdinstalls-average"></a>jst_hdinstalls · Average
 
 installers/Millenium/WarlockAvenger/Install-WarlockAvenger, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="game-patch-jst_hdinstalls-expert"></a>jst_hdinstalls · Expert
+
+installers/Millenium/WarlockAvenger/Install-WarlockAvenger, InstallerLG d108431. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
