@@ -182,7 +182,7 @@
 | AmiHASS.OS3.0.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | AmiHASS.OS3.0.3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#amihass-os3-0-3-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [AmiMAIL](http://aminet.net/comm/mail/AmiMAIL.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 2.5.0 |
-| AmiMAIL.OS3.2.3.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Unknown |
+| AmiMAIL.OS3.2.3.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | AmiMAIL.OS3.2.4.0 | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Unknown |
 | [AmiMatters](http://aminet.net/comm/net/AmiMatters.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-net-amimatters-novice)</sup><br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 2.3 |
 | [AmiNetXDuo](http://aminet.net/comm/net/AmiNetXDuo.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | 1.0.0 |
