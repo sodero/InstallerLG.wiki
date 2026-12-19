@@ -1000,6 +1000,10 @@ Miami32b_Install/Install_Miami, InstallerLG 0092bb1. Both end alike with nothing
 
 Miami32b_Install/Install_Miami, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-tcp-miami32b2-main-expert"></a>Miami32b2-main · Expert
+
+Miami32b_Install/Install_Miami, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-tcp-miamidx10cmain-novice"></a>MiamiDx10cmain · Novice
 
 MiamiDx10_Install/Install_MiamiDx, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
