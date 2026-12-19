@@ -72,10 +72,6 @@ Warhammer/HD_Instalacja, InstallerLG d20775f. Both end alike with nothing instal
 
 WarpOS/Install, InstallerLG 65fa058. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/powerpc.library (153248 bytes ----rwed); only in B System:Libs/Warp3DPPC.library (11380 bytes ----rwed); only in A System:Locale/Help/.info (2811 bytes ----rwed). Cause: the script is two (copylib)s to LIBS:, of powerpc.library and Warp3DPPC.library, both ELF files (MorphOS) without a "$VER:". InstallerLG reads 16.41 and 4.3 from their RomTags and installs them; Commodore's Installer 44.10 reads a version it can't find as 0, the same as a missing destination, and skips equal versions without a message, so A has neither. System:Locale/Help/.info only in A is the guide's (dest "HELP:") (infos): a .info is never a valid icon (the user's decision, 2026-12-14). Counted as PASS: a version bug of Commodore's Installer 44.10; InstallerLG reads the version and installs the library, which is what (copylib) is for (as MPImage82; set by the user 2026-12-14).
 
-### <a name="misc-os-warpup_v40upd-average"></a>WarpUP_V40Upd · Average
-
-WarpUP Install-Script, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A RAM:Clipboards (dir ----rwed); only in A RAM:T (dir ----rwed).
-
 ### <a name="util-misc-wastedtime-novice"></a>WastedTime · Novice
 
 WastedTime2.0/Install/Install_script, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
