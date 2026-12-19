@@ -140,6 +140,10 @@ install-mm, InstallerLG d20775f. Both end alike with nothing installed. Commodor
 
 install-mm, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 371.".
 
+### <a name="mmv8_disk_1_303-average"></a>MMV8_Disk_1_303 · Average
+
+install-mm, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 371.".
+
 ### <a name="comm-tcp-mosnet-base-novice"></a>MOSNet-Base · Novice
 
 MOSNet-Base/Install_MOSNet, InstallerLG 75ed5d2. Both end alike with nothing installed.
