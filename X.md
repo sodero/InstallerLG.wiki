@@ -59,7 +59,7 @@
 | [xpkSQSH_OS4](http://aminet.net/util/pack/xpkSQSH_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-pack-xpksqsh_os4-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-X#util-pack-xpksqsh_os4-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.1 |
 | [xpk_User](http://aminet.net/util/pack/xpk_User.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | FAIL<sup>[*](Notes-X#util-pack-xpk_user-average)</sup><br><sub>2026-12-19</sub> | Unknown | 5.2a |
 | [xpm-dt](http://aminet.net/util/dtype/xpm-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-dtype-xpm-dt-novice)</sup><br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 43.2 |
-| [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [xref_v1.1](http://aminet.net/dev/misc/xref_v1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-X#dev-misc-xref_v1-1-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | xsane | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-X#xsane-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [xtr-adf](http://aminet.net/game/data/xtr-adf.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#game-data-xtr-adf-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [xtru](http://aminet.net/game/patch/xtru.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.1 |
