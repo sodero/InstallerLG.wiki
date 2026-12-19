@@ -25,7 +25,7 @@
 | [SHELTER275](http://aminet.net/comm/fido/SHELTER275.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-fido-shelter275-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | SIGMAth v2.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [SIM4004](http://aminet.net/misc/emu/SIM4004.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 1.0.1 |
-| [SMB-ConnectItaCat](http://aminet.net/comm/tcp/SMB-ConnectItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
+| [SMB-ConnectItaCat](http://aminet.net/comm/tcp/SMB-ConnectItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [SMBMounter](http://aminet.net/comm/net/SMBMounter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | 1.5 |
 | [SMSEngineerMUI](http://aminet.net/comm/tcp/SMSEngineerMUI.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 1.0.8pre |
 | [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-tcp-smsmastermui-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 1.0pre |
