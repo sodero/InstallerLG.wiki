@@ -253,7 +253,7 @@
 | [DoopsiDemo](http://aminet.net/game/edit/DoopsiDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-edit-doopsidemo-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-09-30</sub> | Unknown | 1.20 |
 | [Dopus511D](http://aminet.net/util/dopus/Dopus511D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511d-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511d-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#dev-c-dorkalize-average)</sup><br><sub>2026-12-16</sub> | Unknown | 0.91 |
+| [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#dev-c-dorkalize-average)</sup><br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 0.91 |
 | DosControl v4.0 | PASS<sup>[*](Notes-D#doscontrol-v4-0-syntax)</sup><br><sub>2026-12-13</sub> | N/A | N/A | N/A | Unknown |
 | DosControl v5.0f | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#doscontrol-v5-0f-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | DosControl v5.1c | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#doscontrol-v5-1c-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
