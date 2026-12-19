@@ -332,6 +332,10 @@ vbcc_bin_warpos/Install, InstallerLG d20775f. Both end alike with nothing instal
 
 vbcc_target_ppc-amigaos/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="vbcc_libs-average"></a>vbcc_libs · Average
+
+vbcc_target_ppc-amigaos/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="dev-c-vbcc_target_m68k-amiga-novice"></a>vbcc_target_m68k-amiga · Novice
 
 vbcc_target_m68k-amigaos/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
