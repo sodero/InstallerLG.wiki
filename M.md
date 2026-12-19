@@ -442,7 +442,7 @@
 | [muita](http://aminet.net/comm/bbs/muita.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-bbs-muita-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [muitoolkit-2.1](http://aminet.net/util/libs/muitoolkit-2.1.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 2.1 |
 | [muitoolkit](http://aminet.net/util/libs/muitoolkit.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 1.1 |
-| [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.3.2 |
+| [multipuzzle](http://aminet.net/game/think/multipuzzle.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.3.2 |
 | [mumo40](http://aminet.net/text/show/mumo40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [musiker_aw](http://aminet.net/mus/misc/musiker_aw.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown |
 | [mv-m132](http://aminet.net/comm/bbs/mv-m132.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-bbs-mv-m132-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.32 free |
