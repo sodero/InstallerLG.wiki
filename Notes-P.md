@@ -1006,6 +1006,10 @@ Pidgin-2.13.0r2/Install, InstallerLG d20775f. Both end alike with nothing instal
 
 PIL/Install_PIL, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="pil-average"></a>pil · Average
+
+PIL/Install_PIL, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-dtype-pinfo_hdtc-novice"></a>pinfo_hdtc · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
