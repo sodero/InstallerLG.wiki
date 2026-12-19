@@ -184,6 +184,10 @@ AE2_Patch3/AE251_AddOns/ArtEffect Install-Script, InstallerLG 43e727d. Both end 
 
 AE2_Patch3/AE251_AddOns/ArtEffect Install-Script, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="comm-mail-aemail230-average"></a>AEMail230 · Average
+
+aemail230/Install_AEMail, InstallerLG d108431. Both Installers stop at the same point and leave the same disk (the same 74 changes): both answer "Do you want to configure now?" with the script's default, "Yes, Configure Now", and then ask for the POP server, login name and the rest with empty answers, show "Is the following information correct for user AEMail_User_1?" with every field empty, and on the default "No, Enter Again" ask again, until the time limit. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="dev-basic-aep-syntax"></a>AEP · Syntax
 
 InstallAEP line 197: unterminated string in (tackon). The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
