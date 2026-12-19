@@ -290,7 +290,7 @@
 | StormDJ.OS3.1.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#stormdj-os3-1-1-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-S#stormdj-os3-1-1-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | StormDJ.OS3.1.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#stormdj-os3-1-2-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-S#stormdj-os3-1-2-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [StormMesa_Demos168K](http://aminet.net/util/libs/StormMesa_Demos168K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#util-libs-stormmesa_demos168k-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [StormMesa_Demos1PPC](http://aminet.net/util/libs/StormMesa_Demos1PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [StormMesa_Demos1PPC](http://aminet.net/util/libs/StormMesa_Demos1PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#util-libs-stormmesa_demos1ppc-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [StormMesa_Demos268K](http://aminet.net/util/libs/StormMesa_Demos268K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [StormMesa_Demos2PPC](http://aminet.net/util/libs/StormMesa_Demos2PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [StormMesa_Demos368K](http://aminet.net/util/libs/StormMesa_Demos368K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
