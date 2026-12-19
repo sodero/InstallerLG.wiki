@@ -344,6 +344,10 @@ BetaScan3_PL/BetaScan_v3_AmigaPL, InstallerLG de3896e. Both end alike with nothi
 
 BetaScan3_PL/BetaScan_v3_AmigaPL, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="driver-other-betascan3_pl-expert"></a>BetaScan3_PL · Expert
+
+BetaScan3_PL/BetaScan_v3_AmigaPL, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-irc-blackirc1-1pl-novice"></a>BlackIRC1.1PL · Novice
 
 blackirc1.1pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BlackIRC.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/BlackIRC.catalog (6424 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
