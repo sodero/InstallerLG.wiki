@@ -1480,6 +1480,10 @@ ARTM/Install_ARTM, InstallerLG 43e727d. The only differences are icons for a (co
 
 ARTM/Install_ARTM, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-moni-artm2_04-update"></a>ARTM2_04 · Update
+
+ARTM/Install_ARTM, InstallerLG 7128ffa. Both end alike with nothing installed.
+
 ### <a name="text-show-aread-novice"></a>ARead · Novice
 
 aread/Install, InstallerLG e90b872. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "ARead.guide" in line 31.".
