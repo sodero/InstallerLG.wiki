@@ -47,7 +47,7 @@
 | [PMU](http://aminet.net/misc/misc/PMU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-misc-pmu-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | freeware ,demo only, but you can |
 | [PManager](http://aminet.net/dev/misc/PManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#dev-misc-pmanager-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | 2.92 |
 | [PNG-Box](http://aminet.net/gfx/conv/PNG-Box.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [PNG_dt](http://aminet.net/util/dtype/PNG_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [POVAm040](http://aminet.net/gfx/3d/POVAm040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.02c (30-Nov-1997) |
 | [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 3.02c (30-Nov-1997) |
 | [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.02c (30-Nov-1997) |
