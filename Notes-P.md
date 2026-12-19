@@ -124,6 +124,10 @@ PGPgoesMUI104/Install_PGPgoesMUI, InstallerLG d20775f. The only differences are 
 
 PageStream_Filter/Install-Filter, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-dtp-pgsunifilter22-average"></a>PGSUniFilter22 · Average
+
+PageStream_Filter/Install-Filter, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-edit-pgs_compupd-novice"></a>PGS_CompUpd · Novice
 
 CompanionUpd/Update_Companion, InstallerLG 75ed5d2. Both end alike with nothing installed.
