@@ -1368,6 +1368,10 @@ MyMenu.Install, InstallerLG d4ad6bc. Both end alike and leave the same results. 
 
 MyMenu.Install, InstallerLG ddd9643. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-wb-mymenu-expert"></a>MyMenu · Expert
+
+MyMenu.Install, InstallerLG ddd9643. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-maxs-mag-ch_11-novice"></a>mAG-cH_11 · Novice
 
 mAGNUMcHAT/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
