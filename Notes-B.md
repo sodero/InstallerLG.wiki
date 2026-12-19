@@ -520,6 +520,10 @@ install, InstallerLG d20775f. The only differences are icons for a (copyfiles) d
 
 BootX/Install BootX, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 20.".
 
+### <a name="ftp-funet-fi-pub-amiga-fish-601-700-ff641-bootx-average"></a>BootX-ff641 · Average
+
+BootX/Install BootX, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 20.".
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-601-700-ff641-bootx-expert"></a>BootX-ff641 · Expert
 
 BootX/Install BootX, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 20.".
