@@ -172,6 +172,10 @@ PASS by the user's decision (2026-12-15, GitHub issue #79: "PASS with a note"). 
 
 Install Wordworth 7, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:Wordworth7/Wordworth.info (content 1185 -> 1167 bytes).
 
+### <a name="wordworth-v7-0-1998-digita-international-cr-fth-disk-1-of-4-novice"></a>Wordworth v7.0 1998 Digita International cr FTH Disk 1 of 4 · Novice
+
+Install Wordworth 7, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing the files of its first disk, the script asks with (askdisk) for its second disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="workbench-v3-1-rev-40-42-1994-commodore-beta-novice"></a>Workbench v3.1 rev 40.42 (1994)(Commodore)(beta) · Novice
 
 Both stop at the same point and leave the same disk, PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). On InstallerLG 3705439 both wait at the language step's disk request (line 4559) for the Locale floppy, which the rig has not got, and neither has changed anything. InstallerLG now wants a real disk there and no longer takes the LOCALE: assign for it, as Commodore's 44.10 (the user, 2026-12-15).
