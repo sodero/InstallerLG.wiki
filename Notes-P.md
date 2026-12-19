@@ -338,6 +338,10 @@ PhoneList/install-pl, InstallerLG 75ed5d2. Both end alike with nothing installed
 
 PhoneList/install-pl, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff862-phonelist-average"></a>PhoneList-ff862 · Average
+
+PhoneList/install-pl, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-show-photofolio1_2-novice"></a>PhotoFolio1_2 · Novice
 
 photofolio/Install-PhotoFolio, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
