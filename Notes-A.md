@@ -2694,6 +2694,10 @@ Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="mus-play-adplug_tnplug-expert"></a>adplug_tnplug · Expert
+
+Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-blank-adshdemo-novice"></a>adshdemo · Novice
 
 ADDemo/Install1/Install ADash, InstallerLG 65fa058. Both end alike and leave the same results.
