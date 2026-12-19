@@ -466,6 +466,10 @@ Scalos_PL/Instalacja, InstallerLG d20775f. The script copies into System:Locale/
 
 Scalos_Rename/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Rename.module" in line 54.".
 
+### <a name="util-wb-scalos_rename-average"></a>Scalos_Rename · Average
+
+Scalos_Rename/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Rename.module" in line 54.".
+
 ### <a name="driver-other-scantrax-novice"></a>ScanTrax · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed pkg:ScanTrax/ScanTrax/ScanTrax.info (content 3164 -> 3164 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
