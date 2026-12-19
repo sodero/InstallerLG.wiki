@@ -256,6 +256,10 @@ Both stop at the same point and leave the same results (the same 86 files and dr
 
 Both stop at the same point and leave the same results (the same 86 files and drawers; four icons differ only in the order of their tool types, which is not counted): the script asks with an (askbool) asking for a disk to format in the first floppy drive (Format, Back, default Back) and asks again after Back. The rig answers with the default, so both go round this question until the rig's timeout.
 
+### <a name="diavolo-backup-v1-9-expert"></a>Diavolo Backup v1.9 · Expert
+
+Install Diavolo, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B ?/copy.log.
+
 ### <a name="misc-edu-digiochmann09-novice"></a>DIGIOchmann09 · Novice
 
 OchmannInstall/Install DIGIOchmann, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
