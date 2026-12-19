@@ -736,6 +736,10 @@ MaxManagerDemo/Install/InstallMaxManager, InstallerLG d4ad6bc. Both end alike wi
 
 MaxManagerDemo/Install/InstallMaxManager, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="comm-maxs-maxmanagerdemo-expert"></a>MaxManagerDemo · Expert
+
+MaxManagerDemo/Install/InstallMaxManager, InstallerLG ddd9643. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-bbs-maxmanager-novice"></a>MaxManager · Novice
 
 MaxManager/Install/InstallMaxManager, InstallerLG 75ed5d2. Both end alike with nothing installed.
