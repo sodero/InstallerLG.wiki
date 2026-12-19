@@ -96,6 +96,10 @@ QuickStarter/Install QuickStarter, InstallerLG 43e727d. Both end alike with noth
 
 Quip/Install Quip, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:docs (dir ----rwed); only in A System:docs.info (564 bytes ----rw-d); only in A System:docs/Quip.guide (67518 bytes ----rwed); only in A System:docs/Quip.guide.info (841 bytes ----rwed); only in A System:S/Quip.dat (503526 bytes ----rwed); only in A System:S/quip.tab (14676 bytes ----rwed); only in A System:Utilities/Quip (43660 bytes ----rwed); only in A System:Utilities/Quip.info (1729 bytes ----rwed). Cause: line 2 of the script is (set @pretend 1). Commodore's Installer 43.3 ignores a set of @pretend (it keeps the mode itself) and installs for real; InstallerLG honours it, as the script asks, and runs the whole script in pretend mode, so it installs nothing. Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-09).
 
+### <a name="util-cli-quip7e-average"></a>quip7e · Average
+
+Quip/Install Quip, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-cnet-qwe_flut4-novice"></a>qwe_flut4 · Novice
 
 Flut!/Install_English, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Pfiles:Flut!" in line 155.".
