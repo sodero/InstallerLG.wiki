@@ -672,6 +672,10 @@ Gimp-2.6.11-beautify-0.5.3/Install, InstallerLG 43e727d. Both end alike with not
 
 Gimp-2.6.11-beautify-0.5.3/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="gimp-beautify-expert"></a>gimp-beautify · Expert
+
+Gimp-2.6.11-beautify-0.5.3/Install, InstallerLG d130bf7. Both end alike with nothing installed.
+
 ### <a name="gimp-color-plugins-novice"></a>gimp-color-plugins · Novice
 
 Gimp-2.6.11-color-plugins/Install, InstallerLG 43e727d. Both end alike with nothing installed.
