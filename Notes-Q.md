@@ -88,6 +88,10 @@ QScintilla-gpl-2.6/Install-OS4, InstallerLG d20775f. Both end alike with nothing
 
 Qt4.7-Minimal/Extras/qtdtimage/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "libqdt.so" in line 19.".
 
+### <a name="quarterback_src-novice"></a>quarterback_src · Novice
+
+quarterback_src/v6.01/Hard Drive Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing changed): the script raises the level from Novice to Average itself, asks for the destination drawer and whether to install the program (Yes), then asks with (askdisk) for its program disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="quickstarter-novice"></a>quickstarter · Novice
 
 QuickStarter/Install QuickStarter, InstallerLG 43e727d. Both end alike with nothing installed.

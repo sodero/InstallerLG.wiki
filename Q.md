@@ -35,7 +35,7 @@
 | [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#dev-lib-qscintilla2-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-Q#dev-lib-qscintilla2-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.6 |
 | qt-minimal | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-Q#qt-minimal-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | qt6demos | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| quarterback_src | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| quarterback_src | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-Q#quarterback_src-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | quickstarter | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-Q#quickstarter-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [quip7e](http://aminet.net/util/cli/quip7e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#util-cli-quip7e-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-Q#util-cli-quip7e-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-Q#misc-edu-quizzometro08b-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
