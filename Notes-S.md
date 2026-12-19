@@ -1222,6 +1222,10 @@ SFSMui/Install-SFSMui, InstallerLG d20775f. The only differences are icons for a
 
 SFTPHandler/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="sftphandler-average"></a>sftphandler · Average
+
+SFTPHandler/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="sfx-bin_20-novice"></a>sfx-bin_20 · Novice
 
 Commodore's Installer 44.10 stops at line 1122, "STRLEN: String argument expected" (Error not trapped). InstallerLG goes on to the end of the script; the unattended run timed out there, because a drawer window the script opens covers its last button. Counted as PASS: Commodore's Installer stops on an error and InstallerLG goes on (the user's decision, 2026-12-17).
