@@ -131,7 +131,7 @@
 | [Runner12](http://aminet.net/util/wb/Runner12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-wb-runner12-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-dir-rushpch2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [r](http://aminet.net/util/cli/r.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 3.11 |
-| [ra](http://aminet.net/util/libs/ra.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [ra](http://aminet.net/util/libs/ra.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [racer](http://aminet.net/game/race/racer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown |
 | [racer_up](http://aminet.net/game/race/racer_up.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#game-race-racer_up-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [rachmist](http://aminet.net/misc/math/rachmist.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 2.0 |
