@@ -425,7 +425,7 @@
 | [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-tcp-socklink100-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-tcp-socksproxy-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2.0 |
 | sodipodi | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-S#sodipodi-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [sofa](http://aminet.net/dev/lang/sofa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.2 |
+| [sofa](http://aminet.net/dev/lang/sofa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.2 |
 | [sokomond](http://aminet.net/game/think/sokomond.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [soliton200](http://aminet.net/game/think/soliton200.lha) | Unknown | Unknown | Unknown | Unknown | Unknown |
 | [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-sys-sort1_80-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
