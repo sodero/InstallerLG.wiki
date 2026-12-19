@@ -1942,6 +1942,10 @@ MUI-TransAmiga-Cfg Instal, InstallerLG 7c4dce4. Both end alike with nothing inst
 
 MUI-TransAmiga-Cfg Instal, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUITACfg.info" in line 17.".
 
+### <a name="comm-bbs-muita-expert"></a>muita · Expert
+
+MUI-TransAmiga-Cfg Instal, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUITACfg.info" in line 17.". The rig cancelled the request for volume "BBS" in both runs.
+
 ### <a name="text-show-mumo40-average"></a>mumo40 · Average
 
 MuchMore/Install_MuchMore, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
