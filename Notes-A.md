@@ -496,6 +496,10 @@ AE2_Patch3/AE251_AddOns/ArtEffect Install-Script, InstallerLG d108431. Both end 
 
 AE2_Patch3/AE251_AddOns/ArtEffect Install-Script, InstallerLG ddd9643. Both end alike with nothing installed. The rig cancelled the request for volume "ArtEffect" in Commodore's run.
 
+### <a name="gfx-arteff-ae2_patch3-pretend"></a>AE2_Patch3 · Pretend
+
+AE2_Patch3/AE251_AddOns/ArtEffect Install-Script, InstallerLG ddd9643. Both end alike with nothing installed. The rig cancelled the request for volume "ArtEffect" in Commodore's run.
+
 ### <a name="comm-mail-aemail230-novice"></a>AEMail230 · Novice
 
 aemail230/Install_AEMail, InstallerLG d130bf7. Both Installers stop at the same point and leave the same disk (the same 74 changes): both stay on the page that copies T:AEMfiles/AEMail.info to Work:AEMail until the time limit, with FS-UAE 3.0.5 and 3.2.35 alike. A lead, not checked: at Novice the icon's name comes from an askstring whose default, aem-iconname-dflt, is set only in the user configuration, so the copy may run with newname ".info". PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
