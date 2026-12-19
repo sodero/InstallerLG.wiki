@@ -412,7 +412,7 @@
 | skeinforge | PASS<sup>[*](Notes-S#skeinforge-syntax)</sup><br><sub>2026-12-15</sub> | N/A | N/A | N/A | Unknown |
 | [slipcall4](http://aminet.net/comm/tcp/slipcall4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 37.51 |
 | [smail2](http://aminet.net/comm/mail/smail2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-smail2-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#comm-mail-smail2-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-smailsr2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [smailsr2](http://aminet.net/comm/mail/smailsr2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-mail-smailsr2-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-S#comm-mail-smailsr2-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [smb2fs.i386-aros](http://aminet.net/disk/misc/smb2fs.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 53.10 |
 | [smb2fs.m68k-amigaos](http://aminet.net/disk/misc/smb2fs.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 53.10 |
 | [smb2fs.x86_64-aros](http://aminet.net/disk/misc/smb2fs.x86_64-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 53.10 |
