@@ -209,7 +209,7 @@
 | [trsi-dw2](http://aminet.net/comm/bbs/trsi-dw2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dw2-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dw2-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [trsi-fnews12](http://aminet.net/comm/misc/trsi-fnews12.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 1.2 |
 | [trsi-m34](http://aminet.net/comm/misc/trsi-m34.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-misc-trsi-m34-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#comm-misc-trsi-m34-average)</sup><br><sub>2026-12-19</sub> | Unknown | 3.4 |
-| [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [trsi-mcheck16](http://aminet.net/comm/bbs/trsi-mcheck16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-mcheck16-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [trsi-sam](http://aminet.net/mus/misc/trsi-sam.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#mus-misc-trsi-sam-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [trsivw69](http://aminet.net/util/virus/trsivw69.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 6.9 (24.03.1998) |
 | [trx2x.i386-aros](http://aminet.net/misc/emu/trx2x.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.2b3 |
