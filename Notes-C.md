@@ -1610,6 +1610,10 @@ Clipboard/Install, InstallerLG 2e47acd. Both end alike with nothing installed. C
 
 Clipboard/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-dopus-clipboard-expert"></a>clipboard · Expert
+
+Clipboard/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "clipboard.module" in line 149.".
+
 ### <a name="comm-cnet-cnet4demo-novice"></a>cnet4demo · Novice
 
 cnetdemo/InstallCNet_Dist, InstallerLG 7c4dce4. Both end alike and leave the same results.
