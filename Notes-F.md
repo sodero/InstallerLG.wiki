@@ -1316,6 +1316,10 @@ freeciv-2.3.3/Install, InstallerLG d20775f. Both end alike with nothing installe
 
 FreeDBMOS/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NList.mcc" in line 235.".
 
+### <a name="comm-tcp-freedbmos-expert"></a>freedbMOS · Expert
+
+FreeDBMOS/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NList.mcc" in line 235.".
+
 ### <a name="dev-e-frumsplugs11-novice"></a>frumSPlugs11 · Novice
 
 frumSPlugs/Install frumSPlugs, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "EModules:Plugins" in line 45.".
