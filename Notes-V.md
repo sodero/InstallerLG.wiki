@@ -348,6 +348,10 @@ vbcc_target_ppc-powerup/Install, InstallerLG d20775f. Both end alike with nothin
 
 vbcc_target_ppc-warpos/Install, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="dev-c-vbcc_target_ppc-warpos-average"></a>vbcc_target_ppc-warpos · Average
+
+vbcc_target_ppc-warpos/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="driver-other-vc-2_2-novice"></a>vc-2_2 · Novice
 
 Install_Software, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "vectorpar.h" in line 203.".
