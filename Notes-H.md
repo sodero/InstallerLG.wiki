@@ -252,6 +252,10 @@ HB_4.40/HB.install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 HB_4.40/HB.install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="comm-misc-homebank_sk-expert"></a>Homebank_SK · Expert
+
+HB_4.40/HB.install, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="humanoid-v1-0-novice"></a>Humanoid v1.0 · Novice
 
 Install-HUMANOID, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for its eighth disk, which the package does not include (the rig has the set's other disks); Commodore's asks again after every Proceed, InstallerLG's request waits, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
