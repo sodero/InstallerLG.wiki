@@ -560,6 +560,10 @@ MegaSearch1.01/Install, InstallerLG d20775f. The only differences are icons for 
 
 MegaView/Install MegaView, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff908-megaview-average"></a>MegaView-ff908 · Average
+
+MegaView/Install MegaView, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="megalosound-v1-35-average"></a>MegaloSound v1.35 · Average
 
 HDInstall, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:C/.info (2811 bytes ----rwed); only in B Work:Megalosound/Bonus/.info (35 bytes ----rwed); only in B Work:Megalosound/Extras/.info (30 bytes ----rwed); only in B Work:Megalosound/Samples/.info (26 bytes ----rwed).
