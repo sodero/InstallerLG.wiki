@@ -2658,6 +2658,10 @@ Amaya11.3.1/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Amaya11.3.1/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="amaya-explorative"></a>amaya · Explorative
+
+Amaya11.3.1/Install, InstallerLG 7128ffa. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-x11-amicygnix-base-novice"></a>amicygnix-base · Novice
 
 AmiCygnix-Base/Install, InstallerLG de3896e. Both end alike with nothing installed.
