@@ -84,6 +84,10 @@ NewInstaller1_7/Install, InstallerLG 75ed5d2. Both stop at the same point and le
 
 NewLibrarySet_V1.10/Install, InstallerLG d4ad6bc. PASS by design. BlitzLibs: and Blitz2: do not exist, so (expandpath) gives "" and both destinations are the script's own drawer: line 47 copies NLibs/#?.obj onto themselves. Commodore's Installer 43.3 stops there with "COPYFILES: Couldn't copy file "Chunky.obj""; InstallerLG leaves the files intact and goes on, so only it copies the next step, the four examples (.bb2 and .bb2.xtra), into the script's drawer. InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08). As in Action.
 
+### <a name="dev-blitz-newlibraryset-average"></a>NewLibrarySet · Average
+
+NewLibrarySet_V1.10/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:NewLibrarySet_V1.10/Chunky_Example.bb2 (1081 bytes ----rwed); only in B pkg:NewLibrarySet_V1.10/Chunky_Example.bb2.xtra (1210 bytes ----rwed); only in B pkg:NewLibrarySet_V1.10/Screen_Example_1.bb2 (1077 bytes ----rwed); only in B pkg:NewLibrarySet_V1.10/Screen_Example_1.bb2.xtra (1210 bytes ----rwed); only in B pkg:NewLibrarySet_V1.10/Screen_Example_2.bb2 (514 bytes ----rwed); only in B pkg:NewLibrarySet_V1.10/Screen_Example_2.bb2.xtra (1210 bytes ----rwed); only in B pkg:NewLibrarySet_V1.10/Window_Example.bb2 (1059 bytes ----rwed); only in B pkg:NewLibrarySet_V1.10/Window_Example.bb2.xtra (1210 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "Chunky.obj" in line 47.".
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff888-newlist-novice"></a>NewList-ff888 · Novice
 
 Commodore's Installer 44.10 refuses the script (line 17) and installs nothing. InstallerLG runs it and installs nl in C: with its settings in ENVARC:. Counted as PASS: Commodore's Installer refuses the script and InstallerLG installs (the user's decision, 2026-12-17).
