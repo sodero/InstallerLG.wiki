@@ -6,7 +6,7 @@
 | NOG2 - No Guru 2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [NS4NavBar4IB](http://aminet.net/comm/www/NS4NavBar4IB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-www-ns4navbar4ib-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
 | [NSDPatch43_20](http://aminet.net/disk/misc/NSDPatch43_20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 43.20 |
-| [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.90 |
+| [NSX_190U](http://aminet.net/game/misc/NSX_190U.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.90 |
 | [NameDay](http://aminet.net/util/misc/NameDay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 0.3b |
 | [NapalmPL](http://aminet.net/game/patch/NapalmPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#game-patch-napalmpl-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.11 |
 | Nauka Jazdy | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
