@@ -28,6 +28,10 @@ EDPatchDiskDeu/Install_ElasticDreams, InstallerLG de3896e. Both end alike with n
 
 EDPatchDiskDeu/Install_ElasticDreams, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="gfx-edit-edpatchdeu-expert"></a>EDPatchDeu · Expert
+
+EDPatchDiskDeu/Install_ElasticDreams, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:ElasticDreams" in line 63.".
+
 ### <a name="gfx-edit-edpatcheng-novice"></a>EDPatchEng · Novice
 
 EDPatchDiskEng/Install_ElasticDreams, InstallerLG de3896e. Both end alike with nothing installed.
