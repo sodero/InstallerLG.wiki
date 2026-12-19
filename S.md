@@ -217,7 +217,7 @@
 | [Snapper](http://aminet.net/util/misc/Snapper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | V1.0 |
 | [SnapshotF1GP](http://aminet.net/game/race/SnapshotF1GP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.1 |
 | Soft-Cat v2.03 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [SoftCinema](http://aminet.net/gfx/show/SoftCinema.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [SoftIEEE](http://aminet.net/util/libs/SoftIEEE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 40.7.1 |
 | [SolitonSpanish](http://aminet.net/game/think/SolitonSpanish.lha) | Unknown | Unknown | Unknown | Unknown | Unknown |
 | [Solohalma](http://aminet.net/game/wb/Solohalma.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 1.1 |
