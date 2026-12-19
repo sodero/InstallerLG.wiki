@@ -1530,6 +1530,10 @@ dfb/install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodo
 
 dfb/install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-maxs-dfbv13-expert"></a>dfbv13 · Expert
+
+dfb/install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 131.".
+
 ### <a name="disk-bakup-diavolo-novice"></a>diavolo · Novice
 
 Install Diavolo, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script runs Format on DF0: to make an emergency floppy, which the rig does not have, and tries again in its (until) loop; both show "Formatting disk..." each time round. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
