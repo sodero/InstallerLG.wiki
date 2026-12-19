@@ -15,7 +15,7 @@
 | EGS Spectrum Software 110-24 v6.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#egs-spectrum-software-110-24-v6-5-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | EGS-ImageFX | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [EGSA2410Classi](http://aminet.net/driver/video/EGSA2410Classi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#driver-video-egsa2410classi-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-E#driver-video-egsa2410classi-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Release 9 |
+| [EGSPlus](http://aminet.net/driver/video/EGSPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Release 9 |
 | [EGS_R3Logo](http://aminet.net/driver/video/EGS_R3Logo.lha) | Unknown<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ELSDemo](http://aminet.net/biz/misc/ELSDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#biz-misc-elsdemo-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | ENLAN-DFS v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#enlan-dfs-v2-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
