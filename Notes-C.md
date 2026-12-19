@@ -474,7 +474,7 @@ CanonStudio_Update_V2.21c/Install-CanonStudio, InstallerLG d20775f. Both end ali
 
 ### <a name="dev-misc-catedit1_2b-expert"></a>CatEdit1_2b · Expert
 
-CatEdit/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Libs/reqtools.library (content 43628 -> 46148 bytes).
+CatEdit/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Libs/reqtools.library (content 43628 -> 46148 bytes). Cause: Commodore's Installer 44.10 puts the package's older reqtools.library (38.1266) over the rig's newer one (38.1436), neither with a $VER; InstallerLG keeps the newer. Counted as PASS: 44.10's version bug, as CompactPlayer (2026-12-14) (issue #120).
 
 ### <a name="game-2play-catapults-average"></a>Catapults · Average
 
