@@ -58,7 +58,7 @@
 | [Login](http://aminet.net/comm/irc/Login.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Lorraine](http://aminet.net/misc/emu/Lorraine.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.6 (06.12.2026) |
 | Lorraine.MorphOS.1.5-14112026 | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
+| [LotanLibs](http://aminet.net/dev/blitz/LotanLibs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#dev-blitz-lotanlibs-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [LotsaBlankers](http://aminet.net/util/blank/LotsaBlankers.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | v1.04 |
 | [LottoPL](http://aminet.net/misc/misc/LottoPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 (10.2000) |
 | [LottoV2](http://aminet.net/misc/misc/LottoV2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2.01 |
