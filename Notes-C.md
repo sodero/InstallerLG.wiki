@@ -1652,7 +1652,7 @@ clidt/Install, InstallerLG 3705439. Both finish (rc 0); only InstallerLG install
 
 ### <a name="util-dtype-clidt_39-4-expert"></a>clidt_39.4 · Expert
 
-clidt/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Classes/DataTypes/cli.datatype (2648 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "cli.datatype.rev" in line 142.".
+clidt/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Classes/DataTypes/cli.datatype (2648 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "cli.datatype.rev" in line 142.". Cause, as at Average: 44.10's (copylib) skips cli.datatype, which has no $VER and its RomTag at 2544 of 2648 bytes; InstallerLG installs it. Counted as PASS (issue #83: "PASS with a note."; issue #121).
 
 ### <a name="util-dopus-clipboard-novice"></a>clipboard · Novice
 
