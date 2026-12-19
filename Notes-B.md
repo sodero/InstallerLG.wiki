@@ -756,6 +756,10 @@ Install English, InstallerLG d20775f. The only differences are icons for a (copy
 
 Blobwars Update/BlobwarsUpdater, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Ask Question: Result was "Abort".".
 
+### <a name="blobwars_upd-expert"></a>blobwars_upd · Expert
+
+Blobwars Update/BlobwarsUpdater, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Ask Question: Result was "Abort".".
+
 ### <a name="misc-math-bluepol-novice"></a>bluepol · Novice
 
 BluePolygon/Install, InstallerLG 75ed5d2. The script copies into System:Locale/Catalogs/ÃeÓtina, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "BluePolygon.catalog" in line 74.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/ÃeÓtina (dir ----rwed); only in B System:Locale/Catalogs/ÃeÓtina/BluePolygon.catalog (550 bytes ----rwed); only in B Work:BluePolygon/Algo (dir ----rwed); only in B Work:BluePolygon/Algo.info (2811 bytes ----rwed); only in B Work:BluePolygon/Algo/PolEval.i (5477 bytes ----rwed); only in B Work:BluePolygon/Samples (dir ----rwed); only in B Work:BluePolygon/Samples.info (2811 bytes ----rwed); only in B Work:BluePolygon/Samples/Czech Republic (1104 bytes ----rwed); only in B Work:BluePolygon/Samples/Sample 1 (32 bytes ----rwed); only in B Work:BluePolygon/Samples/Sample 2 (40 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
