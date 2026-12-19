@@ -34,7 +34,7 @@
 | Video Backup System v3.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Video Toaster v4.04 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-V#video-toaster-v4-04-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Video Toaster v4.3 Bundle Pack | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.0 |
+| [VideoArchiv_20](http://aminet.net/biz/dbase/VideoArchiv_20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.0 |
 | VideoBackupSystem | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [VideoMaxe-ff940](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff940/VideoMaxe.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-V#ftp-funet-fi-pub-amiga-fish-901-1000-ff940-videomaxe-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [VideoMaxe446](http://aminet.net/biz/dbase/VideoMaxe446.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#biz-dbase-videomaxe446-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | Unknown |
