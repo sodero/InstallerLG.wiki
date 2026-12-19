@@ -3384,10 +3384,6 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
-### <a name="util-dtype-ascii_hdtc-expert"></a>ascii_hdtc · Expert
-
-ascii_hdtc/DT-Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Developer/C (dir ----rwed); only in B System:Developer/C.info (2811 bytes ----rwed); only in B System:Developer/C/Include (dir ----rwed); only in B System:Developer/C/Include/Datatypes (dir ----rwed); only in B System:Developer/C/Include/Datatypes/asciiclass.h (804 bytes ----rwed).
-
 ### <a name="util-libs-asl_v42-0-average"></a>asl_v42.0 · Average
 
 asl_v42.0/Install/Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Prefs/.info (2811 bytes ----rwed); only in B RAM:T/ZMJ5AI.0000 (0 bytes ----rw-d); only in A RAM:T/ZZY1AI.0000 (0 bytes ----rw-d). Cause: Commodore's Installer names the icon of a (copyfiles) destination as the destination is written, a file named .info (System:Prefs/.info); the RAM:T files are temporary files of each run. Counted as PASS: a .info is never a valid icon (the user, 2026-12-14; 2026-12-16).
