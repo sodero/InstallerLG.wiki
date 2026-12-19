@@ -637,3 +637,7 @@ Install TurboText 2.0, InstallerLG d20775f. Both end alike with nothing installe
 ### <a name="mus-play-tunenet_xmp-novice"></a>tunenet_xmp · Novice
 
 xmp-tnplug/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="mus-play-tunenet_xmp-average"></a>tunenet_xmp · Average
+
+xmp-tnplug/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
