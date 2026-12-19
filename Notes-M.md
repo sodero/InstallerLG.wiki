@@ -1806,6 +1806,10 @@ mui36loc/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 mui36loc/Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="dev-mui-mui36loc-expert"></a>mui36loc · Expert
+
+mui36loc/Install, InstallerLG fcdba66. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mui36loc-explorative"></a>mui36loc · Explorative
 
 mui36loc/Install, InstallerLG ddd9643. Both end alike with nothing installed.
