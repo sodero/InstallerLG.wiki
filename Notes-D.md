@@ -340,6 +340,10 @@ DMS2HD_PL/Instalacja, InstallerLG 75ed5d2. Both end alike with nothing installed
 
 DMS2HD_PL/Instalacja, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-arc-dms2hd_pl-expert"></a>DMS2HD_PL · Expert
+
+DMS2HD_PL/Instalacja, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-arc-dmsii_v1-0-novice"></a>DMSII_V1.0 · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":DMSII/DMSII" in line 81.".
