@@ -891,3 +891,7 @@ exfatfs-53.15/Install, InstallerLG 75ed5d2. The script copies into System:Docume
 ### <a name="exodus_patch-novice"></a>exodus_patch · Novice
 
 exodus_patch/Exodus_AmigaOS4_Patch_Installer, InstallerLG 43e727d. Both end alike with nothing installed.
+
+### <a name="exodus_patch-average"></a>exodus_patch · Average
+
+exodus_patch/Exodus_AmigaOS4_Patch_Installer, InstallerLG d20775f. Both end alike with nothing installed.
