@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-19 21:12</title>
-<desc id="d">Novice: 4,787 PASS, 0 FAIL, 17 N/A, 263 Unknown. Average: 4,505 PASS, 0 FAIL, 15 N/A, 547 Unknown. Expert: 2,532 PASS, 1 FAIL, 15 N/A, 2,519 Unknown. Explorative: 210 PASS, 0 FAIL, 0 N/A, 4,857 Unknown. Update: 25 PASS, 0 FAIL, 0 N/A, 5,042 Unknown. Pretend: 22 PASS, 0 FAIL, 0 N/A, 5,045 Unknown. 175 tests/h (up from 154), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-19 21:11.</desc>
+<desc id="d">Novice: 4,787 PASS, 0 FAIL, 17 N/A, 263 Unknown. Average: 4,505 PASS, 0 FAIL, 15 N/A, 547 Unknown. Expert: 2,532 PASS, 1 FAIL, 15 N/A, 2,519 Unknown. Explorative: 210 PASS, 0 FAIL, 0 N/A, 4,857 Unknown. Update: 26 PASS, 0 FAIL, 0 N/A, 5,041 Unknown. Pretend: 22 PASS, 0 FAIL, 0 N/A, 5,045 Unknown. 175 tests/h (up from 154), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-19 21:12.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -81,11 +81,11 @@
 <text x="20" y="314.5" font-size="13" class="ink">Update</text>
 <rect x="116.0" y="296" width="2.0" height="28" rx="1.0" class="PASS"/>
 <rect x="120.0" y="296" width="321.0" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="128.0" y="314.5" font-size="12" font-weight="600" class="num on-UNKNOWN">>99%</text>
-<text x="520" y="314.5" font-size="13" text-anchor="end" class="num ink">25</text>
+<text x="128.0" y="314.5" font-size="12" font-weight="600" class="num on-UNKNOWN">99%</text>
+<text x="520" y="314.5" font-size="13" text-anchor="end" class="num ink">26</text>
 <text x="593" y="314.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="663" y="314.5" font-size="13" text-anchor="end" class="num ink2">0</text>
-<text x="760" y="314.5" font-size="13" text-anchor="end" class="num ink">5,042</text>
+<text x="760" y="314.5" font-size="13" text-anchor="end" class="num ink">5,041</text>
 <text x="20" y="358.5" font-size="13" class="ink">Pretend</text>
 <rect x="116.0" y="340" width="2.0" height="28" rx="1.0" class="PASS"/>
 <rect x="120.0" y="340" width="321.0" height="28" rx="4.0" class="UNKNOWN"/>
