@@ -820,6 +820,10 @@ gblanker/Install, InstallerLG 236e30a. Both end alike with nothing installed.
 
 AGPrefs/Install_AGPrefs, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="text-hyper-agprefs-pretend"></a>AGPrefs · Pretend
+
+AGPrefs/Install_AGPrefs, InstallerLG 236e30a. Both end alike with nothing installed.
+
 ### <a name="comm-misc-ahp_2-2-novice"></a>AHP_2.2 · Novice
 
 ahp_2.2/ahp/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYLIB: Can't open file "AHP_v2.1:Libs/reqtools.library" in line 92.".
