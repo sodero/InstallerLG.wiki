@@ -80,7 +80,7 @@
 | PageStream 3 v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | PageStream 3 v1.0a | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | PageStream 3 v3.0h - Update Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| PageStream 3 v3.0i | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| PageStream 3 v3.0i | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | PageStream 3 v3.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown |
 | PageStream v2.2 Hot Links | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Pagesetter III v3.1 1992 Gold Disk Inc. AGA Disk 3 of 3 Install | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
