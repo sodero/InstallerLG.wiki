@@ -826,6 +826,10 @@ SCSI-Install, InstallerLG 75ed5d2. Both stop at the same point and leave the sam
 
 Zip-Install, InstallerLG 75ed5d2. Both stop at the same point with nothing installed: the script asks for the name of the SCSI device (the rig has no Squirrel interface), the rig answers with Proceed and the default, which is empty, and the script asks again, in both Installers, until the rig's timeout (200 s). Counted as PASS: both stop at the same point, in the same loop (the user, 2026-12-10 and 2026-12-13).
 
+### <a name="misc-misc-srpskiwbupd11-average"></a>SrpskiWBUpd11 · Average
+
+SrpskiWBUpd11/InstallSrpskiWBUpd11, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A System:Storage/Keymaps/USA (dir ----rwed); only in A System:Storage/Keymaps/USA/New (dir ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U (1588 bytes ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U_8859-2 (1596 bytes ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U_CP1250 (1596 bytes ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U_CP852 (1596 bytes ----rwed); only in A System:Storage/Keymaps/USA/Old (dir ----rwed); only in A System:Storage/Keymaps/USA/Old/srpski_U (1588 bytes ----rwed); only in A System:Storage/Keymaps/USA/Old/srpski_U_8859-2 (1632 bytes ----rwed); and 2 more. Commodore's log ends with "COPYFILES: Tried to create drawer over file "GB" in line 185.".
+
 ### <a name="biz-spread-staram_plan881-novice"></a>StarAm_Plan881 · Novice
 
 StarAm Plan/Installieren, InstallerLG 994aa38. Both end alike with nothing installed.
