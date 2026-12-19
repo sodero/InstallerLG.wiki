@@ -1,7 +1,7 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
 | [YAG_Genesis](http://aminet.net/misc/emu/YAG_Genesis.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#misc-emu-yag_genesis-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-Y#misc-emu-yag_genesis-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
-| [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.3.5 |
+| [YAM13_5](http://aminet.net/comm/yam/YAM13_5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-Y#comm-yam-yam13_5-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.3.5 |
 | [YAM20](http://aminet.net/comm/yam/YAM20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.0 (Release 2) |
 | [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.9p1 |
 | [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.9p1 |
