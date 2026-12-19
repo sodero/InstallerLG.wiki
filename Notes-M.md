@@ -1304,6 +1304,10 @@ mAGNUMcHAT/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. 
 
 mAGNUMcHAT/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-maxs-mag-ch_11-expert"></a>mAG-cH_11 · Expert
+
+mAGNUMcHAT/Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "BBS" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-news-mnews1-4b_rel3-novice"></a>mNews1.4b_rel3 · Novice
 
 mNews/Install/install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "mNews" in line 54.".
