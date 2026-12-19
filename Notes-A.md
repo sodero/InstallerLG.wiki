@@ -2162,6 +2162,10 @@ AWEBmailtoYAM/Install, InstallerLG 0092bb1. Both end alike with nothing installe
 
 AWEBmailtoYAM/Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-tcp-awebmailtoyam-explorative"></a>AWEBmailtoYAM · Explorative
+
+AWEBmailtoYAM/Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-www-awebmailtoyam-novice"></a>AWEBmailtoYAM · Novice
 
 AWEBmailtoYAM/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
