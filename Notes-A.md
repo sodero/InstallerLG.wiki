@@ -1520,6 +1520,10 @@ APrint/Install_Eng, InstallerLG ddd9643. The script copies into System:Libs/comp
 
 APrint/Install_Eng, InstallerLG 7128ffa. The script copies into System:Libs/compressors, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "xpkENCO.library" in line 67.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/compressors (dir ----rwed); only in B System:Libs/compressors/xpkENCO.library (1216 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="biz-dbase-aprint3-2-pretend"></a>APrint3.2 · Pretend
+
+APrint/Install_Eng, InstallerLG 7128ffa. The script copies into System:Libs/compressors, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "xpkENCO.library" in line 67.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/compressors (dir ----rwed); only in B System:Libs/compressors/xpkENCO.library (1216 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="util-misc-arc32-update"></a>ARC32 · Update
 
 ARC/Install/Install_ARC, InstallerLG 7128ffa. Both end alike with nothing installed.
