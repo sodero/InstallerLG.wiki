@@ -212,6 +212,10 @@ PackIt/Install_PackIt, InstallerLG 7c4dce4. Both end alike and leave the same re
 
 Install-Effects, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="pagestream-3-gary-s-effects-average"></a>PageStream 3 - Gary's Effects · Average
+
+Install-Effects, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="pagestream-3-jpeg-filter-v1-0-novice"></a>PageStream 3 - JPEG Filter v1.0 · Novice
 
 Install-JPEG, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
