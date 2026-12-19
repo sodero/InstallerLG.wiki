@@ -1030,6 +1030,10 @@ Install-Studio, InstallerLG d20775f. Both Installers stop at the same point (22%
 
 Install-Studio, InstallerLG d20775f. Both Installers stop at the same point (22% done) and leave the disk as it was: a program the script starts asks for a serial number and waits for its user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="studio-professional-v2-08-novice"></a>Studio Professional v2.08 · Novice
+
+Install-Studio, InstallerLG d20775f. Both Installers stop at the same point (22% done) and leave the disk as it was: a program the script starts asks for a serial number and waits for its user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="driver-print-studioup213-ii-novice"></a>StudioUp213-II · Novice
 
 StudioV2.13_Part_II/Install-StudioUpdate, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StudioDisk_1:lx" in line 332.".
