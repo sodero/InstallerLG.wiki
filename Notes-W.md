@@ -62,7 +62,7 @@ RAM:T/Warden.log differs in content (same size): Warden, started by the script, 
 
 ### <a name="util-cdity-warden-average"></a>Warden · Average
 
-Warden/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed RAM:T/Warden.log (content 158 -> 158 bytes).
+Warden/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed RAM:T/Warden.log (content 158 -> 158 bytes). Cause, as at Novice: RAM:T/Warden.log is written by Warden, which the script starts (the same size, other content; two runs of Commodore's Installer differ the same way), not a file the script installs. Counted as PASS: files written by programs (issue #121).
 
 ### <a name="game-role-warhammer-novice"></a>Warhammer · Novice
 
