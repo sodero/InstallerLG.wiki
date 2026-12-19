@@ -1494,6 +1494,10 @@ DEU/Install_DEU, InstallerLG 0092bb1. Both end alike with nothing installed. Com
 
 DEU/Install_DEU, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="game-shoot-deu-expert"></a>deu · Expert
+
+DEU/Install_DEU, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-show-devedie-novice"></a>devedie · Novice
 
 devedie/devedie.install, InstallerLG 7373e1d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "mossys:prefs/muigfx/" in line 93.".
