@@ -778,7 +778,7 @@ INSTALL-MaxonC++, InstallerLG d20775f. Both finish (rc 0) but leave different re
 
 ### <a name="maxon-c-v1-01-6-expert"></a>Maxon C++ v1.01.6 · Expert
 
-INSTALL-MaxonC++, InstallerLG ddd9643. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/rct.library (88292 bytes ----rwed); only in B System:S/MaxonC++.config (859 bytes ----rwed); only in B System:S/rctfiler.conf (582 bytes ----rwed); changed System:S/user-startup (content 896 -> 974 bytes); only in A Work:.info (2811 bytes ----rwed); only in B Work:AREXX (dir ----rwed); only in B Work:AREXX.info (2811 bytes ----rwed); only in B Work:AREXX/CmdShell.ed (1781 bytes ----rwed); only in B Work:AREXX/loadall.ed (497 bytes ----rwed); only in B Work:AREXX/StripCom.ed (96 bytes ----rwed); and 587 more. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 160.".
+The package's install script, InstallerLG ddd9643. As at Novice and Average: the script sets variables of its own named with @; Commodore's Installer 44.10 stops there ("Can't change type of an '@' symbol", line 160) and installs nothing, InstallerLG installs everything: 596 entries differ (597 at Average), among them changed System:S/user-startup, and Work:.info only in A, an icon named .info that Commodore's Installer writes for a (copyfiles) destination. PASS under the rule for a script that changes the type of an @ variable, which Commodore's Installer refuses (the user, 2026-12-12 and 2026-12-13), and under the rule that a .info is never a valid icon (the user, 2026-12-14).
 
 ### <a name="maxon-cinema-4d-professional-v2-1-demo-1995-maxon-computer-novice"></a>Maxon Cinema 4D Professional v2.1 (demo) (1995)(MAXON Computer) · Novice
 
