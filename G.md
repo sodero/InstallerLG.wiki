@@ -124,7 +124,7 @@
 | [gdb-bin](http://aminet.net/dev/gg/gdb-bin.lha) | Unknown<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | 4.16 |
 | [gendemo104](http://aminet.net/comm/tcp/gendemo104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | Unknown |
 | [getit](http://aminet.net/comm/tcp/getit.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 4.9 |
-| [gfront11](http://aminet.net/dev/gui/gfront11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-gui-gfront11-novice)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#dev-gui-gfront11-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
+| [gfront11](http://aminet.net/dev/gui/gfront11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#dev-gui-gfront11-novice)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#dev-gui-gfront11-average)</sup><br><sub>2026-12-19</sub> | PASS<sup>[*](Notes-G#dev-gui-gfront11-expert)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [gfront12](http://aminet.net/dev/gui/gfront12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-G#dev-gui-gfront12-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown | 1.2 |
 | gfxbench2d | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gfxbench2d-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-dtp-ghostscriptinstaller-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown | 1.13 |
