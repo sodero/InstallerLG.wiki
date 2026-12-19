@@ -35,7 +35,7 @@
 | [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 1.0 |
 | [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_morph3d_ppc-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#util-libs-sm_morph3d_ppc-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_olympic_68k-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.0 |
-| [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_olympic_ppc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.0 |
+| [SM_Olympic_PPC](http://aminet.net/util/libs/SM_Olympic_PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_olympic_ppc-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#util-libs-sm_olympic_ppc-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [SM_Wave_68k](http://aminet.net/util/libs/SM_Wave_68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_wave_68k-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.0 |
 | [SM_Wave_PPC](http://aminet.net/util/libs/SM_Wave_PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_wave_ppc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.0 |
 | [SMenu11](http://aminet.net/util/cdity/SMenu11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | Unknown |
