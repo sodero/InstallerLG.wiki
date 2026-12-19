@@ -1196,7 +1196,7 @@ Install Accounts, InstallerLG d20775f. The differences are the ones of the Novic
 
 ### <a name="alpha-accounts-v1-1-explorative"></a>Alpha Accounts v1.1 · Explorative
 
-Install Accounts, InstallerLG ddd9643. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore.info (2811 bytes ----rwed); only in B System:Explore/Alpha Accounts (dir ----rwed); only in B System:Explore/Alpha Accounts.info (2811 bytes ----rwed); only in B System:Explore/Alpha Accounts/Accounts (41508 bytes ----rwed); only in B System:Explore/Alpha Accounts/Accounts.info (450 bytes ----rw-d); only in B System:Explore/Alpha Accounts/Budget_Data (dir ----rwed); only in B System:Explore/Alpha Accounts/Budget_Data/Demo-Budget (9479 bytes ----rwed). Commodore's log ends with "SET: Can't change type of an '@' symbol in line 28.".
+The run's script, InstallerLG ddd9643, with the seed's answers. Commodore's Installer 44.10 stops early, at the script's (set) of an @ variable without a value, which it refuses ("Can't change type of an '@' symbol"), before anything is installed. InstallerLG has no such check and goes on: only in B is the program and its demo data, 7 entries in all, under the drawer the seed picked (System:Explore). The same cause as the Novice cell. PASS under the rule for a script that changes the type of an @ variable, which Commodore's Installer refuses (the user, 2026-12-12; for Explorative rows, 2026-12-19, issue #134).
 
 ### <a name="alpha-sound-v1-1-novice"></a>Alpha Sound v1.1 · Novice
 
