@@ -124,6 +124,10 @@ Debug_Update/InstallPatch, InstallerLG e90b872. Both end alike with nothing inst
 
 Debug_Update/InstallPatch, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="gfx-misc-cdg001-expert"></a>CDG001 · Expert
+
+Debug_Update/InstallPatch, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="disk-cdrom-cdvdfs-novice"></a>CDVDFS · Novice
 
 Commodore's Installer stops at line 511, the (copyfiles) of the character set tables to "SYS:Libs/Charsets/", with "Couldn't create directory" and "Error not Trapped!!!", so it installs nothing after it (C/cdrom, cdcontrol, checkcd, L/cdrom-handler, Devs/DOSDrivers/CD0, the guide). InstallerLG creates the drawer and finishes. The user (2026-12-07): InstallerLG creating a destination drawer Commodore's Installer fails on is PASS with a note.
