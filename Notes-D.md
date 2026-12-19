@@ -484,6 +484,10 @@ opus56norsk/Install Norsk, InstallerLG 7c4dce4. Both end alike with nothing inst
 
 opus56norsk/Install Norsk, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-dopus-dopus56norsk-expert"></a>DOpus56Norsk · Expert
+
+opus56norsk/Install Norsk, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-dopus-dopus56pl-novice"></a>DOpus56PL · Novice
 
 opus56pl/Zainstaluj, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
