@@ -62,6 +62,10 @@ RadeonGL/Install, InstallerLG 9493985. Both end alike with nothing installed. Co
 
 Install_HD, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rashumon_Installer:Rashumon_Drawer" in line 47.".
 
+### <a name="text-dtp-rashumon3demo-average"></a>Rashumon3Demo · Average
+
+Install_HD, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rashumon_Installer:Rashumon_Drawer" in line 47.".
+
 ### <a name="text-bfont-rattyfont-novice"></a>RattyFont · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); changed System:Fonts/RattyM.font (content 1304 -> 1304 bytes; known: the same font sizes in another order); changed System:Fonts/RattyP.font (content 1304 -> 1304 bytes; known: the same font sizes in another order).
