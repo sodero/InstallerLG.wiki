@@ -610,6 +610,10 @@ titlebar_ic/Install, InstallerLG d20775f. Both finish (rc 0) but leave different
 
 TopApp/Install TopApp, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="topapp-average"></a>topapp · Average
+
+TopApp/Install TopApp, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="touchdevice-novice"></a>touchdevice · Novice
 
 TouchDevice/Install, InstallerLG 43e727d. The script copies into System:Devs/USB, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "egalaxtouch.usbfd" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Devs/Touch/egalax.touch (17436 bytes ----rwed); only in B System:Devs/Touch/hid.touch (17616 bytes ----rwed); only in B System:Devs/Touch/itm.touch (17164 bytes ----rwed); only in B System:Devs/Touch/waveshare.touch (17080 bytes ----rwed); only in B System:Devs/USB (dir ----rwed); only in B System:Devs/USB/fd (dir ----rwed); only in B System:Devs/USB/fd/egalaxtouch.usbfd (27112 bytes ----rwed); only in B System:Devs/USB/fd/hidtouch.usbfd (61820 bytes ----rwed); only in B System:Devs/USB/fd/itmtouch.usbfd (27020 bytes ----rwed); only in B System:Devs/USB/fd/wavesharetouch.usbfd (27052 bytes ----rwed); and 13 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
