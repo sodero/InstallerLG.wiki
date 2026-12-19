@@ -24,6 +24,10 @@ Install-Oberon lines 15-21: one (set) of several names and values, with a stray 
 
 Install-Oberon lines 15-21: one (set) of several names and values, with a stray character after its first name, so the names and values are out of step and a value stands where a name must be; InstallerLG rejects the statement (it reports line 21). Commodore's Installer 44.10 stops at the same statement when run ("SET: Symbol name expected in line 16", the test machine). Neither installer can run the script; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-14).
 
+### <a name="util-arc-objarc14usr-average"></a>ObjArc14usr · Average
+
+ObjectArchive/Install-ObjectArchive, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="octamed-soundstudio-v1-00-novice"></a>OctaMED SoundStudio v1.00 · Novice
 
 Not judged: the run of 2026-12-13 17:1x started A and B from different systems (the rig's test copy of AmigaOS 3.9 was being changed); its FAIL is withdrawn and the row is queued for a rerun.
