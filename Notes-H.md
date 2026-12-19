@@ -656,6 +656,10 @@ httpproxy/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. C
 
 httpproxy/Install, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-tcp-httpproxy-0_14-expert"></a>httpproxy-0_14 · Expert
+
+httpproxy/Install, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="dev-cross-hypass10-novice"></a>hypass10 · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
