@@ -384,7 +384,7 @@
 | [Action1_0](http://aminet.net/util/cli/Action1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#util-cli-action1_0-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [Action](http://aminet.net/util/misc/Action.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-misc-action-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#util-misc-action-average)</sup><br><sub>2026-12-15</sub> | Unknown | 1.0 |
 | [Activity](http://aminet.net/util/cdity/Activity.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-cdity-activity-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#util-cdity-activity-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
-| [Acuario](http://aminet.net/util/blank/Acuario.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.75b |
+| [Acuario](http://aminet.net/util/blank/Acuario.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 1.75b |
 | [Adagisv41_bin](http://aminet.net/util/misc/Adagisv41_bin.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-29</sub> | Unknown | 4.1 |
 | [Address](http://aminet.net/biz/dbase/Address.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-20</sub> | Unknown | 1.0 |
 | [Adom_020](http://aminet.net/game/role/Adom_020.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-28</sub> | Unknown | 0.9.9 Gamma 10 68020 |
