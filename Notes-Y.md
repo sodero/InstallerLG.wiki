@@ -83,3 +83,7 @@ YamExpansion/InstallEng, InstallerLG d20775f. Both end alike and leave the same 
 ### <a name="comm-mail-yuadmin-novice"></a>yuadmin · Novice
 
 YUAdmin/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "YUAdmin" in line 46.".
+
+### <a name="comm-mail-yuadmin-average"></a>yuadmin · Average
+
+YUAdmin/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "YUAdmin" in line 46.".
