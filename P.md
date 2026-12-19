@@ -18,7 +18,7 @@
 | [PC-TaskPatch44](http://aminet.net/misc/emu/PC-TaskPatch44.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PC2Am308](http://aminet.net/comm/misc/PC2Am308.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-misc-pc2am308-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [PCCardInfo](http://aminet.net/util/misc/PCCardInfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.2 |
-| [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 44.3 |
+| [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 44.3 |
 | [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | 43.14a |
 | [PCall175](http://aminet.net/comm/misc/PCall175.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | PCx - The Professional x86 Emulator v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#pcx-the-professional-x86-emulator-v1-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
