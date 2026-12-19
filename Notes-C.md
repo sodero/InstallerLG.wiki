@@ -772,6 +772,10 @@ ColourSetter/Install_ColourSetter, InstallerLG d4ad6bc. Both end alike with noth
 
 ColourSetter/Install_ColourSetter, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-wb-coloursetter-expert"></a>ColourSetter · Expert
+
+ColourSetter/Install_ColourSetter, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "ColourSetter" in line 36.".
+
 ### <a name="communications-unlimited-v1-0-average"></a>Communications Unlimited v1.0 · Average
 
 Installation, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Fonts/.info; System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
