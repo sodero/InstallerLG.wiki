@@ -822,6 +822,10 @@ PLone/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different resul
 
 TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins and Plugins/data in the package's drawer and copy the plugin there; same results (the rig compares the package drawer too).
 
+### <a name="mus-play-pmd_tnplug-average"></a>pmd_tnplug · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-dtype-pnm_dt-novice"></a>pnm_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/PNM ASCII.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/PNM Binary.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
