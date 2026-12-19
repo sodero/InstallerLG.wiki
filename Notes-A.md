@@ -372,6 +372,10 @@ Install_ADMail, InstallerLG d108431. The script copies into Work:Explore New, a 
 
 Install_ADMail, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ADMail.config" in line 353.". The rig cancelled the request for volume "USR" in both runs.
 
+### <a name="comm-mail-admail-pretend"></a>ADMail · Pretend
+
+Install_ADMail, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ENV:ADMail.config" in line 309.".
+
 ### <a name="util-pack-adpcm_package-update"></a>ADPCM_Package · Update
 
 FP_ADPCM/ADPCM_DT/Install, InstallerLG ddd9643. Both end alike with nothing installed.
