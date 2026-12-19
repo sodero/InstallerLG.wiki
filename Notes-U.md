@@ -200,6 +200,10 @@ Upl/Upl_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Com
 
 User-Editor/INSTALL, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 28: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="comm-bbs-usered13-average"></a>usered13 · Average
+
+User-Editor/INSTALL, InstallerLG d20775f. Commodore's Installer ran the script with line 28: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "UserEditor.info" in line 156.".
+
 ### <a name="comm-mebbs-userid201-novice"></a>userid201 · Novice
 
 UserID/Install_UserID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:UserID" in line 228.".
