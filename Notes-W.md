@@ -88,6 +88,10 @@ WebView/WebView_Install, InstallerLG d20775f. The only differences are icons for
 
 Both write System:Prefs/Env-Archive/OpenURL.prefs and ENV:OpenURL.prefs, and the two differ in 3 bytes. Two runs of Commodore's Installer differ the same way, so the bytes come from the OpenURL prefs program the script runs, not from the Installer.
 
+### <a name="comm-tcp-webvision22a-average"></a>WebVision22a · Average
+
+WebVision/Install WebVision, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/OpenURL.prefs (content 4758 -> 4758 bytes); changed ENV:OpenURL.prefs (content 4758 -> 4758 bytes).
+
 ### <a name="comm-bbs-werbemakerv2-novice"></a>WerbemakerV2 · Novice
 
 werbe-maker_Installer, InstallerLG de3896e. Both end alike and leave the same results.
