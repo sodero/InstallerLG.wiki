@@ -2650,6 +2650,10 @@ abt_install, InstallerLG 3705439. Both end alike with nothing installed.
 
 abt_install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Ami-Back Tools:Libs2.0/amigaguide.library" in line 23.".
 
+### <a name="util-app-acces1-11b-novice"></a>acces1-11B · Novice
+
+Acces Denide 1.11B/Install Acces Denide_eng, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: a program the script runs after copying asks for a root login and a password, and after the driver's OK with empty fields shows its unregistered-version requester and asks again, in the same loop under both Installers. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="disk-cdrom-acdb_pch-novice"></a>acdb_pch · Novice
 
 Programming/Projects/acdb_patch/install, InstallerLG 0812e2e. Both end alike with nothing installed.
