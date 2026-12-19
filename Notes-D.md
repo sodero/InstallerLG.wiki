@@ -276,6 +276,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 DITO/Install, InstallerLG 3705439. Both finish (rc 0); only InstallerLG installed System:Libs/dito.library (22976 bytes), the (copylib) at line 52. The library has no $VER and its RomTag is at offset 19424; the test machine's probes show Commodore's Installer 44.10's (copylib) skipping such a file at random without a word (one run copied it, the next didn't), where InstallerLG copies it every time. Counted as PASS: a quirk of Commodore's Installer (the user, 2026-12-16, issue #83). Not counted, known differences (the user, 2026-12-08): System:Fonts/DinaB.font (the same font sizes in another order).
 
+### <a name="misc-edu-dito-expert"></a>DITO · Expert
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
+
 ### <a name="misc-edu-ditodev-novice"></a>DITOdev · Novice
 
 DITOdev/Install_Includes, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Include:" in line 26.".
