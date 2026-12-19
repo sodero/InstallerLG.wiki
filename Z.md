@@ -1,7 +1,7 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
 | [Z100](http://aminet.net/disk/misc/Z100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#disk-misc-z100-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 1.5 |
-| [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#disk-misc-zjtool12-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [ZJTool12](http://aminet.net/disk/misc/ZJTool12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#disk-misc-zjtool12-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-Z#disk-misc-zjtool12-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [ZMoreV0.20](http://aminet.net/text/show/ZMoreV0.20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Zaero_Installer_68k](http://aminet.net/game/shoot/Zaero_Installer_68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0.0 |
 | [ZedREXX](http://aminet.net/util/rexx/ZedREXX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-19</sub> | Unknown | 1.0c |

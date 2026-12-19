@@ -8,6 +8,10 @@ Z100/Install, InstallerLG 65fa058. Both end alike with nothing installed.
 
 ZJTools/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="disk-misc-zjtool12-average"></a>ZJTool12 · Average
+
+ZJTools/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-cnet-zooldizii-average"></a>ZoolDIZII · Average
 
 ZoolDIZ_Distribution/Extras/xpk_User/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:System/MUI/Locale/Catalogs/dansk/xpkmaster.catalog (1660 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed).
