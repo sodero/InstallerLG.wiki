@@ -578,6 +578,10 @@ ShowAmiga96_Install/Install_ShowAmiga96, InstallerLG 7c4dce4. Both Installers st
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Tools/ShowConfigEnh.info (content 826 -> 822 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-sys-showconfigenh-average"></a>ShowConfigEnh · Average
+
+ShowConfigEnh-Install/ShowConfigEnh-Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="text-tex-showdvi1-novice"></a>ShowDVI1 · Novice
 
 TT/ShowDVI1/ShowDVI1.install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
