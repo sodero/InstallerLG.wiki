@@ -2436,6 +2436,10 @@ AminetFTP/AminetFTPInstall, InstallerLG d20775f. Both end alike with nothing ins
 
 AminetHDFind-Install/AminetHDFind-Install, InstallerLG 43e727d. Both end alike and leave the same results.
 
+### <a name="util-misc-aminethdfind-average"></a>AminetHDFind · Average
+
+AminetHDFind-Install/AminetHDFind-Install, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="util-misc-aminethdfind-expert"></a>AminetHDFind · Expert
 
 AminetHDFind-Install/AminetHDFind-Install, InstallerLG d20775f. Both end alike and leave the same results.
