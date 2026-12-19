@@ -1360,6 +1360,10 @@ OnlineStatus_Install/InstallAutoPOINT, InstallerLG d20775f. Both end alike with 
 
 OnlineStatus_Install/InstallAutoPOINT, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="comm-ambos-aponlinestatus-update"></a>APOnlineStatus · Update
+
+OnlineStatus_Install/InstallAutoPOINT, InstallerLG ceb2c29. Both end alike with nothing installed. The rig cancelled the request for volume "bbs" in both runs.
+
 ### <a name="comm-ambos-ap_developer-novice"></a>AP_Developer · Novice
 
 bsp_autopoint/Bsp_AutoPOINT/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alike with nothing installed.
