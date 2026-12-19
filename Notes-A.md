@@ -1692,6 +1692,10 @@ Install ASM-One V1.20, InstallerLG d20775f. Both end alike with nothing installe
 
 Install ASM-One V1.20, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 1658.".
 
+### <a name="asm-one-v1-20-update"></a>ASM-One v1.20 · Update
+
+Install ASM-One V1.20, InstallerLG 7128ffa. Both end alike with nothing installed.
+
 ### <a name="asm-one-v1-25-novice"></a>ASM-One v1.25 · Novice
 
 Install ASM-One V1.25, InstallerLG de3896e. Both end alike with nothing installed.
