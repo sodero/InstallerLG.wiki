@@ -177,7 +177,7 @@
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.12 |
 | [Istar](http://aminet.net/dev/misc/Istar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#dev-misc-istar-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 1.14 |
 | [Ital25a](http://aminet.net/util/misc/Ital25a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.5a |
-| [Ital299](http://aminet.net/text/misc/Ital299.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown |
+| [Ital299](http://aminet.net/text/misc/Ital299.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Ital301](http://aminet.net/text/misc/Ital301.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown |
 | [i2cHost](http://aminet.net/driver/other/i2cHost.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#driver-other-i2chost-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-I#driver-other-i2chost-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown | 2.0 |
 | [i386-aros-ahidev](http://aminet.net/driver/audio/i386-aros-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown | 6.0 |
