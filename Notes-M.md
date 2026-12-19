@@ -1558,6 +1558,10 @@ meautostart/Install, InstallerLG 0092bb1. Commodore's Installer ran the script w
 
 meautostart/Install, InstallerLG d20775f. Commodore's Installer ran the script with line 13: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-cdity-meautostart-expert"></a>meautostart · Expert
+
+meautostart/Install, InstallerLG ddd9643. Commodore's Installer ran the script with line 13: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-cdity-meexchange-novice"></a>meexchange · Novice
 
 meexchange/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
