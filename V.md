@@ -103,7 +103,7 @@
 | VirusChecker v6.45 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-V#viruschecker-v6-45-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [VirusChecker-ff913](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff913/VirusChecker.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-V#ftp-funet-fi-pub-amiga-fish-901-1000-ff913-viruschecker-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [VirusChecker-ff935](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff935/VirusChecker.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-V#ftp-funet-fi-pub-amiga-fish-901-1000-ff935-viruschecker-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-V#util-virus-viruscontrl50-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 2.31 |
 | VirusScanner v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | VirusScanner v2.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
