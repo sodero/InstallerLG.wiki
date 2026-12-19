@@ -784,6 +784,10 @@ MuchMore/Install_MuchMore, InstallerLG 43e727d. The only differences are icons f
 
 zOOrANDOMIZER Install, InstallerLG e467770. Both end alike and leave the same results. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 28.".
 
+### <a name="multi-file-zoo-randomizer-average"></a>Multi File Zoo Randomizer · Average
+
+zOOrANDOMIZER Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 28.".
+
 ### <a name="multilayer-v1-730-novice"></a>MultiLayer v1.730 · Novice
 
 Install-MultiLayer, InstallerLG e467770. Commodore's Installer ran the script with line 5: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 55.".
