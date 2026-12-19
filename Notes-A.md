@@ -1192,6 +1192,14 @@ Part 1 of 2, LJ4Boost/LJ4Boost-Install: PASS. LJ4Boost/LJ4Boost-Install, Install
 
 Part 2 of 2, V42Printer/V42PrinterInstall: PASS. V42Printer/V42PrinterInstall, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="misc-amag-am9512_4b-pretend"></a>AM9512_4b · Pretend
+
+This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): LJ4Boost/LJ4Boost-Install, V42Printer/V42PrinterInstall. The cell is PASS only when every one is PASS.
+
+Part 1 of 2, LJ4Boost/LJ4Boost-Install: PASS. LJ4Boost/LJ4Boost-Install, InstallerLG 7128ffa. Both end alike with nothing installed.
+
+Part 2 of 2, V42Printer/V42PrinterInstall: PASS. V42Printer/V42PrinterInstall, InstallerLG 7128ffa. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="amospro-aga-extension-v1-00-build-312-novice"></a>AMOSPro AGA Extension v1.00 build 312 · Novice
 
 Install_AGA, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
