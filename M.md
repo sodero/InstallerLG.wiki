@@ -76,7 +76,7 @@
 | [MMS1_0](http://aminet.net/dev/debug/MMS1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-debug-mms1_0-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 1.0 |
 | [MMULib](http://aminet.net/util/libs/MMULib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 47.12 |
 | MMULib.OS3.47.12 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| MMV8_302_Disk_1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#mmv8_302_disk_1-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| MMV8_302_Disk_1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#mmv8_302_disk_1-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-M#mmv8_302_disk_1-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MMV8_Complete](http://aminet.net/mus/edit/MMV8_Complete.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.16 |
 | MMV8_Disk_1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#mmv8_disk_1-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | MMV8_Disk_1_303 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#mmv8_disk_1_303-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
