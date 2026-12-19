@@ -38,6 +38,10 @@ FMS-Install, InstallerLG 75ed5d2. Both end alike and leave the same results.
 
 InstallerScript, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 40.".
 
+### <a name="comm-bbs-rpgbbsd1-average"></a>RPGBBSD1 · Average
+
+InstallerScript, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 40.".
+
 ### <a name="game-patch-rtinstall-novice"></a>RTInstall · Novice
 
 RTInstall/RTInstall/Install_R-Type, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
