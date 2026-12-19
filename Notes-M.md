@@ -332,6 +332,10 @@ Magic2Morph/Install, InstallerLG d20775f. Both finish (rc 0) but leave different
 
 MagicA2024/MagicA2024-Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicA2024.info" in line 49.".
 
+### <a name="util-wb-magica2024_1_1-average"></a>MagicA2024_1_1 · Average
+
+MagicA2024/MagicA2024-Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicA2024.info" in line 49.".
+
 ### <a name="misc-misc-magicbnsv1-02-novice"></a>MagicBNSv1.02 · Novice
 
 mb/Install MagicBoard, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicBoard" in line 155.".
