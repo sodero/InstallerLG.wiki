@@ -1066,6 +1066,10 @@ sFilter/install, InstallerLG d20775f. Both end alike with nothing installed. Com
 
 Install_6.55_Patch, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SASC_6.50_Disk_1:makegst" in line 25.".
 
+### <a name="dev-c-sc655pch-average"></a>sc655pch · Average
+
+Install_6.55_Patch, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SASC_6.50_Disk_1:makegst" in line 25.".
+
 ### <a name="dev-c-sc6_3-novice"></a>sc6_3 · Novice
 
 Install-6.3-Patch, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please Insert Disk 1 of the SAS/C Development System", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-150838-pkg-commodore and 20261210-151020-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
