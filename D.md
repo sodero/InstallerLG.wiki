@@ -65,7 +65,7 @@
 | Deluxe Paint IV v4.61 Update | PASS<sup>[*](Notes-D#deluxe-paint-iv-v4-61-update-syntax)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-D#deluxe-paint-iv-v4-61-update-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Deluxe Paint V v5.0 | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-D#deluxe-paint-v-v5-0-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-D#deluxe-paint-v-v5-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Deluxe Paint V v5.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | Unknown |
-| Demo Mania v1.80 (1994)(Black Legend)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| Demo Mania v1.80 (1994)(Black Legend)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | Demo Mania v1.80 (1995)(Silicon Motion)(SW) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Demo Mania v1.80 1994 Black Legend Disk 1 of 2 Program | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#demo-mania-v1-80-1994-black-legend-disk-1-of-2-program-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#demo-mania-v1-80-1994-black-legend-disk-1-of-2-program-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | DesktopMAGIC v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#desktopmagic-v2-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
