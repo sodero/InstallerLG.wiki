@@ -106,7 +106,7 @@
 | [VirusContrl50](http://aminet.net/util/virus/VirusContrl50.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-V#util-virus-viruscontrl50-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [VirusExecutor](http://aminet.net/util/virus/VirusExecutor.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 2.31 |
 | VirusScanner v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-V#virusscanner-v2-1-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| VirusScanner v2.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| VirusScanner v2.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-V#virusscanner-v2-4-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | VirusWorkshop v5.8 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | VirusWorkshop v5.9 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | VirusWorkshop v6.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
