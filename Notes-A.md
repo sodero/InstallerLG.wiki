@@ -1644,6 +1644,10 @@ Levels/Install, InstallerLG ddd9643. The script copies into Work:Explore Dir/Lev
 
 Levels/Install, InstallerLG 7128ffa. The script copies into Work:Levels, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "screen.1" in line 20.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Levels (dir ----rwed); only in B Work:Levels/KidsLevels (dir ----rwed); only in B Work:Levels/KidsLevels/screen.1 (66 bytes ----rwed); only in B Work:Levels/KidsLevels/screen.10 (108 bytes ----rwed); only in B Work:Levels/KidsLevels/screen.2 (134 bytes ----rwed); only in B Work:Levels/KidsLevels/screen.3 (134 bytes ----rwed); only in B Work:Levels/KidsLevels/screen.4 (193 bytes ----rwed); only in B Work:Levels/KidsLevels/screen.5 (226 bytes ----rwed); only in B Work:Levels/KidsLevels/screen.6 (147 bytes ----rwed); only in B Work:Levels/KidsLevels/screen.7 (104 bytes ----rwed); and 34 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="game-data-as3levels-pretend"></a>AS3Levels · Pretend
+
+Levels/Install, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-asaddon-update"></a>ASAddOn · Update
 
 ArtStudioAddOn/Install_AddOn, InstallerLG 7128ffa. Both end alike with nothing installed.
