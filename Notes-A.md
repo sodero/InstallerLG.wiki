@@ -748,6 +748,10 @@ AFile/InstallAFile, InstallerLG 236e30a. Both end alike with nothing installed. 
 
 AFiloFaxPro28/Installer-Skript, InstallerLG ddd9643. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/aff_data/LastTime (content 4 -> 4 bytes); changed System:S/aff_data/Running (content 2 -> 2 bytes).
 
+### <a name="util-time-afilofaxpro28-pretend"></a>AFiloFaxPro28 · Pretend
+
+AFiloFaxPro28/Installer-Skript, InstallerLG 236e30a. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-aga-morph-v2-0-average"></a>AGA-Morph-V2.0 · Average
 
 AGA-Morph-V2.0/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info; RAM:T/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed); only in A RAM:T/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
