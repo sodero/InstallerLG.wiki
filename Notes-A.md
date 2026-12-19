@@ -2838,6 +2838,10 @@ AmiCygnix-SDK-lite/Install, InstallerLG d20775f. Both end alike with nothing ins
 
 AmiCygnix-SDK-lite/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="amicygnix-sdk-lite-explorative"></a>amicygnix-sdk-lite · Explorative
+
+AmiCygnix-SDK-lite/Install, InstallerLG c4cd559. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-x11-amicygnix-tools-novice"></a>amicygnix-tools · Novice
 
 AmiCygnix-Tools/Install, InstallerLG de3896e. Both end alike with nothing installed.
