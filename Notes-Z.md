@@ -8,6 +8,10 @@ Z100/Install, InstallerLG 65fa058. Both end alike with nothing installed.
 
 ZJTools/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="comm-cnet-zooldizii-average"></a>ZoolDIZII · Average
+
+ZoolDIZ_Distribution/Extras/xpk_User/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:System/MUI/Locale/Catalogs/dansk/xpkmaster.catalog (1660 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed).
+
 ### <a name="util-app-zoom-novice"></a>Zoom · Novice
 
 Zoom/Install_Zoom, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
