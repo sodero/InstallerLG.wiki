@@ -100,6 +100,10 @@ Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the messag
 
 PFS3/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:tools/pfs3" in line 158.".
 
+### <a name="util-crypt-pgpami26ui-average"></a>PGPAmi26ui · Average
+
+PGPAmiga/PGP-Installer-Script, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-dtp-pgs3id1-novice"></a>PGS3ID1 · Novice
 
 3.0iUpdate/Install-PageStream3.0i, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
