@@ -180,7 +180,7 @@
 | Fusion v3.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | Fusion-Forty Plug & Go 3.2 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [f1gp-sav](http://aminet.net/game/edit/f1gp-sav.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-edit-f1gp-sav-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-F#game-edit-f1gp-sav-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.3 |
+| [f1gp_bkg_dt](http://aminet.net/util/dtype/f1gp_bkg_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.3 |
 | [f1gplib_dev](http://aminet.net/dev/misc/f1gplib_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 36.10 |
 | [f1gplib_usr](http://aminet.net/util/libs/f1gplib_usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 36.10 |
 | [f2c](http://aminet.net/dev/gcc/f2c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#dev-gcc-f2c-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-F#dev-gcc-f2c-average)</sup><br><sub>2026-12-16</sub> | Unknown | 20050501 |
