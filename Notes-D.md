@@ -732,6 +732,10 @@ DayDream/InstallDD, InstallerLG 0092bb1. Both finish (rc 0) but leave different 
 
 DayDream/InstallDD, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed pkg:DayDream/Data/UserBase.DAT (content 300 -> 300 bytes). Cause, as at Novice: the differing files are written by the package's own program, which the script starts, not by the installer. Counted as PASS: files written by programs (the rule of 2026-12-09; the user, 2026-12-16).
 
+### <a name="comm-bbs-daydreambbs-expert"></a>DayDreamBBS · Expert
+
+DayDream/InstallDD, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed pkg:DayDream/Data/UserBase.DAT (content 300 -> 300 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="comm-ambos-ddiz-novice"></a>Ddiz · Novice
 
 InstallDdiz, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Ddiz" in line 26.".
