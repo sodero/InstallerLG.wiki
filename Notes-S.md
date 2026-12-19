@@ -1138,6 +1138,10 @@ ShellID/Install_ShellID, InstallerLG d20775f. Both end alike with nothing instal
 
 show_opus5/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-show_opus5-average"></a>show_opus5 · Average
+
+show_opus5/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="game-role-silver_1-novice"></a>silver_1 · Novice
 
 Installiere_Silver, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
