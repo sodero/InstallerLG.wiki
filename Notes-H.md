@@ -448,6 +448,10 @@ hydra/Install, InstallerLG 0092bb1. Both end alike and leave the same results. C
 
 hydra/Install, InstallerLG c7cbab5. Both end alike and leave the same results.
 
+### <a name="comm-maxs-h_max_222-expert"></a>h_max_222 · Expert
+
+hydra/Install, InstallerLG d108431. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.".
+
 ### <a name="misc-emu-ha3upgs1-novice"></a>ha3upgs1 · Novice
 
 ha3_update_gs01/INSTALL, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 247.".
