@@ -2830,6 +2830,10 @@ AmIRSay/Install_AmIRSay, InstallerLG d4ad6bc. Both end alike with nothing instal
 
 AmIRSay/Install_AmIRSay, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-irc-amirsay-expert"></a>amirsay · Expert
+
+AmIRSay/Install_AmIRSay, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="dev-c-amis_c-novice"></a>amis_c · Novice
 
 AMIS_C/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
