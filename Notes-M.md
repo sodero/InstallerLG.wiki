@@ -392,6 +392,10 @@ MajorBank/Install_MajorBank, InstallerLG 75ed5d2. Commodore's Installer ran the 
 
 Majordome/Install/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Classes/Gadgets/.info; System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Classes/gadgets.info (2811 bytes ----rwed); only in A System:Classes/Gadgets/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-cli-man_mw-average"></a>Man_mw · Average
+
+manual/Man.install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="maple-v-r3-novice"></a>Maple V r3 · Novice
 
 Install_MapleVR3, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
