@@ -744,6 +744,10 @@ MaxManagerDemo/Install/InstallMaxManager, InstallerLG ddd9643. Both end alike wi
 
 MaxManager/Install/InstallMaxManager, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="comm-bbs-maxmanager-expert"></a>MaxManager · Expert
+
+MaxManager/Install/InstallMaxManager, InstallerLG ddd9643. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="maxon-c-light-v3-00-0-novice"></a>Maxon C++ Light v3.00.0 · Novice
 
 INSTALL-MaxonC++-HD, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DDX:MCPP" in line 252.".
