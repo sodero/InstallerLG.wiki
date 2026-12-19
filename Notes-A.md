@@ -1192,6 +1192,10 @@ AMarquee/Install_AMarquee, InstallerLG d20775f. The only differences are icons f
 
 AMarquee/Install_AMarquee, InstallerLG ddd9643. The seed set the (askdir) for the guide's drawer, which has (newpath), to "Work:Explore New/Sub", which does not exist. Commodore's Installer 44.10 stops at line 514, "COPYFILES: Couldn't copy file AMarquee.guide" ("Unable to locate a file or drawer"): it does not make the destination. InstallerLG makes Work:Explore New/Sub and copies the guide and its icon into it, the only differences. PASS under the rule for a destination drawer that InstallerLG makes where Commodore's Installer fails (the user, 2026-12-07; for 44.10, 2026-12-13; for Explorative rows, 2026-12-19, issue #134).
 
+### <a name="comm-net-amarquee50-update"></a>AMarquee50 · Update
+
+AMarquee/Install_AMarquee, InstallerLG 236e30a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-net-amarquee51-average"></a>AMarquee51 · Average
 
 AMarquee/Install_AMarquee, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
