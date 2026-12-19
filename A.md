@@ -640,7 +640,7 @@
 | [avalanche_de](http://aminet.net/util/arc/avalanche_de.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 4.1 |
 | avibe_coder | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [aview](http://aminet.net/util/misc/aview.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [avmNfax2.14](http://aminet.net/comm/misc/avmNfax2.14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [aweb-3.5.08-plugins](http://aminet.net/comm/www/aweb-3.5.08-plugins.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb-3-5-08-plugins-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#comm-www-aweb-3-5-08-plugins-average)</sup><br><sub>2026-12-16</sub> | Unknown | 0.1 |
 | [aweb3.5.09_68k_20070721](http://aminet.net/comm/www/aweb3.5.09_68k_20070721.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb3-5-09_68k_20070721-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3.5.09 |
 | [aweb_os4](http://aminet.net/comm/www/aweb_os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-www-aweb_os4-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#comm-www-aweb_os4-average)</sup><br><sub>2026-12-16</sub> | Unknown | 3.5.05 |
