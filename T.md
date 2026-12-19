@@ -86,7 +86,7 @@
 | [TimeGuardian](http://aminet.net/util/time/TimeGuardian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-time-timeguardian-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-T#util-time-timeguardian-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [TinyDev](http://aminet.net/dev/misc/TinyDev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown |
-| [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-17</sub> | Unknown | Unknown | 0.57 R1 |
+| [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-17</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.57 R1 |
 | Toaster Toolkit 4000 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#toaster-toolkit-4000-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-T#toaster-toolkit-4000-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | ToasterFX | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-wb-toolmanagerbin-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | 3.1 |
