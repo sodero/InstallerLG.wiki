@@ -684,6 +684,10 @@ FantasticDreamsDisk/Install_FantasticDreams, InstallerLG e90b872. Both end alike
 
 FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="gfx-edit-fantasticdream-expert"></a>FantasticDream · Expert
+
+FantasticDreamsDisk/Install_FantasticDreams, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="gfx-edit-fantasticupdat-novice"></a>FantasticUpdat · Novice
 
 FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 0092bb1. Both end alike and leave the same results.
