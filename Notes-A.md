@@ -1040,6 +1040,10 @@ HD-Installation, InstallerLG d20775f. Both end alike and leave the same results.
 
 HD-Installation, InstallerLG d108431. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AUTO1:s/Oldtimer.info" in line 27.".
 
+### <a name="misc-amag-am9506_4a-update"></a>AM9506_4a · Update
+
+HD-Installation, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AUTO1:s/Oldtimer.info" in line 27.". The rig cancelled the request for volume "AUTO1" in both runs.
+
 ### <a name="misc-amag-am9506_4b-novice"></a>AM9506_4b · Novice
 
 HD-Installation, InstallerLG 570290d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Oldtimer1:Oldtimer.inf" in line 21.".
