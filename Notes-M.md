@@ -684,6 +684,10 @@ MM Hard Disk Install. Nothing to compare at Novice. Commodore's Installer 43.3 r
 
 Install-Montage24, InstallerLG e467770. Commodore's Installer ran the script with line 7: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="montage-24-aga-average"></a>Montage 24 AGA · Average
+
+Install-Montage24, InstallerLG d20775f. Commodore's Installer ran the script with line 7: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="montage-postscript-module-novice"></a>Montage Postscript Module · Novice
 
 Install-PSModule, InstallerLG e467770. Commodore's Installer ran the script with line 7: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
