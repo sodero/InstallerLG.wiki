@@ -76,6 +76,10 @@ webchat/GBInstall, InstallerLG 65fa058. Both finish (rc 0) but leave different r
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INet:WebFTP_DEMO" in line 51.".
 
+### <a name="comm-tcp-webftp_demo-average"></a>WebFTP_DEMO · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INet:WebFTP_DEMO" in line 51.".
+
 ### <a name="comm-tcp-webvision22a-novice"></a>WebVision22a · Novice
 
 Both write System:Prefs/Env-Archive/OpenURL.prefs and ENV:OpenURL.prefs, and the two differ in 3 bytes. Two runs of Commodore's Installer differ the same way, so the bytes come from the OpenURL prefs program the script runs, not from the Installer.
