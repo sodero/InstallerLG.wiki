@@ -1500,6 +1500,10 @@ APlayer/HDInstall, InstallerLG 7128ffa. Both end alike with nothing installed.
 
 APlayer/HDInstall, InstallerLG 7128ffa. Both end alike with nothing installed.
 
+### <a name="comm-tcp-aprepdl-pretend"></a>APrepDL · Pretend
+
+APrepInst/Install, InstallerLG 7128ffa. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-aprint3-2-novice"></a>APrint3.2 · Novice
 
 APrint/Install_Eng, InstallerLG 75ed5d2. The script copies into System:Libs/compressors, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "xpkENCO.library" in line 67.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/compressors (dir ----rwed); only in B System:Libs/compressors/xpkENCO.library (1216 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
