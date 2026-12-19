@@ -337,7 +337,7 @@
 | Multitudinous v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#multitudinous-v4-0-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-M#multitudinous-v4-0-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Music-X v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#music-x-v2-0-novice)</sup><br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MusicManager](http://aminet.net/biz/dbase/MusicManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown |
-| [MyFont](http://aminet.net/util/cli/MyFont.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [MyFont](http://aminet.net/util/cli/MyFont.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-M#util-cli-myfont-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MyMatch](http://aminet.net/comm/irc/MyMatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | Unknown |
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-mymenu-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | V1.0 |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 0.5 |
