@@ -2066,6 +2066,10 @@ AmigaGPT/Install-AmigaGPT, InstallerLG 43e727d. Both end alike and leave the sam
 
 AmigaGPT/Install-AmigaGPT, InstallerLG 236e30a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="amigagpt_2-8-1-explorative"></a>AmigaGPT_2.8.1 · Explorative
+
+AmigaGPT/Install-AmigaGPT, InstallerLG 236e30a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="amigakonto-2-2-novice"></a>AmigaKonto 2.2 · Novice
 
 HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 15: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
