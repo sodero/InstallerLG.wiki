@@ -36,6 +36,10 @@ NetCall20c/Install_NetCall, InstallerLG 75ed5d2. Both end alike with nothing ins
 
 NetGate/Install/Workbench2.1+/Install.installer, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NetGate" in line 182.".
 
+### <a name="comm-net-netgat13-average"></a>NetGat13 · Average
+
+NetGate/Install/Workbench2.1+/Install.installer, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NetGate" in line 182.".
+
 ### <a name="comm-net-netgt13a-novice"></a>NetGt13a · Novice
 
 NetGate/Install/Workbench2.1+/Install.installer, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NetGate" in line 182.".
