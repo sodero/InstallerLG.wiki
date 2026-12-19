@@ -93,7 +93,7 @@
 | [MPImage7xs](http://aminet.net/gfx/conv/MPImage7xs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-conv-mpimage7xs-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 7.5 |
 | [MPImage82](http://aminet.net/gfx/conv/MPImage82.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-conv-mpimage82-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 8.2 |
 | [MPImage82s](http://aminet.net/gfx/conv/MPImage82s.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-conv-mpimage82s-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 8.2 |
-| [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 4.8 |
+| [MPMorph4x](http://aminet.net/gfx/edit/MPMorph4x.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 4.8 |
 | [MPMorph4xs](http://aminet.net/gfx/edit/MPMorph4xs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-edit-mpmorph4xs-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 4.8 |
 | [MPackMUI](http://aminet.net/comm/misc/MPackMUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | V1.01 |
 | [MPhone](http://aminet.net/comm/misc/MPhone.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
