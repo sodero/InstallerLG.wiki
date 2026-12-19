@@ -338,7 +338,7 @@ Magic2Morph/Install, InstallerLG d4ad6bc. PASS by design. The script copies with
 
 ### <a name="util-wb-magic2morph-average"></a>Magic2Morph · Average
 
-Magic2Morph/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/Magic2Morph (47552 bytes ----rwed); only in B System:Prefs/Env-Archive/Magic2Morph.template (84 bytes ----rwed). Commodore's log ends with "SOURCE: String argument expected in line 7.".
+Magic2Morph/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/Magic2Morph (47552 bytes ----rwed); only in B System:Prefs/Env-Archive/Magic2Morph.template (84 bytes ----rwed). Commodore's log ends with "SOURCE: String argument expected in line 7.". Cause, as at Novice: a variable the script never sets; Commodore's Installer 44.10 stops there, InstallerLG takes it as empty and installs, the same files as at Novice. Counted as PASS: the unset-variable rule (2026-12-08/12/13), carried from Novice (#104) (issue #108).
 
 ### <a name="util-wb-magica2024_1_1-novice"></a>MagicA2024_1_1 · Novice
 
