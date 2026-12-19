@@ -421,7 +421,7 @@
 | [sn_aul11](http://aminet.net/comm/cnet/sn_aul11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_aul11-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-29</sub> | Unknown | Unknown |
 | [sn_nut23](http://aminet.net/comm/cnet/sn_nut23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_nut23-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2023-01-28</sub> | Unknown | Unknown |
 | [sn_qwk10](http://aminet.net/comm/cnet/sn_qwk10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_qwk10-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2023-01-28</sub> | Unknown | Unknown |
-| [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_xft12-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [sn_xft12](http://aminet.net/comm/cnet/sn_xft12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_xft12-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#comm-cnet-sn_xft12-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [socklink100](http://aminet.net/comm/tcp/socklink100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-tcp-socklink100-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [socksproxy](http://aminet.net/comm/tcp/socksproxy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-tcp-socksproxy-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 2.0 |
 | sodipodi | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-S#sodipodi-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
