@@ -98,7 +98,7 @@
 | [FetchRefs2.1](http://aminet.net/dev/misc/FetchRefs2.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-F#dev-misc-fetchrefs2-1-average)</sup><br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [Fiasco2_11_pch](http://aminet.net/biz/dbase/Fiasco2_11_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#biz-dbase-fiasco2_11_pch-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [Fiasco_main](http://aminet.net/biz/dbase/Fiasco_main.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#biz-dbase-fiasco_main-novice)</sup><br><sub>2026-12-19</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown |
-| [FileConv](http://aminet.net/util/conv/FileConv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.50 |
+| [FileConv](http://aminet.net/util/conv/FileConv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.50 |
 | [FileGizmo](http://aminet.net/util/app/FileGizmo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [FileIDItaCat](http://aminet.net/util/cli/FileIDItaCat.lha) | Unknown | Unknown | PASS<br><sub>2020-04-10</sub> | Unknown | Unknown |
 | [FileIDItaCat](http://aminet.net/util/libs/FileIDItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#util-libs-fileiditacat-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | 1.1 |
