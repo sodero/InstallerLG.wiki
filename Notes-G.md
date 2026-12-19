@@ -202,7 +202,7 @@ GeNe1.1-Install/Install, InstallerLG c1dbe55. The script installs from ":", the 
 
 ### <a name="biz-misc-gene1_1demo-expert"></a>GeNe1_1Demo · Expert
 
-GeNe1.1-Install/Install, InstallerLG 5e77b27. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 917 bytes); only in B Rig:GeNe/bin (dir ----rwed); only in B Rig:GeNe/bin/Installer (226820 bytes ----rwed); only in B Rig:GeNe/bin/InstallerLG (226820 bytes ----rwed); only in B Rig:GeNe/GeNe (dir ----rwed); only in B Rig:GeNe/pkg (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install.info (628 bytes ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Catalogs (dir ----rwed); only in B Rig:GeNe/pkg/GeNe1.1-Install/Catalogs/english (dir ----rwed); and 50 more. Commodore's log ends with "COPYFILES: Problem with source file/drawer "output.log" in line 264.".
+GeNe1.1-Install/Install, InstallerLG 5e77b27. The script installs from ":", the root of the volume it is started from, meant to be the GeNe disk; on the test machine that is the rig's own volume, Rig:. Commodore's Installer 44.10 stops at line 264, "COPYFILES: Problem with source file/drawer output.log" (the rig's log, open while the test runs); InstallerLG copies the rig's files into Rig:GeNe and adds the GeNe: assign to S:User-Startup, the same differences as at Novice and Average, which the user counted as PASS (an artifact of the test machine, 2026-12-16). PASS under the rule that carries such a result to the other levels (the user, 2026-12-18, issue #104).
 
 ### <a name="text-edit-gedeiffel-novice"></a>GedEiffel · Novice
 
