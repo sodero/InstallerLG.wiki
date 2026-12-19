@@ -660,6 +660,10 @@ Install_AGA, InstallerLG 43e727d. Both end alike with nothing installed.
 
 Install_AGA, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="amospro-aga-extension-v1-00-build-312-explorative"></a>AMOSPro AGA Extension v1.00 build 312 · Explorative
+
+Install_AGA, InstallerLG d108431. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/AGA.lib (9940 bytes ----rwed); only in A RAM:AGA.lib (9940 bytes ----rwed); only in A RAM:AMOSPro_AGA.lib (9872 bytes ----rwed); only in A RAM:configpatch (40752 bytes ----rwed); only in A RAM:execute (4432 bytes --p-rwed); only in A RAM:run (2568 bytes ----rwed); only in A assign C: Ram Disk:; only in B assign C: AMOS_AGA:c. Commodore's log ends with "COPYFILES: Couldn't copy file "AGA.lib" in line 145.".
+
 ### <a name="misc-amag-ams9601_1b-average"></a>AMS9601_1b · Average
 
 DiskProtection/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
