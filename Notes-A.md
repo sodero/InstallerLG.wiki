@@ -1262,6 +1262,10 @@ BootX/Install BootX, InstallerLG e0927c1. Both end alike with nothing installed.
 
 BootX/Install BootX, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="artiodactyl-block-editor-v3-057d-expert"></a>ArtioDactyl Block Editor v3.057D · Expert
+
+BootX/Install BootX, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 20.".
+
 ### <a name="asimcdfs-v2-0-1993-09-01-asimware-innovations-novice"></a>AsimCDFS v2.0 (1993-09-01)(Asimware Innovations) · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script runs SCSIInquire, AsimCDFS's own program, which waits in its window for a SCSI or ATAPI device to be picked (the rig has no CD drive); the script's question behind it waits for it, until the rig's timeout.
