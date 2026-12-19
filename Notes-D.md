@@ -740,6 +740,10 @@ DayDream/InstallDD, InstallerLG d20775f. The differences are the ones of the Nov
 
 InstallDdiz, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Ddiz" in line 26.".
 
+### <a name="comm-ambos-ddiz-expert"></a>Ddiz · Expert
+
+InstallDdiz, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Ddiz" in line 26.".
+
 ### <a name="dev-debug-debuglib-1-0-novice"></a>DebugLib-1.0 · Novice
 
 Install DebugLib, InstallerLG d4ad6bc. Both end alike and leave the same results.
