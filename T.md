@@ -104,7 +104,7 @@
 | [Tottogol](http://aminet.net/misc/misc/Tottogol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#misc-misc-tottogol-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 2.94 |
 | [TradWeb](http://aminet.net/util/cdity/TradWeb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-22</sub> | Unknown | Unknown |
 | [TragicWB-1.2](http://aminet.net/util/boot/TragicWB-1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-boot-tragicwb-1-2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.2 |
-| [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-boot-tragicwb-1-3-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.3 |
+| [TragicWB-1.3](http://aminet.net/util/boot/TragicWB-1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-boot-tragicwb-1-3-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.3 |
 | [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#game-misc-traindriver3-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 3.107 |
 | [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | 1.0 |
