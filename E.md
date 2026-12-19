@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
-| [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-e-e-develop1_0pd-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#dev-e-e-develop1_0pd-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [E-DEVelop1_0pd](http://aminet.net/dev/e/E-DEVelop1_0pd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#dev-e-e-develop1_0pd-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#dev-e-e-develop1_0pd-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-E#dev-e-e-develop1_0pd-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | [E-UAEReactionItaCat](http://aminet.net/misc/emu/E-UAEReactionItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.0 |
 | [E-UAEReactionItaCat](http://aminet.net/util/misc/E-UAEReactionItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.0 |
 | [E2140MP_060102](http://aminet.net/game/patch/E2140MP_060102.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#game-patch-e2140mp_060102-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 06.01.02 |
