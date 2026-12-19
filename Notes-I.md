@@ -344,6 +344,10 @@ InstallOpus/InstallOpus, InstallerLG 0812e2e. Both end alike with nothing instal
 
 InstallOpus/InstallOpus, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="util-dopus-install-o55cd-expert"></a>Install-O55CD · Expert
+
+InstallOpus/InstallOpus, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="util-boot-install-scsi-v43-45-novice"></a>Install-SCSI-v43.45 · Novice
 
 Licenses/GPatch/ExampleScripts/UpdateMyProgram.installer, InstallerLG de3896e. Both end alike with nothing installed.
