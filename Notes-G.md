@@ -384,6 +384,10 @@ Greed/Install Greed, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 Greed/Install Greed, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="util-misc-grunch-novice"></a>Grunch · Novice
+
+Grunch/Grunch.install, InstallerLG d20775f. Commodore's Installer fails with a Software Failure (error #80000005 in System:C/Installer) while showing the script's (askchoice) of installation mode, so its run never ends. InstallerLG shows the same page, takes Install and the script's default drawer System: (the script sets the expert user level itself), and installs System:Grunch: the 68k binary as Grunch with its icon and a Grunch_WBStartup icon, the catalogs, database, help, examples and prefs, leaving out the installer files and the Bin drawer as the script asks, then shows its closing message. PASS under the rule for a Commodore hang where InstallerLG's result is plausible (the user, 2026-12-10).
+
 ### <a name="text-hyper-guidetotex-novice"></a>GuideToTeX · Novice
 
 GuideToTeX/Install/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "Can't open file "TEX:config/GuideToDVI.config" in line 522.".
