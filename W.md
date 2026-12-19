@@ -142,7 +142,7 @@
 | [wkutils](http://aminet.net/util/cli/wkutils.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown |
 | [wmfdt](http://aminet.net/util/dtype/wmfdt.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-W#util-dtype-wmfdt-novice)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown | 2.0 |
 | [wof_cnet_641](http://aminet.net/comm/cnet/wof_cnet_641.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-cnet-wof_cnet_641-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
-| [wordcount.i386-aros](http://aminet.net/util/cli/wordcount.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 37.10 |
+| [wordcount.i386-aros](http://aminet.net/util/cli/wordcount.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 37.10 |
 | [wordmania](http://aminet.net/text/misc/wordmania.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | wordnet | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-W#wordnet-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [wordpad16](http://aminet.net/text/edit/wordpad16.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | Unknown |
