@@ -65,7 +65,7 @@
 | TeleGazeta v1.59 beta | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#telegazeta-v1-59-beta-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-T#telegazeta-v1-59-beta-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | TeleGazeta v2.04 test | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#telegazeta-v2-04-test-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-T#telegazeta-v2-04-test-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Tellme](http://aminet.net/comm/irc/Tellme.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
-| Termite | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Termite | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#termite-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [TestHD1.5ISO](http://aminet.net/disk/misc/TestHD1.5ISO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#disk-misc-testhd1-5iso-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-T#disk-misc-testhd1-5iso-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [TestHD1.5PL](http://aminet.net/disk/misc/TestHD1.5PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#disk-misc-testhd1-5pl-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-T#disk-misc-testhd1-5pl-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [Text](http://aminet.net/comm/irc/Text.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.6 |

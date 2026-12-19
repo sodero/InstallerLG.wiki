@@ -220,6 +220,10 @@ InstalacjaHD, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 InstalacjaHD, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="termite-novice"></a>Termite · Novice
+
+Install-Termite, InstallerLG d20775f. Both Installers stop at the same point and leave the disk as it was: the script's first step runs the program's registration tool, which waits for its user in both runs (InstallerLG's welcome page stays drawn behind it and does not answer Proceed). PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="disk-misc-testhd1-5iso-novice"></a>TestHD1.5ISO · Novice
 
 testhd1.5iso/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "TestHD.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/TestHD.catalog (2176 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
