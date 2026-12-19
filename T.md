@@ -163,7 +163,7 @@
 | [Typo](http://aminet.net/comm/irc/Typo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.5 |
 | [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-tyxx-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-T#comm-bbs-tyxx-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [tabbycontrol](http://aminet.net/driver/input/tabbycontrol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#driver-input-tabbycontrol-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-T#driver-input-tabbycontrol-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
-| [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#game-patch-tangramhd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#game-patch-tangramhd-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#game-patch-tangramhd-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [targadtype](http://aminet.net/util/dtype/targadtype.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [taskba62](http://aminet.net/util/wb/taskba62.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [taxSched12](http://aminet.net/util/time/taxSched12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |

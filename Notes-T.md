@@ -486,6 +486,10 @@ TabbyControl/Install-TABBY, InstallerLG d20775f. Both end alike with nothing ins
 
 Tangram/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TANGRAM:" in line 76.".
 
+### <a name="game-patch-tangramhd-average"></a>tangramhd · Average
+
+Tangram/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TANGRAM:" in line 76.".
+
 ### <a name="comm-bbs-teamail12pr-novice"></a>teamail12pr · Novice
 
 TeaMail/tea_install, InstallerLG d4ad6bc. Both end alike with nothing installed.
