@@ -400,7 +400,7 @@
 | [shh-wdma](http://aminet.net/text/misc/shh-wdma.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [show_opus5](http://aminet.net/util/dopus/show_opus5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-dopus-show_opus5-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [showgeo](http://aminet.net/gfx/3d/showgeo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 1.0 |
-| [showurl](http://aminet.net/comm/www/showurl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [showurl](http://aminet.net/comm/www/showurl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [siWB](http://aminet.net/util/wb/siWB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.3 |
 | [side12](http://aminet.net/game/think/side12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [siedlerboot](http://aminet.net/game/patch/siedlerboot.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
