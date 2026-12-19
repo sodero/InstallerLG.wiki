@@ -514,6 +514,10 @@ PureBasic_Update_2.32/Install, InstallerLG d20775f. Both end alike with nothing 
 
 PureBasic_Update1.60/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="dev-basic-purebasic_upd-average"></a>PureBasic_Upd · Average
+
+PureBasic_Update1.60/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="game-demo-puzzlebobs_dem-novice"></a>PuzzleBOBS_Dem · Novice
 
 PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
