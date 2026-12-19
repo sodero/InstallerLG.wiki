@@ -353,7 +353,7 @@
 | aspell-dict_ita | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_ita-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#aspell-dict_ita-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | aspell-dict_nor | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_nor-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#aspell-dict_nor-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | aspell-dict_pol | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_pol-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#aspell-dict_pol-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
-| aspell-dict_rus | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_rus-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| aspell-dict_rus | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_rus-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#aspell-dict_rus-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | aspell-dict_spa | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_spa-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | aspell-dict_swe | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_swe-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [asplit.i386-aros](http://aminet.net/util/cli/asplit.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | 2.03 |
