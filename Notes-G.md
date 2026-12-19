@@ -764,6 +764,10 @@ GPatch/ExampleScripts/UpdateMyProgram.installer, InstallerLG 43e727d. Both end a
 
 GPatch/ExampleScripts/UpdateMyProgram.installer, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-misc-gpatch-expert"></a>gpatch · Expert
+
+GPatch/ExampleScripts/UpdateMyProgram.installer, InstallerLG d130bf7. Both end alike with nothing installed.
+
 ### <a name="gqview-novice"></a>gqview · Novice
 
 GQview-2.1.5r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
