@@ -141,7 +141,7 @@
 | [SDL 2](https://www.morphos-storage.net/?id=1715242) | Unknown | Unknown | PASS<sup>[*](Notes-S#morphos-storage-net-id-1715242-average)</sup><br><sub>2023-01-28</sub> | Unknown | Unknown |
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-cli-search1-2pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
 | [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.8.2.3 |
-| Secal v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| Secal v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2.00 |
 | [Sensei](http://aminet.net/driver/other/Sensei.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.6 |
 | [SeqGen](http://aminet.net/misc/sci/SeqGen.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-22</sub> | Unknown | V1.1 |
