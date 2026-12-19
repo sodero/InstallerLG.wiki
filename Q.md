@@ -38,5 +38,5 @@
 | quarterback_src | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | quickstarter | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-Q#quickstarter-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [quip7e](http://aminet.net/util/cli/quip7e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#util-cli-quip7e-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-Q#util-cli-quip7e-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [quizzometro08b](http://aminet.net/misc/edu/quizzometro08b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-Q#misc-edu-quizzometro08b-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [qwe_flut4](http://aminet.net/comm/cnet/qwe_flut4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#comm-cnet-qwe_flut4-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Flut v4.0 (23.03.96) |
