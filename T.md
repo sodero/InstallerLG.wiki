@@ -160,7 +160,7 @@
 | TypeSmith v2.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | TypeSmith v2.5b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | TypeSmith v2.5b 1995-10 Relog HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| [Typo](http://aminet.net/comm/irc/Typo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2.5 |
+| [Typo](http://aminet.net/comm/irc/Typo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.5 |
 | [TyxX](http://aminet.net/comm/bbs/TyxX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-tyxx-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.1 |
 | [tabbycontrol](http://aminet.net/driver/input/tabbycontrol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#driver-input-tabbycontrol-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.0 |
 | [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#game-patch-tangramhd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
