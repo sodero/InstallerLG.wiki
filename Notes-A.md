@@ -1822,6 +1822,10 @@ AmiSuperLotto/Install, InstallerLG 43e727d. Both end alike with nothing installe
 
 AmiSuperLotto/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmiSuperLotto" in line 91.".
 
+### <a name="misc-misc-asuperlottoppc-update"></a>ASuperLottoPPC · Update
+
+AmiSuperLotto/Install, InstallerLG 7128ffa. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmiSuperLotto" in line 91.".
+
 ### <a name="comm-tcp-atc_install-novice"></a>ATC_Install · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
