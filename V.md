@@ -55,7 +55,7 @@
 | Vim_8.1-i386-aros_812146 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Vim_8.1-i386-aros_81341 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-V#vim_8-1-i386-aros_81341-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | Vim_8.1-i386-aros_81347 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-V#vim_8-1-i386-aros_81347-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
-| Vim_8.1-i386-aros_81401 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| Vim_8.1-i386-aros_81401 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Vim_8.1-i386-aros_81490 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | Vim_8.1-i386-aros_81527 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | Vim_8.1-i386-aros_81662 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
