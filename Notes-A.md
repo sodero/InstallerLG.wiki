@@ -908,6 +908,10 @@ AImonc/AImonc-Install.inst, InstallerLG c7cbab5. Commodore's Installer ran the s
 
 AImonc/AImonc-Install.inst, InstallerLG d108431. Commodore's Installer ran the script with line 5: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Explore Dir/AImonc/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Explore Dir/AImonc/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-tcp-aimonc-pretend"></a>AImonc · Pretend
+
+AImonc/AImonc-Install.inst, InstallerLG 236e30a. Commodore's Installer ran the script with line 5: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-cli-akcc-explorative"></a>AKCC · Explorative
 
 Install_AKCC.script, InstallerLG d108431. The seed set the (askdir) for the AKCC commands, which has (newpath), to "Work:Explore New/Sub" (line 22), a drawer that does not exist; both Installers show and keep it. Commodore's Installer 44.10 then stops in the (copyfiles) of line 13, "COPYFILES: Couldn't copy file c.info" ("Unable to locate a file or drawer"): it does not make the destination. InstallerLG makes Work:Explore New/Sub, copies the commands, docs and icons into it (105 entries only in B) and adds the Assign and Path lines for AKCC: to S:User-Startup (896 -> 968 bytes). PASS under the rule for a destination drawer that InstallerLG makes where Commodore's Installer fails (the user, 2026-12-07; for 44.10, 2026-12-13).
