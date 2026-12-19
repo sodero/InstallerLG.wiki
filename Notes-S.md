@@ -530,6 +530,10 @@ Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodo
 
 Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:s" in line 50.".
 
+### <a name="util-sys-serprefs-average"></a>SerPrefs · Average
+
+SerPrefs/SerPrefs-Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-wb-shellbench-novice"></a>ShellBench · Novice
 
 ShellBench/ShellBench.install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 25: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
