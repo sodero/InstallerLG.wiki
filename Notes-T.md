@@ -378,6 +378,10 @@ trekkieinstall/InstallTrekkie, InstallerLG d20775f. The only differences are ico
 
 DWFfont_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Fonts" in line 6.".
 
+### <a name="text-bfont-tupelo_fonts-average"></a>Tupelo_Fonts · Average
+
+DWFfont_Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Fonts" in line 6.".
+
 ### <a name="biz-spread-turbocalc401-novice"></a>TurboCalc401 · Novice
 
 Both stop at the same point with nothing installed. The update needs the original TurboCalc CD (TurboCalcCD:) or disk 1 (TurboCalc4_Disk1:), which the rig does not have: the script's (while) loop shows "The program that updates the files (TurboCalcCD:Tools/Update) is not available" again after every Proceed, in both Installers alike, until the run times out (100 s).
