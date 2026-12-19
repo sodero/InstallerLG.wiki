@@ -289,3 +289,7 @@ RunArgs/Install, InstallerLG 2e47acd. Both end alike with nothing installed.
 ### <a name="util-wb-runargs-average"></a>runargs · Average
 
 RunArgs/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/wbstart.library (1760 bytes ----rwed).
+
+### <a name="util-wb-rzreqstring427-average"></a>rzreqstring427 · Average
+
+RequestString427/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
