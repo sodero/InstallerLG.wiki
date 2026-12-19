@@ -31,7 +31,7 @@
 | [QuillDemo](http://aminet.net/text/edit/QuillDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [qc20](http://aminet.net/mus/edit/qc20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [qdt](http://aminet.net/gfx/misc/qdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#gfx-misc-qdt-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | 1.4 |
-| [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [qrdq_amiga](http://aminet.net/game/data/qrdq_amiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [qscintilla2](http://aminet.net/dev/lib/qscintilla2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#dev-lib-qscintilla2-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.6 |
 | qt-minimal | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-Q#qt-minimal-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | qt6demos | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
