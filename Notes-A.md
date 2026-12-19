@@ -1834,6 +1834,10 @@ ACEimage/InstallACEimage, InstallerLG 2e47acd. Both end alike with nothing insta
 
 ACEimage/InstallACEimage, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="dev-basic-aceimage-expert"></a>AceImage · Expert
+
+ACEimage/InstallACEimage, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-cli-action1_0-average"></a>Action1_0 · Average
 
 Action1.0/Install Action, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
