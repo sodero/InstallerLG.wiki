@@ -180,6 +180,10 @@ UltimateBB_CD/InstallBlitz2, InstallerLG d20775f. Both end alike and leave the s
 
 UFRaw-0.22/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="ufraw-average"></a>ufraw · Average
+
+UFRaw-0.22/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="uget-novice"></a>uget · Novice
 
 uGet-1.8.2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
