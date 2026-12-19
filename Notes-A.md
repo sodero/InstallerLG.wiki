@@ -3276,7 +3276,7 @@ AWEBmailtoYAM/Install, InstallerLG ddd9643. Both end alike with nothing installe
 
 ### <a name="comm-tcp-awebmailtoyam-explorative"></a>AWEBmailtoYAM · Explorative
 
-AWEBmailtoYAM/Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+AWEBmailtoYAM/Install, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "YAM" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="comm-www-awebmailtoyam-novice"></a>AWEBmailtoYAM · Novice
 
