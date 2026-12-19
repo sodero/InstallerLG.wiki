@@ -44,6 +44,10 @@ SnowPlants/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. 
 
 SnowPlants/Install, InstallerLG c1dbe55. Both end alike and leave the same results.
 
+### <a name="util-blank-gbsnwplt-expert"></a>GBSnwplt · Expert
+
+SnowPlants/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "SnowPlants.guide" in line 502.".
+
 ### <a name="comm-mail-gdmail_1-4-novice"></a>GDMail_1.4 · Novice
 
 gdmail/Install, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "UULib:Icons" in line 231.".
