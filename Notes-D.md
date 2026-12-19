@@ -1228,6 +1228,10 @@ Install_DosControl, InstallerLG d20775f. Both finish (rc 0) but leave different 
 
 Install_DosControl, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:C/.info; System:Devs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A System:C/.info (2811 bytes ----rwed); only in A System:Devs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="doscontrol-v5-2-expert"></a>DosControl v5.2 · Expert
+
+Install_DosControl, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:.info (2811 bytes ----rwed); only in B System:C/chdir (1888 bytes ----rwed); only in B System:Devs/dms.device (8012 bytes ----rwed); only in B System:Devs/dms.mountlist (367 bytes ----rwed). Commodore's log ends with "COPYFILES: No help text specified in line 163.".
+
 ### <a name="doscontrol-v6-0m-novice"></a>DosControl v6.0m · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:DosControl.info (content 661 -> 661 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
