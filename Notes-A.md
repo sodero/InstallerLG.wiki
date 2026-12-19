@@ -64,6 +64,10 @@ a-ua1.3demo-install/AUA-Install, InstallerLG 43e727d. Both end alike with nothin
 
 a-ua1.3demo-install/AUA-Install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="comm-ambos-a-ua-explorative"></a>A-UA · Explorative
+
+a-ua1.3demo-install/AUA-Install, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="driver-net-a1200plusnetworkdriver-expert"></a>A1200PlusNetworkDriver · Expert
 
 A1200PlusNetworkDriver/Install, InstallerLG c7cbab5. The script copies into System:Prefs/Env-Archive/sana2 and ENV:sana2, which the rig does not have. Commodore's Installer 44.10 neither creates nor copies into them, with no error, and ends; InstallerLG creates them and installs there. Those drawers and what is in them are all that differ (only in B System:Prefs/Env-Archive/sana2 (dir ----rwed); only in B System:Prefs/Env-Archive/sana2/ksz8851.config (173 bytes ----rwed); only in B ENV:sana2 (dir ----rwed); only in B ENV:sana2/ksz8851.config (173 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07, which holds when Commodore's says nothing too: AF-ArTKanoidSkin, 2026-12-14).
