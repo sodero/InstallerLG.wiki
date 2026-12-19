@@ -181,7 +181,7 @@
 | [CrossDOS603](http://aminet.net/disk/misc/CrossDOS603.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#disk-misc-crossdos603-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [CrossDOS702](http://aminet.net/disk/misc/CrossDOS702.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
 | [CrossDOS704](http://aminet.net/disk/misc/CrossDOS704.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
-| [CrossDos701](http://aminet.net/disk/misc/CrossDos701.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
+| [CrossDos701](http://aminet.net/disk/misc/CrossDos701.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#disk-misc-crossdos701-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | CrossMAC v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossmac-v1-0-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#crossmac-v1-0-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-C#crossmac-v1-0-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | CrossMAC v1.04 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossmac-v1-04-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#crossmac-v1-04-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-C#crossmac-v1-04-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | CrossMAC v1.05 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#crossmac-v1-05-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#crossmac-v1-05-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-C#crossmac-v1-05-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
