@@ -453,7 +453,7 @@
 | [startmem](http://aminet.net/util/boot/startmem.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-13</sub> | Unknown | Unknown |
 | [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.0 |
 | [stonefree2](http://aminet.net/mus/edit/stonefree2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#mus-edit-stonefree2-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-S#mus-edit-stonefree2-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.26-full |
-| [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#biz-misc-stp96pch-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 6.00 Patch V1 (intern 6.1 18.02. |
+| [stp96pch](http://aminet.net/biz/misc/stp96pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#biz-misc-stp96pch-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-S#biz-misc-stp96pch-average)</sup><br><sub>2026-12-19</sub> | Unknown | 6.00 Patch V1 (intern 6.1 18.02. |
 | [strange68K](http://aminet.net/comm/www/strange68K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.23 (8.3.2008) |
 | [strangeMOS](http://aminet.net/comm/www/strangeMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.23 (8.3.2008) |
 | [streamer](http://aminet.net/comm/www/streamer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.13 |
