@@ -167,7 +167,7 @@
 | [French](http://aminet.net/text/misc/French.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-misc-french-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-F#text-misc-french-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.1 |
 | [FrexxEd_V2A](http://aminet.net/text/edit/FrexxEd_V2A.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#text-edit-frexxed_v2a-novice)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-F#text-edit-frexxed_v2a-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.0 |
 | [FriendSh3ep1.0.1](http://aminet.net/comm/net/FriendSh3ep1.0.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.0.1 |
-| [FriendSh3ep1.1.337](http://aminet.net/comm/net/FriendSh3ep1.1.337.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.1.337 |
+| [FriendSh3ep1.1.337](http://aminet.net/comm/net/FriendSh3ep1.1.337.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.1.337 |
 | [FriendSh3ep1.1.338](http://aminet.net/comm/net/FriendSh3ep1.1.338.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.1.338 |
 | [FrodoItaCat](http://aminet.net/misc/emu/FrodoItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.4 |
 | [Frogger-GUIItaCat](http://aminet.net/util/misc/Frogger-GUIItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.0 |
