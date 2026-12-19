@@ -1674,6 +1674,10 @@ aspell6-ru-0.99f7-1/Install, InstallerLG d20775f. Both end alike with nothing in
 
 aspell-es-0.50-2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="aspell-dict_spa-expert"></a>aspell-dict_spa · Expert
+
+aspell-es-0.50-2/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="aspell-dict_swe-novice"></a>aspell-dict_swe · Novice
 
 aspell-sv-0.51-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
