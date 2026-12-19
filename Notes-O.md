@@ -120,6 +120,10 @@ opusmpega.sports/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 Ordering/Install_Ordering, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="text-edit-origami_1_6_92-average"></a>Origami_1_6_92 · Average
+
+Origami/install_origami, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/dirfold (22024 bytes ----rwed); only in B System:C/GetKeyCode (10620 bytes ----rwed); only in B System:C/keybind (104888 bytes ----rwed); only in B System:C/origami (134644 bytes ----rwed); only in B System:C/origami.info (1562 bytes ----rwed); only in B System:C/orisort (6508 bytes ----rwed); only in B System:C/viewrc (43452 bytes ----rwed); only in B System:S/.modeorirc (173576 bytes ----rwed); only in B System:S/.origamimsg (11726 bytes ----rwed); only in B System:S/.origamirc (96673 bytes ----rwed); and 3 more. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 72.".
+
 ### <a name="comm-misc-oc41pro-novice"></a>oc41pro · Novice
 
 ONline_Check41/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.".
