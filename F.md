@@ -190,7 +190,7 @@
 | [fame_install](http://aminet.net/comm/bbs/fame_install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-bbs-fame_install-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#comm-bbs-fame_install-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | fat95.v20261115.OS3.20261115 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | fat95.v20261127.OS3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [fat95.v20261201](http://aminet.net/disk/misc/fat95.v20261201.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 20261201 |
+| [fat95.v20261201](http://aminet.net/disk/misc/fat95.v20261201.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 20261201 |
 | favapps | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [fback](http://aminet.net/disk/bakup/fback.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#disk-bakup-fback-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-F#disk-bakup-fback-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.8 |
 | [fda-upd](http://aminet.net/disk/cache/fda-upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 3.4 |
