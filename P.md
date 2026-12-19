@@ -138,7 +138,7 @@
 | Pisarz v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Pixel 3D Professional v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Pixload-4.3a](http://aminet.net/util/wb/Pixload-4.3a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 4.3 - freeware |
-| [PixooLib](http://aminet.net/comm/tcp/PixooLib.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.0 |
+| [PixooLib](http://aminet.net/comm/tcp/PixooLib.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.0 |
 | PixooLib.OS3.1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#disk-cdrom-playcdda_norsk-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
