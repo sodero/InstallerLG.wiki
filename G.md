@@ -130,7 +130,7 @@
 | [ghostscriptinstaller](http://aminet.net/text/dtp/ghostscriptinstaller.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-dtp-ghostscriptinstaller-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.13 |
 | [gifcomp010](http://aminet.net/gfx/conv/gifcomp010.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 0.10 |
 | gimp | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
-| gimp-beautify | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-beautify-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| gimp-beautify | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-beautify-novice)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-beautify-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | gimp-color-plugins | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-color-plugins-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | gimp-filters-1 | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-filters-1-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | gimp-filters-2 | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-filters-2-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |

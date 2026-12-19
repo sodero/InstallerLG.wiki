@@ -452,6 +452,10 @@ GhostScript_Installer/Install, InstallerLG de3896e. Both finish (rc 0) but leave
 
 Gimp-2.6.11-beautify-0.5.3/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="gimp-beautify-average"></a>gimp-beautify · Average
+
+Gimp-2.6.11-beautify-0.5.3/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="gimp-color-plugins-novice"></a>gimp-color-plugins · Novice
 
 Gimp-2.6.11-color-plugins/Install, InstallerLG 43e727d. Both end alike with nothing installed.
