@@ -830,6 +830,10 @@ AUSH/InstallAUSH, InstallerLG d20775f. The only differences are icons for a (cop
 
 install-avt, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:AVT_5/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:AVT_5/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-misc-avt-adf-average"></a>AVT.adf · Average
+
+install-avt, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:AVT_5/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:AVT_5/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-misc-avt-adf-expert"></a>AVT.adf · Expert
 
 install-avt, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:AVT_5/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:AVT_5/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
