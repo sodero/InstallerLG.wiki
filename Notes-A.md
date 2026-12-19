@@ -1898,6 +1898,10 @@ ab_install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 
 
 ab_install, InstallerLG 43e727d. Commodore's Installer ran the script with line 105: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="disk-bakup-amiback20ptchi-expert"></a>AmiBack20PtchI · Expert
+
+ab_install, InstallerLG d20775f. Commodore's Installer ran the script with line 105: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Ami-Back:Libs2.0/AmigaGuide.library" in line 62.".
+
 ### <a name="game-board-amiboard_v1_0-novice"></a>AmiBoard_V1_0 · Novice
 
 AmiBoard_V1.0/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
