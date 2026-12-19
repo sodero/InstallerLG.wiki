@@ -1974,6 +1974,10 @@ MySFXToolbar/Install_MySFXToolbar, InstallerLG d4ad6bc. Both end alike with noth
 
 MySFXToolbar/Install_MySFXToolbar, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="mus-edit-my_sfx_toolbar-expert"></a>my_sfx_toolbar · Expert
+
+MySFXToolbar/Install_MySFXToolbar, InstallerLG 236e30a. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-cli-mykinf-novice"></a>mykinf · Novice
 
 inf25/Install Inf, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 70.".
