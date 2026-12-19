@@ -1064,6 +1064,10 @@ HD-Installation, InstallerLG d108431. Both end alike with nothing installed. Com
 
 HD-Installation, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Oldtimer1:Oldtimer.inf" in line 21.". The rig cancelled the request for volume "Oldtimer1" in both runs.
 
+### <a name="misc-amag-am9508_2-update"></a>AM9508_2 · Update
+
+psion/Install-AmigaNCP, InstallerLG 236e30a. Both end alike with nothing installed.
+
 ### <a name="misc-amag-am9509_4a-explorative"></a>AM9509_4a · Explorative
 
 install canontreiber/Install-Driver, InstallerLG d108431. Both end alike with nothing installed.
