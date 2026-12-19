@@ -1504,6 +1504,10 @@ mandt/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. C
 
 mandt/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "man_dtc.doc" in line 82.".
 
+### <a name="util-wb-mandt_v39-4-expert"></a>mandt_v39.4 · Expert
+
+mandt/Install, InstallerLG ddd9643. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "man_dtc.doc" in line 82.". The rig cancelled the request for volume "AutoDocs" in both runs.
+
 ### <a name="comm-www-mapplugv142-average"></a>mapPlugv142 · Average
 
 mapPlug142/install/Install_mapPlug, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
