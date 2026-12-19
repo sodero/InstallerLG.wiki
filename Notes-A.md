@@ -792,6 +792,10 @@ bsp_autopoint/Bsp_AutoPOINT/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alik
 
 bsp_autopoint/Bsp_AutoPOINT/InstallAutoPOINT, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="comm-ambos-ap_developer-explorative"></a>AP_Developer · Explorative
+
+bsp_autopoint/Bsp_AutoPOINT/InstallAutoPOINT, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="comm-ambos-ap_updownload-novice"></a>AP_UpDownload · Novice
 
 AP_UpDownload/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alike with nothing installed.
