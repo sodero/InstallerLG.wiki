@@ -200,6 +200,10 @@ CL-Install/InstallCL, InstallerLG 7c4dce4. Both end alike and leave the same res
 
 CL-Install/InstallCL, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="comm-bbs-cl5-demo543-expert"></a>CL5-Demo543 · Expert
+
+CL-Install/InstallCL, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with ";END Connectline".
+
 ### <a name="comm-bbs-cl51_demo-novice"></a>CL51_Demo · Novice
 
 CL-Install/InstallCL, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with ";END Connectline".
