@@ -321,7 +321,7 @@
 | dopus422 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#dopus422-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#dopus422-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [dosxs](http://aminet.net/util/dir/dosxs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.403 |
 | [dragonwarshd](http://aminet.net/game/patch/dragonwarshd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-dragonwarshd-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#game-patch-dragonwarshd-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | 53.9 |
+| [drawing_dt](http://aminet.net/util/dtype/drawing_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 53.9 |
 | [drawingdt](http://aminet.net/util/dtype/drawingdt.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-D#util-dtype-drawingdt-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 1.0 |
 | [dreamterm150](http://aminet.net/comm/term/dreamterm150.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.50 |
 | [dring](http://aminet.net/comm/misc/dring.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-dring-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | Unknown | 1.12 |
