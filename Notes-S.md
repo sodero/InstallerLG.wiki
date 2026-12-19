@@ -1,5 +1,9 @@
 Notes for the [S](S) table.
 
+### <a name="s-a-m-sample-synthesizer-novice"></a>S.A.M. Sample Synthesizer · Novice
+
+HD-Install, InstallerLG d20775f. Both Installers stop at the same point and leave the disk as it was: the script's first step asks with (askdisk) for its first disk under another name than the one the rig's copy of that disk carries, so neither Installer finds it; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="comm-net-sana2meter-novice"></a>SANA2Meter · Novice
 
 SANA2Meter/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:SANA2Meter" in line 248.".

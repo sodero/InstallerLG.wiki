@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
-| S.A.M. Sample Synthesizer | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| S.A.M. Sample Synthesizer | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#s-a-m-sample-synthesizer-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [SAGADriver](http://aminet.net/driver/other/SAGADriver.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.4 |
 | [SANA2Meter](http://aminet.net/comm/net/SANA2Meter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-net-sana2meter-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-S#comm-net-sana2meter-average)</sup><br><sub>2026-12-19</sub> | Unknown | 37.11 |
 | SAS C Compiler v6.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
