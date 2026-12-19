@@ -74,7 +74,7 @@
 | PageSetter III v3.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | PageStream 3 - Gary's Effects | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#pagestream-3-gary-s-effects-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-P#pagestream-3-gary-s-effects-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | PageStream 3 - JPEG Filter v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#pagestream-3-jpeg-filter-v1-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
-| PageStream 3 - Postscript Printer Drivers | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#pagestream-3-postscript-printer-drivers-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| PageStream 3 - Postscript Printer Drivers | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#pagestream-3-postscript-printer-drivers-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-P#pagestream-3-postscript-printer-drivers-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | PageStream 3 - TrueType Font Engine | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#pagestream-3-truetype-font-engine-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | PageStream 3 - WordsWorth Filter v1.0a | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#pagestream-3-wordsworth-filter-v1-0a-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | PageStream 3 v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |

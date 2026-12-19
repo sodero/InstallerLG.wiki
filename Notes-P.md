@@ -224,6 +224,10 @@ Install-JPEG, InstallerLG e467770. Both end alike with nothing installed. Commod
 
 Install-PPD, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="pagestream-3-postscript-printer-drivers-average"></a>PageStream 3 - Postscript Printer Drivers · Average
+
+Install-PPD, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="pagestream-3-truetype-font-engine-novice"></a>PageStream 3 - TrueType Font Engine · Novice
 
 Install-TrueType, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
