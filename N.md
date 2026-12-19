@@ -95,7 +95,7 @@
 | [ntfs3g.m68k-amigaos](http://aminet.net/disk/misc/ntfs3g.m68k-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#disk-misc-ntfs3g-m68k-amigaos-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 53.5 |
 | [ntfs3g.x86_64-aros](http://aminet.net/disk/misc/ntfs3g.x86_64-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 53.5 |
 | [ntrash21](http://aminet.net/util/cdity/ntrash21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [nucleus](http://aminet.net/util/misc/nucleus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.1a |
+| [nucleus](http://aminet.net/util/misc/nucleus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1a |
 | [nuqneh](http://aminet.net/dev/c/nuqneh.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#dev-c-nuqneh-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
 | [nvcontrol](http://aminet.net/util/misc/nvcontrol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [nzbGet-amigaos](http://aminet.net/comm/news/nzbGet-amigaos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.00 |
