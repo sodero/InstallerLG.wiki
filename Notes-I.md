@@ -516,6 +516,10 @@ ImageDescriptor2.4/Install, InstallerLG d20775f. Both Installers stop at the sam
 
 ImageFX45_OS4/Install, InstallerLG 3705439. Cannot be compared on the rig: an AmigaOS 4 package with no 68k program. The script aborts at its start when exec is older than version 50 (AmigaOS 4), as on the rig's 3.9. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
 
+### <a name="os4depot-net-share-graphics-edit-imagefx45-average"></a>imagefx45 · Average
+
+ImageFX45_OS4/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="misc-imdb-imdb3_5_bin-novice"></a>imdb3_5_bin · Novice
 
 imdb3_5/MDB-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: MovieMUI's error requester "Cannot access movie-titles", from MovieMUI, which the script starts, waiting for OK. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-112759-pkg-commodore and 20261210-113204-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
