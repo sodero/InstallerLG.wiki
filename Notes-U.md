@@ -132,6 +132,10 @@ UmutTarlalari Install/Install, InstallerLG d20775f. Both end alike with nothing 
 
 UpBR 1.6/Instalar Upgrade Brasil, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="util-wb-upbr-average"></a>UpBR · Average
+
+UpBR 1.6/Instalar Upgrade Brasil, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-wb-updatenicon1-0-novice"></a>UpdateNIcon1.0 · Novice
 
 UpdateNewIcon_V1.0/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
