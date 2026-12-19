@@ -546,6 +546,10 @@ The script asks for the separate BBS archive with (askfile (default "Rig:pkg/THO
 
 timepiece/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="dev-gui-titlebar_ic-average"></a>titlebar_ic · Average
+
+titlebar_ic/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Images/titlebar.image (content 7272 -> 8004 bytes).
+
 ### <a name="topapp-novice"></a>topapp · Novice
 
 TopApp/Install TopApp, InstallerLG 43e727d. Both end alike with nothing installed.
