@@ -54,7 +54,7 @@
 | [univ_ag](http://aminet.net/game/gag/univ_ag.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#game-gag-univ_ag-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.0 |
 | [univ_apl](http://aminet.net/game/gag/univ_apl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#game-gag-univ_apl-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
 | [unlzx-2.16.i386-aros](http://aminet.net/util/arc/unlzx-2.16.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.16 |
-| [up-opmui](http://aminet.net/util/misc/up-opmui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| [up-opmui](http://aminet.net/util/misc/up-opmui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [upl121](http://aminet.net/comm/bbs/upl121.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-bbs-upl121-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [upl12](http://aminet.net/comm/bbs/upl12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-bbs-upl12-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [urltext](http://aminet.net/dev/mui/urltext.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 15.4 |
