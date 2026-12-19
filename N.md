@@ -62,7 +62,7 @@
 | [netsurf](http://aminet.net/comm/www/netsurf.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-www-netsurf-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-N#comm-www-netsurf-average)</sup><br><sub>2026-12-19</sub> | Unknown | 3.11 |
 | netsurf_039 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-N#netsurf_039-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-N#netsurf_039-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | netsurf_310 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| netsurf_38 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-N#netsurf_38-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| netsurf_38 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-N#netsurf_38-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-N#netsurf_38-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [netsurf_os3](http://aminet.net/comm/www/netsurf_os3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-www-netsurf_os3-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3.11 BETA |
 | netsurf_os3_039beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | netsurf_os3_310beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
