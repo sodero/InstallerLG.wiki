@@ -1008,6 +1008,10 @@ Escape-beta2/Install_Escape, InstallerLG d20775f. Both end alike with nothing in
 
 etherbridge-installation/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-net-etherbridge-expert"></a>etherbridge · Expert
+
+etherbridge-installation/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="mus-play-euph0ria-1-2-novice"></a>euph0ria-1.2 · Novice
 
 Euph0ria-1.2/Install-Euph0ria, InstallerLG 75ed5d2. Both end alike with nothing installed.
