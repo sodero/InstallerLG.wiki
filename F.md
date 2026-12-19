@@ -85,7 +85,7 @@
 | [FantasticDream](http://aminet.net/gfx/edit/FantasticDream.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#gfx-edit-fantasticdream-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-F#gfx-edit-fantasticdream-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [FantasticUpdat](http://aminet.net/gfx/edit/FantasticUpdat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#gfx-edit-fantasticupdat-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-F#gfx-edit-fantasticupdat-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Fast Deluxe Stripper v1.06d | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| Fast Deluxe Stripper v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| Fast Deluxe Stripper v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | Fast Deluxe Stripper v4.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Fast Deluxe Stripper v4.7 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | Fast Deluxe Stripper v5.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
