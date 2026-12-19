@@ -71,7 +71,7 @@
 | DesktopMAGIC v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#desktopmagic-v2-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | DesktopMAGIC v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-D#desktopmagic-v3-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DevInfosNGItaCat](http://aminet.net/util/misc/DevInfosNGItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.0 |
-| Device-Masher System - DMS v2.03 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| Device-Masher System - DMS v2.03 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | Device-Masher System - DMS v2.04 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#device-masher-system-dms-v2-04-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Diavolo Backup Pro v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#diavolo-backup-pro-v3-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Diavolo Backup Pro v3.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#diavolo-backup-pro-v3-2-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
