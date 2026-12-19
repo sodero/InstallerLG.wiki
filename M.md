@@ -180,7 +180,7 @@
 | [Master1_772](http://aminet.net/comm/tcp/Master1_772.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-master1_772-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | MasterISO v1.26 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | MasterISO v1.29 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| MasterISO v2.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| MasterISO v2.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2.0 (13.11.1997) |
 | [MathMission](http://aminet.net/misc/math/MathMission.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | 1.5 |
 | [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#misc-math-mathscript32-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
