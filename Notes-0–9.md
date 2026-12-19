@@ -48,6 +48,10 @@ Haracz/Install/Install.script, InstallerLG d130bf7. Both end alike with nothing 
 
 Haracz/Install/Install.script, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-2b_haracz-pretend"></a>2b_Haracz · Pretend
+
+Haracz/Install/Install.script, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="disk-misc-2b_hfmountermu-novice"></a>2b_HfMounterMu · Novice
 
 HfMounterMUI/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Tools/HfMounterMui/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Tools/HfMounterMui/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
