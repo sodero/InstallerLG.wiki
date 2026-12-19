@@ -196,10 +196,6 @@ Install-ImageFX, InstallerLG d20775f. Both Installers stop at the same point and
 
 Install-ImageFX, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for its second disk, which the package does not include; Commodore's asks again after every Proceed, InstallerLG's request waits, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
-### <a name="imagefx-v2-0-1758-average"></a>ImageFX v2.0.1758 · Average
-
-Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/AmigaGuide/Path (content 12 -> 8 bytes); changed System:S/user-startup (content 1009 -> 995 bytes); changed Work:ImageFX2/AutoFX.info (content 1098 -> 1094 bytes); changed Work:ImageFX2/Browser.info (content 1220 -> 1212 bytes); changed Work:ImageFX2/Cinemorph.info (content 1100 -> 1096 bytes); changed Work:ImageFX2/Help/Arexx.guide.info (content 464 -> 458 bytes); changed Work:ImageFX2/Help/AutoFX.guide.info (content 464 -> 458 bytes); changed Work:ImageFX2/Help/Cinemorph.guide.info (content 464 -> 458 bytes); changed Work:ImageFX2/Help/ImageFX.guide.info (content 464 -> 458 bytes); changed Work:ImageFX2/Help/IMP.guide.info (content 464 -> 458 bytes); and 15 more.
-
 ### <a name="imagemaster-rt-v1-50b-novice"></a>ImageMaster RT v1.50b · Novice
 
 install-im, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Imagemaster/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Imagemaster/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
