@@ -379,7 +379,7 @@
 | [sdate10](http://aminet.net/util/boot/sdate10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | sdl_mixer.so | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-S#sdl_mixer-so-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.18 beta |
-| [select18](http://aminet.net/util/cli/select18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.8 |
+| [select18](http://aminet.net/util/cli/select18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.8 |
 | [select_gc](http://aminet.net/dev/gui/select_gc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 40.18 |
 | serioussam | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [setcmd](http://aminet.net/util/shell/setcmd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-shell-setcmd-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 1.1.0 |
