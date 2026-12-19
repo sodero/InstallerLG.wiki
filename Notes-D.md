@@ -1268,6 +1268,10 @@ DWaRFx-TNG/InstallDFX, InstallerLG d20775f. Both end alike with nothing installe
 
 DzDir/Install_DzDir, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 17.".
 
+### <a name="util-dir-dzdir-expert"></a>DzDir · Expert
+
+DzDir/Install_DzDir, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/Env-Archive/mui/.info; System:S/.info; Work:.info; ENV:mui/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Prefs/Env-Archive/Mui.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/mui/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed); only in B ENV:Mui.info (2811 bytes ----rwed); only in A ENV:mui/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-conv-d64-i386-aros-novice"></a>d64.i386-aros · Novice
 
 D64/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/d64 (10872 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 29.". Cause: line 29 copies with (dest (tackon #source @destination)), and #source is never set. Commodore's Installer 43.3 stops there ("TACKON: String argument expected") and installs nothing more; InstallerLG takes the unset variable as "" and installs into C:, as the script means. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). Counted as PASS (the user's decision, 2026-12-12).
