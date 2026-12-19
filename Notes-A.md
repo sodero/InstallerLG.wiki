@@ -252,6 +252,10 @@ AB3DTrainer/AB3DTrainer/Install_AB3DTrainer, InstallerLG ddd9643. Both end alike
 
 ABBS/Install ABBS, InstallerLG ddd9643. Both end alike with nothing installed. The rig cancelled the request for volume "ABBS" in Commodore's run.
 
+### <a name="comm-bbs-abbs342_999-pretend"></a>ABBS342_999 · Pretend
+
+ABBS/Install ABBS, InstallerLG ddd9643. Both end alike with nothing installed. The rig cancelled the request for volume "ABBS" in Commodore's run.
+
 ### <a name="biz-dbase-abook_10upd-update"></a>ABook_10upd · Update
 
 Install, InstallerLG ddd9643. Both end alike with nothing installed.
