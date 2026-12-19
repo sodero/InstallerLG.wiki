@@ -120,7 +120,7 @@
 | [EuraConfigU23](http://aminet.net/util/misc/EuraConfigU23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [EuraConfigUpd](http://aminet.net/util/misc/EuraConfigUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [EuraConfig](http://aminet.net/util/misc/EuraConfig.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
+| [EuraTools](http://aminet.net/util/misc/EuraTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | PASS<sup>[*](Notes-E#util-misc-euratools-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | Euro Uebersetzer v1.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [Euro-Update](http://aminet.net/misc/os/Euro-Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-os-euro-update-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-E#misc-os-euro-update-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-E#misc-os-euro-update-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | [EuterpeDeutsch](http://aminet.net/mus/midi/EuterpeDeutsch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.20 |
