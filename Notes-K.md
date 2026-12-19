@@ -212,6 +212,10 @@ TuneNet is not installed, so the askdir default is the relative "Plugins": both 
 
 Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="mus-play-klystrack_tnplug-expert"></a>klystrack_tnplug · Expert
+
+Install, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="comm-ums-kms20-novice"></a>kms20 · Novice
 
 KMS/KMS-Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:KMS/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A System:KMS/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
