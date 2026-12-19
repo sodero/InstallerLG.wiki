@@ -2562,6 +2562,10 @@ ArtStudioPatch/Install_ArtStudio, InstallerLG 43e727d. Both end alike with nothi
 
 ArtStudioPatch/Install_ArtStudio, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:ArtStudio" in line 68.".
 
+### <a name="gfx-misc-artstudiov1-0-expert"></a>ArtStudioV1.0 · Expert
+
+ArtStudioV1/Install_ArtStudio, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Libs/asl.library (content 40632 -> 58132 bytes).
+
 ### <a name="util-wb-assignlist-novice"></a>AssignList · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:WBStartup/AssignList.info (content 1759 -> 1759 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
