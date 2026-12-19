@@ -34,7 +34,7 @@
 | DOSBox_RTG_074014 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#dosbox_rtg_074014-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | DOSBox_RTG_074016 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#dosbox_rtg_074016-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DOpus420_src](http://aminet.net/util/dopus/DOpus420_src.lha) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | 4.20 |
-| [DOpus4NG_src](http://aminet.net/util/dopus/DOpus4NG_src.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 4.21 |
+| [DOpus4NG_src](http://aminet.net/util/dopus/DOpus4NG_src.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | 4.21 |
 | [DOpus4Vamp](http://aminet.net/util/dopus/DOpus4Vamp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 4.16 Vampire Edition 1.0 beta 1 |
 | [DOpus4Vamp-src](http://aminet.net/util/dopus/DOpus4Vamp-src.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 4.16 Vampire Edition 1.0 beta 1 |
 | [DOpus5_i386-aros](http://aminet.net/util/dopus/DOpus5_i386-aros.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 5.107 |
