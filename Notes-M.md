@@ -192,6 +192,10 @@ MLogBook/Install/Install_MLogBook, InstallerLG 7c4dce4. Both end alike and leave
 
 MMS/MMS-Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MMS.info" in line 46.".
 
+### <a name="dev-debug-mms1_0-expert"></a>MMS1_0 · Expert
+
+MMS/MMS-Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MMS.info" in line 46.".
+
 ### <a name="mmv8_302_disk_1-novice"></a>MMV8_302_Disk_1 · Novice
 
 install-mm, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 370.".
