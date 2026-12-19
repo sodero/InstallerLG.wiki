@@ -142,7 +142,7 @@
 | [ExtenMgr2.0](http://aminet.net/util/wb/ExtenMgr2.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.0 |
 | [ExtensionsMana](http://aminet.net/util/wb/ExtensionsMana.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.0 |
 | [ExtraInfo](http://aminet.net/util/sys/ExtraInfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#util-sys-extrainfo-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-E#util-sys-extrainfo-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.1 |
+| [EyeViewer2-1](http://aminet.net/gfx/show/EyeViewer2-1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.1 |
 | [eNote1.4PL](http://aminet.net/text/misc/eNote1.4PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#text-misc-enote1-4pl-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-E#text-misc-enote1-4pl-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | eTeacher angielski | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [eTeacherDE-Upd](http://aminet.net/misc/edu/eTeacherDE-Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#misc-edu-eteacherde-upd-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-E#misc-edu-eteacherde-upd-average)</sup><br><sub>2026-12-16</sub> | Unknown | Release 2 |
