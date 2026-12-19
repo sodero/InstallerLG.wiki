@@ -196,6 +196,10 @@ MUIBank1.62/Installation, InstallerLG 75ed5d2. Both end alike with nothing insta
 
 muiexchangepl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "exchange.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/exchange.catalog (646 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-sys-muiexchangepl-average"></a>MUIExchangePL · Average
+
+muiexchangepl/Install, InstallerLG d20775f. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "exchange.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/exchange.catalog (646 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff993-muiffr-novice"></a>MUIFFR-ff993 · Novice
 
 MUIFFR/Install/Install_MUIFFR, InstallerLG 43e727d. Both end alike and leave the same results.
