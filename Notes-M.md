@@ -316,6 +316,10 @@ Install/Install_ME13_English, InstallerLG d20775f. Both end alike with nothing i
 
 MagicExpansion/Install/Install_ME12_English, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INCLUDE:libraries/" in line 59.".
 
+### <a name="magic-workbench-extras-volume-2-average"></a>Magic Workbench Extras Volume 2 · Average
+
+MagicExpansion/Install/Install_ME12_English, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INCLUDE:libraries/" in line 59.".
+
 ### <a name="util-wb-magic2morph-novice"></a>Magic2Morph · Novice
 
 Magic2Morph/Install, InstallerLG d4ad6bc. PASS by design. The script copies with (source @source), and @source is no Installer variable, so it is never set. Commodore's Installer 43.3 stops at once with "SOURCE: String argument expected in line 7" and installs nothing; InstallerLG takes the unset variable as "", the script's own drawer, and installs C:Magic2Morph and ENVARC:Magic2Morph.template from the (choices). InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08).
