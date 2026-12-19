@@ -450,6 +450,10 @@ Scalos-OPM/Install_OS3.5, InstallerLG d20775f. Both end alike with nothing insta
 
 Scalos_Info/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Information.module" in line 57.".
 
+### <a name="util-wb-scalos_informa-average"></a>Scalos_Informa · Average
+
+Scalos_Info/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Information.module" in line 57.".
+
 ### <a name="util-wb-scalos_pl-novice"></a>Scalos_PL · Novice
 
 Scalos_PL/Instalacja, InstallerLG 75ed5d2. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Sys:Locale/Catalogs/Polski/" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/scalos (dir ----rwed); only in B System:Locale/Catalogs/Polski/scalos/Scalos.catalog (7006 bytes ----rwed); only in B System:Locale/Catalogs/Polski/scalos/Scalos_Delete.catalog (640 bytes ----rwed); only in B System:Locale/Catalogs/Polski/scalos/Scalos_ECommand.catalog (338 bytes ----rwed); only in B System:Locale/Catalogs/Polski/scalos/Scalos_ETrashcan.catalog (602 bytes ----rwed); only in B System:Locale/Catalogs/Polski/scalos/Scalos_NewDrawer.catalog (364 bytes ----rwed); only in B System:Locale/Catalogs/Polski/scalos/Scalos_OpenLocation.catalog (402 bytes ----rwed); only in B System:Locale/Catalogs/Polski/scalos/Scalos_Rename.catalog (364 bytes ----rwed); only in B System:Locale/Catalogs/Polski/scalos/Scalos_WBInfo.catalog (928 bytes ----rwed); and 6 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
