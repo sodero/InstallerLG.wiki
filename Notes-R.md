@@ -42,6 +42,10 @@ InstallerScript, InstallerLG 9493985. Both end alike with nothing installed. Com
 
 InstallerScript, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 40.".
 
+### <a name="util-dtype-rsnd-dt-average"></a>RSND-DT · Average
+
+RSND-DT/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Classes/DataTypes/rsnd.datatype (6300 bytes ----rwed).
+
 ### <a name="game-patch-rtinstall-novice"></a>RTInstall · Novice
 
 RTInstall/RTInstall/Install_R-Type, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

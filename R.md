@@ -21,7 +21,7 @@
 | [RO_v125](http://aminet.net/util/dir/RO_v125.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.25 |
 | [RPGBBSD1](http://aminet.net/comm/bbs/RPGBBSD1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#comm-bbs-rpgbbsd1-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-R#comm-bbs-rpgbbsd1-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.7 final |
 | [RSGui_FR](http://aminet.net/comm/net/RSGui_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.2 |
-| [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [RSND-DT](http://aminet.net/util/dtype/RSND-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | FAIL<sup>[*](Notes-R#util-dtype-rsnd-dt-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [RTInstall](http://aminet.net/game/patch/RTInstall.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#game-patch-rtinstall-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [RTracker-ff732](https://ftp.funet.fi/pub/amiga/fish/701-800/ff732/RTracker.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [Rachmistrz](http://aminet.net/misc/math/Rachmistrz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2.0 |
