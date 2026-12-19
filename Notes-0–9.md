@@ -156,6 +156,10 @@ ImageFX32_Patch/Install_3.2, InstallerLG d20775f. Both Installers stop at the sa
 
 3DToolbox/Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="gfx-3d-3dtoolbox_v0-4-pretend"></a>3DToolbox_v0.4 · Pretend
+
+3DToolbox/Install, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="misc-sci-3d_stars-novice"></a>3D_Stars · Novice
 
 3DStars_Install/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:3DStars.info" in line 111.".
