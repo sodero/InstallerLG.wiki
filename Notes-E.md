@@ -188,6 +188,10 @@ install, InstallerLG d20775f. The only differences are icons for a (copyfiles) d
 
 install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="eagleplayer-v1-52b-expert"></a>EaglePlayer v1.52b · Expert
+
+install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="easyledgers-2-rev-c1-05-novice"></a>EasyLedgers 2 rev C1.05 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:EasyLedgers.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:EasyLedgers/EasyLedgers2.info (content 1759 -> 1759 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
