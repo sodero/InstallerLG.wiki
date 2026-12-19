@@ -20,7 +20,7 @@
 | [JukeBox-Ext](http://aminet.net/disk/cdrom/JukeBox-Ext.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-J#disk-cdrom-jukebox-ext-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [JumpED](http://aminet.net/text/edit/JumpED.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 5.0 (30.11.2001) |
 | [jAnimator1.0PL](http://aminet.net/util/wb/jAnimator1.0PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-J#util-wb-janimator1-0pl-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-J#util-wb-janimator1-0pl-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.1 |
-| jamiga | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-J#jamiga-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| jamiga | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-J#jamiga-novice)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-J#jamiga-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [jasspa-memacs](http://aminet.net/text/edit/jasspa-memacs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-J#text-edit-jasspa-memacs-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-J#text-edit-jasspa-memacs-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.5 |
 | [jdl](http://aminet.net/game/role/jdl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-J#game-role-jdl-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.20 |
 | [jfif_dtc](http://aminet.net/util/dtype/jfif_dtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |

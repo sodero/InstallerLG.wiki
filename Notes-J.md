@@ -48,6 +48,10 @@ janimator1.0pl/Install, InstallerLG d20775f. The script copies into System:Local
 
 Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="jamiga-average"></a>jamiga · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="text-edit-jasspa-memacs-novice"></a>jasspa-memacs · Novice
 
 JASSPA-MEmacs-20091011/Install, InstallerLG 5f12afb. Both end alike with nothing installed.
