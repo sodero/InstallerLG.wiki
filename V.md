@@ -8,7 +8,7 @@
 | [VKart](http://aminet.net/text/dtp/VKart.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#text-dtp-vkart-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 1.3 |
 | [VMB1_11](http://aminet.net/comm/misc/VMB1_11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | Unknown |
 | [VMCISDN](http://aminet.net/driver/net/VMCISDN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-V#driver-net-vmcisdn-average)</sup><br><sub>2026-12-19</sub> | Unknown | V3 B100 |
-| [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#util-misc-vmm_v3_3a-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| [VMM_V3_3a](http://aminet.net/util/misc/VMM_V3_3a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#util-misc-vmm_v3_3a-novice)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-V#util-misc-vmm_v3_3a-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [VS122](http://aminet.net/util/misc/VS122.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#util-misc-vs122-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown |
 | [VTrainer_v42](http://aminet.net/misc/edu/VTrainer_v42.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [VWorlds30](http://aminet.net/misc/sci/VWorlds30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.0 |
