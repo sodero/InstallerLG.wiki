@@ -165,7 +165,7 @@
 | [tabbycontrol](http://aminet.net/driver/input/tabbycontrol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#driver-input-tabbycontrol-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-T#driver-input-tabbycontrol-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [tangramhd](http://aminet.net/game/patch/tangramhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#game-patch-tangramhd-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#game-patch-tangramhd-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [targadtype](http://aminet.net/util/dtype/targadtype.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [taskba62](http://aminet.net/util/wb/taskba62.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [taskba62](http://aminet.net/util/wb/taskba62.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-T#util-wb-taskba62-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [taxSched12](http://aminet.net/util/time/taxSched12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [tdmplayergui](http://aminet.net/gfx/show/tdmplayergui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.11 |
 | [teamail12pr](http://aminet.net/comm/bbs/teamail12pr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-teamail12pr-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
