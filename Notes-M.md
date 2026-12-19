@@ -756,6 +756,10 @@ INSTALL2_0, InstallerLG e467770. Commodore's Installer ran the script with line 
 
 INSTALL2_0, InstallerLG d20775f. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="biz-dbase-msqllib-average"></a>MsqlLib · Average
+
+MsqlLib/install_script, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="util-misc-mumu10-novice"></a>MuMu10 · Novice
 
 MuMu/Install MuMu, InstallerLG d4ad6bc. Both end alike with nothing installed.
