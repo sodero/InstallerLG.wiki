@@ -6,7 +6,7 @@
 | [JLE](http://aminet.net/misc/misc/JLE.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2020-08-21</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [JPEG-Box](http://aminet.net/gfx/conv/JPEG-Box.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [JPEG-DT35](http://aminet.net/util/dtype/JPEG-DT35.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 46.4 |
-| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown | 43.6a |
+| [JPEG-DT](http://aminet.net/util/dtype/JPEG-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 43.6a |
 | [JPEG7-MUI](http://aminet.net/gfx/conv/JPEG7-MUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 1.7a |
 | [JPEGLibrary_FR](http://aminet.net/util/libs/JPEGLibrary_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 1.2 |
 | [JS_Toss102b](http://aminet.net/comm/fido/JS_Toss102b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-J#comm-fido-js_toss102b-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-J#comm-fido-js_toss102b-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
