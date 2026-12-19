@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
-| [W-Info1](http://aminet.net/misc/misc/W-Info1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [W-Info1](http://aminet.net/misc/misc/W-Info1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [WB2000_19](http://aminet.net/util/wb/WB2000_19.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 1.7 |
 | [WBChanger](http://aminet.net/util/wb/WBChanger.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-wb-wbchanger-novice)</sup><br><sub>2026-12-15</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 1.4 |
 | [WBInfo3.1PL](http://aminet.net/util/wb/WBInfo3.1PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-wb-wbinfo3-1pl-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
