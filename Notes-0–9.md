@@ -28,6 +28,10 @@ Notes for the [0–9](0–9) table.
 
 AddIcon/Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="util-cli-2b_addicon20-pretend"></a>2b_AddIcon20 · Pretend
+
+AddIcon/Install, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="comm-misc-2b_haracz-novice"></a>2b_Haracz · Novice
 
 Haracz/Install/Install.script, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
