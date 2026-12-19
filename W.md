@@ -49,7 +49,7 @@
 | [WebPDatatype](http://aminet.net/util/dtype/WebPDatatype.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 45.1 |
 | [WebView2](http://aminet.net/comm/www/WebView2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-W#comm-www-webview2-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [WebVision22a](http://aminet.net/comm/tcp/WebVision22a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-tcp-webvision22a-novice)</sup><br><sub>2026-12-11</sub> | FAIL<sup>[*](Notes-W#comm-tcp-webvision22a-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-bbs-werbemakerv2-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [WerbemakerV2](http://aminet.net/comm/bbs/WerbemakerV2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-bbs-werbemakerv2-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-W#comm-bbs-werbemakerv2-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 2.4 |
 | [WhatIFF4.18](http://aminet.net/mags/misc/WhatIFF4.18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-www-whatsrelated-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |

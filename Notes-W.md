@@ -96,6 +96,10 @@ WebVision/Install WebVision, InstallerLG d20775f. Both finish (rc 0) but leave d
 
 werbe-maker_Installer, InstallerLG de3896e. Both end alike and leave the same results.
 
+### <a name="comm-bbs-werbemakerv2-average"></a>WerbemakerV2 · Average
+
+werbe-maker_Installer, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="comm-www-whatsrelated-novice"></a>WhatsRelated · Novice
 
 Install-WhatsRelated, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
