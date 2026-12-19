@@ -616,7 +616,7 @@
 | [ams](http://aminet.net/util/dtype/ams.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#util-dtype-ams-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [amtalk](http://aminet.net/comm/tcp/amtalk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amtalk-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#comm-tcp-amtalk-average)</sup><br><sub>2026-12-16</sub> | Unknown | 2.3 |
 | [amtelnet](http://aminet.net/comm/tcp/amtelnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amtelnet-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | 2.4 |
-| [anes](http://aminet.net/misc/emu/anes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.25 |
+| [anes](http://aminet.net/misc/emu/anes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.25 |
 | [anescgfx](http://aminet.net/misc/emu/anescgfx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#misc-emu-anescgfx-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [ap2fix](http://aminet.net/game/patch/ap2fix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#game-patch-ap2fix-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [aplay222](http://aminet.net/mus/play/aplay222.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#mus-play-aplay222-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#mus-play-aplay222-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
