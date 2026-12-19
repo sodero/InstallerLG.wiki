@@ -548,6 +548,10 @@ MagicMenu/MM_SI.install, InstallerLG ddd9643. The script copies into System:Loca
 
 MagicReader/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Norsk (N/A)" in line 97.".
 
+### <a name="comm-mail-magicreader-expert"></a>MagicReader · Expert
+
+MagicReader/Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Norsk (N/A)" in line 97.".
+
 ### <a name="gfx-edit-magnificad12-novice"></a>MagnifiCAD12 · Novice
 
 MagnifiCAD_Install/Install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
