@@ -618,6 +618,10 @@ trsi-sam/disk1/HD-Install, InstallerLG 7c4dce4. Both Installers stop at the same
 
 t&tscanner/VLabScan.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 19: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="gfx-show-ttscanner-average"></a>ttscanner · Average
+
+t&tscanner/VLabScan.install, InstallerLG d20775f. Commodore's Installer ran the script with line 19: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="gfx-show-ttviewer-novice"></a>ttviewer · Novice
 
 ttviewer/Viewer.install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 45: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
