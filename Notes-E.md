@@ -108,6 +108,10 @@ Deutsch/Install, InstallerLG d20775f. Both end alike with nothing installed. Com
 
 Hrvatski/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="mus-play-ep_hrvatski-expert"></a>EP_Hrvatski · Expert
+
+Hrvatski/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="mus-play-ep_italian-novice"></a>EP_Italian · Novice
 
 Italiano/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
