@@ -168,6 +168,10 @@ Install, InstallerLG 0092bb1. The script copies into System:Devs/networks, a dra
 
 Install, InstallerLG d20775f. The script copies into System:Devs/networks, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "appp.device" in line 47.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Devs/networks (dir ----rwed); only in B System:Devs/networks/appp.device (124364 bytes ----rwed); only in B System:System/MUI/Libs/mui/NList.mcc (133224 bytes ----rwed); only in B System:System/MUI/Libs/mui/Textinput.mcc (31620 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-tcp-nc22-expert"></a>nc22 · Expert
+
+Install, InstallerLG 236e30a. The script copies into System:Devs/networks, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "appp.device" in line 47.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Devs/networks (dir ----rwed); only in B System:Devs/networks/appp.device (124364 bytes ----rwed); only in B System:System/MUI/Libs/mui/NList.mcc (133224 bytes ----rwed); only in B System:System/MUI/Libs/mui/Textinput.mcc (31620 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="comm-tcp-nc23-novice"></a>nc23 · Novice
 
 2.3/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "AmiTCP:" in line 40.".
