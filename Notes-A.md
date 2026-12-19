@@ -2822,6 +2822,10 @@ aspell-nl-0.50-2/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 aspell-nl-0.50-2/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="aspell-dict-nl-explorative"></a>aspell-dict-nl · Explorative
+
+aspell-nl-0.50-2/Install, InstallerLG 7128ffa. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="aspell-dict-pt-novice"></a>aspell-dict-pt · Novice
 
 aspell6-pt_PT-20070206-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
