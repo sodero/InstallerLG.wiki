@@ -196,6 +196,10 @@ Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A:
 
 Install, InstallerLG d20775f. Commodore's Installer 44.10 stops with "SET: Can't change a reserved name in line 175.": the script sets a variable named like one of its own procedures, which it counts as a reserved name, and stops there. InstallerLG accepts it and goes on (only in B System:S/VistaPro.prefs (551 bytes ----rwed)). Counted as PASS, as for names starting with @ (the user's decision, 2026-12-14).
 
+### <a name="util-wb-visualprefs-average"></a>VisualPrefs · Average
+
+VisualPrefs/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-misc-voiceshell-novice"></a>VoiceShell · Novice
 
 Install, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 93.".
