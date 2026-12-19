@@ -440,6 +440,10 @@ Install-Script, InstallerLG d108431. Both end alike with nothing installed. Comm
 
 Install-Script, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Alien.pss" in line 30.". The rig cancelled the request for volume "ArtEffect" in both runs.
 
+### <a name="ae-powereffects-for-arteffect-pretend"></a>AE PowerEffects for ArtEffect · Pretend
+
+Install-Script, InstallerLG ddd9643. Both end alike with nothing installed. The rig cancelled the request for volume "ArtEffect" in both runs.
+
 ### <a name="ae-powerpc-effects-for-arteffect-v2-x-novice"></a>AE PowerPC-Effects for ArtEffect v2.x · Novice
 
 Install2-Script, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CaricaturePPC.pss" in line 9.".
