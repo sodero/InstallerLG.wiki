@@ -240,6 +240,10 @@ Install-WWfilter, InstallerLG e467770. Both end alike with nothing installed. Co
 
 Install-WWfilter, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="pagestream-3-v1-0a-novice"></a>PageStream 3 v1.0a · Novice
+
+Install-PageStream3, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing from the first two disks (35% done), the script asks with (askdisk) for its third disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="gfx-3d-paperbox-novice"></a>PaperBox · Novice
 
 PaperBox Setup/Setup, InstallerLG 75ed5d2. Both end alike with nothing installed.
