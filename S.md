@@ -371,7 +371,7 @@
 | [sc655pch](http://aminet.net/dev/c/sc655pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#dev-c-sc655pch-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [sc6_3](http://aminet.net/dev/c/sc6_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#dev-c-sc6_3-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [scatter](http://aminet.net/misc/sci/scatter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [scheduler_1.3](http://aminet.net/util/misc/scheduler_1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [scr2gif.i386-aros](http://aminet.net/gfx/conv/scr2gif.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1 |
 | [scr_dt](http://aminet.net/util/dtype/scr_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.5 |
 | [screensurf](http://aminet.net/util/cdity/screensurf.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-22</sub> | Unknown | Unknown |
