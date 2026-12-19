@@ -32,6 +32,10 @@ F1GP-Ed/Install/Install_F1GP-Ed, InstallerLG 75ed5d2. Both end alike with nothin
 
 F1GP-Ed/Install/Install_F1GP-Ed, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="game-edit-f1gp-ed-expert"></a>F1GP-Ed · Expert
+
+F1GP-Ed/Install/Install_F1GP-Ed, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="game-edit-f1gp-ed_upd340-novice"></a>F1GP-Ed_Upd340 · Novice
 
 F1GP-Ed_340to343/Patch_F1GP-Ed, InstallerLG 75ed5d2. Both end alike with nothing installed.
