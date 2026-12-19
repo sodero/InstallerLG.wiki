@@ -340,6 +340,10 @@ vbcc_target_ppc-morphos/Install, InstallerLG d20775f. Both end alike with nothin
 
 vbcc_target_ppc-powerup/Install, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="dev-c-vbcc_target_ppc-powerup-average"></a>vbcc_target_ppc-powerup · Average
+
+vbcc_target_ppc-powerup/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="dev-c-vbcc_target_ppc-warpos-novice"></a>vbcc_target_ppc-warpos · Novice
 
 vbcc_target_ppc-warpos/Install, InstallerLG de3896e. Both end alike with nothing installed.
