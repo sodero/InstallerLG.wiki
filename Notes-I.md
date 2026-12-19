@@ -72,6 +72,10 @@ ICFDesert_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with no
 
 ICFDesert_Greek/Install_Translation, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="game-patch-icfdesert_greek-expert"></a>ICFDesert_Greek · Expert
+
+ICFDesert_Greek/Install_Translation, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="game-patch-icfdesert_fix-novice"></a>ICFDesert_fix · Novice
 
 ICFDesert_fix/Install_Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.
