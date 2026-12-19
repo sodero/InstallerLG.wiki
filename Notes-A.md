@@ -1922,6 +1922,10 @@ AmigaE_CubicIDE_Addon/Install-English, InstallerLG 43e727d. Both end alike with 
 
 AmigaE_CubicIDE_Addon/Install-English, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="dev-e-amigae_cubicide_addon-explorative"></a>AmigaE_CubicIDE_Addon · Explorative
+
+AmigaE_CubicIDE_Addon/Install-English, InstallerLG fcdba66. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="amigagpt_2-12-0-expert"></a>AmigaGPT_2.12.0 · Expert
 
 AmigaGPT/Install-AmigaGPT, InstallerLG d20775f. Both end alike and leave the same results.
