@@ -44,7 +44,7 @@
 | [MCC_TabGroup](http://aminet.net/dev/mui/MCC_TabGroup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 19.2 |
 | [MCC_TearOff](http://aminet.net/dev/mui/MCC_TearOff.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2018-10-28</sub> | Unknown | 13.0 |
 | [MCC_TextEditor-15.50](http://aminet.net/dev/mui/MCC_TextEditor-15.50.lha) | Unknown | Unknown | PASS<br><sub>2018-10-21</sub> | Unknown | Unknown |
-| [MCC_TextEditor-15.56](http://aminet.net/dev/mui/MCC_TextEditor-15.56.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 15.56 |
+| [MCC_TextEditor-15.56](http://aminet.net/dev/mui/MCC_TextEditor-15.56.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 15.56 |
 | [MCC_TextInput](http://aminet.net/dev/mui/MCC_TextInput.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-28</sub> | Unknown | 29.5 |
 | [MCC_TheBar-26.19](http://aminet.net/dev/mui/MCC_TheBar-26.19.lha) | Unknown | Unknown | PASS<br><sub>2018-10-21</sub> | Unknown | Unknown |
 | [MCC_TheBar-26.22](http://aminet.net/dev/mui/MCC_TheBar-26.22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-mui-mcc_thebar-26-22-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 26.22 |
