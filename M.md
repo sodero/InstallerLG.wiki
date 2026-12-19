@@ -189,7 +189,7 @@
 | [MatrixStorm](http://aminet.net/util/blank/MatrixStorm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-blank-matrixstorm-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-M#util-blank-matrixstorm-average)</sup><br><sub>2026-12-19</sub> | Unknown | 0.1 |
 | MaxDOS v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MaxDOS25Demo](http://aminet.net/disk/misc/MaxDOS25Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | Unknown |
-| [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-maxs-maxmanagerdemo-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [MaxManagerDemo](http://aminet.net/comm/maxs/MaxManagerDemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-maxs-maxmanagerdemo-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-M#comm-maxs-maxmanagerdemo-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MaxManager](http://aminet.net/comm/bbs/MaxManager.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-bbs-maxmanager-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | Unknown |
 | [MaxMenu](http://aminet.net/util/wb/MaxMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | Maxon Basic v3.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |

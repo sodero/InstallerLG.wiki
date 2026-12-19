@@ -448,6 +448,10 @@ MatrixStorm/Install-MatrixStorm, InstallerLG d20775f. Both end alike with nothin
 
 MaxManagerDemo/Install/InstallMaxManager, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="comm-maxs-maxmanagerdemo-average"></a>MaxManagerDemo · Average
+
+MaxManagerDemo/Install/InstallMaxManager, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-maxmanager-novice"></a>MaxManager · Novice
 
 MaxManager/Install/InstallMaxManager, InstallerLG 75ed5d2. Both end alike with nothing installed.
