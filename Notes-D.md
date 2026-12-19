@@ -1204,6 +1204,10 @@ DragonDaemon107-Install/Install, InstallerLG de3896e. Both end alike with nothin
 
 DragonDaemon107-Install/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-misc-dragondaemon-expert"></a>DragonDaemon · Expert
+
+DragonDaemon107-Install/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-wb-dropit-novice"></a>DropIt · Novice
 
 DropIt!/Install.installer, InstallerLG 7c4dce4. Both end alike and leave the same results.
