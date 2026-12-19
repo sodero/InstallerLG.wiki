@@ -1602,6 +1602,10 @@ AmosKittens/Install, InstallerLG d20775f. The only differences are icons for a (
 
 AmigaNetCenter_install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="anc_update-average"></a>anc_update · Average
+
+AmigaNetCenter_install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="anc_update-expert"></a>anc_update · Expert
 
 AmigaNetCenter_install, InstallerLG d20775f. Both end alike with nothing installed.
