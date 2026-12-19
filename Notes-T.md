@@ -594,6 +594,10 @@ dRE!WEEk_PUB/Install/Weektop.install, InstallerLG d20775f. Both end alike with n
 
 mEGA-vIEW/INSTALL, InstallerLG 0092bb1. Commodore's Installer ran the script with line 23: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="comm-misc-trsi-m34-average"></a>trsi-m34 · Average
+
+mEGA-vIEW/INSTALL, InstallerLG d20775f. Commodore's Installer ran the script with line 23: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="mus-misc-trsi-sam-novice"></a>trsi-sam · Novice
 
 trsi-sam/disk1/HD-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Disk #1 of 'S.A.M.' in any drive.", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-154003-pkg-commodore and 20261210-154408-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
