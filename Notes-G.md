@@ -516,6 +516,10 @@ Gimp-2.6.11-loaders-2/Install, InstallerLG d20775f. Both end alike with nothing 
 
 Gimp-2.6.11-plugin-pack/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="gimp-plugin-pack-average"></a>gimp-plugin-pack · Average
+
+Gimp-2.6.11-plugin-pack/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="git_installer-novice"></a>git_installer · Novice
 
 Git_Installer/Install-Git, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
