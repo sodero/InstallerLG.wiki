@@ -374,6 +374,10 @@ InstalacjaHD, InstallerLG d20775f. The only differences are icons for a (copyfil
 
 playcdda_norsk/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="disk-cdrom-playcdda_norsk-average"></a>PlayCDDA_Norsk · Average
+
+playcdda_norsk/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="mus-play-playgui-novice"></a>PlayGUI · Novice
 
 PlayGUI/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "PlayGUI:" in line 31.".
