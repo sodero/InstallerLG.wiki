@@ -242,7 +242,7 @@ uucp/XenolinkUUCP-Install, InstallerLG 3705439. Both finish (rc 0) but leave dif
 
 ### <a name="comm-xeno-xuucp-average"></a>xuucp · Average
 
-uucp/XenolinkUUCP-Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 1304 bytes); only in B pkg:uucp/XenolinkUUCP/c (dir ----rwed); only in B pkg:uucp/XenolinkUUCP/c.info (2811 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/adj (15552 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/amiuufilter (17412 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/anymail (21812 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/batchnews (28028 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/bms (69060 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/checkuser (13560 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/compress (21888 bytes ----rwed); and 49 more.
+uucp/XenolinkUUCP-Install, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way (59: changed System:S/user-startup and 58 only in B under pkg:uucp/XenolinkUUCP), with Commodore's log ending "COPYFILES: File or drawer "" doesn't exist" in line 65 there too, and that cell is PASS by the user's decision (see its note, issue #80). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104); written by hand, as the Novice note lists only the first ten files (issue #131).
 
 ### <a name="util-virus-xvslibrary-novice"></a>xvslibrary · Novice
 
