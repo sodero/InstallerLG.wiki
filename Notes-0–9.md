@@ -88,6 +88,10 @@ Ort/Instaluj, InstallerLG c7cbab5. Both end alike and leave the same results.
 
 Ort/Instaluj, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-misc-2b_ort-pretend"></a>2b_Ort · Pretend
+
+Ort/Instaluj, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="misc-sci-2b_pcbdesign-update"></a>2b_PCBDesign · Update
 
 PCBDesigner034/Install, InstallerLG ddd9643. Both end alike with nothing installed.
