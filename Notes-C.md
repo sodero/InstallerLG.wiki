@@ -804,6 +804,10 @@ Connect/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 Connect/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-misc-connect-expert"></a>Connect · Expert
+
+Connect/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="game-think-connexion-novice"></a>Connexion · Novice
 
 Connexion/Install_Connexion, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
