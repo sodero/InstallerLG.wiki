@@ -1226,6 +1226,10 @@ sortmail/Install SortMail, InstallerLG d20775f. Both end alike with nothing inst
 
 SoundMon/Install, InstallerLG d6bb9f9. The script asks for the AmiNetRadio drawer (askdir, default "RAM:", which the rig keeps) and copies soundmon.player.elf with (copylib (dest (cat dest_dir "/players"))), that is to "RAM:/players": in AmigaDOS a slash after the colon is the parent of the root, a path that does not exist. Commodore's Installer 43.3 stops with "COPYFILES: Couldn't copy file "soundmon.player.elf" in line 33.", installing nothing there. InstallerLG d6bb9f9 resolves the destination through its nearest existing parent (h_dest_real, commit 6492f0e, multi-directory assigns), which drops the slash after the colon: it creates Ram Disk:players and copies there (only in B RAM:players (dir ----rwed); only in B RAM:players/soundmon.player.elf (7212 bytes ----rwed)). Until d4ad6bc InstallerLG failed there like Commodore's and the row was PASS. Counted as PASS as a missing destination drawer (the user's decision, 2026-12-07), but the "X:/" reading is new in d6bb9f9 and differs from AmigaDOS.
 
+### <a name="mus-play-soundmonplay-average"></a>soundmonplay · Average
+
+SoundMon/Install, InstallerLG d20775f. The script copies into RAM:players, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "soundmon.player.elf" in line 33.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B RAM:players (dir ----rwed); only in B RAM:players/soundmon.player.elf (7212 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="dev-misc-spatch-i386-aros-syntax"></a>spatch.i386-aros · Syntax
 
 Install line 35: the closing quote of the last (message) text is escaped, so the string runs to the end of the file. The parser of the Commodore Installer 43.3 rejects the script too ("Unterminated string or comment"), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
