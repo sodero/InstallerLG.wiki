@@ -84,6 +84,10 @@ ICFDesert_fix/Install_Patch, InstallerLG d4ad6bc. Both end alike with nothing in
 
 ICFDesert_fix/Install_Patch, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="game-patch-icfdesert_fix-expert"></a>ICFDesert_fix · Expert
+
+ICFDesert_fix/Install_Patch, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="driver-other-ics101-novice"></a>ICS101 · Novice
 
 ICS/Install-ICS, InstallerLG 45635d4. Both end alike and leave the same results.
