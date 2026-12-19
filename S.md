@@ -59,7 +59,7 @@
 | [SSClock](http://aminet.net/util/boot/SSClock.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | Unknown |
 | [SSProDisk1a](http://aminet.net/gfx/3d/SSProDisk1a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-04</sub> | Unknown | 6.1c |
 | [ST210](http://aminet.net/driver/print/ST210.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-print-st210-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#driver-print-st210-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.10b |
-| [ST25th-Patch](http://aminet.net/game/patch/ST25th-Patch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-patch-st25th-patch-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.2 |
+| [ST25th-Patch](http://aminet.net/game/patch/ST25th-Patch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-patch-st25th-patch-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-S#game-patch-st25th-patch-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.2 |
 | STFax Professional v3.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#stfax-professional-v3-1-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [STFax3032bUpd](http://aminet.net/comm/misc/STFax3032bUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-misc-stfax3032bupd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 3.2b |
 | [STFax3033bUpd](http://aminet.net/comm/misc/STFax3033bUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-misc-stfax3033bupd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 3.3b |
