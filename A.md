@@ -560,7 +560,7 @@
 | [actors](http://aminet.net/misc/imdb/actors.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Unknown |
 | [acuseeme2_02](http://aminet.net/comm/tcp/acuseeme2_02.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [addinfo14](http://aminet.net/util/wb/addinfo14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [addressbook](http://aminet.net/biz/dbase/addressbook.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | Unknown |
+| [addressbook](http://aminet.net/biz/dbase/addressbook.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [adm-fw-fax](http://aminet.net/text/fwrit/adm-fw-fax.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [adoc](http://aminet.net/text/hyper/adoc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-hyper-adoc-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#text-hyper-adoc-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [adocart](http://aminet.net/dev/misc/adocart.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 1.031 |
