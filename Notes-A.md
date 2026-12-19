@@ -950,7 +950,7 @@ rsys/rsys13.install, InstallerLG 236e30a. Commodore's Installer ran the script w
 
 ### <a name="misc-amag-am9402_1-pretend"></a>AM9402_1 · Pretend
 
-rsys/rsys13.install, InstallerLG 236e30a. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 944 bytes); only in B assign RSYS: Work:. Commodore's log ends with "COPYLIB: Can't open file "T:@@@/amigaguide.library" in line 445.".
+rsys/rsys13.install, InstallerLG 236e30a. Line 10 of the script is (set @pretend 0), and the user picked "Pretend". Commodore's Installer 44.10 reads @pretend back as 0 but acts only on its options page, so it keeps the dry run. InstallerLG honours the set and installs for real: only in B the assign RSYS: Work: and its line in System:S/user-startup (896 -> 944 bytes). Probes with (set @pretend 0) and (set @pretend 1), before and after (welcome), show the same on a clean disk (2026-12-19). Commodore's Installer ran the script with line 11's (set @user-level 2) as (user 2), as the rig does for 44.10; its log ends with "COPYLIB: Can't open file "T:@@@/amigaguide.library" in line 445.". PASS under the rule for a script that sets @pretend, which InstallerLG honours (the user, 2026-12-09, quip7e: "No, we shall honour @pretend").
 
 ### <a name="misc-amag-am9403_4-novice"></a>AM9403_4 · Novice
 
