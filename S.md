@@ -278,7 +278,7 @@
 | [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-stopmenu-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 1.03 |
 | [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.03 |
 | [Stopper1_0](http://aminet.net/util/misc/Stopper1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| Storm C v1.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Storm C v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#storm-c-v1-0-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Storm C v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Storm C v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Storm C v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
