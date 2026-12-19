@@ -82,7 +82,7 @@
 | PageStream 3 v3.0h - Update Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | PageStream 3 v3.0i | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | PageStream 3 v3.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown |
-| PageStream v2.2 Hot Links | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| PageStream v2.2 Hot Links | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Pagesetter III v3.1 1992 Gold Disk Inc. AGA Disk 3 of 3 Install | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [PalmBackup](http://aminet.net/comm/misc/PalmBackup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 1.8 |
 | [PalmMail](http://aminet.net/comm/misc/PalmMail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 1.0 |
