@@ -1946,6 +1946,10 @@ AmiComSys/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 AmiComSys/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="comm-net-amicomsys-expert"></a>AmiComSys · Expert
+
+AmiComSys/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-dir-amidisk_2-02-novice"></a>AmiDisk_2.02 · Novice
 
 Source dir is the same as choice file.
