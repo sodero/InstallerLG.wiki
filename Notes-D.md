@@ -1064,6 +1064,10 @@ Install_Opus_Magellan, InstallerLG d20775f. Both end alike with nothing installe
 
 Disect.Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Disect/.info; System:Disect/Document/.info; System:Disect/Prefs/.info; System:Disect/SysSymbol/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Disect/.info (2811 bytes ----rwed); only in A System:Disect/Document/.info (2811 bytes ----rwed); only in A System:Disect/Prefs/.info (2811 bytes ----rwed); only in A System:Disect/SysSymbol/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="dev-debug-disectv20b-expert"></a>Disectv20b · Expert
+
+Disect.Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Disect/.info; System:Disect/Document/.info; System:Disect/Prefs/.info; System:Disect/SysSymbol/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Disect/.info (2811 bytes ----rwed); only in A System:Disect/Document/.info (2811 bytes ----rwed); only in A System:Disect/Prefs/.info (2811 bytes ----rwed); only in A System:Disect/SysSymbol/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-crypt-diskprot12-average"></a>DiskProt12 · Average
 
 DiskProtection/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
