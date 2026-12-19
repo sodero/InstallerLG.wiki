@@ -1094,6 +1094,10 @@ MuchMore/Install_MuchMore, InstallerLG d20775f. The only differences are icons f
 
 MVMail_install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DayDream:Utils" in line 77.".
 
+### <a name="comm-bbs-mv-m132-average"></a>mv-m132 · Average
+
+MVMail_install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DayDream:Utils" in line 77.".
+
 ### <a name="mus-edit-my_sfx_toolbar-novice"></a>my_sfx_toolbar · Novice
 
 MySFXToolbar/Install_MySFXToolbar, InstallerLG d4ad6bc. Both end alike with nothing installed.
