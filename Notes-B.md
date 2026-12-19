@@ -96,6 +96,10 @@ SysdudeSend/Install_SysdudeSend, InstallerLG 3705439. Both end alike with nothin
 
 SysdudeSend/Install_SysdudeSend, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BBS:Commands/BBS.CMD" in line 242.".
 
+### <a name="disk-cdrom-bmcdda_player-expert"></a>BMCDDA_Player · Expert
+
+BMCDDAPlayer/install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Locale/Help/.info (2811 bytes ----rwed); changed System:WBStartup/BMCDDA_Player.info (content 1923 -> 1935 bytes); changed pkg:BMCDDAPlayer/BMCDDA_Player.info (content 1923 -> 1935 bytes).
+
 ### <a name="util-blank-bogl-novice"></a>BOGL · Novice
 
 BOGL/BOGL.install, InstallerLG 0092bb1. Both end alike with nothing installed.
