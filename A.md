@@ -463,7 +463,7 @@
 | [AmigaBase26](http://aminet.net/biz/dbase/AmigaBase26.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [AmigaCheatBox](http://aminet.net/game/hint/AmigaCheatBox.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#game-hint-amigacheatbox-average)</sup><br><sub>2026-12-15</sub> | Unknown | Version 1.3 |
 | [AmigaFlight](http://aminet.net/dev/asm/AmigaFlight.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
+| [AmigaGuidePref](http://aminet.net/text/hyper/AmigaGuidePref.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [AmigaNCPBackup](http://aminet.net/comm/misc/AmigaNCPBackup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | 1.0 |
 | [AmigaOhmItaCat](http://aminet.net/util/misc/AmigaOhmItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | 0.9 |
 | [AmigaSmail3-29](http://aminet.net/comm/mail/AmigaSmail3-29.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-mail-amigasmail3-29-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#comm-mail-amigasmail3-29-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
