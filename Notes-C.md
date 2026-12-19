@@ -1638,6 +1638,10 @@ ColorField/Install, InstallerLG 43e727d. Both end alike with nothing installed. 
 
 ColorField/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="biz-dbase-comic-novice"></a>comic · Novice
+
+V2.1/Comic.install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the program the script runs to set up the comic database opens its window and waits for a key press from its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="util-dopus-compare_module-novice"></a>compare_module · Novice
 
 compare_module/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
