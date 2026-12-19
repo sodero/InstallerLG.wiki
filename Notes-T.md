@@ -506,6 +506,10 @@ TeaMail/tea_install, InstallerLG d20775f. Both end alike with nothing installed.
 
 telser/telser_install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:bin" in line 151.".
 
+### <a name="comm-tcp-telser140-average"></a>telser140 · Average
+
+telser/telser_install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:bin" in line 151.".
+
 ### <a name="comm-term-term_47a_pch-syntax"></a>term_47a_pch · Syntax
 
 Update-term4.7 line 67: one ')' too many. The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
