@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Explorative | Update  | Pretend | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :---------- | :------ | :------ | :------ |
-| [P96Speed12_PL](http://aminet.net/util/misc/P96Speed12_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-misc-p96speed12_pl-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-P#util-misc-p96speed12_pl-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | 1.0 |
+| [P96Speed12_PL](http://aminet.net/util/misc/P96Speed12_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-misc-p96speed12_pl-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-P#util-misc-p96speed12_pl-average)</sup><br><sub>2026-12-19</sub> | PASS<sup>[*](Notes-P#util-misc-p96speed12_pl-expert)</sup><br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | 1.0 |
 | [P96SpeedItaCat](http://aminet.net/util/misc/P96SpeedItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-27</sub> | Unknown | Unknown | Unknown | Unknown | 1.1 |
 | [P96Speed](http://aminet.net/util/misc/P96Speed.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | Unknown | Unknown | 1.2 |
 | [P96_SVD_14](http://aminet.net/misc/emu/P96_SVD_14.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
