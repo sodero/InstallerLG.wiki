@@ -174,7 +174,7 @@
 | [rtgmv13](http://aminet.net/driver/video/rtgmv13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [ruby-os4](http://aminet.net/dev/lang/ruby-os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.9.3r1 |
 | [runargs](http://aminet.net/util/wb/runargs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-wb-runargs-novice)</sup><br><sub>2026-12-07</sub> | FAIL<sup>[*](Notes-R#util-wb-runargs-average)</sup><br><sub>2026-12-19</sub> | Unknown | 3.2 |
-| runicon | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| runicon | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [rxasl](http://aminet.net/util/rexx/rxasl.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 17.4 |
 | [rxcd](http://aminet.net/util/rexx/rxcd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 14.3 |
 | [rxchild](http://aminet.net/util/rexx/rxchild.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.0 |
