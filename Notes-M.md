@@ -1534,6 +1534,10 @@ MCDP/MCDP_Install, InstallerLG ddd9643. Both finish (rc 0) but leave different r
 
 MicroDot-II-14/Install_MicroDot-II, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MicroDot21.4" in line 201.".
 
+### <a name="comm-news-md2_14-expert"></a>md2_14 · Expert
+
+MicroDot-II-14/Install_MicroDot-II, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MicroDot21.4" in line 201.".
+
 ### <a name="comm-mail-md2v-novice"></a>md2v · Novice
 
 MD2V/Install_MD2V, InstallerLG 0092bb1. Both end alike with nothing installed.
