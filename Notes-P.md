@@ -1070,6 +1070,10 @@ Install-Help3.0b, InstallerLG d4ad6bc. Both end alike with nothing installed. Co
 
 TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins in the package's drawer and copy TN_PTPlay.tnplug there; same results (the rig compares the package drawer too).
 
+### <a name="mus-play-ptplay_tnplug-average"></a>ptplay_tnplug · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="game-think-puzle_00-novice"></a>puzle_00 · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "PUZLE_00:libs/amos.library" in line 109.".
