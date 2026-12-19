@@ -382,6 +382,10 @@ playcdda_norsk/Install, InstallerLG d20775f. Both end alike with nothing install
 
 PlayGUI/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "PlayGUI:" in line 31.".
 
+### <a name="gfx-3d-plotter3d_upd-average"></a>Plotter3D_Upd · Average
+
+Plotter3D/Install-Plotter3D, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-plugged-novice"></a>Plugged · Novice
 
 Plugged/Install_Plugged, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Plugged.guide" in line 53.".
