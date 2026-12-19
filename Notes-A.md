@@ -516,6 +516,10 @@ Both stop at the same point with nothing installed. The script asks with (askdis
 
 ScreenPatch/ScreenPatch/InstallSP, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="misc-amag-am9410_6-explorative"></a>AM9410_6 · Explorative
+
+Battle Field Creator/Install_HD, InstallerLG d108431. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:BFC/Battle Field Creator (230 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 85.".
+
 ### <a name="misc-amag-am9412_4a-novice"></a>AM9412_4a · Novice
 
 Install Real 3D Demo, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script's (copyfiles) from the volume Amiga-Magazin-PD:, which the rig does not have, brings up the system's request for it under both (cancelled by the driver), the script makes Work:Real3DV2, and then it asks with (askdisk) for Amiga-Magazin-PD:; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
