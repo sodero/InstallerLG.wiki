@@ -47,7 +47,7 @@
 | [Nintendo64](http://aminet.net/game/hint/Nintendo64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-03</sub> | Unknown | Unknown |
 | [NoiseConverterItaCat](http://aminet.net/mus/misc/NoiseConverterItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | 1.0 |
 | [NomenEstOmen](http://aminet.net/misc/sci/NomenEstOmen.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 0.815 german |
-| [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#text-misc-norwegian-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.1 |
+| [Norwegian](http://aminet.net/text/misc/Norwegian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#text-misc-norwegian-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-N#text-misc-norwegian-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [Nostalgia](http://aminet.net/misc/emu/Nostalgia.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | 2.3a |
 | [Noughts](http://aminet.net/game/think/Noughts.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | Unknown |
 | Nucleus Menu Designer v1.0a | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
