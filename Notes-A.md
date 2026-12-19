@@ -1758,6 +1758,10 @@ aspell6-pl-6.0_20061121-0/Install, InstallerLG d20775f. Both end alike with noth
 
 aspell6-ru-0.99f7-1/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="aspell-dict_rus-average"></a>aspell-dict_rus · Average
+
+aspell6-ru-0.99f7-1/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="aspell-dict_rus-expert"></a>aspell-dict_rus · Expert
 
 aspell6-ru-0.99f7-1/Install, InstallerLG d20775f. Both end alike with nothing installed.
