@@ -664,6 +664,10 @@ GUIFront/Install/Workbench2.1+/Install.Installer, InstallerLG d130bf7. The only 
 
 GfxBench2D/Install GfxBench2D, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfxbench2d-average"></a>gfxbench2d · Average
+
+GfxBench2D/Install GfxBench2D, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfxbench2d-expert"></a>gfxbench2d · Expert
 
 GfxBench2D/Install GfxBench2D, InstallerLG d130bf7. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
