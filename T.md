@@ -202,7 +202,7 @@
 | [translator42](http://aminet.net/util/libs/translator42.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [tri14usr](http://aminet.net/util/libs/tri14usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [tri20b1usr](http://aminet.net/dev/gui/tri20b1usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [tri20b2usr](http://aminet.net/dev/gui/tri20b2usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [trms20e](http://aminet.net/comm/term/trms20e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [trsi-dd1](http://aminet.net/comm/bbs/trsi-dd1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dd1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [trsi-dn3](http://aminet.net/comm/bbs/trsi-dn3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-bbs-trsi-dn3-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
