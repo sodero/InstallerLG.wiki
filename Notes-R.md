@@ -218,6 +218,10 @@ Install_Examples, InstallerLG d20775f. Both end alike with nothing installed.
 
 raystorm_2.22/Patch, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "t:raystorm.library" in line 117.".
 
+### <a name="gfx-3d-raystorm_patch-average"></a>raystorm_patch · Average
+
+raystorm_2.22/Patch, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "t:raystorm.library" in line 117.".
+
 ### <a name="gfx-3d-refdemo1-novice"></a>refdemo1 · Novice
 
 Ref3install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Demo1:lhex" in line 99.".
