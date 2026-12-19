@@ -1506,6 +1506,10 @@ Airprint_V0.36/Install_AirPrint, InstallerLG d20775f. Both Installers stop at th
 
 Amaya11.3.1/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="amaya-average"></a>amaya · Average
+
+Amaya11.3.1/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="amaya-expert"></a>amaya · Expert
 
 Amaya11.3.1/Install, InstallerLG d20775f. Both end alike with nothing installed.
