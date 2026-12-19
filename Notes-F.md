@@ -8,6 +8,10 @@ INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's
 
 INSTALL, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-bbs-f123_dev-expert"></a>F123_DEV · Expert
+
+INSTALL, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-bbs-f123_ins-novice"></a>F123_INS · Novice
 
 INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results.
