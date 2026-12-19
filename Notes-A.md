@@ -1922,6 +1922,10 @@ AmiCAD/Install English, InstallerLG 0092bb1. Both end alike with nothing install
 
 AmiCAD/Install English, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="gfx-edit-amicad_2-27-expert"></a>AmiCAD_2.27 · Expert
+
+AmiCAD/Install English, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-amicad_2-novice"></a>AmiCAD_2 · Novice
 
 AmiCAD/Install English, InstallerLG 0092bb1. Both end alike with nothing installed.
