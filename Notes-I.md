@@ -794,6 +794,10 @@ iODBC/Install, InstallerLG 43e727d. Both end alike and leave the same results. C
 
 iODBC/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "libiodbc.so" in line 67.".
 
+### <a name="iodbc-expert"></a>iodbc · Expert
+
+iODBC/Install, InstallerLG d108431. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "libiodbc.so" in line 67.".
+
 ### <a name="gfx-ifx-ip20t21a-novice"></a>ip20t21a · Novice
 
 IFX20to21a_Patch/Install_2.1a, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the patch script loops (while tryagain) around an (askdir) for the drawer where ImageFX 2.0 is installed, and goes round again until that drawer holds Modules/Sys/Scale or Hooks/Sys/PaintFX; otherwise it shows a (message), which Novice does not show. At Novice the askdir is not shown and gives its default, which holds no ImageFX on the rig, so neither Installer leaves the loop: Commodore's Installer 44.10 shows "Working on installation...", InstallerLG still its welcome page, where Proceed no longer reacts, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
