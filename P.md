@@ -227,7 +227,7 @@
 | [Publican](http://aminet.net/util/misc/Publican.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.6 |
 | [Pumpkin10](http://aminet.net/dev/misc/Pumpkin10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PureBas_Up2.00](http://aminet.net/dev/basic/PureBas_Up2.00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#dev-basic-purebas_up2-00-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.00 |
-| [PureBasicItaCat](http://aminet.net/dev/basic/PureBasicItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.0 |
+| [PureBasicItaCat](http://aminet.net/dev/basic/PureBasicItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [PureBasicU1.40](http://aminet.net/dev/basic/PureBasicU1.40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#dev-basic-purebasicu1-40-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.40 |
 | [PureBasicU1.43](http://aminet.net/dev/basic/PureBasicU1.43.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#dev-basic-purebasicu1-43-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.43 |
 | [PureBasicUpd](http://aminet.net/dev/basic/PureBasicUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#dev-basic-purebasicupd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2.32b |
