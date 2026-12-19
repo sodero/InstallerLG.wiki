@@ -461,7 +461,7 @@
 | [sundtype](http://aminet.net/util/dtype/sundtype.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.0 |
 | [sv128e](http://aminet.net/dev/debug/sv128e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 52.1 |
+| [svg_dt](http://aminet.net/util/dtype/svg_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 52.1 |
 | [svoUXFormats](http://aminet.net/gfx/show/svoUXFormats.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#gfx-show-svouxformats-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [swted31eval](http://aminet.net/game/edit/swted31eval.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [swted32eval](http://aminet.net/game/edit/swted32eval.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
