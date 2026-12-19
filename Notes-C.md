@@ -416,6 +416,10 @@ CandyFactoryProDisk/Install_CandyFactoryPro, InstallerLG 0092bb1. Both end alike
 
 CandyFactoryProDisk/Install_CandyFactoryPro, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="gfx-edit-candyproupdate-expert"></a>CandyProUpdate · Expert
+
+CandyFactoryProDisk/Install_CandyFactoryPro, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="game-patch-cannon2cheater-novice"></a>Cannon2Cheater · Novice
 
 cannon2cheater/cannonfodder2-installer/Install_Cannon2, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer " :" in line 49.".
