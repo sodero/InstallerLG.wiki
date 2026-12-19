@@ -38,7 +38,7 @@
 | [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_xfd-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-X#util-arc-xad_xfd-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.2 |
 | [xad_xz](http://aminet.net/util/arc/xad_xz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_xz-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-X#util-arc-xad_xz-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.2 |
 | [xadmaster000](http://aminet.net/util/arc/xadmaster000.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-X#util-arc-xadmaster000-average)</sup><br><sub>2026-12-19</sub> | Unknown | 12.1 |
-| [xadmaster020](http://aminet.net/util/arc/xadmaster020.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 12.1a |
+| [xadmaster020](http://aminet.net/util/arc/xadmaster020.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-X#util-arc-xadmaster020-average)</sup><br><sub>2026-12-19</sub> | Unknown | 12.1a |
 | [xadmaster060](http://aminet.net/util/arc/xadmaster060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xadmaster060-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-07</sub> | Unknown | 12.1a |
 | [xaf](http://aminet.net/comm/xeno/xaf.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#comm-xeno-xaf-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [xareafix](http://aminet.net/comm/xeno/xareafix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#comm-xeno-xareafix-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
