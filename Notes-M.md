@@ -156,6 +156,10 @@ MCXPrefs/Install_MCXPrefs, InstallerLG d20775f. The only differences are icons f
 
 MCXPrefs/Install_MCXPrefs, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/english/.info; System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/english/.info (2811 bytes ----rwed); only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="mus-misc-medutils-expert"></a>MEDUtils · Expert
+
+Install_MEDUtils, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-mail-mimehandlerii-novice"></a>MIMEhandlerII · Novice
 
 MIMEhandlerII/MIMEhandlerII.install, InstallerLG 0812e2e. Both end alike with nothing installed.
