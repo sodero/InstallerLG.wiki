@@ -48,6 +48,10 @@ EDPatchDiskEng/Install_ElasticDreams, InstallerLG d20775f. Both end alike with n
 
 InstallEDS, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="dev-e-eds-v40_64-expert"></a>EDS-V40_64 · Expert
+
+InstallEDS, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="egs-spectrum-software-110-24-v6-5-novice"></a>EGS Spectrum Software 110-24 v6.5 · Novice
 
 Both stop at the same point and leave the same results (the same 294 files and drawers, alike in both): the script asks with (askdisk) for the set's third disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
