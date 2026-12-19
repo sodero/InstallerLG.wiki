@@ -3256,6 +3256,10 @@ Installer, InstallerLG d20775f. Both end alike with nothing installed. Commodore
 
 atheros5000/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-net-atheros5000-average"></a>atheros5000 · Average
+
+atheros5000/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="driver-net-atheros5000-expert"></a>atheros5000 · Expert
 
 atheros5000/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
