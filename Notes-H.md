@@ -88,6 +88,10 @@ HYDRA/Install, InstallerLG d130bf7. Both end alike and leave the same results. C
 
 HP-Cheat, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SD" in line 54.".
 
+### <a name="game-hint-hp-cheat-expert"></a>HP-Cheat · Expert
+
+HP-Cheat, InstallerLG d130bf7. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SD" in line 54.".
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff999-hqmm-novice"></a>HQMM-ff999 · Novice
 
 HQMM/Install_with_Installer, InstallerLG 43e727d. Both end alike and leave the same results.
