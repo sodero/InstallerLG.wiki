@@ -13,7 +13,7 @@
 | [TCPHelp120NoLb](http://aminet.net/comm/tcp/TCPHelp120NoLb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tcphelp120nolb-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [TCPHelp120](http://aminet.net/comm/tcp/TCPHelp120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tcphelp120-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [TCPIP-Master15](http://aminet.net/comm/tcp/TCPIP-Master15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tcpip-master15-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#comm-tcp-tcpip-master15-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2c (Almost ready for Release) |
+| [TCalcStats2c](http://aminet.net/misc/math/TCalcStats2c.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#misc-math-tcalcstats2c-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2c (Almost ready for Release) |
 | [TDPrefs2](http://aminet.net/util/wb/TDPrefs2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [TDS_212](http://aminet.net/dev/misc/TDS_212.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.12 |
 | [TGM](http://aminet.net/util/wb/TGM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
