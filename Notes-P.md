@@ -196,6 +196,10 @@ PageStream_Filter/Install-Filter, InstallerLG 0092bb1. Both end alike with nothi
 
 PageStream_Filter/Install-Filter, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-dtp-pgsunifilter22-expert"></a>PGSUniFilter22 · Expert
+
+PageStream_Filter/Install-Filter, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-edit-pgs_compupd-novice"></a>PGS_CompUpd · Novice
 
 CompanionUpd/Update_Companion, InstallerLG 75ed5d2. Both end alike with nothing installed.
