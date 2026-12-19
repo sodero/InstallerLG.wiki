@@ -640,6 +640,14 @@ Part 1 of 2, LJ4Boost/LJ4Boost-Install: PASS. Both end alike and leave the same 
 
 Part 2 of 2, V42Printer/V42PrinterInstall: PASS. Both end alike and leave the same results.
 
+### <a name="misc-amag-am9512_4b-explorative"></a>AM9512_4b · Explorative
+
+This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): LJ4Boost/LJ4Boost-Install, V42Printer/V42PrinterInstall. The cell is PASS only when every one is PASS.
+
+Part 1 of 2, LJ4Boost/LJ4Boost-Install: PASS. LJ4Boost/LJ4Boost-Install, InstallerLG d108431. Both end alike with nothing installed.
+
+Part 2 of 2, V42Printer/V42PrinterInstall: FAIL. V42Printer/V42PrinterInstall, InstallerLG d108431. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 978 bytes); only in B Work:Explore Dir/Printer (44404 bytes ----rwed); only in B Work:Explore Dir/Printer.info (642 bytes ----rwed); only in B Work:Explore Dir/PRT (89 bytes ----rwed); only in B Work:Explore Dir/PrtMgr (17464 bytes ----rwed); only in B Work:Explore Dir/PrtMgr.info (573 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New.info (2811 bytes ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); and 9 more. Commodore's log ends with "COPYFILES: Couldn't copy file "printer.device" in line 274.".
+
 ### <a name="amospro-aga-extension-v1-00-build-312-novice"></a>AMOSPro AGA Extension v1.00 build 312 · Novice
 
 Install_AGA, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
