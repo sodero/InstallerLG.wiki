@@ -101,7 +101,7 @@
 | [Bush](http://aminet.net/util/cli/Bush.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | Button Menu v1.21 - Magic Selector v1.30 - Virtual | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ButtonMenu_123](http://aminet.net/util/misc/ButtonMenu_123.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-B#util-misc-buttonmenu_123-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.0 |
+| [Buttonz](http://aminet.net/util/wb/Buttonz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | PASS<br><sub>2026-12-19</sub> | 1.0 |
 | [backclock](http://aminet.net/util/time/backclock.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-B#util-time-backclock-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | backdropicons | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-B#backdropicons-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [barney14a](http://aminet.net/comm/fido/barney14a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-18</sub> | Unknown | Unknown |
