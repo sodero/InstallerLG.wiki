@@ -48,6 +48,10 @@ Zune68/Install, InstallerLG d20775f. The differences are the ones of the Novice 
 
 Zune68/Install, InstallerLG 238591a. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="comm-bbs-zapp_12-average"></a>zapp_12 · Average
+
+ZAPP_Install/ZappInstall, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/ZAPP/ZappDevice.0 (content 61 -> 74 bytes); changed ENV:ZAPP/ZappDevice.0 (content 61 -> 74 bytes).
+
 ### <a name="dev-lib-zlib125-novice"></a>zlib125 · Novice
 
 zlib125/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
