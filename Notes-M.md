@@ -828,6 +828,10 @@ mAGNUMcHAT/Install, InstallerLG d20775f. Both end alike with nothing installed. 
 
 mNews/Install/install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "mNews" in line 54.".
 
+### <a name="comm-news-mnews1-4b_rel3-average"></a>mNews1.4b_rel3 · Average
+
+mNews/Install/install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "mNews" in line 54.".
+
 ### <a name="biz-dbase-msql-20101-upd-novice"></a>mSQL-20101-upd · Novice
 
 msql-2.0.10.1/msql_update, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
