@@ -150,7 +150,7 @@
 | [rebound](http://aminet.net/game/actio/rebound.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | recentdock | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | redeth | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#gfx-3d-refdemo1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [refdemo1](http://aminet.net/gfx/3d/refdemo1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#gfx-3d-refdemo1-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-R#gfx-3d-refdemo1-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [remote](http://aminet.net/dev/c/remote.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | RA 1.0 (BETA) |
 | [resid_tnplug](http://aminet.net/mus/play/resid_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#mus-play-resid_tnplug-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.2 |
 | [resident260296](http://aminet.net/util/virus/resident260296.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
