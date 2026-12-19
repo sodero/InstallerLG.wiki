@@ -380,6 +380,10 @@ MegaSearch1.01/Install, InstallerLG 7c4dce4. Both end alike and leave the same r
 
 MegaView/Install MegaView, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-arc-menu-lzx_lha-average"></a>Menu-Lzx_Lha · Average
+
+Menu-LZX&LHA/Install_Menu-LZX&LHA, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-mail-metainstall16a-novice"></a>MetaInstall16a · Novice
 
 MetaTool_install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Can't open file "AmiTCP:.EMailAddr" in line 146.".
