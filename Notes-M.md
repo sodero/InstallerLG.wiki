@@ -1540,7 +1540,7 @@ MCDP/MCDP_Install, InstallerLG d20775f. The only differences are icons for a (co
 
 ### <a name="disk-cdrom-mcdplay-expert"></a>mcdplay · Expert
 
-MCDP/MCDP_Install, InstallerLG ddd9643. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Utilities/.info (2811 bytes ----rwed); changed System:Utilities/MCDPlay.info (content 1821 -> 1821 bytes).
+MCDP/MCDP_Install, InstallerLG 236e30a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="comm-news-md2_14-novice"></a>md2_14 · Novice
 
