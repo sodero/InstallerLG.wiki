@@ -1462,6 +1462,10 @@ Dreamcall/dcall_install, InstallerLG 7c4dce4. Both end alike with nothing instal
 
 Dreamcall/dcall_install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-bbs-dcall105-expert"></a>dcall105 · Expert
+
+Dreamcall/dcall_install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 34.".
+
 ### <a name="comm-bbs-dcn_nu15-novice"></a>dcn_nu15 · Novice
 
 dcn!nuke/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
