@@ -574,6 +574,10 @@ hotlist_module/Install, InstallerLG 0812e2e. Both end alike with nothing install
 
 hotlist_module/Install, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-hotlist_module-expert"></a>hotlist_module · Expert
+
+hotlist_module/Install, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="misc-emu-hpasm3-10e-novice"></a>hpasm3.10e · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:HPAsm/examples/MagicDemo.cod.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:HPAsm/HPAsm.info (content 1370 -> 1366 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Prefs/Env-Archive/HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
