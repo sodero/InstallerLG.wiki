@@ -332,6 +332,10 @@ BeeBase/Install-BeeBase, InstallerLG 3705439. Both end alike with nothing instal
 
 BeeBase/Install-BeeBase, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-wb-benchtrash-expert"></a>BenchTrash · Expert
+
+BenchTrash/Install_BenchTrash, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:WBStartup/BenchTrash.info (content 920 -> 1346 bytes).
+
 ### <a name="driver-other-betascan3_pl-novice"></a>BetaScan3_PL · Novice
 
 BetaScan3_PL/BetaScan_v3_AmigaPL, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
