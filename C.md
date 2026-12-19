@@ -118,7 +118,7 @@
 | [ClassAction42P](http://aminet.net/util/wb/ClassAction42P.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-classaction42p-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-C#util-wb-classaction42p-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | ClassicWB_UAE_v28 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ClipHan-1.2](http://aminet.net/util/misc/ClipHan-1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [ClipHistory](http://aminet.net/util/cdity/ClipHistory.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [ClipTool38_1](http://aminet.net/util/cdity/ClipTool38_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-cdity-cliptool38_1-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#util-cdity-cliptool38_1-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [ClipWiz-V1.1](http://aminet.net/util/cdity/ClipWiz-V1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | [Clipper](http://aminet.net/util/cdity/Clipper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-C#util-cdity-clipper-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.01 |
