@@ -164,6 +164,10 @@ ST/Install_ST, InstallerLG 0092bb1. Both end alike with nothing installed. Commo
 
 ST/Install_ST, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-strat-it2000_st-expert"></a>IT2000_ST · Expert
+
+ST/Install_ST, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-misc-ita1004daemon-novice"></a>ITA1004Daemon · Novice
 
 ITA1004Daemon-Install/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
