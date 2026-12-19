@@ -104,7 +104,7 @@
 | [DM_DOpus4](http://aminet.net/util/cdity/DM_DOpus4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.3 |
 | [DM_DOpus5](http://aminet.net/util/cdity/DM_DOpus5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.6 |
 | [DM_MinMax](http://aminet.net/util/cdity/DM_MinMax.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-cdity-dm_minmax-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#util-cdity-dm_minmax-average)</sup><br><sub>2026-12-16</sub> | Unknown | 2.00 |
-| [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.4 |
+| [DM_ScreenType](http://aminet.net/util/cdity/DM_ScreenType.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.4 |
 | [DM_Workbench](http://aminet.net/util/cdity/DM_Workbench.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.4 |
 | [DM_dynAMIte](http://aminet.net/util/cdity/DM_dynAMIte.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.4 |
 | [DNA2HD](http://aminet.net/game/patch/DNA2HD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-dna2hd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 0.50 |
