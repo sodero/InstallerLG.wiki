@@ -758,6 +758,10 @@ ImageFX45_OS4/Install, InstallerLG 3705439. Cannot be compared on the rig: an Am
 
 ImageFX45_OS4/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="os4depot-net-share-graphics-edit-imagefx45-expert"></a>imagefx45 · Expert
+
+ImageFX45_OS4/Install, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="misc-imdb-imdb3_5_bin-novice"></a>imdb3_5_bin · Novice
 
 imdb3_5/MDB-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: MovieMUI's error requester "Cannot access movie-titles", from MovieMUI, which the script starts, waiting for OK. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-112759-pkg-commodore and 20261210-113204-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
