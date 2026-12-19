@@ -290,7 +290,7 @@
 | [pgs3g1](http://aminet.net/text/dtp/pgs3g1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3g1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [pgs3h1](http://aminet.net/text/dtp/pgs3h1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3h1-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3h1-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [pgs3h21](http://aminet.net/text/dtp/pgs3h21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3h21-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3h21-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3hi-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [pgs3hi](http://aminet.net/text/dtp/pgs3hi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3hi-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3hi-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [piccat](http://aminet.net/gfx/misc/piccat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown |
 | pidgin | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-P#pidgin-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | pil | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-P#pil-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
