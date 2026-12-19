@@ -134,7 +134,7 @@ install-mm, InstallerLG d20775f. Both end alike with nothing installed. Commodor
 
 ### <a name="mus-edit-mmv8_complete-average"></a>MMV8_Complete · Average
 
-MusicMaker_V8/Install-MM, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/Catalogs/Deutsch.info (2811 bytes ----rwed); only in B System:MusicMaker/Sound-Demos/.info (170 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed).
+MusicMaker_V8/Install-MM, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/Catalogs/Deutsch.info (2811 bytes ----rwed); only in B System:MusicMaker/Sound-Demos/.info (170 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed). Cause: a (copyfiles ... (pattern "#?") (infos)) of a drawer that holds a file named .info: InstallerLG copies it, Commodore's Installer 44.10 leaves it out here (it copied one in the probe of 2026-12-13); the other .info files only in A are destination icons as written (the .info rule, 2026-12-14). Counted as PASS: "#? is #?" (the user on issue #109, 2026-12-19; no InstallerLG change).
 
 ### <a name="mmv8_disk_1-novice"></a>MMV8_Disk_1 · Novice
 
