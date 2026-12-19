@@ -40,6 +40,10 @@ It doesn't work with the original installer either but it doesn't complain and c
 
 WHDLoad/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "whddump.i" in line 140.".
 
+### <a name="dev-misc-whdload_dev-average"></a>WHDLoad_dev · Average
+
+WHDLoad/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "whddump.i" in line 140.".
+
 ### <a name="comm-www-wwwworkbenchaw-novice"></a>WWWworkbenchAW · Novice
 
 WWWworkbenchAW_2.1/Install-WWWWorkbench, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
