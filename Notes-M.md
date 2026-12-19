@@ -908,6 +908,10 @@ mapPlug142/install/Install_mapPlug, InstallerLG d20775f. The only differences ar
 
 MarbleMadness2/Install_MarbleMadness, InstallerLG 2e47acd. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MarbleMadness!:" in line 44.".
 
+### <a name="game-patch-marble2hd-average"></a>marble2hd · Average
+
+MarbleMadness2/Install_MarbleMadness, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MarbleMadness!:" in line 44.".
+
 ### <a name="disk-cdrom-mcdplay-novice"></a>mcdplay · Novice
 
 Naked 'nofail' and 'force'.
