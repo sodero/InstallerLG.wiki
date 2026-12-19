@@ -204,6 +204,10 @@ PPaint7_Update/Install, InstallerLG d20775f. Both end alike with nothing install
 
 PVKat/PVKat-Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-misc-pw_icon95-novice"></a>PW_Icon95 · Novice
+
+PW_Icon95/install.script, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after the welcome page the script loops until the chosen drawer holds PowerWindows' ExtRoutines; at Novice level neither Installer shows the loop's (askdir) or (message), the default drawer is not it, so the loop never ends. Commodore's leaves its welcome page ghosted, InstallerLG's leaves it drawn. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="util-pack-packit119-novice"></a>PackIt119 · Novice
 
 PackIt/Install_PackIt, InstallerLG 7c4dce4. Both end alike and leave the same results.

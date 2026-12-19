@@ -67,7 +67,7 @@
 | [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.11 |
 | [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 1.45 |
 | [PVKat](http://aminet.net/gfx/misc/PVKat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-misc-pvkat-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | Unknown |
-| [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 0.5 |
+| [PW_Icon95](http://aminet.net/util/misc/PW_Icon95.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-misc-pw_icon95-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | 0.5 |
 | [PackIt119](http://aminet.net/util/pack/PackIt119.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-pack-packit119-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | PageMonster v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | PageSetter III | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
