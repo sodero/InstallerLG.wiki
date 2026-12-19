@@ -148,6 +148,10 @@ LionKingAGA/Lion King Install, InstallerLG e90b872. Both end alike and leave the
 
 LionKingAGA/Lion King Install, InstallerLG c7cbab5. Both end alike and leave the same results.
 
+### <a name="game-patch-hd_lion_v_m-expert"></a>Hd_Lion_V_M · Expert
+
+LionKingAGA/Lion King Install, InstallerLG d130bf7. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "hf1:" in line 63.".
+
 ### <a name="util-cdity-herald-novice"></a>Herald · Novice
 
 Herald/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/Notification.log (content 394 -> 394 bytes). Cause: the only difference is RAM:T/Notification.log, a file the script does not write (same size, other content), so not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
