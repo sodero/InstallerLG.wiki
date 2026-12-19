@@ -188,6 +188,10 @@ A4091Setup/A4091Setup, InstallerLG ddd9643. Both end alike with nothing installe
 
 a4000-atapi_deu/Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="driver-media-a4k_atapi_deu-pretend"></a>A4K_Atapi_Deu · Pretend
+
+a4000-atapi_deu/Install, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="driver-media-a4k_atapi_ita-update"></a>A4K_Atapi_Ita · Update
 
 a4000-atapi_ita/Installa, InstallerLG ddd9643. Both end alike with nothing installed.
