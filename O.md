@@ -40,7 +40,7 @@
 | [obvious](http://aminet.net/game/data/obvious.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.6 |
 | [oc41pro](http://aminet.net/comm/misc/oc41pro.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#comm-misc-oc41pro-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 4.10 pro 17.11.1997 |
 | [okiml6300](http://aminet.net/driver/print/okiml6300.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
-| [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [ole1v10a](http://aminet.net/util/rexx/ole1v10a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [onEscapRTG](http://aminet.net/game/patch/onEscapRTG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#game-patch-onescaprtg-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 1.06 |
 | [openpci-rtl8029](http://aminet.net/driver/net/openpci-rtl8029.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#driver-net-openpci-rtl8029-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2.0 |
 | [openpci68k](http://aminet.net/driver/other/openpci68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 40.16.1 |
