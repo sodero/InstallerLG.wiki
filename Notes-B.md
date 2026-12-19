@@ -536,6 +536,10 @@ BootX5.23/Installer.script, InstallerLG d20775f. The only differences are icons 
 
 Install_English, InstallerLG 75ed5d2. Both end alike and leave the same results.
 
+### <a name="game-patch-breathless060-expert"></a>Breathless060 · Expert
+
+Install_English, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="game-patch-breathless1_1f-novice"></a>Breathless1_1F · Novice
 
 Install_English, InstallerLG 7c4dce4. Both end alike and leave the same results.
