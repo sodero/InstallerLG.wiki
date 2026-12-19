@@ -168,7 +168,7 @@
 | [PowerCache-ff910](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff910/PowerCache.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 1.31 |
 | [PowerData-ff801](https://ftp.funet.fi/pub/amiga/fish/801-900/ff801/PowerData.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [PowerData-ff841](https://ftp.funet.fi/pub/amiga/fish/801-900/ff841/PowerData.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| [PowerData-ff841](https://ftp.funet.fi/pub/amiga/fish/801-900/ff841/PowerData.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PowerData-ff906](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff906/PowerData.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [PowerData210](http://aminet.net/util/pack/PowerData210.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PowerGuide-Upd](http://aminet.net/text/hyper/PowerGuide-Upd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-hyper-powerguide-upd-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-P#text-hyper-powerguide-upd-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
