@@ -160,6 +160,10 @@ opusmpega.sketch/Install, InstallerLG 0812e2e. Both end alike with nothing insta
 
 opusmpega.sketch/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_Image.Sketch" in line 132.".
 
+### <a name="util-dopus-opusmpega_sket-expert"></a>OpusMPEGA_sket · Expert
+
+opusmpega.sketch/Install, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_Image.Sketch" in line 132.". The rig cancelled the request for volume "DOpus5" in both runs.
+
 ### <a name="util-dopus-opusmpega_spor-novice"></a>OpusMPEGA_spor · Novice
 
 opusmpega.sports/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.sports" in line 105.".
