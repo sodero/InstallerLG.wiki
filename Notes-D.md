@@ -12,6 +12,10 @@ INSTALL, InstallerLG 3705439. Both end alike with nothing installed.
 
 INSTALL, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dtype-damap-dt-expert"></a>DAMAP-DT · Expert
+
+DAMAP-DT/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Classes/DataTypes/damap.datatype (4192 bytes ----rwed).
+
 ### <a name="driver-input-dcekeyfix-average"></a>DCEKeyFix · Average
 
 README isn't shown. Only images are supported by (showmedia)
