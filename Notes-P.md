@@ -718,6 +718,10 @@ camd-dist/Install, InstallerLG 43e727d. Both end alike with nothing installed. C
 
 3.1beta2/Install-Beta2, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-dtp-pgs31b23-average"></a>pgs31b23 · Average
+
+3.1beta2/Install-Beta2, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-dtp-pgs31b24-novice"></a>pgs31b24 · Novice
 
 3.1beta2/Install-Beta2, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
