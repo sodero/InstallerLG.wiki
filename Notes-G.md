@@ -256,6 +256,10 @@ geoworld_developer/Install, InstallerLG 0812e2e. Both end alike with nothing ins
 
 geoworld_developer/Install, InstallerLG c1dbe55. Both end alike with nothing installed.
 
+### <a name="misc-edu-geoworld-devto-expert"></a>GeoWorld-DevTo · Expert
+
+geoworld_developer/Install, InstallerLG d130bf7. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="misc-edu-geoworld-upd01-novice"></a>GeoWorld-Upd01 · Novice
 
 GeoWorld-Update/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
