@@ -1404,6 +1404,10 @@ ANSIshell/Install, InstallerLG 7128ffa. Both end alike with nothing installed.
 
 AOM_Raw_DT/Install, InstallerLG ceb2c29. Both end alike with nothing installed.
 
+### <a name="util-dtype-aom_raw_dt40-2-pretend"></a>AOM_Raw_dt40.2 · Pretend
+
+AOM_Raw_DT/Install, InstallerLG 7128ffa. Both end alike with nothing installed.
+
 ### <a name="comm-ambos-aponlinestatus-novice"></a>APOnlineStatus · Novice
 
 OnlineStatus_Install/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alike with nothing installed.
