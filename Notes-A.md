@@ -868,6 +868,10 @@ AImonc/AImonc-Install.inst, InstallerLG d108431. Commodore's Installer ran the s
 
 Install_AKCC.script, InstallerLG d108431. The seed set the (askdir) for the AKCC commands, which has (newpath), to "Work:Explore New/Sub" (line 22), a drawer that does not exist; both Installers show and keep it. Commodore's Installer 44.10 then stops in the (copyfiles) of line 13, "COPYFILES: Couldn't copy file c.info" ("Unable to locate a file or drawer"): it does not make the destination. InstallerLG makes Work:Explore New/Sub, copies the commands, docs and icons into it (105 entries only in B) and adds the Assign and Path lines for AKCC: to S:User-Startup (896 -> 968 bytes). PASS under the rule for a destination drawer that InstallerLG makes where Commodore's Installer fails (the user, 2026-12-07; for 44.10, 2026-12-13).
 
+### <a name="util-cli-akcc-update"></a>AKCC · Update
+
+Install_AKCC.script, InstallerLG 236e30a. Both end alike with nothing installed.
+
 ### <a name="misc-amag-am9211_2-novice"></a>AM9211_2 · Novice
 
 MakeCat/Install/install.script, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's disk request ("Please insert correct disk to continue!"), a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-025451-pkg-commodore and 20261210-025633-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
