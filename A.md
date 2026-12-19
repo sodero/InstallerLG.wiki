@@ -567,7 +567,7 @@
 | [adplug_tnplug](http://aminet.net/mus/play/adplug_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#mus-play-adplug_tnplug-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#mus-play-adplug_tnplug-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.8 |
 | [adshdemo](http://aminet.net/util/blank/adshdemo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-blank-adshdemo-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [advlite20BETA5](http://aminet.net/dev/misc/advlite20BETA5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.0 |
-| [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.0 |
+| [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.0 |
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.0 |
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.0 |
 | [afile](http://aminet.net/biz/dbase/afile.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-21</sub> | Unknown | Unknown |
