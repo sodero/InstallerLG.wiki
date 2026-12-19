@@ -42,7 +42,7 @@
 | uget | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-U#uget-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [ui120](http://aminet.net/comm/misc/ui120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-U#comm-misc-ui120-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [ui125](http://aminet.net/util/misc/ui125.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-U#util-misc-ui125-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [ukacd](http://aminet.net/text/misc/ukacd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-misc-ukacd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [ukacd](http://aminet.net/text/misc/ukacd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#text-misc-ukacd-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-U#text-misc-ukacd-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [ularn_fin](http://aminet.net/game/data/ularn_fin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [umbrella170](http://aminet.net/comm/fido/umbrella170.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Unknown |
 | [umsrfc1_0](http://aminet.net/comm/ums/umsrfc1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#comm-ums-umsrfc1_0-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-U#comm-ums-umsrfc1_0-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |

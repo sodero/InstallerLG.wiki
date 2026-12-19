@@ -192,6 +192,10 @@ UI125/Amiga/UI-installer, InstallerLG d20775f. The only differences are icons fo
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="text-misc-ukacd-average"></a>ukacd · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-ums-umsrfc1_0-novice"></a>umsrfc1_0 · Novice
 
 UMS/Install/Install_UMS-RFC, InstallerLG 7c4dce4. Both end alike with nothing installed.
