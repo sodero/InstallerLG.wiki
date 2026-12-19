@@ -682,7 +682,7 @@ AMarquee/Install_AMarquee, InstallerLG d20775f. The only differences are icons f
 
 ### <a name="comm-net-amarquee50-explorative"></a>AMarquee50 · Explorative
 
-AMarquee/Install_AMarquee, InstallerLG ddd9643. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/AMarquee.guide (209765 bytes ----rwed); only in B Work:Explore New/Sub/AMarquee.guide.info (1542 bytes ----rwed).
+AMarquee/Install_AMarquee, InstallerLG ddd9643. The seed set the (askdir) for the guide's drawer, which has (newpath), to "Work:Explore New/Sub", which does not exist. Commodore's Installer 44.10 stops at line 514, "COPYFILES: Couldn't copy file AMarquee.guide" ("Unable to locate a file or drawer"): it does not make the destination. InstallerLG makes Work:Explore New/Sub and copies the guide and its icon into it, the only differences. PASS under the rule for a destination drawer that InstallerLG makes where Commodore's Installer fails (the user, 2026-12-07; for 44.10, 2026-12-13; for Explorative rows, 2026-12-19, issue #134).
 
 ### <a name="comm-net-amarquee51-average"></a>AMarquee51 · Average
 
