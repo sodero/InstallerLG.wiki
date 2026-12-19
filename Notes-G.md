@@ -608,6 +608,10 @@ Install, InstallerLG de3896e. Both end alike and leave the same results. Commodo
 
 Install, InstallerLG c7cbab5. Both end alike and leave the same results.
 
+### <a name="driver-other-gagedrv_demo-expert"></a>gagedrv_demo · Expert
+
+Install, InstallerLG 470259d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "gage_xxx.doc" in line 95.".
+
 ### <a name="driver-input-gb_mac-novice"></a>gb_mac · Novice
 
 gb_mac/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gb_mac_ISO-8859-15" in line 5.".
