@@ -76,6 +76,10 @@ LW4UP060 Install/Install-LW4UP060, InstallerLG 7c4dce4. Both end alike with noth
 
 LW4UP060 Install/Install-LW4UP060, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-3d-lw4up060-expert"></a>LW4UP060 · Expert
+
+LW4UP060 Install/Install-LW4UP060, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-3d-lw4up-novice"></a>LW4UP · Novice
 
 LW4UP Install/Install-LW4UP, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
