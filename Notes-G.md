@@ -112,6 +112,10 @@ GLTron/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Comm
 
 GLTron/Install, InstallerLG c1dbe55. Both end alike with nothing installed.
 
+### <a name="game-actio-gltron-expert"></a>GLTron · Expert
+
+GLTron/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="mus-midi-gmplay13-novice"></a>GMPlay13 · Novice
 
 GMPlay/Install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 19: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
