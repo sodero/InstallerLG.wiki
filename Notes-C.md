@@ -648,6 +648,10 @@ ClipTool/Installer-stuff (unfinished)/Install_ClipTool, InstallerLG 3705439. Bot
 
 ClipTool/Installer-stuff (unfinished)/Install_ClipTool, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-cdity-clipwiz-v1-1-expert"></a>ClipWiz-V1.1 · Expert
+
+ClipWizard-V1.1/Install-ClipWizard, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Prefs/Env-Archive/Matchfile (414 bytes ----rwed); only in B System:Prefs/Matchfile (414 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed); changed Work:ClipWizard.info (content 530 -> 534 bytes); only in A ENV:Matchfile (414 bytes ----rwed).
+
 ### <a name="util-cdity-clipper-average"></a>Clipper · Average
 
 InstallClipper, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
