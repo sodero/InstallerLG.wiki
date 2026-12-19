@@ -124,7 +124,7 @@
 | Final Writer r4 (1995-08)(SoftWood)(GB) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-r4-1995-08-softwood-gb-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-F#final-writer-r4-1995-08-softwood-gb-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Final Writer r4 (1995-08)(SoftWood)(US) | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-r4-1995-08-softwood-us-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Final Writer r5.03 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-r5-03-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-F#final-writer-r5-03-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| Final Writer r5.05 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-r5-05-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| Final Writer r5.05 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-r5-05-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-F#final-writer-r5-05-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Final Writer v2.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-v2-1-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Final Writer v2.1 Sample Fonts | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-v2-1-sample-fonts-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Final Writer v2.B | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-F#final-writer-v2-b-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
