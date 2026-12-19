@@ -746,7 +746,7 @@ AFile/InstallAFile, InstallerLG 236e30a. Both end alike with nothing installed. 
 
 ### <a name="util-time-afilofaxpro28-update"></a>AFiloFaxPro28 · Update
 
-AFiloFaxPro28/Installer-Skript, InstallerLG ddd9643. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/aff_data/LastTime (content 4 -> 4 bytes); changed System:S/aff_data/Running (content 2 -> 2 bytes).
+AFiloFaxPro28/Installer-Skript, InstallerLG ddd9643 (uae_test_rig runs: base 20261219-222254, A 20261219-222311, B 20261219-222332). Both finish (rc 0); the only differences are changed System:S/aff_data/LastTime (content 4 -> 4 bytes) and changed System:S/aff_data/Running (content 2 -> 2 bytes). Neither Installer writes them: the base install put AFiloCron in SYS:WBStartup (its askdir default), and at each boot of the A and B runs it starts and writes S:aff_data/LastTime, LastUp, OnOff, Resets and Running; LastTime and Running hold the time, the other three are the same in A and B, and neither log names them. PASS set by the user 2026-12-19 (issue #143: "PASS. No new rule.").
 
 ### <a name="util-time-afilofaxpro28-pretend"></a>AFiloFaxPro28 · Pretend
 
