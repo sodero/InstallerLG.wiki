@@ -1044,6 +1044,10 @@ Install, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Amiga-Magazin-PD:Liesmich" in line 32.". The rig cancelled the request for volume "Amiga-Magazin-PD" in both runs.
 
+### <a name="misc-amag-am9505_4b-pretend"></a>AM9505_4b · Pretend
+
+cybershare/CyberGfx_Install, InstallerLG 236e30a. Both end alike with nothing installed.
+
 ### <a name="misc-amag-am9506_4a-novice"></a>AM9506_4a · Novice
 
 HD-Installation, InstallerLG 570290d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AUTO1:s/Oldtimer.info" in line 27.".
