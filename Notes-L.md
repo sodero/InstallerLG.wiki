@@ -96,6 +96,10 @@ LW4UP Install/Install-LW4UP, InstallerLG d108431. Both end alike with nothing in
 
 LaTeX-Hilfe/Install-LaTeX-Hilfe, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TEX:help" in line 39.".
 
+### <a name="text-tex-latex-hilfe-expert"></a>LaTeX-Hilfe · Expert
+
+LaTeX-Hilfe/Install-LaTeX-Hilfe, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TEX:help" in line 39.".
+
 ### <a name="game-patch-lalesavascilari-novice"></a>LaleSavascilari · Novice
 
 LaleSavascilari Install/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
