@@ -480,6 +480,10 @@ libiconv-1.13.1/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing in
 
 libiconv-1.13.1/Install-OS4, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 16.".
 
+### <a name="dev-lib-libiconv_so-expert"></a>libiconv_so · Expert
+
+libiconv-1.13.1/Install-OS4, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 16.".
+
 ### <a name="dev-lib-libjpeg8-novice"></a>libjpeg8 · Novice
 
 libjpeg-8b/Install-OS4, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 16.".
