@@ -167,7 +167,7 @@
 | [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | Unknown<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | 2.01 |
 | MainActor Broadcast v1.00 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#mainactor-broadcast-v1-00-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
 | Mainactor Broadcast v1.04 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#mainactor-broadcast-v1-04-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
-| [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#biz-misc-majorbank-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-06</sub> | Unknown | Unknown | 1.93 |
+| [MajorBank](http://aminet.net/biz/misc/MajorBank.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#biz-misc-majorbank-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-06</sub> | FAIL<sup>[*](Notes-M#biz-misc-majorbank-expert)</sup><br><sub>2026-12-19</sub> | Unknown | 1.93 |
 | [Majordome_20](http://aminet.net/util/misc/Majordome_20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-M#util-misc-majordome_20-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | 2.0 |
 | [MakeCD](http://aminet.net/disk/cdrom/MakeCD.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-05-03</sub> | Unknown | Unknown | 3.2b |
 | [MakeCD_3.2d](http://aminet.net/disk/cdrom/MakeCD_3.2d.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#disk-cdrom-makecd_3-2d-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | 3.2d |
