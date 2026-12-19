@@ -780,6 +780,10 @@ Install English, InstallerLG d20775f. The only differences are icons for a (copy
 
 Blobwars Update/BlobwarsUpdater, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Ask Question: Result was "Abort".".
 
+### <a name="blobwars_upd-average"></a>blobwars_upd · Average
+
+Blobwars Update/BlobwarsUpdater, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Ask Question: Result was "Abort".".
+
 ### <a name="blobwars_upd-expert"></a>blobwars_upd · Expert
 
 Blobwars Update/BlobwarsUpdater, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Ask Question: Result was "Abort".".
