@@ -252,6 +252,10 @@ ImEngV3.41p1/Install_Part_1, InstallerLG 0092bb1. Both end alike with nothing in
 
 ImEngV3.41p1/Install_Part_1, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-edit-imengv3-41p1-expert"></a>ImEngV3.41p1 · Expert
+
+ImEngV3.41p1/Install_Part_1, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-edit-imengv3-41p2-syntax"></a>ImEngV3.41p2 · Syntax
 
 ImEngV3.41p2/Extra/ARexx/Install line 10: unterminated string "directory. The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
