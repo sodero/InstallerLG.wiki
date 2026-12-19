@@ -50,7 +50,7 @@
 | [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.80 |
 | [Benoit-V2_0](http://aminet.net/gfx/fract/Benoit-V2_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.0 |
 | [BetaScan3_PL](http://aminet.net/driver/other/BetaScan3_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#driver-other-betascan3_pl-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-B#driver-other-betascan3_pl-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
-| [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [BeyondTheDark](http://aminet.net/util/blank/BeyondTheDark.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [BibVision](http://aminet.net/text/show/BibVision.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 2.0 |
 | [BigTime](http://aminet.net/util/time/BigTime.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2.0 |
 | [BlackIRC1.1PL](http://aminet.net/comm/irc/BlackIRC1.1PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#comm-irc-blackirc1-1pl-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-B#comm-irc-blackirc1-1pl-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
