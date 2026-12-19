@@ -420,7 +420,7 @@
 | [mreko-1.2](http://aminet.net/util/dtype/mreko-1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.2 |
 | [mris1_1](http://aminet.net/game/misc/mris1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#game-misc-mris1_1-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [ms-qwik_46](http://aminet.net/comm/mail/ms-qwik_46.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [msdos_36](http://aminet.net/util/shell/msdos_36.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [mtool22](http://aminet.net/util/dir/mtool22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [mtrainer13](http://aminet.net/misc/sci/mtrainer13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [mtrs_v2_demo](http://aminet.net/mus/edit/mtrs_v2_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
