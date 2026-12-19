@@ -756,6 +756,10 @@ ColonizationPL/Instaluj Colonization PL, InstallerLG 75ed5d2. Both end alike wit
 
 ColonizationPL/Instaluj Colonization PL, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="game-patch-colonizationpl-expert"></a>ColonizationPL · Expert
+
+ColonizationPL/Instaluj Colonization PL, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-wb-coloursetter-novice"></a>ColourSetter · Novice
 
 ColourSetter/Install_ColourSetter, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "ColourSetter" in line 36.".
