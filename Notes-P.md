@@ -112,6 +112,10 @@ PGPgoesMUI104/Install_PGPgoesMUI, InstallerLG d20775f. The only differences are 
 
 3.0iUpdate/Install-PageStream3.0i, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-dtp-pgs3id1-average"></a>PGS3ID1 · Average
+
+3.0iUpdate/Install-PageStream3.0i, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-dtp-pgsunifilter22-novice"></a>PGSUniFilter22 · Novice
 
 PageStream_Filter/Install-Filter, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
