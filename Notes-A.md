@@ -1300,6 +1300,10 @@ AMidi/Install, InstallerLG d108431. Both end alike with nothing installed.
 
 AMidi/Install, InstallerLG 236e30a. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="mus-midi-amidi-pretend"></a>AMidi · Pretend
+
+AMidi/Install, InstallerLG 7128ffa. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-play-amodplay-novice"></a>AModPlay · Novice
 
 amodplay/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AModPlay.guide" in line 136.".
