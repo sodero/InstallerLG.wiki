@@ -484,6 +484,10 @@ Install-Cinema4D-Demo, InstallerLG d20775f. Commodore's Installer ran the script
 
 Install-CINEMA-HD, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="maxon-cinema-4d-professional-v3-0-average"></a>Maxon Cinema 4D Professional v3.0 · Average
+
+Install-CINEMA-HD, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="maxon-cinema-4d-professional-v3-1-novice"></a>Maxon Cinema 4D Professional v3.1 · Novice
 
 Install-CINEMA-HD, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
