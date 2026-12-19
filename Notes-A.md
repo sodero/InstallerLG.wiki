@@ -388,6 +388,10 @@ FP_ADPCM/ADPCM_DT/Install, InstallerLG ddd9643. Both end alike with nothing inst
 
 Install-ADpro, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="adpro-v2-1-5-pretend"></a>ADPro v2.1.5 · Pretend
+
+Install-ADpro, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-misc-adprorunner1_8-novice"></a>ADProRunner1_8 · Novice
 
 ADProRunner/Install ADProRunner, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ADProRunner" in line 31.".
