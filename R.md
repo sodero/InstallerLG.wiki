@@ -127,7 +127,7 @@
 | [RubbDump](http://aminet.net/util/app/RubbDump.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 1.1 |
 | [RudeMouser](http://aminet.net/util/misc/RudeMouser.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Pre V1.0 |
 | [RudeTaper](http://aminet.net/util/misc/RudeTaper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | V1.0 |
-| [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 3.1 |
+| [RunBar31](http://aminet.net/util/wb/RunBar31.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-R#util-wb-runbar31-average)</sup><br><sub>2026-12-19</sub> | Unknown | 3.1 |
 | [Runner12](http://aminet.net/util/wb/Runner12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-wb-runner12-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [RushPch2](http://aminet.net/util/dir/RushPch2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#util-dir-rushpch2-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [r](http://aminet.net/util/cli/r.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 3.11 |
