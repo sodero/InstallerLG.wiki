@@ -252,6 +252,10 @@ Madhouse/Install&Remove/Install, InstallerLG d20775f. The only differences are i
 
 Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name.
 
+### <a name="driver-audio-maestix-average"></a>Maestix · Average
+
+Install-E, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Devs/AHI (dir ----rwed); only in A System:Devs/AHI/maestropro.audio (3392 bytes ----rwed); only in A System:Devs/AudioModes (dir ----rwed); only in A System:Devs/AudioModes/MAESTROPRO (896 bytes ----rwed); only in A Work:Maestix/MaestixAHI.guide (13250 bytes ----rwed); only in A Work:Maestix/MaestixAHI.guide.info (557 bytes ----rwed).
+
 ### <a name="util-dopus-magellaniipl-novice"></a>MagellanIIPL · Novice
 
 magellaniipl/Install, InstallerLG b1d5aa3. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOPUS5:Catalogs/" in line 20.".
