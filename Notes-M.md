@@ -212,6 +212,10 @@ install-mm, InstallerLG ddd9643. Both end alike with nothing installed. Commodor
 
 MusicMaker_V8/Install-MM, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/Catalogs/Deutsch.info (2811 bytes ----rwed); only in B System:MusicMaker/Sound-Demos/.info (170 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed). Cause: a (copyfiles ... (pattern "#?") (infos)) of a drawer that holds a file named .info: InstallerLG copies it, Commodore's Installer 44.10 leaves it out here (it copied one in the probe of 2026-12-13); the other .info files only in A are destination icons as written (the .info rule, 2026-12-14). Counted as PASS: "#? is #?" (the user on issue #109, 2026-12-19; no InstallerLG change).
 
+### <a name="mus-edit-mmv8_complete-expert"></a>MMV8_Complete · Expert
+
+MusicMaker_V8/Install-MM, InstallerLG ddd9643. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Locale/Catalogs/Deutsch.info (2811 bytes ----rwed); only in B System:MusicMaker/Sound-Demos/.info (170 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="mmv8_disk_1-novice"></a>MMV8_Disk_1 · Novice
 
 install-mm, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 370.".
