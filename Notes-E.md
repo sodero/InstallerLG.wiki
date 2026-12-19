@@ -144,6 +144,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 EZP@gerNG_CE-1.7/Install-EZP@gerNG, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-misc-ezpagerng_ce-expert"></a>EZPagerNG_CE · Expert
+
+EZP@gerNG_CE-1.7/Install-EZP@gerNG, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="dev-e-ezpatch-novice"></a>EZPatch · Novice
 
 EZPatch/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "EModules:" in line 16.".
