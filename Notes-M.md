@@ -340,6 +340,10 @@ MagicA2024/MagicA2024-Install, InstallerLG d20775f. Both end alike with nothing 
 
 mb/Install MagicBoard, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicBoard" in line 155.".
 
+### <a name="misc-misc-magicbnsv1-02-average"></a>MagicBNSv1.02 · Average
+
+mb/Install MagicBoard, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicBoard" in line 155.".
+
 ### <a name="util-wb-magicmenu_si-novice"></a>MagicMenu_SI · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (until (exists #dest)) around an (askdir) whose default is "HELP:slovensko/". At Novice the askdir is not shown and gives that default, which does not exist, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
