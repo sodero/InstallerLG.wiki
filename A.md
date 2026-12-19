@@ -268,7 +268,7 @@
 | [ApAssist.adf](http://aminet.net/text/hyper/ApAssist.adf) | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | Archos Overdrive-CD OverCD v10.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown |
 | Archos Overdrive-CD OverCD v11.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| Archos Overdrive-CD OverCD v9 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#archos-overdrive-cd-overcd-v9-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#archos-overdrive-cd-overcd-v9-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
+| Archos Overdrive-CD OverCD v9 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#archos-overdrive-cd-overcd-v9-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#archos-overdrive-cd-overcd-v9-average)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#archos-overdrive-cd-overcd-v9-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | Archos Overdrive-CD OverCD v9.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | Art Department Professional v2.0.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | Art Department Professional v2.2.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#art-department-professional-v2-2-0-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |

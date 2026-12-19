@@ -1206,6 +1206,10 @@ OverCD_1200.install, InstallerLG 9493985. Both end alike with nothing installed.
 
 OverCD_1200.install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="archos-overdrive-cd-overcd-v9-expert"></a>Archos Overdrive-CD OverCD v9 · Expert
+
+OverCD_1200.install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "OverCD:Libs/nonvolatile.library" in line 17.".
+
 ### <a name="art-department-professional-v2-2-0-novice"></a>Art Department Professional v2.2.0 · Novice
 
 Both stop at the same point and leave the same results (the script's drawer System:ADPro made in both): the patch script loops (while (NOT validDir)) around its drawer question for the installed ADPro, and leaves only when that drawer holds Loaders2 and Savers2; otherwise it shows a (message), which Novice does not show. At Novice the drawer question gives @default-dest, which (made empty by the script) holds neither, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
