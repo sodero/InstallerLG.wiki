@@ -46,7 +46,7 @@
 | ReSource v6.06 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [ReadCDDA_1.10](http://aminet.net/disk/cdrom/ReadCDDA_1.10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [ReadRDB](http://aminet.net/disk/misc/ReadRDB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-16</sub> | Unknown | 0.7 |
-| Real 3D v2.47 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Real 3D v2.47 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-R#real-3d-v2-47-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Real 3D v3.11 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-R#real-3d-v3-11-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-R#real-3d-v3-11-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [RecallSource](http://aminet.net/dev/c/RecallSource.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [RecallV30](http://aminet.net/util/cdity/RecallV30.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
