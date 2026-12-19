@@ -542,6 +542,10 @@ Install, InstallerLG 3705439. Both end alike and leave the same results.
 
 The script asks for the separate BBS archive with (askfile (default "Rig:pkg/THOR_2.6/thor26_bbs.lha")), with no (newpath), and the rig has no such file. Commodore's Installer keeps the name in the requester and returns the path that does not exist; the script then asks "File doesn't exist. Do you want to try again?", the rig answers Yes, and the two repeat until the timeout (also at 400 s). InstallerLG allows a default that does not exist only with (newpath), as the Installer guide has it: it offers the drawer, returns Rig:pkg/THOR_2.6, the script's (exists) is true for the drawer, and the install goes on to the end (ClassAct classes, Work:Thor). Commodore's Installer is stuck in the loop, so InstallerLG is judged alone (the user, 2026-12-10); its result is plausible.
 
+### <a name="util-wb-timepiece-average"></a>timepiece · Average
+
+timepiece/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="topapp-novice"></a>topapp · Novice
 
 TopApp/Install TopApp, InstallerLG 43e727d. Both end alike with nothing installed.
