@@ -1,7 +1,7 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
 | [OBWorkbench](http://aminet.net/util/wb/OBWorkbench.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.3.2 |
-| [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#comm-misc-oc413pro-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 4.13 pro 3.3.1998 |
+| [OC413pro](http://aminet.net/comm/misc/OC413pro.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#comm-misc-oc413pro-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-O#comm-misc-oc413pro-average)</sup><br><sub>2026-12-19</sub> | Unknown | 4.13 pro 3.3.1998 |
 | [OLGA_v1-23](http://aminet.net/comm/misc/OLGA_v1-23.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Olga v1.23 |
 | [ON](http://aminet.net/comm/irc/ON.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [OS4Emu](http://aminet.net/misc/emu/OS4Emu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-O#misc-emu-os4emu-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 2.0 |
