@@ -127,7 +127,7 @@
 | blobwars_upd | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-B#blobwars_upd-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [blockquest-gl](http://aminet.net/game/misc/blockquest-gl.lha) | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.0.0 |
 | [blockquest-minigl](http://aminet.net/game/misc/blockquest-minigl.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | 1.1.0 |
-| [blockquest-mos-tinygl](http://aminet.net/game/misc/blockquest-mos-tinygl.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.1.0 |
+| [blockquest-mos-tinygl](http://aminet.net/game/misc/blockquest-mos-tinygl.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | 1.1.0 |
 | [bluepol](http://aminet.net/misc/math/bluepol.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#misc-math-bluepol-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | Unknown |
 | [bomb1.0b](http://aminet.net/game/2play/bomb1.0b.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.0ß |
 | [bomb20](http://aminet.net/comm/mail/bomb20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
