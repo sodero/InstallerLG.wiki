@@ -20,7 +20,7 @@
 | [PCCardInfo](http://aminet.net/util/misc/PCCardInfo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.2 |
 | [PCD-DT35](http://aminet.net/util/dtype/PCD-DT35.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 44.3 |
 | [PCD-DT](http://aminet.net/util/dtype/PCD-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | 43.14a |
-| [PCall175](http://aminet.net/comm/misc/PCall175.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [PCall175](http://aminet.net/comm/misc/PCall175.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | PCx - The Professional x86 Emulator v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#pcx-the-professional-x86-emulator-v1-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [PDBase12b](http://aminet.net/biz/dbase/PDBase12b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 1.2b |
 | [PDFDatatype](http://aminet.net/util/dtype/PDFDatatype.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.12 |
