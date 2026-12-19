@@ -864,6 +864,10 @@ AHelp1_5/Install, InstallerLG d108431. The only differences are icons for a (cop
 
 AHelp1_5/Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="util-cdity-ahelp15-pretend"></a>AHelp15 · Pretend
+
+AHelp1_5/Install, InstallerLG 236e30a. Both end alike with nothing installed.
+
 ### <a name="util-cdity-ahelp_polski-novice"></a>AHelp_Polski · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "WBStartup/AHelp" in line 120.".
