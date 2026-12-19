@@ -126,7 +126,7 @@
 | [InstallerGuide](http://aminet.net/util/misc/InstallerGuide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 1.23 |
 | [InstallerLG.i386-aros](http://aminet.net/util/sys/InstallerLG.i386-aros.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-I#util-sys-installerlg-i386-aros-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-I#util-sys-installerlg-i386-aros-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown | 1.0.6 |
 | InstallerLG.i386-aros_0.1.0-alpha.36 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| InstallerLG.i386-aros_0.1.0-alpha.37 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown |
+| InstallerLG.i386-aros_0.1.0-alpha.37 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | InstallerLG.i386-aros_010-alpha | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown |
 | InstallerLG.i386-aros_010_alpha_20180928 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown |
 | InstallerLG.i386-aros_010alpha34 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
