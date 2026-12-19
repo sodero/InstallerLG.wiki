@@ -157,7 +157,7 @@
 | [PointRiderUIItaCat](http://aminet.net/gfx/show/PointRiderUIItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-03</sub> | Unknown | 1.0 |
 | [PointerEyes](http://aminet.net/util/wb/PointerEyes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.2 |
 | [PointerEyes4.4](http://aminet.net/util/wb/PointerEyes4.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-wb-pointereyes4-4-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
-| [PolarClock](http://aminet.net/util/time/PolarClock.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.12.6 |
+| [PolarClock](http://aminet.net/util/time/PolarClock.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.12.6 |
 | [PopShell](http://aminet.net/util/cdity/PopShell.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | [PoseidonMain](http://aminet.net/driver/other/PoseidonMain.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 2.2 (30-Dec-03) |
 | [Poswiz_Demo](http://aminet.net/biz/misc/Poswiz_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#biz-misc-poswiz_demo-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-15</sub> | Unknown | V1.0 |
