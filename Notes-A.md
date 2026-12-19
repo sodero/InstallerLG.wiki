@@ -704,6 +704,10 @@ Tools/MFS/MFS-install, InstallerLG c7cbab5. Both end alike and leave the same re
 
 Tools/MFS/MFS-install, InstallerLG ddd9643. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
+### <a name="afs-ami-filesafe-user-v2-2-rev-15-9-pretend"></a>AFS - Ami-FileSafe User v2.2 Rev 15.9 · Pretend
+
+Tools/MFS/MFS-install, InstallerLG 236e30a. Both end alike with nothing installed.
+
 ### <a name="disk-salv-afsundele1-6-novice"></a>AFSUndele1.6 · Novice
 
 MUI-AFS-UndeleteV1.6/Installation-Script, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/MUI AFS-UndeleteV1.6/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/MUI AFS-UndeleteV1.6/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
