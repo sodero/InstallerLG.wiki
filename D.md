@@ -153,7 +153,7 @@
 | [DccSend](http://aminet.net/comm/irc/DccSend.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-23</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [Ddiz](http://aminet.net/comm/ambos/Ddiz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-ambos-ddiz-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-11</sub> | Unknown | Unknown |
 | [De-Archiveur13](http://aminet.net/util/arc/De-Archiveur13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.3 |
-| [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.4 |
+| [De-Archiveur](http://aminet.net/util/arc/De-Archiveur.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.4 |
 | [DeArchiveur1_0](http://aminet.net/util/pack/DeArchiveur1_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [DeBox_DT40.2](http://aminet.net/util/dtype/DeBox_DT40.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DebugLib-1.0](http://aminet.net/dev/debug/DebugLib-1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#dev-debug-debuglib-1-0-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#dev-debug-debuglib-1-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
