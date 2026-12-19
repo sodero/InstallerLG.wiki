@@ -400,6 +400,10 @@ MUIFFR/Install/Install_MUIFFR, InstallerLG 43e727d. Both end alike and leave the
 
 MUIFontCatalog/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIFontCatalog" in line 75.".
 
+### <a name="text-dtp-muifontcatalog-expert"></a>MUIFontCatalog · Expert
+
+MUIFontCatalog/Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIFontCatalog" in line 75.".
+
 ### <a name="text-dtp-muifuzzyshadow-novice"></a>MUIFuzzyShadow · Novice
 
 MUIFuzzyShadows/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIFuzzyShadows" in line 75.".
