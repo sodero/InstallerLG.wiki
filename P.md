@@ -62,7 +62,7 @@
 | [PPS](http://aminet.net/util/boot/PPS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 3.0 |
 | [PPShow40](http://aminet.net/gfx/show/PPShow40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | Unknown |
 | [PPT_dist](http://aminet.net/gfx/conv/PPT_dist.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-04</sub> | Unknown | 6.18 |
-| [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-ppaint7_update-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [PPaint7_Update](http://aminet.net/gfx/ppaint/PPaint7_Update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-ppaint7_update-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-ppaint7_update-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PPitch12](http://aminet.net/mus/misc/PPitch12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.2 |
 | [PSB_111](http://aminet.net/misc/sci/PSB_111.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.11 |
 | [PSCalc](http://aminet.net/util/cdity/PSCalc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 1.45 |

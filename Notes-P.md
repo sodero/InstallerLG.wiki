@@ -196,6 +196,10 @@ PPMC/Installation/Workbench2.1+/Install_PPMC, InstallerLG 43e727d. The only diff
 
 PPaint7_Update/Install, InstallerLG 994aa38. Both end alike with nothing installed.
 
+### <a name="gfx-ppaint-ppaint7_update-average"></a>PPaint7_Update · Average
+
+PPaint7_Update/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-pvkat-novice"></a>PVKat · Novice
 
 PVKat/PVKat-Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
