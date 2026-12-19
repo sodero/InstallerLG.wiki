@@ -239,7 +239,7 @@
 | [MenuDesigner18](http://aminet.net/dev/misc/MenuDesigner18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | [MenuDesigner](http://aminet.net/dev/gui/MenuDesigner.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Merlin Install | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
-| Merlin Install v1.36 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Merlin Install v1.36 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#merlin-install-v1-36-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Merlin Install v1.40 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Merlin Install v1.44 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [MesaOutput](http://aminet.net/util/wb/MesaOutput.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
