@@ -2490,6 +2490,10 @@ Install2-Script, InstallerLG 43e727d. Both end alike with nothing installed.
 
 Install2-Script, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CaricaturePPC.pss" in line 9.".
 
+### <a name="arteffect-v2-0-effect-addon-explorative"></a>ArtEffect v2.0 Effect Addon · Explorative
+
+Install2-Script, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CaricaturePPC.pss" in line 9.". The rig cancelled the request for volume "ArtEffect" in both runs.
+
 ### <a name="artiodactyl-block-editor-v3-057d-novice"></a>ArtioDactyl Block Editor v3.057D · Novice
 
 BootX/Install BootX, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 20.".
