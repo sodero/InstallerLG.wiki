@@ -1334,6 +1334,10 @@ AmiCanScan/Install-AmiCanScan, InstallerLG d20775f. Both end alike with nothing 
 
 AmiCloud/Install-AmiCloud, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: near its end the script runs SYS:Prefs/AmiCloudPrefs, the settings program it has installed, which opens its window and waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="comm-net-amicloud-explorative"></a>AmiCloud · Explorative
+
+AmiCloud/Install-AmiCloud, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="amicloud-os3-0-10-novice"></a>AmiCloud.OS3.0.10 · Novice
 
 AmiCloud/Install-AmiCloud, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing its files the script asks with an (askbool), default yes, whether to start the package's settings editor; at Novice it takes the default and starts it, and the editor waits for its user in both runs until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
