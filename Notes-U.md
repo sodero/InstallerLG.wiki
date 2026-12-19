@@ -219,3 +219,7 @@ UTGInstall, InstallerLG 65fa058. Commodore's Installer ran the script with line 
 ### <a name="game-board-uzemicz1-novice"></a>uzemicz1 · Novice
 
 Instalace, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Uzemi_A:Ramos" in line 29.".
+
+### <a name="game-board-uzemicz1-average"></a>uzemicz1 · Average
+
+Instalace, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Uzemi_A:Ramos" in line 29.".
