@@ -143,7 +143,7 @@
 | [Pl_2_51](http://aminet.net/misc/sci/Pl_2_51.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [PlayCDDA_Norsk](http://aminet.net/disk/cdrom/PlayCDDA_Norsk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#disk-cdrom-playcdda_norsk-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [PlayGUI](http://aminet.net/mus/play/PlayGUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#mus-play-playgui-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 3.2 |
-| [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.0907 |
+| [PlayHD](http://aminet.net/mus/edit/PlayHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0907 |
 | [PlayHD](http://aminet.net/mus/misc/PlayHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.1029 |
 | PlaySID v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [Plotter3D](http://aminet.net/gfx/3d/Plotter3D.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 3.35 |
