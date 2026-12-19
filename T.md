@@ -187,7 +187,7 @@
 | [thor2mbox](http://aminet.net/comm/thor/thor2mbox.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 1.0 |
 | tide | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [timberwolf](http://aminet.net/comm/www/timberwolf.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 4.0.1.0182 |
-| [timeit.i386-aros](http://aminet.net/util/time/timeit.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 40.4 |
+| [timeit.i386-aros](http://aminet.net/util/time/timeit.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 40.4 |
 | [timepiece](http://aminet.net/util/wb/timepiece.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.4 |
 | [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 40.18 |
 | [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
