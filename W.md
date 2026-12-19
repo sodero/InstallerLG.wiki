@@ -96,7 +96,7 @@
 | World Construction Set v1.25 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | World Construction Set v1.26 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | World Construction Set v2.04 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| World Construction Set v2.04 1996-04-10 Questar Productions Disk 1 of 7 HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| World Construction Set v2.04 1996-04-10 Questar Productions Disk 1 of 7 HD | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-W#world-construction-set-v2-04-1996-04-10-questar-productions-disk-1-of-7-hd-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [WormWars-OS4](http://aminet.net/game/actio/WormWars-OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 9.37 |
 | [WormWarsMOS](http://aminet.net/game/actio/WormWarsMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 9.37 |
 | [WormWars](http://aminet.net/game/actio/WormWars.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 9.37 |
