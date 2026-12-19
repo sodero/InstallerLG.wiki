@@ -80,6 +80,10 @@ Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INet:WebFTP_DEMO" in line 51.".
 
+### <a name="comm-www-webview2-average"></a>WebView2 · Average
+
+WebView/WebView_Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-tcp-webvision22a-novice"></a>WebVision22a · Novice
 
 Both write System:Prefs/Env-Archive/OpenURL.prefs and ENV:OpenURL.prefs, and the two differ in 3 bytes. Two runs of Commodore's Installer differ the same way, so the bytes come from the OpenURL prefs program the script runs, not from the Installer.
