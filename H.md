@@ -74,7 +74,7 @@
 | HWP_hURL_10 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | HWP_hURL_11 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | HWP_hURL_2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | 1.04 |
+| [HandBook104](http://aminet.net/util/cdity/HandBook104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.04 |
 | [HappyDT](http://aminet.net/util/cdity/HappyDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | 3.2 |
 | [HardwareAssist](http://aminet.net/driver/other/HardwareAssist.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | Unknown | 0.33 |
 | [Hd_Lion_V_M](http://aminet.net/game/patch/Hd_Lion_V_M.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-H#game-patch-hd_lion_v_m-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-H#game-patch-hd_lion_v_m-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown |
