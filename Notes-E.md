@@ -264,6 +264,10 @@ EasyRexx/Install/Install, InstallerLG d20775f. Both end alike and leave the same
 
 EasyTM/Install-EasyTM, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/Env-Archive/.info; ENV:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed); only in A ENV:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-cdity-easytm-expert"></a>EasyTM · Expert
+
+EasyTM/Install-EasyTM, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/Env-Archive/.info; ENV:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed); only in A ENV:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="dev-amos-easylife110_p1-novice"></a>Easylife110_P1 · Novice
 
 Install-Engish, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AMOSPro_EasyLife.Lib" in line 330.".
