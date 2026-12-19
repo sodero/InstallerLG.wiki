@@ -108,7 +108,7 @@
 | [TrainDriver3](http://aminet.net/game/misc/TrainDriver3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#game-misc-traindriver3-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 3.107 |
 | [TrainerMaker](http://aminet.net/game/hint/TrainerMaker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [TranslatorPrefsItaCat](http://aminet.net/util/sys/TranslatorPrefsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | 1.0 |
-| TrapFAX v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| TrapFAX v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [TrapListPrefs](http://aminet.net/comm/fido/TrapListPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-fido-traplistprefs-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown |
 | [TrapPrefs1_4d](http://aminet.net/comm/fido/TrapPrefs1_4d.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-fido-trapprefs1_4d-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-14</sub> | Unknown | Unknown |
 | [Trasfondo](http://aminet.net/util/moni/Trasfondo.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-T#util-moni-trasfondo-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 2.11.7 |
