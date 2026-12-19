@@ -224,6 +224,10 @@ openpci-rtl8029/Install, InstallerLG de3896e. Both end alike with nothing instal
 
 openpci-rtl8029/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-net-openpci-rtl8029-expert"></a>openpci-rtl8029 · Expert
+
+openpci-rtl8029/Install, InstallerLG 7128ffa. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-other-openpci68k-expert"></a>openpci68k · Expert
 
 Install, InstallerLG ceb2c29. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
