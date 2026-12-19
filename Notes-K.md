@@ -200,6 +200,10 @@ KlondikePrefs_v1.0/Install/Install_KlondikePrefs, InstallerLG 43e727d. Both end 
 
 KlondikePrefs_v1.0/Install/Install_KlondikePrefs, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "KlondikePrefs" in line 97.".
 
+### <a name="game-think-klondikeprefs-expert"></a>klondikeprefs · Expert
+
+KlondikePrefs_v1.0/Install/Install_KlondikePrefs, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "KlondikePrefs" in line 97.".
+
 ### <a name="mus-play-klystrack_tnplug-novice"></a>klystrack_tnplug · Novice
 
 TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins in the package's drawer and copy TN_Klystrack.tnplug there; same results (the rig compares the package drawer too).
