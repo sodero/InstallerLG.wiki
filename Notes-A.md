@@ -1716,6 +1716,10 @@ Install ASM-One V1.48, InstallerLG ddd9643. Commodore's Installer ran the script
 
 Install ASM-One V1.48, InstallerLG 7128ffa. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="dev-asm-asm-one-pretend"></a>ASM-One · Pretend
+
+Install ASM-One V1.48, InstallerLG c4cd559. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Prefs/Env-Archive/ASM-One.Pref (275 bytes ----rwed); only in B System:S/AGA.Guide (136196 bytes ----rwed); only in B System:S/REGSDATA (101855 bytes ----rwed); only in B Work:AddressingModes.Guide (11865 bytes ----rwed); only in B Work:Advanced.Guide (11119 bytes ----rwed); only in B Work:ASM-One_Rescuer (15972 bytes ----rwed); only in B Work:ASM-One_Rescuer.info (2694 bytes ----rwed); only in B Work:ASM-One_V1.48 (288464 bytes ----rwed); only in B Work:ASM-One_V1.48.info (3840 bytes ----rwed); only in B Work:ASM-One_V1.4x.Guide (109666 bytes ----rwed); and 10 more.
+
 ### <a name="asm-one-v1-15-1993-03-11-the-flame-arrows-novice"></a>ASM-One v1.15 (1993-03-11)(The Flame Arrows) · Novice
 
 Install ASM-One V1.15, InstallerLG de3896e. Both end alike with nothing installed.
