@@ -20,6 +20,10 @@ Notes for the [0–9](0–9) table.
 
 1TouchMac25/install, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="util-boot-1touchmac25-pretend"></a>1TouchMac25 · Pretend
+
+1TouchMac25/install, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="util-cli-2b_addicon20-update"></a>2b_AddIcon20 · Update
 
 AddIcon/Install, InstallerLG ddd9643. Both end alike with nothing installed.
