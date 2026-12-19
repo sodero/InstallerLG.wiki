@@ -1118,6 +1118,10 @@ PowerUP_OS4/Install, InstallerLG 3705439. Cannot be compared on the rig: an Amig
 
 PowerUP_OS4/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-pbm-ppmtoscr-novice"></a>ppmtoscr · Novice
+
+ppmtoscr/Install ppmtoscr, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-bbs-ppoint29-novice"></a>ppoint29 · Novice
 
 ProPoint/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.".
