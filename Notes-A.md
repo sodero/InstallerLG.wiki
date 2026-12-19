@@ -1432,6 +1432,10 @@ OnlineStatus_Install/InstallAutoPOINT, InstallerLG 7128ffa. Both end alike with 
 
 APT1-10/ApT-BBS, InstallerLG ceb2c29. Both end alike with nothing installed.
 
+### <a name="comm-bbs-apt1-10-pretend"></a>APT1-10 · Pretend
+
+APT1-10/ApT-BBS, InstallerLG 7128ffa. Both end alike with nothing installed.
+
 ### <a name="comm-ambos-ap_developer-novice"></a>AP_Developer · Novice
 
 bsp_autopoint/Bsp_AutoPOINT/InstallAutoPOINT, InstallerLG 75ed5d2. Both end alike with nothing installed.
