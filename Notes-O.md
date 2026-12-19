@@ -208,6 +208,10 @@ openpci-rtl8029/Install, InstallerLG de3896e. Both end alike with nothing instal
 
 openpci-rtl8029/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-other-openpci68k-expert"></a>openpci68k · Expert
+
+Install, InstallerLG ceb2c29. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-patch-opstealthhd-novice"></a>opstealthhd · Novice
 
 OperationStealthHD/Install_Stealth, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Opération Stealth disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-134751-pkg-commodore and 20261210-134934-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
