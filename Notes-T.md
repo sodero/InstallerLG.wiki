@@ -294,6 +294,10 @@ ToolManager/Install/Install_ToolManager, InstallerLG 75ed5d2. Both end alike and
 
 ToolPaket01/MaReg_V1.1/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicRequest.mdRexx" in line 69.".
 
+### <a name="comm-ambos-toolpaket_01-average"></a>ToolPaket_01 · Average
+
+ToolPaket01/MaReg_V1.1/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicRequest.mdRexx" in line 69.".
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff934-tooltype-novice"></a>ToolType-ff934 · Novice
 
 ToolType/Install_ToolType, InstallerLG 43e727d. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
