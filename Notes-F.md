@@ -1044,6 +1044,10 @@ FramsticksInstall/Install, InstallerLG 7c4dce4. Both end alike with nothing inst
 
 FramsticksInstall/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="misc-sci-framsticks-expert"></a>Framsticks · Expert
+
+FramsticksInstall/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="game-demo-freespacedemo-novice"></a>FreeSpaceDemo · Novice
 
 Both Installers stop at the same point with the same changes: the package's C/hUnpack crashes while unpacking effects/nebula01.neb (Software Failure, error 8000000B, the line-F trap: a floating-point instruction, and the rig's A1200 has no FPU), and the run times out. Both stop at the same point: PASS (the user, 2026-12-10). InstallerLG's run was taken from its first try; the rig's retry never booted.
