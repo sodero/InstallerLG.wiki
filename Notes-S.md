@@ -674,6 +674,10 @@ SkyWall2_0/Installation, InstallerLG d20775f. Both end alike with nothing instal
 
 SlotMachine1_5/Installation, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SkyTools:SlotMachine" in line 26.".
 
+### <a name="comm-bbs-slotmachine-average"></a>SlotMachine · Average
+
+SlotMachine1_5/Installation, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SkyTools:SlotMachine" in line 26.".
+
 ### <a name="disk-misc-smartinfo-novice"></a>SmartInfo · Novice
 
 SmartInfo/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SmartInfo" in line 34.".
