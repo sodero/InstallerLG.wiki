@@ -200,6 +200,10 @@ Install-MPImage, InstallerLG d20775f. Both end alike with nothing installed. Com
 
 Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MPRender.020.inf" in line 468.".
 
+### <a name="disk-bakup-mrbackup114c-novice"></a>MRBackup114c · Novice
+
+Install-MRBackup, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating System:MRBackup, the script asks with (askdisk) for the disk "MRBackup Professional", which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="disk-bakup-mrbackup221dis-novice"></a>MRBackup221Dis · Novice
 
 Install-MRBackup, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:MRBackup/.info (142 bytes ----rwed). Not counted, known differences (the user, 2026-12-08): System:MRBackup.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). Cause: line 144 copies (pattern "#?.info") from the root of the install disk, where the archive has a 142-byte file named just ".info". Commodore's Installer 43.3 copies it with a (pattern), though it skips such a file when it copies a drawer; InstallerLG never copies it. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
