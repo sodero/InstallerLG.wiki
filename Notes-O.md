@@ -244,6 +244,10 @@ Org1.1Update/Install-Organizer1.1, InstallerLG 0812e2e. Both end alike with noth
 
 Org1.1Update/Install-Organizer1.1, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="biz-misc-org11-expert"></a>org11 · Expert
+
+Org1.1Update/Install-Organizer1.1, InstallerLG 7128ffa. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="biz-misc-organize-novice"></a>organize · Novice
 
 InstallerLG leaves System:Devs/Printers/Generic as it was; Commodore's Installer replaces it with the package's Generic driver (1096 bytes). The script runs `List ... LFORMAT %s >ENV:wwDriver`, reads it back with (getenv) and cuts the last character, the newline, with (substr Driver 0 (- (strlen Driver) 1)). InstallerLG's (getenv) calls GetVar() without GVF_BINARY_VAR, which stops at the linefeed, so the name is cut to "Generi" and the (copyfiles) pattern matches nothing. Two runs of Commodore's Installer give the same results, so this is not run-to-run noise.
