@@ -158,6 +158,10 @@ ReqTools/RexxReqTools/Install, InstallerLG d20775f. Both end alike with nothing 
 
 the documentation's askdir default is Docs:, which the rig does not have; the "Please insert volume Docs" requester is answered with Cancel (2 times with Commodore's Installer 43.3, 4 with InstallerLG). Both install C:RevCo and ENVARC:RevCo.prefs and then stop with an error on the guide's copyfiles; same results. Not counted: Commodore's says "COPYFILES: Couldn't copy file RevCo.guide in line 83" (where the call starts) and writes its log to RAM:install.log, InstallerLG "Line 93: Could not create directory 'Docs:'" (where it ends).
 
+### <a name="dev-c-revco10-average"></a>RevCo10 · Average
+
+RevCo/Install_RevCo, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "RevCo.guide" in line 83.".
+
 ### <a name="comm-net-rexxnet-novice"></a>RexxNet · Novice
 
 RexxNet/Install-RexxNet, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "Can't open file "Work:db/services" in line 219.".

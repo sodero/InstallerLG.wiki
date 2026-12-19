@@ -109,7 +109,7 @@
 | RetroArchCores_Inst_3x_v.21beta10 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [RetroArchWOS](http://aminet.net/misc/emu/RetroArchWOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | V1.20 Release 1.1 |
 | RetroArchWos_1.21r1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
-| [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#dev-c-revco10-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [RevCo10](http://aminet.net/dev/c/RevCo10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#dev-c-revco10-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-R#dev-c-revco10-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Rexecute | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [RexxFake](http://aminet.net/comm/irc/RexxFake.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 1.1 |
 | [RexxLocalDates](http://aminet.net/util/rexx/RexxLocalDates.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 2.14 |
