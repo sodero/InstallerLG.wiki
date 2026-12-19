@@ -1036,6 +1036,10 @@ Work:EXCELBBS/SystemData differs in content (same size). Two runs of Commodore's
 
 bbsdemo/Install_BBS, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:EXCELBBS/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:EXCELBBS/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-bbs-ex121kdemo-expert"></a>ex121kdemo · Expert
+
+bbsdemo/Install_BBS, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:EXCELBBS/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:EXCELBBS/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="disk-misc-exfatfs-novice"></a>exfatfs · Novice
 
 exfatfs-53.15/Install, InstallerLG 75ed5d2. The script copies into System:Documentation, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "exfatfs_relnotes" in line 17.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Documentation (dir ----rwed); only in B System:Documentation/ReleaseNotes (dir ----rwed); only in B System:Documentation/ReleaseNotes/exfatfs_relnotes (2656 bytes ----rw-d)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
