@@ -288,6 +288,10 @@ EasyRexx/Install/Install, InstallerLG 0092bb1. Both end alike and leave the same
 
 EasyRexx/Install/Install, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="dev-c-easyrexxsource-expert"></a>EasyrexxSource · Expert
+
+EasyRexx/Install/Install, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="dev-c-emperor-novice"></a>Emperor · Novice
 
 Emperor.install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
