@@ -212,6 +212,10 @@ CL-Install/InstallCL, InstallerLG 0092bb1. Both end alike and leave the same res
 
 CL-Install/InstallCL, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="comm-bbs-cl51_demo-expert"></a>CL51_Demo · Expert
+
+CL-Install/InstallCL, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with ";END Connectline".
+
 ### <a name="comm-misc-cmanagermos-novice"></a>CManagerMOS · Novice
 
 CManager/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CManager" in line 179.".
