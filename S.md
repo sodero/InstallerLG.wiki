@@ -253,7 +253,7 @@
 | Squirrel SCSI Interface v1.12 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#squirrel-scsi-interface-v1-12-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | Squirrel Zip Tools v1.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#squirrel-zip-tools-v1-5-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [SrpskiWBUpd11](http://aminet.net/misc/misc/SrpskiWBUpd11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-S#misc-misc-srpskiwbupd11-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.1 |
-| [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | FAIL<sup>[*](Notes-S#misc-misc-srpskiwb-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.1 |
+| [SrpskiWB](http://aminet.net/misc/misc/SrpskiWB.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-S#misc-misc-srpskiwb-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [StackAttack](http://aminet.net/util/boot/StackAttack.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 1.3 |
 | [StandardMagicWB](http://aminet.net/pix/mwb/StandardMagicWB.lha) | Unknown<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | 1.7.5 |
 | Star Driver Disk | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#star-driver-disk-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
