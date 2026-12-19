@@ -36,6 +36,10 @@ napalmpl/Install, InstallerLG ddd9643. The script copies into System:Locale/Cata
 
 NetCall20c/Install_NetCall, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 104.".
 
+### <a name="comm-fido-netcall20c-expert"></a>NetCall20c · Expert
+
+NetCall20c/Install_NetCall, InstallerLG fcdba66. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 104.". The rig cancelled the request for volume "Mail" in both runs.
+
 ### <a name="comm-net-netgat13-novice"></a>NetGat13 · Novice
 
 NetGate/Install/Workbench2.1+/Install.installer, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NetGate" in line 182.".
