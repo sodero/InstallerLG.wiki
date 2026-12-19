@@ -846,6 +846,10 @@ SrpskiWBUpd11/InstallSrpskiWBUpd11, InstallerLG d20775f. Both finish (rc 0) but 
 
 SrpskiWB/InstallSrpskiWB, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Storage/Keymaps/USA (dir ----rwed); only in A System:Storage/Keymaps/USA/New (dir ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U (1588 bytes ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U_8859-2 (1596 bytes ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U_CP1250 (1596 bytes ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U_CP852 (1596 bytes ----rwed); only in A System:Storage/Keymaps/USA/Old (dir ----rwed); only in A System:Storage/Keymaps/USA/Old/srpski_U (1588 bytes ----rwed); only in A System:Storage/Keymaps/USA/Old/srpski_U_8859-2 (1632 bytes ----rwed); only in A System:Storage/Keymaps/USA/Old/srpski_U_CP1250 (1596 bytes ----rwed); and 1 more. Commodore's log ends with "COPYFILES: Tried to create drawer over file "GB" in line 192.".
 
+### <a name="star-driver-disk-novice"></a>Star Driver Disk · Novice
+
+Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing the printer driver and its settings, the script starts the system's printer preferences, which wait for their user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="biz-spread-staram_plan881-novice"></a>StarAm_Plan881 · Novice
 
 StarAm Plan/Installieren, InstallerLG 994aa38. Both end alike with nothing installed.
