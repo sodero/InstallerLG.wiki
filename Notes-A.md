@@ -1960,6 +1960,10 @@ AmiDisk/Install, InstallerLG e0927c1. Both end alike with nothing installed.
 
 AmiDisk/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="util-dir-amidisk_2-02-expert"></a>AmiDisk_2.02 · Expert
+
+AmiDisk/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-amiftp-novice"></a>AmiFTP · Novice
 
 AmiFTP/Install_AmiFTP, InstallerLG 5f12afb. Both end alike and leave the same results.
