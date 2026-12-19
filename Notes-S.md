@@ -1126,6 +1126,10 @@ Studio_Update_V2.16c/Install-StudioUpdate, InstallerLG d20775f. Both end alike a
 
 Studio_Update_V221/Install-StudioUpdate, InstallerLG 43e727d. Both end alike and leave the same results.
 
+### <a name="driver-print-studioupv221-average"></a>StudioUpV221 · Average
+
+Studio_Update_V221/Install-StudioUpdate, InstallerLG ddd9643. Both end alike and leave the same results. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-play-superplaylib31-novice"></a>SuperPlayLib31 · Novice
 
 superplay-lib/Install_Libs.script, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
