@@ -19,7 +19,7 @@
 | [XSearch-ff724](https://ftp.funet.fi/pub/amiga/fish/701-800/ff724/XSearch.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-X#ftp-funet-fi-pub-amiga-fish-701-800-ff724-xsearch-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [XSearch-ff806](https://ftp.funet.fi/pub/amiga/fish/801-900/ff806/XSearch.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-X#ftp-funet-fi-pub-amiga-fish-801-900-ff806-xsearch-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [XTrash-ff807](https://ftp.funet.fi/pub/amiga/fish/801-900/ff807/XTrash.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-X#ftp-funet-fi-pub-amiga-fish-801-900-ff807-xtrash-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [XenoDemo2](http://aminet.net/comm/xeno/XenoDemo2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | XenoLink z4 v1.90 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | XenoLink z4 v1.90 1994-03 Xenomiga Technology Disk 1 of 2 cr Medellin | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [XenomorphHD](http://aminet.net/game/patch/XenomorphHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
