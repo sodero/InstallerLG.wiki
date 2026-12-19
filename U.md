@@ -27,7 +27,7 @@
 | [UnivTrnsltr](http://aminet.net/dev/misc/UnivTrnsltr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.8 |
 | [UpBR](http://aminet.net/util/wb/UpBR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#util-wb-upbr-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.6 |
 | [UpRate](http://aminet.net/mus/play/UpRate.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | V2.0 DEMO |
+| [UpToDate2DEMO](http://aminet.net/biz/misc/UpToDate2DEMO.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | V2.0 DEMO |
 | [UpdateNIcon1.0](http://aminet.net/util/wb/UpdateNIcon1.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#util-wb-updatenicon1-0-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
 | [UpdateNewIcon](http://aminet.net/util/wb/UpdateNewIcon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#util-wb-updatenewicon-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.1 |
 | Upper Disk Tools v1.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
