@@ -232,6 +232,10 @@ easyrcs_1.3/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 easyrcs_1.3/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="dev-misc-easyrcs13-expert"></a>EasyRCS13 · Expert
+
+easyrcs_1.3/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "EasyRCS" in line 24.".
+
 ### <a name="dev-misc-easyrexxv30-novice"></a>EasyRexxV30 · Novice
 
 EasyRexx/Install/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Not counted, known differences (the user, 2026-12-08): Work:EasyRexx/AREXX.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); Work:EasyRexx/Projects.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
