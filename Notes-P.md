@@ -478,6 +478,10 @@ PureBasic_UpdateV1.40/Install, InstallerLG d20775f. Both end alike with nothing 
 
 PureBasic_Update1.43/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="dev-basic-purebasicu1-43-average"></a>PureBasicU1.43 · Average
+
+PureBasic_Update1.43/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="dev-basic-purebasicupd-novice"></a>PureBasicUpd · Novice
 
 PureBasic_Update_2.33/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
