@@ -196,6 +196,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's
 
 Update STFax, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="comm-misc-stfax3032bupd-average"></a>STFax3032bUpd · Average
+
+Update STFax, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-misc-stfax3033bupd-novice"></a>STFax3033bUpd · Novice
 
 Update STFax, InstallerLG 75ed5d2. Both end alike with nothing installed.
