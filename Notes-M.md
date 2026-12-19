@@ -164,6 +164,10 @@ CD Player/Install, InstallerLG 75ed5d2. Both end alike and leave the same result
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 85.".
 
+### <a name="dev-gui-mpgui5xs-average"></a>MPGui5xs · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 85.".
+
 ### <a name="gfx-conv-mpimage7xs-novice"></a>MPImage7xs · Novice
 
 Install-MPImage, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 176.".
