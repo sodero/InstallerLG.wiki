@@ -8,7 +8,7 @@
 | [Q2_Modpack3_68k](http://aminet.net/game/shoot/Q2_Modpack3_68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Q#game-shoot-q2_modpack3_68k-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0.0 |
 | [Q2_Modpack4](http://aminet.net/game/shoot/Q2_Modpack4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Q2_Modpack4_68k](http://aminet.net/game/shoot/Q2_Modpack4_68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0.0 |
-| [Q2_Modpack5](http://aminet.net/game/shoot/Q2_Modpack5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [Q2_Modpack5](http://aminet.net/game/shoot/Q2_Modpack5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Q2_Modpack5_68k](http://aminet.net/game/shoot/Q2_Modpack5_68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 1.0.0 |
 | [Q2_Modpack6](http://aminet.net/game/shoot/Q2_Modpack6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [Q2_Modpack6_68k](http://aminet.net/game/shoot/Q2_Modpack6_68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | 1.0.0 |
