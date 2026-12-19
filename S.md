@@ -273,7 +273,7 @@
 | [Startup](http://aminet.net/util/sys/Startup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 40.1 |
 | [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [Stellwerk](http://aminet.net/game/misc/Stellwerk.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-misc-stellwerk-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 0.4 |
-| StereoScopic v2.4E | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| StereoScopic v2.4E | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [StopMenuUpd](http://aminet.net/util/wb/StopMenuUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-stopmenuupd-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.03 |
 | [StopMenu](http://aminet.net/util/wb/StopMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-stopmenu-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 1.03 |
 | [StopMenu_free](http://aminet.net/util/wb/StopMenu_free.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.03 |
