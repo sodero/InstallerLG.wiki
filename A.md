@@ -392,7 +392,7 @@
 | [Adom_PPC](http://aminet.net/game/role/Adom_PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-28</sub> | PASS<br><sub>2026-12-19</sub> | 1.1.1 PPC |
 | [AerialRacersA](http://aminet.net/game/race/AerialRacersA.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.10 |
 | [AfAOS4.8](http://aminet.net/misc/os/AfAOS4.8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-28</sub> | PASS<br><sub>2026-12-19</sub> | 4.8 |
-| [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-misc-afrikaans-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | Unknown | 1.1 |
+| [Afrikaans](http://aminet.net/text/misc/Afrikaans.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#text-misc-afrikaans-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | PASS<sup>[*](Notes-A#text-misc-afrikaans-expert)</sup><br><sub>2026-12-19</sub> | 1.1 |
 | [AiPS](http://aminet.net/misc/sci/AiPS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [AlbatrosAntics](http://aminet.net/game/2play/AlbatrosAntics.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#game-2play-albatrosantics-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
 | [Alcuin1_2](http://aminet.net/misc/emu/Alcuin1_2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | PASS<br><sub>2026-12-19</sub> | 1.1 |
