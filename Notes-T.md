@@ -414,6 +414,10 @@ Install TurboText 2.0, InstallerLG d20775f. Both end alike with nothing installe
 
 TurboTop/TurboTop_Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TurboTop" in line 57.".
 
+### <a name="comm-bbs-turbotop11-average"></a>TurboTop11 · Average
+
+TurboTop/TurboTop_Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TurboTop" in line 57.".
+
 ### <a name="twist-v1-10-novice"></a>Twist v1.10 · Novice
 
 INSTALL-MaxonTWIST-HD, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MuchMore" in line 167.".
