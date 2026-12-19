@@ -608,6 +608,10 @@ eTeacherPL_5.20-5.50/UpdateElectronicTeacherGB, InstallerLG 3705439. Both end al
 
 EasyTAG-2.1.8r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="easytag-average"></a>easytag · Average
+
+EasyTAG-2.1.8r2/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="driver-net-eb920-sanaii-novice"></a>eb920-sanaII · Novice
 
 sanaII/Install-EB920, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "EB920_SANAII:devs_i2/eb920.device" in line 147.".
