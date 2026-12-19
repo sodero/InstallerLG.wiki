@@ -630,7 +630,7 @@
 | [ascview20](http://aminet.net/util/misc/ascview20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.0 |
 | [asl_v42.0](http://aminet.net/util/libs/asl_v42.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#util-libs-asl_v42-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [assmas](http://aminet.net/util/wb/assmas.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | 2.1a |
-| [astart](http://aminet.net/util/boot/astart.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.21 |
+| [astart](http://aminet.net/util/boot/astart.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.21 |
 | [aswpop12a](http://aminet.net/comm/tcp/aswpop12a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-aswpop12a-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-A#comm-tcp-aswpop12a-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#driver-net-atheros5000-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.6 |
 | [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-patch-atlantishd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
