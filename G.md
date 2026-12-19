@@ -132,7 +132,7 @@
 | gimp | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | gimp-beautify | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-beautify-novice)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-beautify-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | gimp-color-plugins | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-color-plugins-novice)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-color-plugins-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| gimp-filters-1 | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-filters-1-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| gimp-filters-1 | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-filters-1-novice)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-filters-1-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | gimp-filters-2 | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-filters-2-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | gimp-filters-3 | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-filters-3-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | gimp-filters-4 | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-G#gimp-filters-4-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
