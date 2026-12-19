@@ -50,6 +50,10 @@ RSND-DT/Install, InstallerLG d20775f. Both finish (rc 0) but leave different res
 
 RTInstall/RTInstall/Install_R-Type, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-rtinstall-average"></a>RTInstall · Average
+
+RTInstall/RTInstall/Install_R-Type, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="driver-video-radeongl-novice"></a>RadeonGL · Novice
 
 RadeonGL/Install, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
