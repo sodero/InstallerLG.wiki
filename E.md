@@ -192,4 +192,4 @@
 | exodus_patch | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-E#exodus_patch-novice)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-E#exodus_patch-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [eyangband](http://aminet.net/game/role/eyangband.lha) | Unknown<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | 0.4.3 |
 | [ezcron4](http://aminet.net/util/time/ezcron4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | PASS<br><sub>2026-12-19</sub> | Release4 |
-| [ezhome](http://aminet.net/misc/misc/ezhome.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 1.0 |
+| [ezhome](http://aminet.net/misc/misc/ezhome.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | PASS<br><sub>2026-12-19</sub> | 1.0 |
