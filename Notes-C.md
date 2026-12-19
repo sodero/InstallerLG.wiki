@@ -794,7 +794,7 @@ CompactPlayer/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave differe
 
 ### <a name="disk-cdrom-compactplayer-expert"></a>CompactPlayer · Expert
 
-CompactPlayer/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Gadgets/string.gadget (content 4056 -> 20052 bytes); only in A Work:.info (2811 bytes ----rwed).
+CompactPlayer/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Gadgets/string.gadget (content 4056 -> 20052 bytes); only in A Work:.info (2811 bytes ----rwed). Cause, as at Novice: Commodore's Installer 44.10 puts the package's string.gadget 40.19 over the rig's newer 45.7 (its version in the RomTag's ID string, no $VER); InstallerLG keeps the newer. Counted as PASS: 44.10's version bug (the user, 2026-12-14); A's Work:.info is the .info rule's case (2026-12-14) (issue #120).
 
 ### <a name="comm-tcp-config_cp4-x-average"></a>Config_CP4.x · Average
 
