@@ -72,6 +72,10 @@ CBAdressinstall/InstallCBAdress, InstallerLG d20775f. Commodore's Installer ran 
 
 CD-SERVER/Install_CD, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CD-SERVER" in line 221.".
 
+### <a name="comm-amiex-cd-server103-expert"></a>CD-Server103 · Expert
+
+CD-SERVER/Install_CD, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CD-SERVER" in line 221.".
+
 ### <a name="cd-write-v1-2-novice"></a>CD-Write v1.2 · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (until ok) around an (askdir) for the CD-ROM drive's DOS device name, its default the usual name of a first CD drive, and leaves only when (getdevice) finds that device; otherwise it shows a (message) that no such device is mounted and raises the user level from Novice so the askdir is shown next time. The rig has no CD-ROM drive: each Proceed brings the system's request for that volume (cancelled by the rig), the message, and the askdir again, under both Installers alike (about 20 rounds each), until the rig's timeout. Both behave as the script says.
