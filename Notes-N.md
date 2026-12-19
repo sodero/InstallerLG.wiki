@@ -300,6 +300,10 @@ nfs-handler/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 nfs-handler/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-net-nfs-handler_rs-expert"></a>nfs-handler_rs · Expert
+
+nfs-handler/Install, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-data-ngl-muiminedz-rmx-novice"></a>ngl-MUIMineDZ-RMX · Novice
 
 Broken script and archive. It doesn't work with the CBM installer (44.10) either.
