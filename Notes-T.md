@@ -88,6 +88,10 @@ TPP/Install/Install_TPP, InstallerLG d20775f. Both end alike and leave the same 
 
 DComment1.10p/DComment.Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-bbs-trsi-dc110p-average"></a>TRSI-DC110p · Average
+
+DComment1.10p/DComment.Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-bbs-trsi-mdl-novice"></a>TRSI-MDL · Novice
 
 mEGA-DLC/INSTALL, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 19: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
