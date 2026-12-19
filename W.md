@@ -114,7 +114,7 @@
 | [wbmp_dt](http://aminet.net/util/dtype/wbmp_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-dtype-wbmp_dt-novice)</sup><br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [wbprint](http://aminet.net/text/print/wbprint.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [webPlugSi](http://aminet.net/comm/www/webPlugSi.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-www-webplugsi-novice)</sup><br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-www-webplugv145-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.45 freeware |
+| [webPlugv145](http://aminet.net/comm/www/webPlugv145.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-www-webplugv145-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-W#comm-www-webplugv145-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.45 freeware |
 | [webalizer-040](http://aminet.net/util/cli/webalizer-040.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.01.10 |
 | [webalizer](http://aminet.net/util/cli/webalizer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.01.10 |
 | [webchannelsII](http://aminet.net/comm/www/webchannelsII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Release II Version 0.5 (beta) |
