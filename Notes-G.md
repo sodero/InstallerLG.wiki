@@ -308,6 +308,10 @@ geoworld_update10/Install, InstallerLG 2e47acd. Both end alike with nothing inst
 
 geoworld_update10/Install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="misc-edu-geoworld-upd10-expert"></a>GeoWorld-Upd10 · Expert
+
+geoworld_update10/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="misc-edu-geoworld-upd11-novice"></a>GeoWorld-Upd11 · Novice
 
 geoworld_update11/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
