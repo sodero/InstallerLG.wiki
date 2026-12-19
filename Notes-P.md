@@ -654,6 +654,10 @@ PathID/Install_PathID, InstallerLG d20775f. Both end alike with nothing installe
 
 InstallerScript, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.".
 
+### <a name="misc-emu-pcxdemo21-average"></a>pcxdemo21 · Average
+
+InstallerScript, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.".
+
 ### <a name="game-patch-pdreamhd-novice"></a>pdreamhd · Novice
 
 PinballDreams/Install-Pinball, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
