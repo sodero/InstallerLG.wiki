@@ -355,7 +355,7 @@
 | [mads1_5](http://aminet.net/util/arc/mads1_5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-arc-mads1_5-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#util-arc-mads1_5-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [madtvhd](http://aminet.net/game/patch/madtvhd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#game-patch-madtvhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [magPLIP38.1](http://aminet.net/comm/net/magPLIP38.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-net-magplip38-1-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-M#comm-net-magplip38-1-average)</sup><br><sub>2026-12-19</sub> | Unknown | 38.1 |
-| [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [magicparnet](http://aminet.net/comm/net/magicparnet.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-M#comm-net-magicparnet-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [magicscrip](http://aminet.net/util/boot/magicscrip.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-boot-magicscrip-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [makecat](http://aminet.net/dev/c/makecat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-c-makecat-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [mame030](http://aminet.net/misc/emu/mame030.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#misc-emu-mame030-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 0.34.3a |
