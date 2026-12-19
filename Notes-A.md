@@ -3140,6 +3140,10 @@ awebjfif68060/Install, InstallerLG d4ad6bc. Both end alike with nothing installe
 
 awebjfif68060/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-www-awebjfif68060-expert"></a>awebjfif68060 · Expert
+
+awebjfif68060/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-www-aweblastpages-novice"></a>aweblastpages · Novice
 
 AWebLastPages/Install-ALP, InstallerLG 0092bb1. Both end alike with nothing installed.
