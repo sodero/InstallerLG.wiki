@@ -86,7 +86,7 @@
 | [GhostScrGUI_PL](http://aminet.net/text/dtp/GhostScrGUI_PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#text-dtp-ghostscrgui_pl-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-G#text-dtp-ghostscrgui_pl-average)</sup><br><sub>2026-12-18</sub> | Unknown | 1.0 |
 | [GifAnimDT](http://aminet.net/util/dtype/GifAnimDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | 54.0 |
 | GigaMem v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| GigaMem v3.12 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown |
+| GigaMem v3.12 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [GitFetch](http://aminet.net/comm/tcp/GitFetch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 0.2 |
 | [GitFetchItaCat](http://aminet.net/comm/tcp/GitFetchItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 0.2 |
 | [GlobalTrash](http://aminet.net/util/wb/GlobalTrash.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#util-wb-globaltrash-novice)</sup><br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.4 |
