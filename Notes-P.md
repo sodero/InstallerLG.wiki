@@ -354,6 +354,10 @@ Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) d
 
 Picasso96Install/InstallPicasso96, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-video-picasso96_1-25-average"></a>Picasso96_1.25 · Average
+
+Picasso96Install/InstallPicasso96, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="disk-cdrom-playcdda_norsk-novice"></a>PlayCDDA_Norsk · Novice
 
 playcdda_norsk/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
