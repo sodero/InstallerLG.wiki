@@ -1690,6 +1690,10 @@ Dtr!Drop/Install_Dtr!Drop, InstallerLG d20775f. Both end alike with nothing inst
 
 Extra_Large_Maps/Install_XL_Planet_Maps, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="du_xl_maps-expert"></a>du_xl_maps · Expert
+
+Extra_Large_Maps/Install_XL_Planet_Maps, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="misc-sci-dudemo-novice"></a>dudemo · Novice
 
 DUDemo_Install/DUDemo-Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:DUDemo.info" in line 55.".
