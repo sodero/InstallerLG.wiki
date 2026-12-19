@@ -816,6 +816,10 @@ gs2000AGAfix/Install Patch, InstallerLG d4ad6bc. Both end alike with nothing ins
 
 gs2000AGAfix/Install Patch, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="game-patch-gs2000agafix-expert"></a>gs2000AGAfix · Expert
+
+gs2000AGAfix/Install Patch, InstallerLG d130bf7. Both end alike with nothing installed.
+
 ### <a name="text-edit-guideformat-novice"></a>guideformat · Novice
 
 GuideFormat/Install/GuideFormat.install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GoldED:tools/GuideFormat" in line 448.".
