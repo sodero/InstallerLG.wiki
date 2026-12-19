@@ -32,7 +32,7 @@
 | [EP_Russian](http://aminet.net/mus/play/EP_Russian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#mus-play-ep_russian-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | Unknown |
 | [EP_Serbian](http://aminet.net/mus/play/EP_Serbian.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#mus-play-ep_serbian-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | Unknown | Unknown |
 | ES3000 AMIGA Image Receiver Utility v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | Unknown |
+| [ES3000_Demo](http://aminet.net/driver/other/ES3000_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [ETW-20-201p](http://aminet.net/game/patch/ETW-20-201p.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#game-patch-etw-20-201p-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | 2.01 |
 | [ETW-CD20p](http://aminet.net/game/patch/ETW-CD20p.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-E#game-patch-etw-cd20p-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | 2.0 |
 | [EV30F](http://aminet.net/biz/dbase/EV30F.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-E#biz-dbase-ev30f-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
