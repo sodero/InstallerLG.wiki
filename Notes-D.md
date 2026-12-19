@@ -224,6 +224,10 @@ Install-DeluxePaintV, InstallerLG 7373e1d. Both end alike and leave the same res
 
 Install-DeluxePaintV, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="deluxe-paint-v-v5-0-expert"></a>Deluxe Paint V v5.0 · Expert
+
+Install-DeluxePaintV, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="demo-mania-v1-80-1994-black-legend-disk-1-of-2-program-novice"></a>Demo Mania v1.80 1994 Black Legend Disk 1 of 2 Program · Novice
 
 HDinstall, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Dm_data:" in line 49.".
