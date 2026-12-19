@@ -384,6 +384,10 @@ Install, InstallerLG 3705439. Both end alike and leave the same results.
 
 Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "Blitz2:SupportSuite" in line 834.".
 
+### <a name="biz-misc-blitzbank230-expert"></a>BlitzBank230 · Expert
+
+blitzbank/Install/install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="driver-video-blizzardvision_install-novice"></a>BlizzardVision_install · Novice
 
 cgxv3_install, InstallerLG de3896e. Commodore's Installer ran the script with line 30: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
