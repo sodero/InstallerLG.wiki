@@ -662,7 +662,7 @@ Install_AGA, InstallerLG d20775f. Both end alike with nothing installed. Commodo
 
 ### <a name="amospro-aga-extension-v1-00-build-312-explorative"></a>AMOSPro AGA Extension v1.00 build 312 · Explorative
 
-Install_AGA, InstallerLG d108431. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/AGA.lib (9940 bytes ----rwed); only in A RAM:AGA.lib (9940 bytes ----rwed); only in A RAM:AMOSPro_AGA.lib (9872 bytes ----rwed); only in A RAM:configpatch (40752 bytes ----rwed); only in A RAM:execute (4432 bytes --p-rwed); only in A RAM:run (2568 bytes ----rwed); only in A assign C: Ram Disk:; only in B assign C: AMOS_AGA:c. Commodore's log ends with "COPYFILES: Couldn't copy file "AGA.lib" in line 145.".
+InstallerLG d108431. The seed set the script's two (askdir) defaults, empty in the script, to "Work:Explore New/Sub", which does not exist. Commodore's Installer 44.10 stops at line 145, "COPYFILES: Couldn't copy file AGA.lib": it does not make the destination. InstallerLG makes Work:Explore New/Sub, copies the library into it and runs the rest of the script, whose end deletes the five files it first unpacked to RAM:; Commodore's run stopped before that and leaves them (only in A, in RAM:). PASS under the rule for a destination drawer that InstallerLG makes where Commodore's Installer fails (the user, 2026-12-07; for 44.10, 2026-12-13; for Explorative rows, 2026-12-19, issue #134).
 
 ### <a name="misc-amag-ams9601_1b-average"></a>AMS9601_1b · Average
 
