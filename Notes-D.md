@@ -724,6 +724,10 @@ DateLib/Lib-Install, InstallerLG d20775f. Both end alike and leave the same resu
 
 Date&Time Install/Installation/Installconduit.script, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "conduits/date&time.conduit" in line 145.".
 
+### <a name="comm-misc-date_time-average"></a>Date_Time · Average
+
+Date&Time Install/Installation/Installconduit.script, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "conduits/date&time.conduit" in line 145.".
+
 ### <a name="comm-misc-date_time-expert"></a>Date_Time · Expert
 
 Date&Time Install/Installation/Installconduit.script, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "conduits/date&time.conduit" in line 145.".
