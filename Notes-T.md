@@ -40,6 +40,10 @@ amitcphelperv1.20/Install, InstallerLG 7c4dce4. Both Installers stop at the same
 
 TCP-IP-Master/Install_Master, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:TCP-IP-Master" in line 30.".
 
+### <a name="comm-tcp-tcpip-master15-average"></a>TCPIP-Master15 · Average
+
+TCP-IP-Master/Install_Master, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:TCP-IP-Master" in line 30.".
+
 ### <a name="comm-tcp-tguestbook-novice"></a>TGuestbook · Novice
 
 TGuestbook/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "guestbook" in line 70.".
