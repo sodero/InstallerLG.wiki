@@ -244,6 +244,10 @@ EasyRexx/Install/Install, InstallerLG 0092bb1. Both end alike and leave the same
 
 EasyRexx/Install/Install, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="dev-misc-easyrexxv30-expert"></a>EasyRexxV30 · Expert
+
+EasyRexx/Install/Install, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="dev-misc-easyrexxv32-novice"></a>EasyRexxV32 · Novice
 
 EasyRexx/Install/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Not counted, known differences (the user, 2026-12-08): Work:EasyRexx/AREXX.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); Work:EasyRexx/Projects.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
