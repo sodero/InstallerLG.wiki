@@ -2046,6 +2046,10 @@ AccessX-Installation, InstallerLG c4cd559. The differences are the ones of the N
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:APoint/APExit.info (content 1082 -> 1078 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="accupoint-wacom-edition-v37-20-update"></a>AccuPoint - WACOM Edition v37.20 · Update
+
+Install-HD, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff905-action-novice"></a>Action-ff905 · Novice
 
 Action/Install Action, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
