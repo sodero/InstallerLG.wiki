@@ -53,7 +53,7 @@
 | [WgetRexx](http://aminet.net/comm/www/WgetRexx.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 2.4 |
 | [WhatIFF4.18](http://aminet.net/mags/misc/WhatIFF4.18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [WhatsRelated](http://aminet.net/comm/www/WhatsRelated.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-www-whatsrelated-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
-| [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.2 |
+| [WhirlDisc](http://aminet.net/misc/edu/WhirlDisc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.2 |
 | WhiteBox - Final Version | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-W#whitebox-final-version-novice)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown | Unknown |
 | [Whizz2HD](http://aminet.net/game/patch/Whizz2HD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-patch-whizz2hd-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-patch-whizzhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.2 |
