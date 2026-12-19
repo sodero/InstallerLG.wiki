@@ -98,7 +98,7 @@
 | [ViperTools](http://aminet.net/comm/misc/ViperTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 1.1 |
 | [VirTerm](http://aminet.net/comm/misc/VirTerm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [VirTerm](http://aminet.net/comm/tcp/VirTerm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
-| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| [VirtualFloppy](http://aminet.net/disk/misc/VirtualFloppy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-V#disk-misc-virtualfloppy-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [VirtualWorlds](http://aminet.net/dev/misc/VirtualWorlds.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | VirusChecker v6.45 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [VirusChecker-ff913](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff913/VirusChecker.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-V#ftp-funet-fi-pub-amiga-fish-901-1000-ff913-viruschecker-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
