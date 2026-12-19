@@ -1,7 +1,7 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
 | D-Access v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#d-access-v2-0-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#d-access-v2-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [DA3Demo](http://aminet.net/misc/sci/DA3Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [DA3Demo](http://aminet.net/misc/sci/DA3Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [DAMAP-DT](http://aminet.net/util/dtype/DAMAP-DT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DAPlayerItaCat](http://aminet.net/util/misc/DAPlayerItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-21</sub> | Unknown | 1.0 |
 | [DAlmanac_Exe](http://aminet.net/misc/sci/DAlmanac_Exe.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.8.16 |
