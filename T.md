@@ -128,7 +128,7 @@
 | TuneFinderMUI_0.6beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | TuneFinderMUI_0.7beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Tupelo_Fonts](http://aminet.net/text/bfont/Tupelo_Fonts.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#text-bfont-tupelo_fonts-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
-| TurboCalc v3.5 (1995)(Scatztruhe) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| TurboCalc v3.5 (1995)(Scatztruhe) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | TurboCalc v3.5 (1995)(Schatztruhe)(DE) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [TurboCalc401](http://aminet.net/biz/spread/TurboCalc401.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-spread-turbocalc401-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
 | [TurboCalc402](http://aminet.net/biz/spread/TurboCalc402.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-spread-turbocalc402-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
