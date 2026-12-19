@@ -2806,6 +2806,10 @@ AmiCygnix-Games-1.6/Install, InstallerLG d20775f. Both end alike with nothing in
 
 AmiCygnix-Games-1.6/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="amicygnix-games-explorative"></a>amicygnix-games · Explorative
+
+AmiCygnix-Games-1.6/Install, InstallerLG c4cd559. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="amicygnix-sdk-lite-novice"></a>amicygnix-sdk-lite · Novice
 
 AmiCygnix-SDK-lite/Install, InstallerLG 43e727d. Both end alike with nothing installed.
