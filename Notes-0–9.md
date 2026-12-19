@@ -68,6 +68,10 @@ HfMounterMUI/Install, InstallerLG d130bf7. The only differences are icons for a 
 
 HfMounterMUI/Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="dev-debug-2b_libsnooper-update"></a>2b_LibSnooper · Update
+
+Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "TACKON: String argument expected in line 134.".
+
 ### <a name="text-misc-2b_ort-expert"></a>2b_Ort · Expert
 
 Ort/Instaluj, InstallerLG c7cbab5. Both end alike and leave the same results.
