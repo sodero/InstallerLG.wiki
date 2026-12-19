@@ -276,6 +276,10 @@ Lyra3Tool/Install, InstallerLG d20775f. The only differences are icons for a (co
 
 LBreakout2_net-2.5.2/Install_LBreakout2, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="lbreakout2_net-average"></a>lbreakout2_net · Average
+
+LBreakout2_net-2.5.2/Install_LBreakout2, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="text-misc-lexicon-multi-novice"></a>lexicon-multi · Novice
 
 LeXiCoN/Install-Lexicon, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Vent.AMIRX" in line 109.".
