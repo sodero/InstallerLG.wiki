@@ -312,6 +312,10 @@ Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ImageStudio_1:" in line 72.".
 
+### <a name="gfx-conv-imagestudio_1-expert"></a>ImageStudio_1 · Expert
+
+Install, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ImageStudio_1:" in line 72.".
+
 ### <a name="gfx-ifx-indexeur10-average"></a>Indexeur10 · Average
 
 Indexeur1.0/InstallIndexeur, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
