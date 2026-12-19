@@ -32,7 +32,7 @@
 | [xad_PackDir](http://aminet.net/dev/src/xad_PackDir.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [xad_fs](http://aminet.net/disk/misc/xad_fs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-09</sub> | Unknown | 53.1 |
 | [xad_lha](http://aminet.net/util/arc/xad_lha.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_lha-novice)</sup><br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.16 |
-| [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_libarchive-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 3.3 |
+| [xad_libarchive](http://aminet.net/util/arc/xad_libarchive.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_libarchive-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-X#util-arc-xad_libarchive-average)</sup><br><sub>2026-12-19</sub> | Unknown | 3.3 |
 | xad_libarchive_31 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [xad_rar](http://aminet.net/util/arc/xad_rar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.5 |
 | [xad_xfd](http://aminet.net/util/arc/xad_xfd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xad_xfd-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.2 |
