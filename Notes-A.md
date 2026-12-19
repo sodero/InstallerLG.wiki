@@ -1490,6 +1490,10 @@ AmiOwnCloud/Install-AmiOwnCloud, InstallerLG 7373e1d. Both stop at the same poin
 
 Both Installers stop at the same point and leave the same disk: the package's own settings program, which the script starts, waits in front of both for its settings to be entered and saved, which the rig does not do. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="amiowncloud-os3-0-10-explorative"></a>AmiOwnCloud.OS3.0.10 · Explorative
+
+AmiOwnCloud/Install-AmiOwnCloud, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="comm-net-amirocket-novice"></a>AmiRocket · Novice
 
 AmiRocket/Install, InstallerLG de3896e. Both end alike with nothing installed.
