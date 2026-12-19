@@ -192,7 +192,7 @@
 | [titlebar_ic](http://aminet.net/dev/gui/titlebar_ic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 40.18 |
 | [titleshadow](http://aminet.net/util/boot/titleshadow.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [tmaker](http://aminet.net/misc/edu/tmaker.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-18</sub> | Unknown | 0.04 |
-| [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.1 |
+| [tooltypeseditorppc](http://aminet.net/dev/c/tooltypeseditorppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.1 |
 | topapp | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-T#topapp-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | touchdevice | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-T#touchdevice-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [tp5-emb1.dms](http://aminet.net/demo/tp95/tp5-emb1.dms) | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#demo-tp95-tp5-emb1-dms-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
