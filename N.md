@@ -68,7 +68,7 @@
 | netsurf_os3_310beta | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [newNET](http://aminet.net/comm/mail/newNET.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-mail-newnet-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | V1.20 (27-Jun-97 17:00) |
 | [newmastermind](http://aminet.net/game/think/newmastermind.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.3 |
-| [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [newscoaster](http://aminet.net/comm/news/newscoaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [nfs-handler_rs](http://aminet.net/comm/net/nfs-handler_rs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#comm-net-nfs-handler_rs-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
 | [ngl-MUIMineDZ-RMX](http://aminet.net/game/data/ngl-MUIMineDZ-RMX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-N#game-data-ngl-muiminedz-rmx-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
 | [ngnfs.aarch64-aros](http://aminet.net/comm/net/ngnfs.aarch64-aros.lha) | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | 1.2.4 |
