@@ -173,7 +173,7 @@
 | [MakeCD_3.2d](http://aminet.net/disk/cdrom/MakeCD_3.2d.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3.2d |
 | [MakeDrivers](http://aminet.net/disk/misc/MakeDrivers.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | 0.95 |
 | [Man_mw](http://aminet.net/util/cli/Man_mw.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
-| Maple V r3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#maple-v-r3-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| Maple V r3 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#maple-v-r3-novice)</sup><br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Marryampic](http://aminet.net/game/think/Marryampic.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-02</sub> | Unknown | 1.7c |
 | Master Virus Killer Professional The v3.1378 1993-12-06 BAYS Ste | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#master-virus-killer-professional-the-v3-1378-1993-12-06-bays-ste-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | Master Virus Killer Professional, The v3.1378 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#master-virus-killer-professional-the-v3-1378-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
