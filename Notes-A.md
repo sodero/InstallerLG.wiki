@@ -350,7 +350,7 @@ ADHelp10/Install ADHelp, InstallerLG ddd9643. Both end alike with nothing instal
 
 ### <a name="biz-dbase-adm362-update"></a>ADM362 · Update
 
-ADM/Installieren, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:ADM/Adressen/.info; System:ADM/Extern/.info; System:ADM/Formulare/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:ADM/Adressen/.info (2811 bytes ----rwed); only in B System:ADM/Extern.info (2811 bytes ----rwed); only in A System:ADM/Extern/.info (2811 bytes ----rwed); only in A System:ADM/Formulare/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+ADM/Installieren, InstallerLG 236e30a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:ADM/Adressen/.info; System:ADM/Extern/.info; System:ADM/Formulare/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:ADM/Adressen/.info (2811 bytes ----rwed); only in B System:ADM/Extern.info (2811 bytes ----rwed); only in A System:ADM/Extern/.info (2811 bytes ----rwed); only in A System:ADM/Formulare/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="biz-dbase-adm362-pretend"></a>ADM362 · Pretend
 
