@@ -1004,6 +1004,10 @@ flashmandel1.5pl/Instalacja, InstallerLG d20775f. The script copies into System:
 
 Sound isn't supported.
 
+### <a name="gfx-fract-flashmandelwos-expert"></a>FlashMandelWOS · Expert
+
+flashmandel/Install_FlashMandelWOS, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:FlashMandel/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:FlashMandel/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="pix-theme-flatpapillon_skin_1-4-novice"></a>FlatPapillon_SKIN_1.4 · Novice
 
 FlatPapillon SKIN 1.4/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
