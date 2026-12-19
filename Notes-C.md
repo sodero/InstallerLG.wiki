@@ -232,6 +232,10 @@ CManager/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Co
 
 CManager/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-misc-cmanager-expert"></a>CManager · Expert
+
+CManager/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CManager" in line 132.".
+
 ### <a name="comm-misc-cmanager_old-novice"></a>CManager_OLD · Novice
 
 CManager/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CManager" in line 117.".
