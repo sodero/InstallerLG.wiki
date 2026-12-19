@@ -150,7 +150,7 @@
 | [Flexy](http://aminet.net/dev/misc/Flexy.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#dev-misc-flexy-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-F#dev-misc-flexy-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-F#dev-misc-flexy-expert)</sup><br><sub>2026-12-19</sub> | 1.4 |
 | [Flowers](http://aminet.net/util/blank/Flowers.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.00 |
 | [FlyinHighPatch](http://aminet.net/game/patch/FlyinHighPatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-patch-flyinhighpatch-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
-| FolioworX Player | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-F#folioworx-player-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
+| FolioworX Player | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-F#folioworx-player-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-F#folioworx-player-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | [FontDT-1.3](http://aminet.net/util/dtype/FontDT-1.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.3 |
 | FontDesigner v2.28 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | Forge - Texture Designer | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
