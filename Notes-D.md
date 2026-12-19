@@ -1606,6 +1606,10 @@ DragonWars/Install, InstallerLG d20775f. Both end alike and leave the same resul
 
 DrawingDT/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dtype-drawingdt-average"></a>drawingdt · Average
+
+DrawingDT/Install, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-dtype-drawingdt-expert"></a>drawingdt · Expert
 
 DrawingDT/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
