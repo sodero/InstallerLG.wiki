@@ -2,7 +2,7 @@
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
 | [UConv_PBMPGM_K](http://aminet.net/gfx/conv/UConv_PBMPGM_K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#gfx-conv-uconv_pbmpgm_k-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-U#gfx-conv-uconv_pbmpgm_k-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.02 |
 | [UFO_EU_Full](http://aminet.net/game/misc/UFO_EU_Full.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#game-patch-ufoquicksav-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [UFOquicksav](http://aminet.net/game/patch/UFOquicksav.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-U#game-patch-ufoquicksav-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-U#game-patch-ufoquicksav-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [UFS](http://www.whdload.de/games/UFS.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-U#whdload-de-games-ufs-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [UFT-Istec](http://aminet.net/comm/misc/UFT-Istec.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.2 |
 | [UFT-Istec_usr](http://aminet.net/comm/misc/UFT-Istec_usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.3beta6 |
