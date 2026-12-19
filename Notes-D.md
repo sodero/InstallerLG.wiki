@@ -1182,6 +1182,10 @@ DS1.1Update/Install-Datastore1.1, InstallerLG d20775f. Both end alike with nothi
 
 Dtr!Drop/Install_Dtr!Drop, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Doors:Desaster/Dtr!Drop" in line 44.".
 
+### <a name="comm-bbs-dtr-d05-average"></a>dtr-d05 · Average
+
+Dtr!Drop/Install_Dtr!Drop, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Doors:Desaster/Dtr!Drop" in line 44.".
+
 ### <a name="du_xl_maps-novice"></a>du_xl_maps · Novice
 
 Extra_Large_Maps/Install_XL_Planet_Maps, InstallerLG 43e727d. Both end alike with nothing installed.
