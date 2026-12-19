@@ -27,7 +27,7 @@
 | [BallMasterUpd](http://aminet.net/game/think/BallMasterUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-think-ballmasterupd-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-B#game-think-ballmasterupd-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [BancaBase13](http://aminet.net/biz/misc/BancaBase13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [BancaBase13a](http://aminet.net/biz/misc/BancaBase13a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 3.4 (29-Mar-97) |
+| [BangerMenu](http://aminet.net/util/boot/BangerMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | PASS<br><sub>2026-12-19</sub> | 3.4 (29-Mar-97) |
 | [BarNone](http://aminet.net/util/wb/BarNone.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 1.3 |
 | [BarflyDisk2_00](http://aminet.net/dev/asm/BarflyDisk2_00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.00 |
 | [Barkanoid2Demo](http://aminet.net/game/demo/Barkanoid2Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#game-demo-barkanoid2demo-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#game-demo-barkanoid2demo-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
