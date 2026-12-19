@@ -20,6 +20,10 @@ INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
 INSTALL, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="comm-bbs-f123_ins-expert"></a>F123_INS · Expert
+
+INSTALL, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="game-edit-f1gp-ed-novice"></a>F1GP-Ed · Novice
 
 F1GP-Ed/Install/Install_F1GP-Ed, InstallerLG 75ed5d2. Both end alike with nothing installed.
