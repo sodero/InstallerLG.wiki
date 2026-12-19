@@ -1652,6 +1652,10 @@ Levels/Install, InstallerLG c4cd559. Both end alike with nothing installed.
 
 ArtStudioAddOn/Install_AddOn, InstallerLG 7128ffa. Both end alike with nothing installed.
 
+### <a name="gfx-misc-asaddon-pretend"></a>ASAddOn · Pretend
+
+ArtStudioAddOn/Install_AddOn, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="util-cdity-asciitable2_00-novice"></a>ASCIITable2_00 · Novice
 
 ASCIITable/Install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
