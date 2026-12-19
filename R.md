@@ -32,7 +32,7 @@
 | [Rainboot2_9](http://aminet.net/util/boot/Rainboot2_9.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Rainboot3](http://aminet.net/util/boot/Rainboot3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | [RainbowSystem](http://aminet.net/gfx/misc/RainbowSystem.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2.0 |
-| [RalePitz](http://aminet.net/game/think/RalePitz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [RalePitz](http://aminet.net/game/think/RalePitz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [RamSnap](http://aminet.net/util/wb/RamSnap.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | [RandomStartup](http://aminet.net/util/wb/RandomStartup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown |
 | [Rashumon3Demo](http://aminet.net/text/dtp/Rashumon3Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#text-dtp-rashumon3demo-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2.92 (1994.3.12) |
