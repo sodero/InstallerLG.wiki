@@ -152,6 +152,10 @@ Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the messag
 
 PFS3/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:tools/pfs3" in line 158.".
 
+### <a name="disk-misc-pfs3_53-expert"></a>PFS3_53 · Expert
+
+PFS3/Install, InstallerLG 7128ffa. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:tools/pfs3" in line 158.". The rig cancelled the request for volume "Workbench" in both runs.
+
 ### <a name="util-crypt-pgpami26ui-average"></a>PGPAmi26ui · Average
 
 PGPAmiga/PGP-Installer-Script, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
