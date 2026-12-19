@@ -5,7 +5,7 @@
 | [YAM20](http://aminet.net/comm/yam/YAM20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-Y#comm-yam-yam20-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.0 (Release 2) |
 | [YAM29p1-AROS-i386](http://aminet.net/comm/yam/YAM29p1-AROS-i386.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-Y#comm-yam-yam29p1-aros-i386-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.9p1 |
 | [YAM29p1-AROS-ppc](http://aminet.net/comm/yam/YAM29p1-AROS-ppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-Y#comm-yam-yam29p1-aros-ppc-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.9p1 |
-| [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.9p1 |
+| [YAM29p1-AROS-x86_64](http://aminet.net/comm/yam/YAM29p1-AROS-x86_64.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-Y#comm-yam-yam29p1-aros-x86_64-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.9p1 |
 | [YAM29p1-AmigaOS3](http://aminet.net/comm/yam/YAM29p1-AmigaOS3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.9p1 |
 | [YAM29p1-AmigaOS4](http://aminet.net/comm/yam/YAM29p1-AmigaOS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.9p1 |
 | [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.9p1 |
