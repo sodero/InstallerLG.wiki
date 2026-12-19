@@ -272,6 +272,10 @@ WildStreets/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 winarrange0.68beta/Install_English, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WinArrange_E.dvi" in line 140.".
 
+### <a name="util-misc-winarng068b-average"></a>winarng068b · Average
+
+winarrange0.68beta/Install_English, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WinArrange_E.dvi" in line 140.".
+
 ### <a name="util-dtype-wmfdt-novice"></a>wmfdt · Novice
 
 WmfDT/Install, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
