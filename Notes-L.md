@@ -560,6 +560,10 @@ LineID/Install_LineID, InstallerLG 7c4dce4. Both end alike with nothing installe
 
 LineID/Install_LineID, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:LineID" in line 106.".
 
+### <a name="comm-mebbs-lineid100-expert"></a>lineid100 · Expert
+
+LineID/Install_LineID, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:LineID" in line 106.".
+
 ### <a name="misc-misc-loto-francais-novice"></a>loto-francais · Novice
 
 Install.LOTO, InstallerLG 9493985. Both end alike and leave the same results.
