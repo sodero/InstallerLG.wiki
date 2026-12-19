@@ -1634,6 +1634,10 @@ MFS/MFS-install, InstallerLG 0092bb1. Both end alike and leave the same results.
 
 MFS/MFS-install, InstallerLG d20775f. Both end alike and leave the same results.
 
+### <a name="disk-misc-mfs21-expert"></a>mfs21 · Expert
+
+MFS/MFS-install, InstallerLG ddd9643. Both end alike and leave the same results. The rig cancelled the request for a volume in both runs.
+
 ### <a name="comm-tcp-mftp1_34-novice"></a>mftp1_34 · Novice
 
 Install/Install_mftp, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
