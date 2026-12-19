@@ -144,7 +144,7 @@
 | Communications Unlimited v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#communications-unlimited-v1-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CompactPlayer](http://aminet.net/disk/cdrom/CompactPlayer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#disk-cdrom-compactplayer-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown |
 | [Compact](http://aminet.net/disk/cdrom/Compact.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.40 |
-| [CompareDirsItaCat](http://aminet.net/util/cli/CompareDirsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.1 |
+| [CompareDirsItaCat](http://aminet.net/util/cli/CompareDirsItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.1 |
 | Composite Studio v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Config_CP4.x](http://aminet.net/comm/tcp/Config_CP4.x.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [ConnectLine](http://aminet.net/comm/bbs/ConnectLine.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 5.2 beta 4 |
