@@ -140,6 +140,10 @@ ImEngV3.41p2/Install_Part_2, InstallerLG c7cbab5. Both end alike with nothing in
 
 https://morph.zone/modules/newbb_plus/viewtopic.php?forum=9&topic_id=13707&post_id=157922&viewmode=flat&sortorder=0&showonepost=1
 
+### <a name="imagefx-v2-0-1758-novice"></a>ImageFX v2.0.1758 · Novice
+
+Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/AmigaGuide/Path (content 12 -> 8 bytes); changed System:S/user-startup (content 1009 -> 995 bytes); changed Work:ImageFX2/AutoFX.info (content 1098 -> 1094 bytes); changed Work:ImageFX2/Browser.info (content 1220 -> 1212 bytes); changed Work:ImageFX2/Cinemorph.info (content 1100 -> 1096 bytes); changed Work:ImageFX2/Help/Arexx.guide.info (content 464 -> 458 bytes); changed Work:ImageFX2/Help/AutoFX.guide.info (content 464 -> 458 bytes); changed Work:ImageFX2/Help/Cinemorph.guide.info (content 464 -> 458 bytes); changed Work:ImageFX2/Help/ImageFX.guide.info (content 464 -> 458 bytes); changed Work:ImageFX2/Help/IMP.guide.info (content 464 -> 458 bytes); and 15 more.
+
 ### <a name="gfx-conv-imagestudiopch-novice"></a>ImageStudioPch · Novice
 
 ImageStudioPch/InstallPatch, InstallerLG d4ad6bc. Both end alike with nothing installed.
