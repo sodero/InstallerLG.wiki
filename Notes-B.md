@@ -380,6 +380,10 @@ Install, InstallerLG e0927c1. Both end alike and leave the same results. Commodo
 
 Install, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="blitz-support-suite-v2-5-expert"></a>Blitz Support Suite v2.5 · Expert
+
+Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "Blitz2:SupportSuite" in line 834.".
+
 ### <a name="driver-video-blizzardvision_install-novice"></a>BlizzardVision_install · Novice
 
 cgxv3_install, InstallerLG de3896e. Commodore's Installer ran the script with line 30: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
