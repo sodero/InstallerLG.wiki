@@ -381,7 +381,7 @@
 | [secondspin_218](http://aminet.net/mus/misc/secondspin_218.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.18 beta |
 | [select18](http://aminet.net/util/cli/select18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.8 |
 | [select_gc](http://aminet.net/dev/gui/select_gc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 40.18 |
-| serioussam | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| serioussam | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-S#serioussam-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [setcmd](http://aminet.net/util/shell/setcmd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-shell-setcmd-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 1.1.0 |
 | [seventhsense](http://aminet.net/comm/www/seventhsense.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.14c |
 | [sf_TRANS](http://aminet.net/text/misc/sf_TRANS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
