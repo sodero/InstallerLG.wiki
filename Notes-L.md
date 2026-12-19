@@ -583,3 +583,7 @@ lsdBase/Install, InstallerLG ddd9643. The only differences are icons for a (copy
 ### <a name="game-think-ltris-novice"></a>ltris · Novice
 
 LTris-1.0.9+/Install_LTris+, InstallerLG 75ed5d2. Both end alike with nothing installed.
+
+### <a name="game-think-ltris-expert"></a>ltris · Expert
+
+LTris-1.0.9+/Install_LTris+, InstallerLG ddd9643. Both end alike with nothing installed.
