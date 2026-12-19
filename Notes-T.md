@@ -156,6 +156,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="telegazeta-v1-57-average"></a>TeleGazeta v1.57 · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="telegazeta-v1-59-beta-novice"></a>TeleGazeta v1.59 beta · Novice
 
 InstalacjaHD, InstallerLG 75ed5d2. Both end alike with nothing installed.
