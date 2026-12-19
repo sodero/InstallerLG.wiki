@@ -116,6 +116,10 @@ werbe-maker_Installer, InstallerLG d20775f. Both end alike and leave the same re
 
 Install-WhatsRelated, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-www-whatsrelated-average"></a>WhatsRelated · Average
+
+Install-WhatsRelated, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="whitebox-final-version-novice"></a>WhiteBox - Final Version · Novice
 
 Commodore's Installer 44.10 refuses the script (line 2) and installs nothing. InstallerLG runs it and installs the package. Counted as PASS: Commodore's Installer refuses the script and InstallerLG installs (the user's decision, 2026-12-17).
