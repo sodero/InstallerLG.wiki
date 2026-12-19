@@ -260,6 +260,10 @@ CPRFiX/Install_CPRFiX, InstallerLG 3705439. Both end alike with nothing installe
 
 Install_SCSI, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="driver-media-cs-scsi-tools-31-expert"></a>CS-SCSI-Tools-31 · Expert
+
+Install_SCSI, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-boot-cv101-novice"></a>CV101 · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "CheckVal.guide" in line 54.".
