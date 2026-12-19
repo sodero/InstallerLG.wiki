@@ -196,6 +196,10 @@ a4000-atapi_deu/Install, InstallerLG ddd9643. Both end alike with nothing instal
 
 a4000-atapi_ita/Installa, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="driver-media-a4k_atapi_ita-pretend"></a>A4K_Atapi_Ita · Pretend
+
+a4000-atapi_ita/Installa, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-aaa_megabook-update"></a>AAA_MegaBook · Update
 
 MegaBook_Install/Install, InstallerLG ddd9643. Both end alike with nothing installed.
