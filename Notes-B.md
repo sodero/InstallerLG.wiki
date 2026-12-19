@@ -668,6 +668,10 @@ barney/install/install_2.1+/Install Barney, InstallerLG d20775f. The only differ
 
 BattlePong/Install_BattlePong, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="battlepong-average"></a>battlepong · Average
+
+BattlePong/Install_BattlePong, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="battlepong-expert"></a>battlepong · Expert
 
 BattlePong/Install_BattlePong, InstallerLG d20775f. Both end alike with nothing installed.
