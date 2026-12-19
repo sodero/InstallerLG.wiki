@@ -176,6 +176,10 @@ Install.PMU, InstallerLG 7128ffa. Both end alike and leave the same results. The
 
 PManager_Install/Install, InstallerLG 75ed5d2. Both end alike and leave the same results.
 
+### <a name="dev-misc-pmanager-expert"></a>PManager · Expert
+
+PManager_Install/Install, InstallerLG 7128ffa. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "grep_gui" in line 95.". The rig cancelled the request for volume "sc" in both runs.
+
 ### <a name="gfx-ppaint-pp71b_68020-novice"></a>PP71B_68020 · Novice
 
 PP71B_68020/Install, InstallerLG 994aa38. Both end alike with nothing installed.
