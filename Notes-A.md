@@ -1540,6 +1540,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 ARCHandler/Install, InstallerLG 7128ffa. Both end alike with nothing installed.
 
+### <a name="util-arc-archandler2_0c-pretend"></a>ARCHandler2_0c · Pretend
+
+ARCHandler/Install, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-artikelfinder-update"></a>ARTIKELFinder · Update
 
 ARTIKELFinder/install-afinder, InstallerLG 7128ffa. Both end alike with nothing installed.
