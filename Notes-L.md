@@ -540,6 +540,10 @@ libxmi-1.2/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing install
 
 libxmi-1.2/Install-OS4, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
 
+### <a name="dev-lib-libxmi-expert"></a>libxmi · Expert
+
+libxmi-1.2/Install-OS4, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
+
 ### <a name="game-think-lightsoff110-average"></a>lightsoff110 · Average
 
 LightsOff110/Install_LightsOff, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
