@@ -920,6 +920,10 @@ Install_AKCC.script, InstallerLG d108431. The seed set the (askdir) for the AKCC
 
 Install_AKCC.script, InstallerLG 236e30a. Both end alike with nothing installed.
 
+### <a name="util-cli-akcc-pretend"></a>AKCC · Pretend
+
+Install_AKCC.script, InstallerLG 236e30a. Both end alike with nothing installed.
+
 ### <a name="misc-amag-am9211_2-novice"></a>AM9211_2 · Novice
 
 MakeCat/Install/install.script, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's disk request ("Please insert correct disk to continue!"), a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-025451-pkg-commodore and 20261210-025633-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
