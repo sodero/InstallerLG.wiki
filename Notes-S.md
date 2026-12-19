@@ -1218,6 +1218,10 @@ sort1.80e/English/Install_Sort, InstallerLG d20775f. Both end alike and leave th
 
 sortmail/Install SortMail, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-thor-sortmail-average"></a>sortmail · Average
+
+sortmail/Install SortMail, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="mus-play-soundmonplay-novice"></a>soundmonplay · Novice
 
 SoundMon/Install, InstallerLG d6bb9f9. The script asks for the AmiNetRadio drawer (askdir, default "RAM:", which the rig keeps) and copies soundmon.player.elf with (copylib (dest (cat dest_dir "/players"))), that is to "RAM:/players": in AmigaDOS a slash after the colon is the parent of the root, a path that does not exist. Commodore's Installer 43.3 stops with "COPYFILES: Couldn't copy file "soundmon.player.elf" in line 33.", installing nothing there. InstallerLG d6bb9f9 resolves the destination through its nearest existing parent (h_dest_real, commit 6492f0e, multi-directory assigns), which drops the slash after the colon: it creates Ram Disk:players and copies there (only in B RAM:players (dir ----rwed); only in B RAM:players/soundmon.player.elf (7212 bytes ----rwed)). Until d4ad6bc InstallerLG failed there like Commodore's and the row was PASS. Counted as PASS as a missing destination drawer (the user's decision, 2026-12-07), but the "X:/" reading is new in d6bb9f9 and differs from AmigaDOS.
