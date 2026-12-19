@@ -348,6 +348,10 @@ mb/Install MagicBoard, InstallerLG d20775f. Both end alike with nothing installe
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (until (exists #dest)) around an (askdir) whose default is "HELP:slovensko/". At Novice the askdir is not shown and gives that default, which does not exist, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
+### <a name="util-wb-magicmenu_si-average"></a>MagicMenu_SI · Average
+
+MagicMenu/MM_SI.install, InstallerLG d20775f. The script copies into System:Locale/Catalogs/slovensko, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "magicmenu.catalog" in line 48.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/slovensko (dir ----rwed); only in B System:Locale/Catalogs/slovensko/magicmenu.catalog (2478 bytes ----rwed); only in B System:Locale/Help/MagicMenu_SI.guide (26693 bytes ----rwed); only in B System:Locale/Help/MagicMenu_SI.guide.info (1871 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="comm-mail-magicreader-novice"></a>MagicReader · Novice
 
 MagicReader/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Norsk (N/A)" in line 97.".
