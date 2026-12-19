@@ -272,7 +272,7 @@
 | [Duenix](http://aminet.net/game/2play/Duenix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 1.2 |
 | [Dune_Greek](http://aminet.net/game/patch/Dune_Greek.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-dune_greek-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#game-patch-dune_greek-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [Dungeonkeeper](http://aminet.net/game/strat/Dungeonkeeper.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 1.4.0.0 |
-| [Dutch](http://aminet.net/text/misc/Dutch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#text-misc-dutch-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [Dutch](http://aminet.net/text/misc/Dutch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#text-misc-dutch-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-D#text-misc-dutch-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [DwarfxNW](http://aminet.net/comm/irc/DwarfxNW.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-irc-dwarfxnw-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.5 |
 | [Dwarfx](http://aminet.net/comm/tcp/Dwarfx.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-tcp-dwarfx-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [DzDir](http://aminet.net/util/dir/DzDir.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dir-dzdir-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2.0 |

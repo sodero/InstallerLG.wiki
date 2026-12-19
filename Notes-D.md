@@ -912,6 +912,10 @@ Dune_Greek/Install_Translation, InstallerLG d20775f. Both end alike with nothing
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="text-misc-dutch-average"></a>Dutch · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-irc-dwarfxnw-novice"></a>DwarfxNW · Novice
 
 DWaRFx-TNG/InstallDFX, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DWaRFx.Guide" in line 127.".
