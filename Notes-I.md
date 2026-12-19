@@ -388,6 +388,10 @@ INSTALL INTERTALK, InstallerLG c7cbab5. Both end alike with nothing installed. C
 
 compile_all, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "OBERON:sym" in line 289.".
 
+### <a name="internet-surfer-package-novice"></a>Internet Surfer Package · Novice
+
+Surfer-Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing, the script asks whether to set up the configuration (Yes in both runs) and starts the package's setup program, which waits for its user in both runs until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="internet-surfer-package-1996-amiga-technologies-disk-1-of-3-hd-novice"></a>Internet Surfer Package 1996 Amiga Technologies Disk 1 of 3 HD · Novice
 
 Surfer-Install, InstallerLG 43e727d. Both end alike and leave the same results.

@@ -166,7 +166,7 @@
 | InterTalk v1.04 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#intertalk-v1-04-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-I#intertalk-v1-04-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
 | InterWord Pro | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [Interfaces3_6](http://aminet.net/dev/obero/Interfaces3_6.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#dev-obero-interfaces3_6-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
-| Internet Surfer Package | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Internet Surfer Package | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#internet-surfer-package-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Internet Surfer Package 1996 Amiga Technologies Disk 1 of 3 HD | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#internet-surfer-package-1996-amiga-technologies-disk-1-of-3-hd-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [Interplay41](http://aminet.net/disk/cdrom/Interplay41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#disk-cdrom-interplay41-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
 | [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown |
