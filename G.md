@@ -45,7 +45,7 @@
 | GVP IOExtender Install Disk v1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | GVP IOExtender Install Disk v1.11 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | [GadToolsBox3](http://aminet.net/dev/gui/GadToolsBox3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#gfx-misc-gallery-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-G#gfx-misc-gallery-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [Gallery](http://aminet.net/gfx/misc/Gallery.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#gfx-misc-gallery-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-G#gfx-misc-gallery-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-G#gfx-misc-gallery-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | [GameSelect](http://aminet.net/util/boot/GameSelect.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.3 |
 | GameSmith | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-G#gamesmith-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-G#gamesmith-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [GeNe1_1Demo](http://aminet.net/biz/misc/GeNe1_1Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-G#biz-misc-gene1_1demo-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-G#biz-misc-gene1_1demo-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
