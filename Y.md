@@ -11,7 +11,7 @@
 | [YAM29p1-MorphOS](http://aminet.net/comm/yam/YAM29p1-MorphOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-Y#comm-yam-yam29p1-morphos-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.9p1 |
 | [YAMSync](http://aminet.net/comm/misc/YAMSync.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-misc-yamsync-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | 1.0 |
 | [YGM2.7PL](http://aminet.net/comm/tcp/YGM2.7PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Y#comm-tcp-ygm2-7pl-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-Y#comm-tcp-ygm2-7pl-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
-| [YGM](http://aminet.net/comm/tcp/YGM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 2.7 |
+| [YGM](http://aminet.net/comm/tcp/YGM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-Y#comm-tcp-ygm-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2.7 |
 | [YUVNdt](http://aminet.net/util/dtype/YUVNdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Yak-ff912](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff912/Yak.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-Y#ftp-funet-fi-pub-amiga-fish-901-1000-ff912-yak-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [Yak-ff971](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff971/Yak.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-Y#ftp-funet-fi-pub-amiga-fish-901-1000-ff971-yak-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
