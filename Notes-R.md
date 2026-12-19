@@ -138,6 +138,10 @@ Ref3install, InstallerLG d20775f. The differences are the ones of the Novice cel
 
 Ref4Demo/Ref4_Demo-Installation, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "REF4_Demo:AMIGA/lhex" in line 129.".
 
+### <a name="gfx-3d-reflections4de-average"></a>Reflections4De · Average
+
+Ref4Demo/Ref4_Demo-Installation, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "REF4_Demo:AMIGA/lhex" in line 129.".
+
 ### <a name="util-libs-reqtoolsusr-novice"></a>ReqToolsUsr · Novice
 
 ReqTools/RexxReqTools/Install, InstallerLG d6bb9f9. Both end alike with nothing installed.
