@@ -1614,6 +1614,10 @@ Clipboard/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
 Clipboard/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "clipboard.module" in line 149.".
 
+### <a name="util-wb-clipper-expert"></a>clipper · Expert
+
+Clipper/Install-Clipper, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Locale/Help/english/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Locale/Help/english/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-cnet-cnet4demo-novice"></a>cnet4demo · Novice
 
 cnetdemo/InstallCNet_Dist, InstallerLG 7c4dce4. Both end alike and leave the same results.
