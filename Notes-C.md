@@ -872,6 +872,10 @@ crosscountry/cross country/Install, InstallerLG 7c4dce4. Both end alike and leav
 
 crosscountry/cross country/Install, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="game-jump-crosscountry-expert"></a>CrossCountry · Expert
+
+crosscountry/cross country/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Cross Country:" in line 67.".
+
 ### <a name="crossdos-6-professional-v6-00-novice"></a>CrossDOS 6 Professional v6.00 · Novice
 
 Install, InstallerLG e0927c1. Commodore's Installer ran the script with line 463: (set @user-level 0) -> (user 0), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
