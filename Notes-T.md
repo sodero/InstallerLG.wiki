@@ -694,6 +694,10 @@ trsi-sam/disk1/HD-Install, InstallerLG 7c4dce4. Both Installers stop at the same
 
 2.5bUpdate/Install-TypeSmith2.5b, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-font-ts25b-average"></a>ts25b · Average
+
+2.5bUpdate/Install-TypeSmith2.5b, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-show-ttscanner-novice"></a>ttscanner · Novice
 
 t&tscanner/VLabScan.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 19: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
