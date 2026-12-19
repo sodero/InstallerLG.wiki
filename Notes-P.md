@@ -236,6 +236,10 @@ Install-TrueType, InstallerLG e467770. Both end alike with nothing installed. Co
 
 Install-WWfilter, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="pagestream-3-wordsworth-filter-v1-0a-average"></a>PageStream 3 - WordsWorth Filter v1.0a · Average
+
+Install-WWfilter, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-3d-paperbox-novice"></a>PaperBox · Novice
 
 PaperBox Setup/Setup, InstallerLG 75ed5d2. Both end alike with nothing installed.
