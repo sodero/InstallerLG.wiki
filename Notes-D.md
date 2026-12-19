@@ -1474,6 +1474,10 @@ dcn!nuke/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Co
 
 dcn!nuke/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-bbs-dcn_nu15-expert"></a>dcn_nu15 · Expert
+
+dcn!nuke/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-bbs-dcsxm100-novice"></a>dcsxm100 · Novice
 
 Both stop at the same point with the same files (apart from the case of some icon names, which the rig does not count: Dev.Guide.info and Dev.GUIDE.info). During the copy a program the script runs asks "Enter your alias/handle" in a string requester, which the rig does not answer, in both Installers alike, until the run times out (100 s).
