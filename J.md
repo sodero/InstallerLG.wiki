@@ -28,7 +28,7 @@
 | [jng_dt](http://aminet.net/util/dtype/jng_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-J#util-dtype-jng_dt-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-J#util-dtype-jng_dt-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | 1.3 |
 | [jpeg2000_dtc](http://aminet.net/util/dtype/jpeg2000_dtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-01</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 53.2 |
 | [jpeglibrary](http://aminet.net/util/libs/jpeglibrary.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [js_tools123](http://aminet.net/dev/gui/js_tools123.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
+| [js_tools123](http://aminet.net/dev/gui/js_tools123.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [jst32b_dev](http://aminet.net/game/patch/jst32b_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [jst](http://aminet.net/game/patch/jst.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [jst_dev](http://aminet.net/game/patch/jst_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
