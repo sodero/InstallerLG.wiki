@@ -1986,6 +1986,10 @@ AmigaGPT/Install-AmigaGPT, InstallerLG 236e30a. The only differences are icons f
 
 AmigaGPT/Install-AmigaGPT, InstallerLG 236e30a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="amigagpt_2-11-2-explorative"></a>AmigaGPT_2.11.2 · Explorative
+
+AmigaGPT/Install-AmigaGPT, InstallerLG 236e30a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="amigagpt_2-12-0-expert"></a>AmigaGPT_2.12.0 · Expert
 
 AmigaGPT/Install-AmigaGPT, InstallerLG d20775f. Both end alike and leave the same results.
