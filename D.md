@@ -266,7 +266,7 @@
 | [DragonDaemon](http://aminet.net/comm/misc/DragonDaemon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-dragondaemon-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-D#comm-misc-dragondaemon-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.7 |
 | [DragonTools](http://aminet.net/comm/misc/DragonTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.4 |
 | DrawStudio v1.0.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [DrawerGenie](http://aminet.net/util/wb/DrawerGenie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.8 |
+| [DrawerGenie](http://aminet.net/util/wb/DrawerGenie.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | 0.8 |
 | [DropBox-Handler](http://aminet.net/comm/net/DropBox-Handler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.0 |
 | [DropIt](http://aminet.net/util/wb/DropIt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-wb-dropit-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.98 |
 | [Duenix](http://aminet.net/game/2play/Duenix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | 1.2 |
