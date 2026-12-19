@@ -292,6 +292,10 @@ ACS_HLPlugin/Install, InstallerLG d108431. Both end alike with nothing installed
 
 ACS_HLPlugin/Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="comm-net-acs_hlplugin-pretend"></a>ACS_HLPlugin · Pretend
+
+ACS_HLPlugin/Install, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="util-time-acal12-update"></a>ACal12 · Update
 
 ACal/Install-ACal, InstallerLG ddd9643. Both end alike with nothing installed.
