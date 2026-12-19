@@ -128,6 +128,10 @@ Install_Laplace/Install, InstallerLG 7c4dce4. Commodore's Installer ran the scri
 
 Install_Laplace/Install, InstallerLG d20775f. Commodore's Installer ran the script with line 1403: (set @user-level #defuser-level) -> (user #defuser-level), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="misc-math-laplacefix-expert"></a>LaplaceFix · Expert
+
+Install_Laplace/Install, InstallerLG d108431. Commodore's Installer ran the script with line 1403: (set @user-level #defuser-level) -> (user #defuser-level), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-misc-latin-novice"></a>Latin · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
