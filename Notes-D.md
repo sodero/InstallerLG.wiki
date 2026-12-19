@@ -1542,6 +1542,10 @@ InstallOpus, InstallerLG 45635d4. Both finish (rc 0) but leave different results
 
 InstallOpus, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/DOpus_Disk (27620 bytes ----rwed); only in B System:C/DOpus_Icon (11592 bytes --p-rwed); only in B System:C/DOpus_Print (21956 bytes ----rwed); only in B System:C/DOpusRT (5080 bytes ----rwed); only in B System:ConfigOpus (135968 bytes ----rwed); only in B System:ConfigOpus.info (1718 bytes ----rw-d); only in B System:DirectoryOpus (273256 bytes ----rwed); only in B System:DirectoryOpus.info (1722 bytes ----rw-d); only in B System:Libs/DOpus.Library (63476 bytes ----rwed); only in B System:Libs/InovaMusic.Library (34208 bytes ----rwed); and 3 more. Cause, as at Novice: the script uses a variable it never sets; Commodore's Installer 44.10 stops there, InstallerLG takes it as empty and goes on. Counted as PASS: the unset-variable rule (2026-12-12; the user, 2026-12-16).
 
+### <a name="dopus422-expert"></a>dopus422 · Expert
+
+InstallOpus, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/DOpus_Disk (27620 bytes ----rwed); only in B System:C/DOpus_Icon (11592 bytes --p-rwed); only in B System:C/DOpus_Print (21956 bytes ----rwed); only in B System:C/DOpusRT (5080 bytes ----rwed); only in B System:ConfigOpus (135968 bytes ----rwed); only in B System:ConfigOpus.info (1718 bytes ----rw-d); only in B System:DirectoryOpus (273256 bytes ----rwed); only in B System:DirectoryOpus.info (1722 bytes ----rw-d); only in B System:Libs/DOpus.Library (63476 bytes ----rwed); only in B System:Libs/InovaMusic.Library (34208 bytes ----rwed); and 3 more. Commodore's log ends with "TACKON: String argument expected in line 504.".
+
 ### <a name="game-patch-dragonwarshd-novice"></a>dragonwarshd · Novice
 
 DragonWars/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "dragon.wars.1:" in line 98.".
