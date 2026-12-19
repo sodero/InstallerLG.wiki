@@ -406,6 +406,10 @@ Both stop at the same point with nothing installed. The update needs the origina
 
 Both stop at the same point with nothing installed. The update needs the original TurboCalc CD (TurboCalcCD:) or disk 1 (TurboCalc5_Disk1:), which the rig does not have: the script's (while) loop shows "The program that updates the files (TurboCalcCD:Tools/Update) is not available" again after every Proceed, in both Installers alike, until the run times out (100 s).
 
+### <a name="turbotext-v2-0-average"></a>TurboText v2.0 · Average
+
+Install TurboText 2.0, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TurboText:Support" in line 1235.".
+
 ### <a name="comm-bbs-turbotop11-novice"></a>TurboTop11 · Novice
 
 TurboTop/TurboTop_Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TurboTop" in line 57.".
