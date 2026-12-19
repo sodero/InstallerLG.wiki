@@ -344,7 +344,7 @@
 | [SvIV-PPC](http://aminet.net/gfx/misc/SvIV-PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Swapper](http://aminet.net/game/think/Swapper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-18</sub> | Unknown | 1.0 |
 | [SwazBlanker240](http://aminet.net/util/blank/SwazBlanker240.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-blank-swazblanker240-novice)</sup><br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-swazinfo18b-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [SwazInfo18b](http://aminet.net/util/wb/SwazInfo18b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-swazinfo18b-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-S#util-wb-swazinfo18b-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Swedish](http://aminet.net/text/misc/Swedish.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#text-misc-swedish-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 1.1 |
 | [SweepSys](http://aminet.net/util/wb/SweepSys.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 1.02 |
 | [SwosEditor_151](http://aminet.net/game/edit/SwosEditor_151.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
