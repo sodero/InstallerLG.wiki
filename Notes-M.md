@@ -888,6 +888,10 @@ mNews/Install/install, InstallerLG 0812e2e. Both end alike with nothing installe
 
 mNews/Install/install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "mNews" in line 54.".
 
+### <a name="biz-dbase-msql-20101-bas-novice"></a>mSQL-20101-bas · Novice
+
+msql-2.0.10.1/install_script, InstallerLG d20775f. Commodore's Installer hangs: at Novice level the script's (askdir) returns its default "", so the Msql drawer is made inside the package's own drawer, and the script then copies that drawer with (all) into Msql; Commodore's copies the new Msql drawer into itself again and again (562 nested Msql drawers when the run was stopped) and never gets further. InstallerLG's copies the package's files into Msql once (the Msql drawer inside the copy stays empty), creates msqldb/.tmp, adds the Assign and Path lines to S:User-Startup and finishes. PASS under the rule for a Commodore hang where InstallerLG's result is plausible (the user, 2026-12-10).
+
 ### <a name="biz-dbase-msql-20101-upd-novice"></a>mSQL-20101-upd · Novice
 
 msql-2.0.10.1/msql_update, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
