@@ -2886,6 +2886,10 @@ AmiCygnix-Tools/Install, InstallerLG 43e727d. Both end alike with nothing instal
 
 AmiCygnix-Tools/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="misc-x11-amicygnix-tools-explorative"></a>amicygnix-tools · Explorative
+
+AmiCygnix-Tools/Install, InstallerLG c4cd559. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-misc-amiga-git-average"></a>amiga-git · Average
 
 amiga-git/Install-amiga-git, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
