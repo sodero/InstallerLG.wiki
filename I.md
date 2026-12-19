@@ -172,7 +172,7 @@
 | [Intra2_17](http://aminet.net/biz/dbase/Intra2_17.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | Unknown | Unknown | Unknown |
 | [IntuiDex22](http://aminet.net/biz/dbase/IntuiDex22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#biz-dbase-intuidex22-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-I#biz-dbase-intuidex22-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown |
 | [IntuitiveDMSItaCat](http://aminet.net/util/pack/IntuitiveDMSItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 16.3 |
-| [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | 1.6 |
+| [IntuitiveDMS](http://aminet.net/util/pack/IntuitiveDMS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.6 |
 | [Irritator](http://aminet.net/util/wb/Irritator.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | Unknown | Unknown |
 | [IsisPPC-2_12](http://aminet.net/gfx/show/IsisPPC-2_12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | 2.12 |
 | [Istar](http://aminet.net/dev/misc/Istar.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#dev-misc-istar-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown | 1.14 |
