@@ -464,6 +464,10 @@ Install2-Script, InstallerLG d108431. Both end alike with nothing installed. Com
 
 Install2-Script, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CaricaturePPC.pss" in line 9.". The rig cancelled the request for volume "ArtEffect" in both runs.
 
+### <a name="ae-powerpc-effects-for-arteffect-v2-x-pretend"></a>AE PowerPC-Effects for ArtEffect v2.x · Pretend
+
+Install2-Script, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="mus-misc-ae-2-0517-average"></a>AE.2.0517 · Average
 
 AudioEvolution/InstallAudioEvolution, InstallerLG 43e727d. Both end alike and leave the same results.
