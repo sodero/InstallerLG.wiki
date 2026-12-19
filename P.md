@@ -246,7 +246,7 @@
 | [pasmo](http://aminet.net/dev/cross/pasmo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | 0.6.0.20070113.0 |
 | [pathid100](http://aminet.net/comm/mebbs/pathid100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-mebbs-pathid100-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-P#comm-mebbs-pathid100-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [pbill35a](http://aminet.net/comm/misc/pbill35a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [pbill36](http://aminet.net/comm/misc/pbill36.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [pbill36](http://aminet.net/comm/misc/pbill36.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [pccard](http://aminet.net/util/libs/pccard.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.2 |
 | [pcpro10b](http://aminet.net/gfx/show/pcpro10b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.00 Beta |
 | [pcxdemo21](http://aminet.net/misc/emu/pcxdemo21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#misc-emu-pcxdemo21-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#misc-emu-pcxdemo21-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
