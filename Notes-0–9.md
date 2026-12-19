@@ -80,6 +80,10 @@ ImageFX32_Patch/Install_3.2, InstallerLG d20775f. Both Installers stop at the sa
 
 3DStars_Install/Install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="misc-sci-3d_stars-explorative"></a>3D_Stars · Explorative
+
+3DStars_Install/Install, InstallerLG d130bf7. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:3DStars.info" in line 111.".
+
 ### <a name="game-patch-3sinstall-novice"></a>3SInstall · Novice
 
 3SInstall/3SInstall/Install_The_3_Stooges, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after making the game's drawer, the script asks with (askdisk) for disk 1 of The Three Stooges, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
