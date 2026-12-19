@@ -268,7 +268,7 @@
 | [StartPanel](http://aminet.net/util/wb/StartPanel.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | 1.8 |
 | [Startup-Menu](http://aminet.net/util/boot/Startup-Menu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 1.45 |
 | [StartupCtrl233](http://aminet.net/util/boot/StartupCtrl233.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-boot-startupctrl233-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-S#util-boot-startupctrl233-average)</sup><br><sub>2026-12-19</sub> | Unknown | V2.33 |
-| [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-startupmngr12-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [StartupMngr12](http://aminet.net/util/wb/StartupMngr12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-startupmngr12-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#util-wb-startupmngr12-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [StartupSelectr](http://aminet.net/util/boot/StartupSelectr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 2.1a (minor update) |
 | [Startup](http://aminet.net/util/sys/Startup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 40.1 |
 | [StdIOHandler12](http://aminet.net/util/cli/StdIOHandler12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
