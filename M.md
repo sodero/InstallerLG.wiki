@@ -184,7 +184,7 @@
 | [MasterISO2demo](http://aminet.net/disk/cdrom/MasterISO2demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 2.0 (13.11.1997) |
 | [MathMission](http://aminet.net/misc/math/MathMission.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | 1.5 |
 | [MathScript32](http://aminet.net/misc/math/MathScript32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#misc-math-mathscript32-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
-| [MathX_FR](http://aminet.net/misc/math/MathX_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.5 |
+| [MathX_FR](http://aminet.net/misc/math/MathX_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.5 |
 | [MathadorV1.1](http://aminet.net/misc/math/MathadorV1.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [MatrixStorm](http://aminet.net/util/blank/MatrixStorm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-blank-matrixstorm-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 0.1 |
 | MaxDOS v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
