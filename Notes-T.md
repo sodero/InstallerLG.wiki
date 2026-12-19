@@ -12,6 +12,10 @@ t1engine2.0pl/Install, InstallerLG d20775f. The script copies into System:Locale
 
 Install_TAFileTagger, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TAFileTagger" in line 101.".
 
+### <a name="comm-bbs-tafiletagger-average"></a>TAFileTagger · Average
+
+Install_TAFileTagger, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TAFileTagger" in line 101.".
+
 ### <a name="dev-asm-tbsource-novice"></a>TBSource · Novice
 
 VoiceShell/Final/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 70.".
