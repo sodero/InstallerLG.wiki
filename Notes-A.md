@@ -1810,6 +1810,10 @@ AZap/InstallAZap, InstallerLG d20775f. The only differences are icons for a (cop
 
 A_SweepDir_1.05/A_Sweeper_Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "HD1:A_Sweeper" in line 60.".
 
+### <a name="game-think-a_sweeper_1-05-expert"></a>A_Sweeper_1.05 · Expert
+
+A_SweepDir_1.05/A_Sweeper_Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "HD1:A_Sweeper" in line 60.".
+
 ### <a name="text-bfont-aberdeenfonts-novice"></a>AberdeenFonts · Novice
 
 DWFfont_Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Fonts" in line 6.".
