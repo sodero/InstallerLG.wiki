@@ -40,6 +40,10 @@ Zune68/Install, InstallerLG d20775f. The differences are the ones of the Novice 
 
 Zune68/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:System/MUI/Zune68/Install.log (content 13098 -> 13152 bytes). The script's own protocol, Install.log, has one more line under InstallerLG (the 54 bytes): the script notes that muimaster.library stays in memory. InstallerLG is a MUI program and has the library open; Commodore's Installer doesn't use MUI. The same difference as the Aminet Zune68 row. Counted as PASS (the user's decision, 2026-12-12; set by the user 2026-12-14).
 
+### <a name="zune68-os3-20261122b5-average"></a>Zune68.OS3.20261122b5 · Average
+
+Zune68/Install, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:System/MUI/Zune68/Install.log (content 13098 -> 13152 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="zune68-os3-2026116-beta3-novice"></a>Zune68.OS3.2026116-beta3 · Novice
 
 Zune68/Install, InstallerLG 238591a. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
