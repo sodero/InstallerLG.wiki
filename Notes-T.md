@@ -498,6 +498,10 @@ TaskBar/install_TaskBar6, InstallerLG d20775f. The only differences are icons fo
 
 TeaMail/tea_install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
+### <a name="comm-bbs-teamail12pr-average"></a>teamail12pr · Average
+
+TeaMail/tea_install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-telser140-novice"></a>telser140 · Novice
 
 telser/telser_install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:bin" in line 151.".
