@@ -140,6 +140,10 @@ NetInfo_211/Install_NetInfo, InstallerLG 75ed5d2. Both finish (rc 0) but leave d
 
 NetInput/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "netinputd" in line 109.".
 
+### <a name="comm-tcp-netinput37-3-average"></a>netinput37.3 · Average
+
+NetInput/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "netinputd" in line 109.".
+
 ### <a name="comm-www-netsurf-novice"></a>netsurf · Novice
 
 NetSurf/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
