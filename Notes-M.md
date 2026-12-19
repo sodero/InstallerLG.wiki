@@ -372,6 +372,10 @@ Magnum_Opus3_1/Magnum_Opus.Install, InstallerLG d20775f. Both end alike with not
 
 Install/Install (a Workbench 3.0 install script, Hungarian), InstallerLG 3705439. Commodore's Installer 44.10 resets the Amiga at line 3701, (set old_wb (substr old_wb 0 (- (strlen old_wb) 1))): the rig has no Install3.0: disk, so GuessBootDev writes nothing, BootDev is empty, and (substr "" 0 -1) resets 44.10 (shown by a probe, also with the 3.9 system's own Installer). InstallerLG goes on along the script's path and waits at the Amiga Locale disk request, as 44.10 does in the Workbench rows. Counted as PASS: a bug in Commodore's Installer (the user, 2026-12-16, issue #82).
 
+### <a name="comm-mail-mailarchiv38_3-average"></a>MailArchiv38_3 · Average
+
+MailArchiver/InstallMailArchiver, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-mail-maildemon4_11-novice"></a>MailDemon4_11 · Novice
 
 MailDemon/Install&Update, InstallerLG de3896e. The script asks for the install mode in a (while (= 1 1)) loop that ends only on its last choice; at NOVICE (askchoice) takes the default, a full install, every time, so both Installers install again and again until the timeout (400 s), each in the middle of the same copy. Same files on disk. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
