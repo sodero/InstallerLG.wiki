@@ -654,6 +654,10 @@ SkySetData/Installation, InstallerLG 0812e2e. Both end alike with nothing instal
 
 SkySetDupeCheck1_3/Installation, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools/SkySetDupeCheck" in line 18.".
 
+### <a name="comm-bbs-skysetdupechk-average"></a>SkySetDupeChk · Average
+
+SkySetDupeCheck1_3/Installation, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools/SkySetDupeCheck" in line 18.".
+
 ### <a name="comm-bbs-skywall-novice"></a>SkyWall · Novice
 
 SkyWall2_0/Installation, InstallerLG 7c4dce4. The script installs into Prometheus:SkyTools, a volume the test machine does not have: the rig cancels the "Please insert volume Prometheus" requests. Commodore's Installer 43.3 stops answering after the second Cancel, with nothing installed (run 20261210-052105-pkg-commodore). InstallerLG reports "Line 19: Could not create directory 'Prometheus:SkyTools'" and ends, with nothing installed (run 20261210-052307-pkg-installerlg). Counted as PASS: the result is plausible (the user's decision, 2026-12-10: when Commodore's Installer hangs, judge InstallerLG's run on its own).
