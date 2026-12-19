@@ -136,7 +136,7 @@
 | FindPlus.OS3.1.1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [FinderV3](http://aminet.net/util/wb/FinderV3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | Unknown |
 | Firma v6.1E | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-F#firma-v6-1e-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [Fitz](http://aminet.net/comm/tcp/Fitz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.3 |
+| [Fitz](http://aminet.net/comm/tcp/Fitz.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.3 |
 | [Fix.backdrop](http://aminet.net/util/wb/Fix.backdrop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2.0 (30.08.2001) |
 | [FixRAM](http://aminet.net/util/wb/FixRAM.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Flare_OS4](http://aminet.net/game/role/Flare_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#game-role-flare_os4-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-F#game-role-flare_os4-average)</sup><br><sub>2026-12-16</sub> | Unknown | 0.15 |
