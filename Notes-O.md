@@ -64,6 +64,10 @@ OneLine14/Install_OneLine, InstallerLG 75ed5d2. Both end alike with nothing inst
 
 opusftp/Install_OpusFTP, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-opusftp-average"></a>OpusFTP · Average
+
+opusftp/Install_OpusFTP, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-dopus-opusmpega_star-novice"></a>OpusMPEGA_Star · Novice
 
 opusmpega.startrek/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.StarTrek" in line 105.".
