@@ -526,6 +526,10 @@ PureBasic_Update1.60/Install, InstallerLG d20775f. Both end alike with nothing i
 
 PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="game-demo-puzzlebobs_dem-average"></a>PuzzleBOBS_Dem · Average
+
+PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-p_hc19f-novice"></a>p_hc19f · Novice
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 72.".
