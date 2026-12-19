@@ -1650,6 +1650,10 @@ aspell-nl-0.50-2/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 aspell6-pt_PT-20070206-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="aspell-dict-pt-average"></a>aspell-dict-pt · Average
+
+aspell6-pt_PT-20070206-0/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="aspell-dict-pt-expert"></a>aspell-dict-pt · Expert
 
 aspell6-pt_PT-20070206-0/Install, InstallerLG d20775f. Both end alike with nothing installed.
