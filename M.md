@@ -273,7 +273,7 @@
 | [Mine-ff941](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff941/Mine.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [Minerva_V2_0](http://aminet.net/game/patch/Minerva_V2_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#game-patch-minerva_v2_0-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [MintPRINT](http://aminet.net/driver/print/MintPRINT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.3.3 |
-| [MintSCAN](http://aminet.net/gfx/misc/MintSCAN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.1.1 |
+| [MintSCAN](http://aminet.net/gfx/misc/MintSCAN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1.1 |
 | [MirrorMan](http://aminet.net/comm/misc/MirrorMan.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-26</sub> | Unknown | Unknown |
 | [Misc](http://aminet.net/util/misc/Misc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.11 |
 | Miser Print v1.14 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
