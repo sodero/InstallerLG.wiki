@@ -206,7 +206,7 @@ xpkSQSH/Install, InstallerLG d20775f. The script copies into System:Libs/Compres
 
 ### <a name="util-pack-xpk_user-average"></a>xpk_User · Average
 
-xpk_User/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:System/MUI/Locale/Catalogs/dansk/xpkmaster.catalog (1660 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed).
+xpk_User/Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="util-dtype-xpm-dt-novice"></a>xpm-dt · Novice
 
