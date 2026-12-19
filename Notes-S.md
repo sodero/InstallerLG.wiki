@@ -340,6 +340,10 @@ Update STFax, InstallerLG d20775f. Both end alike with nothing installed.
 
 STFaxPatch40-45/Update STFax, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="comm-misc-stfax45upd-average"></a>STFax45Upd · Average
+
+STFaxPatch40-45/Update STFax, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-misc-stfax4demo-novice"></a>STFax4Demo · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/STFax.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
