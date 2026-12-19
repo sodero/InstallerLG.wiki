@@ -546,6 +546,10 @@ Install InterSpread, InstallerLG 7373e1d. Both end alike with nothing installed.
 
 Install InterSpread, InstallerLG c7cbab5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="interspread-pro-v1-00-expert"></a>InterSpread Pro v1.00 · Expert
+
+Install InterSpread, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="intertalk-pro-v1-04-novice"></a>InterTalk Pro v1.04 · Novice
 
 Install InterTalk, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
