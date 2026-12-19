@@ -508,6 +508,10 @@ CHATWizard/CHATWizard-Install, InstallerLG 33c19ec. Both end alike with nothing 
 
 CHATWizard/CHATWizard-Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-bbs-chatwizard20-expert"></a>ChatWizard20 · Expert
+
+CHATWizard/CHATWizard-Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Extras/CHATWizard" in line 408.".
+
 ### <a name="util-misc-cheat155-average"></a>Cheat155 · Average
 
 Cheat/Install/English, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
