@@ -24,7 +24,7 @@
 | [Warp3D-4.0](http://aminet.net/driver/video/Warp3D-4.0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Warp3D-4.2a](http://aminet.net/driver/video/Warp3D-4.2a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [WarpBMPdt](http://aminet.net/util/dtype/WarpBMPdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | 45.8 |
-| [WarpDTPrefs](http://aminet.net/util/dtype/WarpDTPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 45.12 |
+| [WarpDTPrefs](http://aminet.net/util/dtype/WarpDTPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 45.12 |
 | [WarpJPEGdt](http://aminet.net/util/dtype/WarpJPEGdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 45.17 |
 | [WarpOSEmu](http://aminet.net/util/libs/WarpOSEmu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-libs-warposemu-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-07</sub> | Unknown | 16.41 |
 | [WarpPCXdt](http://aminet.net/util/dtype/WarpPCXdt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-22</sub> | Unknown | 45.6 |
