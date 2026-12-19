@@ -71,3 +71,7 @@ zmime-1.5/zmime.inst, InstallerLG d20775f. Both end alike with nothing installed
 ### <a name="mus-play-zxssk_tnplug-novice"></a>zxssk_tnplug · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+
+### <a name="mus-play-zxssk_tnplug-average"></a>zxssk_tnplug · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed.

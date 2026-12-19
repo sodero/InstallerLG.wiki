@@ -27,4 +27,4 @@
 | [zmime1_5](http://aminet.net/comm/mail/zmime1_5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#comm-mail-zmime1_5-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-Z#comm-mail-zmime1_5-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [zpoint-3.15](http://aminet.net/comm/misc/zpoint-3.15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [zx81utils](http://aminet.net/misc/emu/zx81utils.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | Unknown | 4.0 |
-| [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#mus-play-zxssk_tnplug-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.1 |
+| [zxssk_tnplug](http://aminet.net/mus/play/zxssk_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-Z#mus-play-zxssk_tnplug-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-Z#mus-play-zxssk_tnplug-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.1 |
