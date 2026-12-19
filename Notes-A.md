@@ -1008,6 +1008,10 @@ Install ASM-One V1.29, InstallerLG 43e727d. Both end alike with nothing installe
 
 Install ASM-One V1.29, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="asm-one-v1-29-explorative"></a>ASM-One v1.29 · Explorative
+
+Install ASM-One V1.29, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 1603.".
+
 ### <a name="text-misc-aspellgui-novice"></a>ASpellGUI · Novice
 
 ASpellGUI/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Data:Docs/" in line 16.".
