@@ -48,6 +48,10 @@ OnF_Install, InstallerLG 236e30a. Both end alike and leave the same results. Com
 
 OnGo/Install-OnGo, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-cdity-ongo-expert"></a>OnGo · Expert
+
+OnGo/Install-OnGo, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-cli-onefont_v1-1-average"></a>OneFont_v1.1 · Average
 
 OneFont/OneFont.install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
