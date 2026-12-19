@@ -160,6 +160,10 @@ install-lightrave, InstallerLG 9493985. Both stop at the same point with nothing
 
 InstallLightwave, InstallerLG 43e727d. Commodore's Installer ran the script with line 14: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="lightwave-v3-5-average"></a>LightWave v3.5 · Average
+
+InstallLightwave, InstallerLG d20775f. Commodore's Installer ran the script with line 14: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-misc-ling-novice"></a>Ling · Novice
 
 Ling/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NList.mcc" in line 194.".
