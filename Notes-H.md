@@ -22,7 +22,7 @@ HDEnv/Install-HDEnv, InstallerLG c7cbab5. The one difference: only in B System:E
 
 ### <a name="util-boot-hdenv14-expert"></a>HDEnv14 · Expert
 
-HDEnv/Install-HDEnv, InstallerLG d130bf7. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Env/mui/INSTALLERLG.1.prefs (90 bytes ----rw-d). Commodore's log ends with "Interpreter: Executing non-function in line 135.".
+HDEnv/Install-HDEnv, InstallerLG d130bf7. Both finish (rc 0). The one difference: only in B System:Env/mui/INSTALLERLG.1.prefs (90 bytes), InstallerLG's MUI settings file, which shows up in System:Env because the script moves ENV: to the disk; Commodore's log ends with "Interpreter: Executing non-function in line 135." (the script's (newnam) typo). The same difference as at Average, which the user counted as PASS (issue #103). PASS under the rule that carries such a result to the other levels (the user, 2026-12-18, issue #104).
 
 ### <a name="mus-edit-hd-rec-novice"></a>HD-Rec · Novice
 
