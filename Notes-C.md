@@ -792,6 +792,10 @@ CompactPlayer/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave differe
 
 CompactPlayer/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Gadgets/string.gadget (content 4056 -> 20052 bytes); only in A Work:.info (2811 bytes ----rwed).
 
+### <a name="comm-tcp-config_cp4-x-expert"></a>Config_CP4.x · Expert
+
+Config_CP4.x, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="comm-misc-connect-novice"></a>Connect · Novice
 
 Connect/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
