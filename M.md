@@ -366,7 +366,7 @@
 | [mameppc36b8](http://aminet.net/misc/emu/mameppc36b8.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 0.36.8 |
 | [man3801](http://aminet.net/util/misc/man3801.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [mandt_v39.4](http://aminet.net/util/wb/mandt_v39.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-mandt_v39-4-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#util-wb-mandt_v39-4-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.42 |
+| [mapPlugv142](http://aminet.net/comm/www/mapPlugv142.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-M#comm-www-mapplugv142-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.42 |
 | [marble2hd](http://aminet.net/game/patch/marble2hd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#game-patch-marble2hd-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [markdown_dt](http://aminet.net/util/dtype/markdown_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 1.0 |
 | [mathx132](http://aminet.net/misc/math/mathx132.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |

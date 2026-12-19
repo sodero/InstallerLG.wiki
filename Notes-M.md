@@ -900,6 +900,10 @@ mandt/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. C
 
 mandt/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "man_dtc.doc" in line 82.".
 
+### <a name="comm-www-mapplugv142-average"></a>mapPlugv142 · Average
+
+mapPlug142/install/Install_mapPlug, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="game-patch-marble2hd-novice"></a>marble2hd · Novice
 
 MarbleMadness2/Install_MarbleMadness, InstallerLG 2e47acd. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MarbleMadness!:" in line 44.".
