@@ -320,6 +320,10 @@ ACB_1.2_Light/SearchGuide/Install/Install_SearchGuide, InstallerLG d108431. The 
 
 ACB_1.2_Light/SearchGuide/Install/Install_SearchGuide, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="game-hint-acheatboxlight-pretend"></a>ACheatBoxLight · Pretend
+
+ACB_1.2_Light/SearchGuide/Install/Install_SearchGuide, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="dev-misc-adhelp10-novice"></a>ADHelp10 · Novice
 
 ADHelp10/Install ADHelp, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gcc:man" in line 491.".
