@@ -1910,6 +1910,10 @@ AmiBoard_V1.0/Install, InstallerLG 0092bb1. Both end alike with nothing installe
 
 AmiBoard_V1.0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="game-board-amiboard_v1_0-expert"></a>AmiBoard_V1_0 · Expert
+
+AmiBoard_V1.0/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-amicad_2-27-novice"></a>AmiCAD_2.27 · Novice
 
 AmiCAD/Install English, InstallerLG 0092bb1. Both end alike with nothing installed.
