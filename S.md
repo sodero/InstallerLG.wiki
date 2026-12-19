@@ -159,7 +159,7 @@
 | [ShazzaN](http://aminet.net/gfx/show/ShazzaN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [ShellBench](http://aminet.net/util/wb/ShellBench.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-wb-shellbench-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 1.3 |
 | [ShellScr](http://aminet.net/util/shell/ShellScr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| [Sherman_blanke](http://aminet.net/util/blank/Sherman_blanke.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-S#util-blank-sherman_blanke-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Sherman_update](http://aminet.net/util/blank/Sherman_update.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | Unknown | 1.1 |
 | [Shooter](http://aminet.net/game/demo/Shooter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | [ShortQtG](http://aminet.net/util/arc/ShortQtG.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-arc-shortqtg-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
