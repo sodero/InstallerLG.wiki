@@ -358,7 +358,7 @@
 | aspell-dict_swe | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#aspell-dict_swe-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#aspell-dict_swe-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | [asplit.i386-aros](http://aminet.net/util/cli/asplit.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | 2.03 |
 | [atop](http://aminet.net/util/moni/atop.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 1.0.1 |
-| audacious | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#audacious-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
+| audacious | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-A#audacious-novice)</sup><br><sub>2026-12-15</sub> | Unknown | PASS<sup>[*](Notes-A#audacious-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | audioevolution4 | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [avalanche](http://aminet.net/util/arc/avalanche.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 4.1 |
 | [AVL](http://aminet.net/misc/sci/AVL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | PASS<br><sub>2026-12-19</sub> | 1.00 |
