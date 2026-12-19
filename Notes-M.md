@@ -994,6 +994,10 @@ MFS/MFS-install, InstallerLG d20775f. Both end alike and leave the same results.
 
 Install/Install_mftp, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-tcp-mftp1_34-average"></a>mftp1_34 · Average
+
+Install/Install_mftp, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "mftp" in line 157.".
+
 ### <a name="comm-mmgr-mmgr-030-novice"></a>mmgr-030 · Novice
 
 MM/Installation/Workbench_2.1+/Install_MM_2.1+, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "MAIL:MM" in line 195.".
