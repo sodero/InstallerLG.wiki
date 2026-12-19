@@ -1262,6 +1262,10 @@ SquirrelSCSI_1.02-1.05/SquirrelUpdate_1.02-1.05, InstallerLG d20775f. Both end a
 
 Squirrel_1.05-1.07/SquirrelUpdate_1.05-1.07, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-media-sq105107-average"></a>sq105107 · Average
+
+Squirrel_1.05-1.07/SquirrelUpdate_1.05-1.07, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-misc-ssutils-novice"></a>ssutils · Novice
 
 Spidersoft_Utilities/Install_Utils, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Spidersoft_Utilities:" in line 39.".
