@@ -84,6 +84,10 @@ Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's
 
 Ort/Instaluj, InstallerLG c7cbab5. Both end alike and leave the same results.
 
+### <a name="text-misc-2b_ort-update"></a>2b_Ort · Update
+
+Ort/Instaluj, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-sys-2b_mv_french-average"></a>2b_mv_french · Average
 
 MultiView/Install MultiView, InstallerLG 65fa058. Both end alike with nothing installed.
