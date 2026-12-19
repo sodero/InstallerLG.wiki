@@ -736,6 +736,10 @@ AFile/InstallAFile, InstallerLG d108431. The only differences are icons for a (c
 
 AFile/InstallAFile, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "catalogs/deutsch/AFile.catalog" in line 58.".
 
+### <a name="biz-dbase-afile_v403-pretend"></a>AFile_v403 · Pretend
+
+AFile/InstallAFile, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "catalogs/deutsch/AFile.catalog" in line 58.".
+
 ### <a name="util-time-afilofaxpro28-update"></a>AFiloFaxPro28 · Update
 
 AFiloFaxPro28/Installer-Skript, InstallerLG ddd9643. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/aff_data/LastTime (content 4 -> 4 bytes); changed System:S/aff_data/Running (content 2 -> 2 bytes).
