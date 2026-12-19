@@ -8,7 +8,7 @@
 | [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-edit-mabpatch104-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-M#gfx-edit-mabpatch104-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | [MBlank](http://aminet.net/util/blank/MBlank.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 1.22 |
-| [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-mui-mcc-install-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 43.36 |
+| [MCC-Install](http://aminet.net/dev/mui/MCC-Install.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-mui-mcc-install-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-M#dev-mui-mcc-install-average)</sup><br><sub>2026-12-19</sub> | Unknown | 43.36 |
 | [MCCIcon_1_1](http://aminet.net/dev/mui/MCCIcon_1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-mui-mccicon_1_1-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-22</sub> | Unknown | Unknown |
 | [MCC_BBalance](http://aminet.net/dev/mui/MCC_BBalance.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#dev-mui-mcc_bbalance-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 11.2 |
 | [MCC_BWin](http://aminet.net/dev/mui/MCC_BWin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-22</sub> | Unknown | 22.0 |
