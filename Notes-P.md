@@ -922,6 +922,10 @@ Install-Planetarium, InstallerLG d20775f. Both end alike and leave the same resu
 
 Install-Plan_pix, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Tools/LhA" in line 94.".
 
+### <a name="misc-sci-pl_pix-average"></a>pl_pix · Average
+
+Install-Plan_pix, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Tools/LhA" in line 94.".
+
 ### <a name="util-dopus-player3_0opus5-novice"></a>player3_0opus5 · Novice
 
 player3_0opus5/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
