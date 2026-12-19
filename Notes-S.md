@@ -930,6 +930,10 @@ Install_MesaDemos, InstallerLG d20775f. The only differences are icons for a (co
 
 Install_MesaDemos, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:GLProgs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:GLProgs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-libs-stormmesa_demos668k-average"></a>StormMesa_Demos668K · Average
+
+Install_MesaDemos, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="game-board-strategoprefs-novice"></a>StrategoPrefs · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:Stratego/PrefsDocs/StrategoPrefs.guide.info (content 1816 -> 1812 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
