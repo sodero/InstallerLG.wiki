@@ -1424,6 +1424,10 @@ OnlineStatus_Install/InstallAutoPOINT, InstallerLG ddd9643. Both end alike with 
 
 OnlineStatus_Install/InstallAutoPOINT, InstallerLG ceb2c29. Both end alike with nothing installed. The rig cancelled the request for volume "bbs" in both runs.
 
+### <a name="comm-ambos-aponlinestatus-pretend"></a>APOnlineStatus · Pretend
+
+OnlineStatus_Install/InstallAutoPOINT, InstallerLG 7128ffa. Both end alike with nothing installed. The rig cancelled the request for volume "bbs" in both runs.
+
 ### <a name="comm-bbs-apt1-10-update"></a>APT1-10 · Update
 
 APT1-10/ApT-BBS, InstallerLG ceb2c29. Both end alike with nothing installed.
