@@ -936,6 +936,10 @@ EMUTools/Install, InstallerLG de3896e. Both finish (rc 0) but leave different re
 
 EMUTools/Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/bdiff (8488 bytes ----rwed); only in B System:C/behead (6712 bytes ----rwed); only in B System:C/dasm6502 (82460 bytes ----rwed); only in B System:C/dasmz80 (104248 bytes ----rwed); only in B System:C/fam2fds (7316 bytes ----rwed); only in B System:C/fdslist (8556 bytes ----rwed); only in B System:C/gbalist (85616 bytes ----rwed); only in B System:C/gbdasm (96928 bytes ----rwed); only in B System:C/gblist (89820 bytes ----rwed); only in B System:C/neslist (86252 bytes ----rwed); and 2 more. Cause, as at Novice: the script uses a variable it never sets; Commodore's Installer 44.10 stops there, InstallerLG takes it as empty and goes on. Counted as PASS: the unset-variable rule (2026-12-12; the user, 2026-12-16).
 
+### <a name="misc-emu-emutools-i386-aros-expert"></a>emutools.i386-aros · Expert
+
+EMUTools/Install, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "TACKON: String argument expected in line 29." there too, and that cell is PASS by the user's decision (see its note): only in B System:C/bdiff (8488 bytes ----rwed); only in B System:C/behead (6712 bytes ----rwed); only in B System:C/dasm6502 (82460 bytes ----rwed); only in B System:C/dasmz80 (104248 bytes ----rwed); only in B System:C/fam2fds (7316 bytes ----rwed); only in B System:C/fdslist (8556 bytes ----rwed); only in B System:C/gbalist (85616 bytes ----rwed); only in B System:C/gbdasm (96928 bytes ----rwed); only in B System:C/gblist (89820 bytes ----rwed); only in B System:C/neslist (86252 bytes ----rwed); and 2 more. PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="game-patch-encounterwhd-novice"></a>encounterwhd · Novice
 
 Encounter/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
