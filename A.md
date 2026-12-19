@@ -570,7 +570,7 @@
 | [advlite20b117](http://aminet.net/dev/misc/advlite20b117.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.0 |
 | [advlite20b7](http://aminet.net/dev/misc/advlite20b7.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.0 |
 | [advlite20b8](http://aminet.net/dev/misc/advlite20b8.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 2.0 |
-| [afile](http://aminet.net/biz/dbase/afile.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-21</sub> | Unknown | Unknown |
+| [afile](http://aminet.net/biz/dbase/afile.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-21</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [afind](http://aminet.net/util/misc/afind.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [ahelp](http://aminet.net/util/cli/ahelp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#driver-audio-ahiusr_4-18-average)</sup><br><sub>2026-12-16</sub> | Unknown | 4.18 |
