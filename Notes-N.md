@@ -148,6 +148,10 @@ NetInput/Install, InstallerLG d20775f. Both end alike with nothing installed. Co
 
 NetSurf/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
+### <a name="comm-www-netsurf-average"></a>netsurf · Average
+
+NetSurf/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="netsurf_039-novice"></a>netsurf_039 · Novice
 
 NetSurf/Install, InstallerLG e467770. Both end alike with nothing installed.
