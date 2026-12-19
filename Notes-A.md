@@ -664,6 +664,10 @@ Tools/MFS/MFS-install, InstallerLG c7cbab5. Both end alike and leave the same re
 
 Tools/MFS/MFS-install, InstallerLG ddd9643. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
+### <a name="afs-ami-filesafe-pro-v2-4-rev-16-15-pretend"></a>AFS - Ami-FileSafe Pro v2.4 Rev 16.15 · Pretend
+
+Tools/MFS/MFS-install, InstallerLG fcdba66. Both end alike with nothing installed.
+
 ### <a name="afs-ami-filesafe-user-v2-2-rev-15-7-novice"></a>AFS - Ami-FileSafe User v2.2 Rev 15.7 · Novice
 
 Tools/MFS/MFS-install, InstallerLG de3896e. Both end alike and leave the same results.
