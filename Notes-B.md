@@ -68,6 +68,10 @@ BBase13a_060pch/Update_eng, InstallerLG 75ed5d2. Both end alike with nothing ins
 
 BBase13a_060pch/Update_eng, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="biz-misc-bbase_060_pch-expert"></a>BBase_060_pch · Expert
+
+BBase13a_060pch/Update_eng, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-misc-bflocalizer-novice"></a>BFLocalizer · Novice
 
 BFLocalizer/Examples/Bridgeboard/Suomi/PCPrefs_patch, InstallerLG 75ed5d2. Both end alike with nothing installed.
