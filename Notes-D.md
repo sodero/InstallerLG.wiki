@@ -1150,6 +1150,10 @@ ds102111pch/Patch, InstallerLG 3705439. Both end alike with nothing installed.
 
 ds110111pch/Patch, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:DrawStudio" in line 103.".
 
+### <a name="gfx-edit-ds110111-average"></a>ds110111 · Average
+
+ds110111pch/Patch, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:DrawStudio" in line 103.".
+
 ### <a name="biz-dbase-ds11-novice"></a>ds11 · Novice
 
 DS1.1Update/Install-Datastore1.1, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
