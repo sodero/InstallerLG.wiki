@@ -98,7 +98,7 @@
 | [CdBS_AIFL1.53](http://aminet.net/util/wb/CdBS_AIFL1.53.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [CdBS_BeastInst](http://aminet.net/game/patch/CdBS_BeastInst.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
 | [Chaos5_5bin](http://aminet.net/game/board/Chaos5_5bin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
-| [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#gfx-fract-chaospro-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-09-29</sub> | Unknown | Unknown |
+| [ChaosPro](http://aminet.net/gfx/fract/ChaosPro.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#gfx-fract-chaospro-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-09-29</sub> | PASS<sup>[*](Notes-C#gfx-fract-chaospro-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | [CharMap](http://aminet.net/text/font/CharMap.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#text-font-charmap-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-19</sub> | Unknown | 2.0b |
 | [Charon](http://aminet.net/comm/net/Charon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-net-charon-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-18</sub> | Unknown | 1.98 |
 | [ChatWizard20](http://aminet.net/comm/bbs/ChatWizard20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#comm-bbs-chatwizard20-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#comm-bbs-chatwizard20-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
