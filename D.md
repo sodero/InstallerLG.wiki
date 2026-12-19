@@ -300,7 +300,7 @@
 | [dfadt-391](http://aminet.net/util/dtype/dfadt-391.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dtype-dfadt-391-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#util-dtype-dfadt-391-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [dfbv13](http://aminet.net/comm/maxs/dfbv13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-maxs-dfbv13-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-D#comm-maxs-dfbv13-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [diavolo](http://aminet.net/disk/bakup/diavolo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#disk-bakup-diavolo-novice)</sup><br><sub>2026-12-19</sub> | PASS<br><sub>2020-04-24</sub> | Unknown | Unknown |
-| [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | 3.15 |
+| [dice-3.15](http://aminet.net/dev/c/dice-3.15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#dev-c-dice-3-15-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | 3.15 |
 | [dilusr](http://aminet.net/util/misc/dilusr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 1.50 |
 | [dirtree.i386-aros](http://aminet.net/util/cli/dirtree.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 40.8 |
 | [dis8080.i386-aros](http://aminet.net/dev/cross/dis8080.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 2022 |

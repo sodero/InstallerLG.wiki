@@ -1034,6 +1034,10 @@ dfb/install, InstallerLG 3705439. Both end alike with nothing installed.
 
 Install Diavolo, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script runs Format on DF0: to make an emergency floppy, which the rig does not have, and tries again in its (until) loop; both show "Formatting disk..." each time round. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="dev-c-dice-3-15-novice"></a>dice-3.15 · Novice
+
+dice-rel-3.15/installer/Install-DICE, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the disk labeled Disk1_V3.0, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="gfx-conv-djpeggui-average"></a>djpegGUI · Average
 
 djpegGUI/Install-djpegGUI, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
