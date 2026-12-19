@@ -692,6 +692,10 @@ eTeacher-GermanManualUpd/UpdateETeacher_DEHandbook, InstallerLG de3896e. Both en
 
 eTeacher-GermanManualUpd/UpdateETeacher_DEHandbook, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="misc-edu-eteacherde-upd-expert"></a>eTeacherDE-Upd · Expert
+
+eTeacher-GermanManualUpd/UpdateETeacher_DEHandbook, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="misc-edu-eteacherpl5-50-novice"></a>eTeacherPL5.50 · Novice
 
 eTeacherPL_5.20-5.50/UpdateElectronicTeacherGB, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
