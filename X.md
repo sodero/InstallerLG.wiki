@@ -44,7 +44,7 @@
 | [xareafix](http://aminet.net/comm/xeno/xareafix.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#comm-xeno-xareafix-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [XDM20](http://aminet.net/util/arc/XDM20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-X#util-arc-xdm20-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2021-09-15</sub> | Unknown | Unknown |
 | xchm | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-X#xchm-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [xemrip12](http://aminet.net/comm/misc/xemrip12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [xfd_lzma](http://aminet.net/util/pack/xfd_lzma.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.2a |
 | [xfdmaster](http://aminet.net/util/pack/xfdmaster.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 1.38 / 39.15 |
 | [xfdmaster_os4](http://aminet.net/util/libs/xfdmaster_os4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 53.7 |
