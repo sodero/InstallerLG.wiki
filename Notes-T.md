@@ -132,6 +132,10 @@ tango/Install_Tango, InstallerLG d20775f. Both end alike with nothing installed.
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 27.".
 
+### <a name="tapeworm-fs-v1-0-average"></a>TapeWorm-FS v1.0 · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 27.".
+
 ### <a name="biz-dbase-telexpress2xs-novice"></a>TelExpress2xs · Novice
 
 Install_TelExpress, InstallerLG de3896e. Commodore's Installer ran the script with line 29: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
