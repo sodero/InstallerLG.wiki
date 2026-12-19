@@ -51,7 +51,7 @@
 | CacheCDFS v2.5 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cachecdfs-v2-5-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | CacheCDFS v2.7 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#cachecdfs-v2-7-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | [Cadaver](http://www.whdload.de/games/Cadaver.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-C#whdload-de-games-cadaver-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-22</sub> | Unknown | 1.3 |
+| [Calepin](http://aminet.net/biz/dbase/Calepin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-22</sub> | PASS<br><sub>2026-12-19</sub> | 1.3 |
 | Caligari 24 v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Caligari 24 v3.0a | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
 | Caligari Broadcast v3.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-C#caligari-broadcast-v3-1-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
