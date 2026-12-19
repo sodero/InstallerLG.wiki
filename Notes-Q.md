@@ -98,7 +98,7 @@ quarterback_src/v6.01/Hard Drive Install, InstallerLG d20775f. Both Installers s
 
 ### <a name="quarterback_src-average"></a>quarterback_src · Average
 
-quarterback_src/v6.01/Hard Drive Install, InstallerLG d20775f. Both end alike with nothing installed.
+quarterback_src/v6.01/Hard Drive Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
 ### <a name="quickstarter-novice"></a>quickstarter · Novice
 
