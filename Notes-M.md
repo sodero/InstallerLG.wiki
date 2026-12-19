@@ -204,6 +204,10 @@ MOSNet-Base/Install_MOSNet, InstallerLG ddd9643. Both end alike with nothing ins
 
 MOSNet-Server/Install_Server, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="comm-tcp-mosnet-server-expert"></a>MOSNet-Server · Expert
+
+MOSNet-Server/Install_Server, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-mosnet-usergroup-novice"></a>MOSNet-Usergroup · Novice
 
 MOSNet-Usergroup/Install_Usergroup, InstallerLG 75ed5d2. Both end alike with nothing installed.
