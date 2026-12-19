@@ -136,6 +136,10 @@ ViewTool/Install/Install-Script, InstallerLG d20775f. Both end alike with nothin
 
 VikingChildHD/Install, InstallerLG 3705439. Cannot be compared on the rig: a WHDLoad game installer. The script runs Which WHDLoad and aborts when WHDLoad is not found, which the rig has not got; with it, the game's disks would be asked for next, which the rig has not got either. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
 
+### <a name="whdload-de-games-vikingchild-average"></a>VikingChild · Average
+
+VikingChildHD/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="vim_8-0-i386-aros_801427-novice"></a>Vim_8.0-i386-aros_801427 · Novice
 
 Vim/Vim installer, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "uninstal.txt" in line 31.".
