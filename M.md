@@ -249,7 +249,7 @@
 | [MetaView](http://aminet.net/gfx/conv/MetaView.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 2.9 |
 | [MetalWEB401](http://aminet.net/comm/www/MetalWEB401.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-www-metalweb401-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 4.0 |
 | [Miami32b-cze](http://aminet.net/comm/tcp/Miami32b-cze.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-miami32b-cze-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-M#comm-tcp-miami32b-cze-average)</sup><br><sub>2026-12-19</sub> | Unknown | 3.2b |
-| [Miami32b-deu](http://aminet.net/comm/tcp/Miami32b-deu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-miami32b-deu-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3.2b |
+| [Miami32b-deu](http://aminet.net/comm/tcp/Miami32b-deu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-miami32b-deu-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-M#comm-tcp-miami32b-deu-average)</sup><br><sub>2026-12-19</sub> | Unknown | 3.2b |
 | [Miami32b-hrv](http://aminet.net/comm/tcp/Miami32b-hrv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-miami32b-hrv-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 3.2b |
 | [Miami32b-ita](http://aminet.net/comm/tcp/Miami32b-ita.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-miami32b-ita-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3.2b |
 | [Miami32b-ned](http://aminet.net/comm/tcp/Miami32b-ned.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-tcp-miami32b-ned-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 3.2b |
