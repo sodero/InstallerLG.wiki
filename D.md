@@ -160,7 +160,7 @@
 | [Decode_intui](http://aminet.net/comm/ums/Decode_intui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-ums-decode_intui-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#comm-ums-decode_intui-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.0 |
 | [DecompressorDT](http://aminet.net/util/dtype/DecompressorDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [Deep43.1](http://aminet.net/util/dtype/Deep43.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | PASS<br><sub>2026-12-19</sub> | 43.1 |
-| [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [DeepX13](http://aminet.net/util/pack/DeepX13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [DefIcons44](http://aminet.net/util/wb/DefIcons44.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-wb-deficons44-novice)</sup><br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [DefaultTool-Ch](http://aminet.net/util/wb/DefaultTool-Ch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [Defender-Train](http://aminet.net/game/patch/Defender-Train.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#game-patch-defender-train-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
