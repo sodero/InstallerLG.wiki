@@ -408,6 +408,10 @@ MUIFontCatalog/Install, InstallerLG ddd9643. Both end alike with nothing install
 
 MUIFuzzyShadows/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIFuzzyShadows" in line 75.".
 
+### <a name="text-dtp-muifuzzyshadow-expert"></a>MUIFuzzyShadow · Expert
+
+MUIFuzzyShadows/Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIFuzzyShadows" in line 75.".
+
 ### <a name="util-wb-muisearch1-3pl-novice"></a>MUISearch1.3PL · Novice
 
 muisearch1.3pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "MUISearch.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/MUISearch.catalog (1128 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
