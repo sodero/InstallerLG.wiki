@@ -1566,6 +1566,10 @@ DragonWars/Install, InstallerLG d20775f. Both end alike and leave the same resul
 
 DrawingDT/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dtype-drawingdt-expert"></a>drawingdt · Expert
+
+DrawingDT/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-misc-dring-novice"></a>dring · Novice
 
 Install_DRing, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "dring" in line 48.".
