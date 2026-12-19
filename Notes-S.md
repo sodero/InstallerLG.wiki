@@ -72,6 +72,10 @@ Part 3 of 3, XPRS/Install-XPRS: PASS. Both end alike and leave the same results.
 
 Install_SMSMasterMUI, InstallerLG 7373e1d. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="comm-tcp-smsmastermui-average"></a>SMSMasterMUI · Average
+
+Install_SMSMasterMUI, InstallerLG d20775f. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-libs-sm_bounce_ppc-novice"></a>SM_Bounce_PPC · Novice
 
 Bounce-GL_PPC/Bounce-Script, InstallerLG de3896e. Both end alike with nothing installed.
