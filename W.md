@@ -10,7 +10,7 @@
 | [WBStartupPlus](http://aminet.net/util/boot/WBStartupPlus.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#util-boot-wbstartupplus-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [WBrain-ff916](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff916/WBrain.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-W#ftp-funet-fi-pub-amiga-fish-901-1000-ff916-wbrain-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [WHDLOpener](http://aminet.net/misc/emu/WHDLOpener.lha) | PASS<sup>[*](Notes-W#misc-emu-whdlopener-syntax)</sup><br><sub>2026-12-13</sub> | N/A<sup>[*](Notes-W#misc-emu-whdlopener-novice)</sup> | N/A | N/A | 1.3 |
-| [WHDLoadMenu](http://aminet.net/util/misc/WHDLoadMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | 1.9 |
+| [WHDLoadMenu](http://aminet.net/util/misc/WHDLoadMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.9 |
 | [WHDLoad_dev](http://aminet.net/dev/misc/WHDLoad_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#dev-misc-whdload_dev-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 16.8 |
 | [WHDLoad_usr](http://aminet.net/dev/misc/WHDLoad_usr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 16.8 |
 | [WPGdtype](http://aminet.net/util/dtype/WPGdtype.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
