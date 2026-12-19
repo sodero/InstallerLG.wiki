@@ -1614,6 +1614,10 @@ AmigaNetCenter_install, InstallerLG d20775f. Both end alike with nothing install
 
 AOS-IconsUpdate5/Icons/AOS-NetSurf-Icon/Install-Theme, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NetSurf.info" in line 69.".
 
+### <a name="aos-iconsupdate5-average"></a>aos-iconsupdate5 · Average
+
+AOS-IconsUpdate5/Icons/AOS-NetSurf-Icon/Install-Theme, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NetSurf.info" in line 69.".
+
 ### <a name="aos-iconsupdate5-expert"></a>aos-iconsupdate5 · Expert
 
 AOS-IconsUpdate5/Icons/AOS-NetSurf-Icon/Install-Theme, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NetSurf.info" in line 69.".
