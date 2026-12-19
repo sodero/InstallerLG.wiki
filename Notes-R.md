@@ -158,6 +158,10 @@ Ref4Demo/Ref4_Demo-Installation, InstallerLG d20775f. Both end alike and leave t
 
 Reminder/Install-Reminder, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Utilities/Reminder.info (content 830 -> 843 bytes); changed System:WBStartup/ReminderCheck.info (content 643 -> 656 bytes).
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff945-reminder-average"></a>Reminder-ff945 · Average
+
+Reminder/Install-Reminder, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Utilities/Reminder.info (content 830 -> 843 bytes); changed System:WBStartup/ReminderCheck.info (content 643 -> 656 bytes).
+
 ### <a name="util-libs-reqtoolsusr-novice"></a>ReqToolsUsr · Novice
 
 ReqTools/RexxReqTools/Install, InstallerLG d6bb9f9. Both end alike with nothing installed.
