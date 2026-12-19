@@ -48,6 +48,10 @@ MAB_Patch104/Install-Patch, InstallerLG d20775f. Both end alike with nothing ins
 
 MAB_Patch104/Install-Patch, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-maxs-max-fileguide-expert"></a>MAX-FileGuide · Expert
+
+MAX-FileGuide1.0/Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-blank-mblank-novice"></a>MBlank · Novice
 
 MBlank.install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after the welcome page the script loops on an (askdir) until the chosen drawer exists; at Novice level the (askdir) is not shown and returns its default "Select a path:", which does not exist, so the loop never ends. Commodore's leaves its welcome page ghosted, InstallerLG's leaves it drawn. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
