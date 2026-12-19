@@ -58,7 +58,7 @@ MultiView/Install, InstallerLG c7cbab5. Only in B System:Libs/FileID.library and
 
 ### <a name="util-sys-2b_mv_os2-explorative"></a>2b_mv_os2 · Explorative
 
-MultiView/Install, InstallerLG d130bf7. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:FileID.library (25392 bytes ----rwed); only in B Work:MultiView.guide (40385 bytes ----rwed). Commodore's log ends with "CONFIRM: Integer or string argument expected in line 1325.".
+MultiView/Install, InstallerLG d130bf7. The seed set the (askdir) for FileID.library and for the guide to "Work:Explore New/Sub", which does not exist; both Installers show and return "Work:" for it. Commodore's Installer 44.10 then stops at line 1325, "CONFIRM: Integer or string argument expected": the script writes (copylib (confirm average) ...), and average is a variable it never sets. InstallerLG goes on and copies the two files to Work: (only in B Work:FileID.library and Work:MultiView.guide). The same cause and files as the Expert PASS (issue #103), at the paths the explorative answers chose. PASS under the rule that carries such a result to the other levels (the user, 2026-12-18, issue #104; for Explorative rows, 2026-12-19, issue #134).
 
 ### <a name="util-sys-2b_mv_os2_loca-average"></a>2b_mv_os2_loca · Average
 
