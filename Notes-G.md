@@ -476,6 +476,10 @@ Gimp-2.6.11-filter-plugins-1/Install, InstallerLG d20775f. Both end alike with n
 
 Gimp-2.6.11-filter-plugins-2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="gimp-filters-2-average"></a>gimp-filters-2 · Average
+
+Gimp-2.6.11-filter-plugins-2/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="gimp-filters-3-novice"></a>gimp-filters-3 · Novice
 
 Gimp-2.6.11-filter-plugins-3/Install, InstallerLG 43e727d. Both end alike with nothing installed.
