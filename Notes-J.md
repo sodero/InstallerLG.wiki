@@ -84,6 +84,10 @@ Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
 Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="jamiga-expert"></a>jamiga · Expert
+
+Install, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="text-edit-jasspa-memacs-novice"></a>jasspa-memacs · Novice
 
 JASSPA-MEmacs-20091011/Install, InstallerLG 5f12afb. Both end alike with nothing installed.
