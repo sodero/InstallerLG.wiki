@@ -8,7 +8,7 @@
 | [RDBSalv](http://aminet.net/disk/salv/RDBSalv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#disk-salv-rdbsalv-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.1 |
 | [REDD_Txt](http://aminet.net/biz/dbase/REDD_Txt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#biz-dbase-redd_txt-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-02-09</sub> | Unknown | Unknown |
 | [REDFiX](http://aminet.net/gfx/ifx/REDFiX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#gfx-ifx-redfix-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 1.5 (21.12.99) |
-| [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [REKOdt392](http://aminet.net/util/dtype/REKOdt392.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [REMDATEv2.22](http://aminet.net/util/time/REMDATEv2.22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 2.22 |
 | [RExpand](http://aminet.net/text/misc/RExpand.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | 1.0 |
 | [RFS275](http://aminet.net/comm/fido/RFS275.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-R#comm-fido-rfs275-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | Unknown |
