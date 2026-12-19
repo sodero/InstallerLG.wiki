@@ -466,6 +466,10 @@ protracker358/Install.engl, InstallerLG 3de4d57. Commodore's Installer ran the s
 
 protracker358/Install.engl, InstallerLG d20775f. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="prowrite-v3-3-average"></a>ProWrite v3.3 · Average
+
+Hard Drive Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="professional-page-v4-1-update-novice"></a>Professional Page v4.1 Update · Novice
 
 PPage4.1 Upgrade, InstallerLG 3de4d57. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
