@@ -236,6 +236,10 @@ HDinstall, InstallerLG e0927c1. Both end alike and leave the same results. Commo
 
 HDinstall, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="demo-mania-v1-80-1994-black-legend-disk-1-of-2-program-expert"></a>Demo Mania v1.80 1994 Black Legend Disk 1 of 2 Program · Expert
+
+HDinstall, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Dm_data:" in line 49.".
+
 ### <a name="desktopmagic-v2-0-average"></a>DesktopMAGIC v2.0 · Average
 
 Install-DM-HD, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
