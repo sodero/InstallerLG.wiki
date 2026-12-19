@@ -556,6 +556,10 @@ PCH56x/Opus_Patch56x-562, InstallerLG 75ed5d2. Both end alike with nothing insta
 
 PCH56x/Opus_Patch56x-562, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-dopus-dopuspatch6x62-expert"></a>DOpusPatch6x62 · Expert
+
+PCH56x/Opus_Patch56x-562, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 178.".
+
 ### <a name="util-dopus-dopuspatch8081c-novice"></a>DOpusPatch8081C · Novice
 
 PCH581/Opus_Patch580-581, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 127.".
