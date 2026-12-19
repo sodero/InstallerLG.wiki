@@ -438,7 +438,7 @@
 | [AmiSSL-4.5](http://aminet.net/util/libs/AmiSSL-4.5.lha) | Unknown | Unknown | PASS<br><sub>2020-04-06</sub> | Unknown | Unknown |
 | [AmiSearch11](http://aminet.net/util/misc/AmiSearch11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 1.1 |
 | [AmiSearchII.1](http://aminet.net/util/misc/AmiSearchII.1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | 2.1 |
-| [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | Unknown | 2.3 |
+| [AmiSearchII.3](http://aminet.net/util/misc/AmiSearchII.3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-05</sub> | PASS<br><sub>2026-12-19</sub> | 2.3 |
 | [AmiSlate1.4](http://aminet.net/comm/tcp/AmiSlate1.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amislate1-4-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.4 |
 | [AmiSlateMiami](http://aminet.net/comm/tcp/AmiSlateMiami.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#comm-tcp-amislatemiami-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
 | [AmiSlateSource](http://aminet.net/dev/misc/AmiSlateSource.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#dev-misc-amislatesource-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#dev-misc-amislatesource-average)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown |
