@@ -52,6 +52,10 @@ NetGate/Install/Workbench2.1+/Install.installer, InstallerLG d20775f. Both end a
 
 Install-Netface2-5, InstallerLG d4ad6bc. PASS by design. Line 143 is an (askstring) with (default @news-name1), which the script sets with (if @node-name (cat ...)) and no else, so to 0 when there is no node name. Commodore's Installer 43.3 stops there with "DEFAULT: String argument expected in line 143."; InstallerLG takes the number and goes on, so only it installs the rest: C:RX, C:WaitForPort, the drawers in pkg:NetFace and its lines in S:user-startup. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08).
 
+### <a name="comm-misc-netface-average"></a>Netface · Average
+
+Install-Netface2-5, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/RX (968 bytes ----rwed); only in B System:C/WaitForPort (208 bytes ----rwed); changed System:S/user-startup (content 896 -> 962 bytes); only in B pkg:NetFace/AmTelnet (dir ----rwed); only in B pkg:NetFace/AmTelnet.info (2811 bytes ----rwed); only in B pkg:NetFace/bin (dir ----rwed); only in B pkg:NetFace/bin/Make-Assigns (1087 bytes -s--rwed); only in B pkg:NetFace/bin/NNTPTransfer (957 bytes -s--rwed); only in B pkg:NetFace/bin/PrepNews (824 bytes -s--rwed); only in B pkg:NetFace/DaFTP (dir ----rwed); and 24 more. Commodore's log ends with "DEFAULT: String argument expected in line 143.".
+
 ### <a name="networkpc-v3-8-novice"></a>NetworkPC v3.8 · Novice
 
 NetworkPC/Install, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
