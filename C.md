@@ -138,7 +138,7 @@
 | [ColonizationPL](http://aminet.net/game/patch/ColonizationPL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#game-patch-colonizationpl-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#game-patch-colonizationpl-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [ColorFontMastr](http://aminet.net/text/font/ColorFontMastr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2.1 |
 | [ColorRiddle13](http://aminet.net/game/wb/ColorRiddle13.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | PASS<br><sub>2026-12-19</sub> | 1.3 |
-| [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.0 (Initial Release) |
+| [ColourCycle](http://aminet.net/gfx/misc/ColourCycle.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 1.0 (Initial Release) |
 | [ColourSetter](http://aminet.net/util/wb/ColourSetter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-coloursetter-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-C#util-wb-coloursetter-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [ComTracker1_1](http://aminet.net/mus/play/ComTracker1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.1 |
 | Communications Unlimited v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-C#communications-unlimited-v1-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
