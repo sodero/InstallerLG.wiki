@@ -2382,7 +2382,7 @@ AmiTEL.install, InstallerLG d20775f. Both end alike with nothing installed. Comm
 
 ### <a name="comm-term-amitel310-expert"></a>AmiTEL310 · Expert
 
-AmiTEL.install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:AmiTEL/AmiTEL.English.guide (76765 bytes ----rwed); only in A Work:AmiTEL/AmiTEL.English.guide.info (518 bytes ----rwed); only in B Work:AmiTEL/AmiTEL.guide (76765 bytes ----rwed); only in B Work:AmiTEL/AmiTEL.guide.info (518 bytes ----rwed).
+AmiTEL.install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:AmiTEL/AmiTEL.English.guide (76765 bytes ----rwed); only in A Work:AmiTEL/AmiTEL.English.guide.info (518 bytes ----rwed); only in B Work:AmiTEL/AmiTEL.guide (76765 bytes ----rwed); only in B Work:AmiTEL/AmiTEL.guide.info (518 bytes ----rwed). Cause: lines 302-311, (copyfiles ... (choices default-guide) (newname "AmiTEL.guide") (confirm)): at Expert, where (confirm) shows the file list, Commodore's Installer 44.10 drops (newname) and copies AmiTEL.English.guide under its own name; InstallerLG copies it as AmiTEL.guide, as both do at Average and as the program looks for. Counted as PASS: a 44.10 quirk, not copied (the user on issue #115, 2026-12-19).
 
 ### <a name="comm-tcp-amitradecenter-novice"></a>AmiTradeCenter · Novice
 
