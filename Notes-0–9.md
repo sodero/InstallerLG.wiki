@@ -4,6 +4,10 @@ Notes for the [0–9](0–9) table.
 
 1TouchMac25/install, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-boot-1touchmac25-explorative"></a>1TouchMac25 · Explorative
+
+1TouchMac25/install, InstallerLG d130bf7. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "OneTouchMac_Prefs" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/OneTouchMac.guide (8627 bytes ----rwed); only in B Work:Explore New/Sub/OneTouchMac.guide.info (1226 bytes ----rwed); only in B Work:Explore New/Sub/OneTouchMac_Prefs (13052 bytes ----rwed); only in B Work:Explore New/Sub/OneTouchMac_Prefs.info (1496 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="comm-misc-2b_haracz-novice"></a>2b_Haracz · Novice
 
 Haracz/Install/Install.script, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
