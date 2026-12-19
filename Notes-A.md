@@ -2224,6 +2224,10 @@ AminetRctInstall, InstallerLG 2e47acd. Both end alike with nothing installed. Co
 
 AminetRctInstall, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-mail-aminetrct-expert"></a>AminetRct · Expert
+
+AminetRctInstall, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AminetRct.yam" in line 60.".
+
 ### <a name="misc-emu-amithlonupdate-novice"></a>AmithlonUpdate · Novice
 
 AmithlonUpdate/AmithlonUpdate.install, InstallerLG 45635d4. Both end alike with nothing installed.
