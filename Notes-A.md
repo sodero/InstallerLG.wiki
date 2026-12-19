@@ -1124,6 +1124,10 @@ png_datatype/Install-PNG, InstallerLG 236e30a. Both end alike with nothing insta
 
 install canontreiber/Install-Driver, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="misc-amag-am9509_4a-pretend"></a>AM9509_4a · Pretend
+
+install canontreiber/Install-Driver, InstallerLG ceb2c29. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "CanonDisk_Install" in InstallerLG's run.
+
 ### <a name="misc-amag-am9509_6a-novice"></a>AM9509_6a · Novice
 
 HotHelp 3, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "HotHelpInstall2_1:Tools/LhA" in line 315.".
