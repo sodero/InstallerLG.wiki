@@ -221,7 +221,7 @@
 | [info_dt](http://aminet.net/util/dtype/info_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 52.2 |
 | [infoid100](http://aminet.net/comm/mebbs/infoid100.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#comm-mebbs-infoid100-novice)</sup><br><sub>2026-12-15</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown |
 | iodbc | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-I#iodbc-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
+| [ip20t21a](http://aminet.net/gfx/ifx/ip20t21a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-ifx-ip20t21a-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [ipp_dev](http://aminet.net/driver/print/ipp_dev.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#driver-print-ipp_dev-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.1 |
 | [ircom](http://aminet.net/driver/other/ircom.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 2.11 |
 | [ircomremote](http://aminet.net/driver/other/ircomremote.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 3.11 |
