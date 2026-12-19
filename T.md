@@ -156,7 +156,7 @@
 | [Twst212221](http://aminet.net/biz/dbase/Twst212221.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#biz-dbase-twst212221-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [TxtToHTML](http://aminet.net/util/conv/TxtToHTML.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.8 |
 | [Type1Engine](http://aminet.net/util/libs/Type1Engine.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.1 |
-| TypeSmith v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| TypeSmith v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | TypeSmith v2.5 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | TypeSmith v2.5b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | TypeSmith v2.5b 1995-10 Relog HD | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
