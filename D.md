@@ -255,7 +255,7 @@
 | [Dopus511](http://aminet.net/util/dopus/Dopus511.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-D#util-dopus-dopus511-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | [Dorkalize](http://aminet.net/dev/c/Dorkalize.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#dev-c-dorkalize-average)</sup><br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 0.91 |
 | DosControl v4.0 | PASS<sup>[*](Notes-D#doscontrol-v4-0-syntax)</sup><br><sub>2026-12-13</sub> | N/A | N/A | N/A | Unknown |
-| DosControl v5.0f | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#doscontrol-v5-0f-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
+| DosControl v5.0f | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#doscontrol-v5-0f-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-D#doscontrol-v5-0f-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | DosControl v5.1c | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#doscontrol-v5-1c-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | DosControl v5.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-D#doscontrol-v5-2-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | DosControl v6.0m | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#doscontrol-v6-0m-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
