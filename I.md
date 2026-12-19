@@ -99,7 +99,7 @@
 | [ImageStudio_1](http://aminet.net/gfx/conv/ImageStudio_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-conv-imagestudio_1-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-I#gfx-conv-imagestudio_1-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown |
 | Imagine v3.0 (1994)(Impulse) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Imagine v3.0 (1994)(Impulse)(NTSC) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| Imagine v3.0 (1994)(Impulse)(PAL) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
+| Imagine v3.0 (1994)(Impulse)(PAL) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | Imagine v3.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown |
 | Imagine v3.1 Update | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown |
 | Imagine v3.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown |
