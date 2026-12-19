@@ -164,7 +164,7 @@
 | [Powder](http://www.whdload.de/games/Powder.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-P#whdload-de-games-powder-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | Power Player v4.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [PowerCache](http://aminet.net/disk/cache/PowerCache.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
-| PowerCache v37.104 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| PowerCache v37.104 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PowerCache-ff910](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff910/PowerCache.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [PowerCrawler](http://aminet.net/gfx/misc/PowerCrawler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 1.31 |
 | [PowerData-ff801](https://ftp.funet.fi/pub/amiga/fish/801-900/ff801/PowerData.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
