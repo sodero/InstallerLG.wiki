@@ -812,6 +812,10 @@ AGA-Morph-V2.2/Install, InstallerLG ddd9643. The only differences are icons for 
 
 AGA-Morph-V2.2/Install, InstallerLG 236e30a. Both end alike with nothing installed.
 
+### <a name="misc-misc-agasoftware2_3-pretend"></a>AGASoftware2_3 · Pretend
+
+gblanker/Install, InstallerLG 236e30a. Both end alike with nothing installed.
+
 ### <a name="text-hyper-agprefs-update"></a>AGPrefs · Update
 
 AGPrefs/Install_AGPrefs, InstallerLG ddd9643. Both end alike with nothing installed.
