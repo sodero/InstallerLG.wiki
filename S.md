@@ -140,7 +140,7 @@
 | [ScummVM_ECS_030](http://aminet.net/game/misc/ScummVM_ECS_030.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 1.6.0.06 |
 | [SDL 2](https://www.morphos-storage.net/?id=1715242) | Unknown | Unknown | PASS<sup>[*](Notes-S#morphos-storage-net-id-1715242-average)</sup><br><sub>2023-01-28</sub> | Unknown | Unknown |
 | [Search1.2PL](http://aminet.net/util/cli/Search1.2PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-cli-search1-2pl-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-S#util-cli-search1-2pl-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
-| [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 0.8.2.3 |
+| [SearchGuide](http://aminet.net/text/hyper/SearchGuide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-S#text-hyper-searchguide-average)</sup><br><sub>2026-12-19</sub> | Unknown | 0.8.2.3 |
 | Secal v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [SecondSpin_Ins](http://aminet.net/mus/misc/SecondSpin_Ins.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.00 |
 | [Sensei](http://aminet.net/driver/other/Sensei.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 1.6 |
