@@ -2122,6 +2122,10 @@ AWEBmailtoYAM/Install, InstallerLG 43e727d. Both end alike with nothing installe
 
 AWEBmailtoYAM/Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-www-awebmailtoyam-explorative"></a>AWEBmailtoYAM · Explorative
+
+AWEBmailtoYAM/Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-www-aweb2miami-novice"></a>AWeb2Miami · Novice
 
 Install-Aweb2Miami, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
