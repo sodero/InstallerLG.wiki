@@ -488,6 +488,10 @@ Install Real 3D Demo, InstallerLG d20775f. Both Installers stop at the same poin
 
 MicroDot 1.6/MicroDot-Install/Install-MicroDot, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:MicroDot/Rexx/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B Work:MicroDot/Rexx.info (2811 bytes ----rwed); only in A Work:MicroDot/Rexx/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="misc-amag-am9412_6-average"></a>AM9412_6 · Average
+
+MicroDot 1.6/MicroDot-Install/Install-MicroDot, InstallerLG d130bf7. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="misc-amag-am9412_6-expert"></a>AM9412_6 · Expert
 
 MicroDot 1.6/MicroDot-Install/Install-MicroDot, InstallerLG c7cbab5. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
