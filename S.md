@@ -282,7 +282,7 @@
 | Storm C v1.1 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Storm C v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | Storm C v3.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#dev-c-stormc2_0-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 2.0 |
+| [StormC2_0](http://aminet.net/dev/c/StormC2_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#dev-c-stormc2_0-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.0 |
 | [StormC_Demo1_1](http://aminet.net/dev/c/StormC_Demo1_1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#dev-c-stormc_demo1_1-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.1 |
 | [StormC_FastLib](http://aminet.net/dev/c/StormC_FastLib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#dev-c-stormc_fastlib-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 42.10 beta (20.03.1997) |
 | [StormC_TWiMUIL](http://aminet.net/dev/c/StormC_TWiMUIL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#dev-c-stormc_twimuil-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.1 |
