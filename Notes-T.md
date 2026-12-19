@@ -510,6 +510,10 @@ Install-TypeSmith, InstallerLG d20775f. Both Installers stop at the same point a
 
 Install-TypeSmith, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating its destination drawer, the script asks with (askdisk) for its program disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="typesmith-v2-5b-1995-10-relog-hd-novice"></a>TypeSmith v2.5b 1995-10 Relog HD · Novice
+
+Install-TypeSmith, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating its destination drawer, the script asks with (askdisk) for its program disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="comm-bbs-tyxx-novice"></a>TyxX · Novice
 
 TyxX1_1/Installation, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:TyxX" in line 26.".
