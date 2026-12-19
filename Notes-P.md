@@ -132,6 +132,10 @@ CompanionUpd/Update_Companion, InstallerLG d20775f. Both end alike with nothing 
 
 Companion_Release/InstallMe, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmigaScreen.gio" in line 128.".
 
+### <a name="gfx-edit-pgs_comp-average"></a>PGS_Comp · Average
+
+Companion_Release/InstallMe, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmigaScreen.gio" in line 128.".
+
 ### <a name="comm-amiex-plog-novice"></a>PLog · Novice
 
 PLog/AmiTCP-Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PLogStart" in line 47.".

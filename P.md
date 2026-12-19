@@ -40,7 +40,7 @@
 | [PGS3ID1](http://aminet.net/text/dtp/PGS3ID1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3id1-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs3id1-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PGSUniFilter22](http://aminet.net/text/dtp/PGSUniFilter22.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgsunifilter22-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2.2LE |
 | [PGS_CompUpd](http://aminet.net/gfx/edit/PGS_CompUpd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-pgs_compupd-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-P#gfx-edit-pgs_compupd-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-pgs_comp-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [PGS_Comp](http://aminet.net/gfx/edit/PGS_Comp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-edit-pgs_comp-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#gfx-edit-pgs_comp-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | PLATOTerm v0.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PLog](http://aminet.net/comm/amiex/PLog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#comm-amiex-plog-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-15</sub> | Unknown | Unknown |
 | [PMBS22dm](http://aminet.net/comm/bbs/PMBS22dm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
