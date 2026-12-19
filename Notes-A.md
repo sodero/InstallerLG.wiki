@@ -2942,6 +2942,10 @@ AmTalk-23/Install_AmTalk-2, InstallerLG d20775f. Both end alike with nothing ins
 
 AmTelnet-II-24/Install_AmTelnet, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 316.".
 
+### <a name="comm-tcp-amtelnet-expert"></a>amtelnet · Expert
+
+AmTelnet-II-24/Install_AmTelnet, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 316.".
+
 ### <a name="misc-emu-anescgfx-average"></a>anescgfx · Average
 
 anescgfx/ANESCGFX.install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
