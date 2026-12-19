@@ -228,6 +228,10 @@ Update STFax, InstallerLG d20775f. Both end alike with nothing installed.
 
 Update STFax, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="comm-misc-stfax3036upd-average"></a>STFax3036Upd · Average
+
+Update STFax, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-misc-stfax3036bupd-novice"></a>STFax3036bUpd · Novice
 
 Update STFax, InstallerLG 75ed5d2. Both end alike with nothing installed.
