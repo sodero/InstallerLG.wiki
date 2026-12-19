@@ -26,7 +26,7 @@
 | [VersionHandler](http://aminet.net/dev/misc/VersionHandler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | 1.1 |
 | Vertex v2.01.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [Vertex2.0_Demo](http://aminet.net/gfx/3d/Vertex2.0_Demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#gfx-3d-vertex2-0_demo-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | Unknown |
-| [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.110 |
+| [ViNCEd](http://aminet.net/util/shell/ViNCEd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.110 |
 | [ViNCUpdate](http://aminet.net/util/shell/ViNCUpdate.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.69.1 |
 | [Viaduct_FR](http://aminet.net/misc/emu/Viaduct_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.5 |
 | Video Backup System v3.0 (1994-09-07)(Lyppens Software Productions)(PAL) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
