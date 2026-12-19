@@ -300,7 +300,7 @@
 | [StormMesa_Demos568K](http://aminet.net/util/libs/StormMesa_Demos568K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#util-libs-stormmesa_demos568k-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [StormMesa_Demos5PPC](http://aminet.net/util/libs/StormMesa_Demos5PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-stormmesa_demos5ppc-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [StormMesa_Demos668K](http://aminet.net/util/libs/StormMesa_Demos668K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#util-libs-stormmesa_demos668k-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [StormMesa_Demos6PPC](http://aminet.net/util/libs/StormMesa_Demos6PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [StormMesa_Demos6PPC](http://aminet.net/util/libs/StormMesa_Demos6PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#util-libs-stormmesa_demos6ppc-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [StormMesa_Libs68K](http://aminet.net/util/libs/StormMesa_Libs68K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.1 |
 | [StormMesa_LibsPPC](http://aminet.net/util/libs/StormMesa_LibsPPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.1 |
 | [StrategoPrefs](http://aminet.net/game/board/StrategoPrefs.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-board-strategoprefs-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.9 |
