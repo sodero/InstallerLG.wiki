@@ -668,6 +668,10 @@ MUI-AFS-UndeleteV1.6/Installation-Script, InstallerLG c7cbab5. The only differen
 
 MUI-AFS-UndeleteV1.6/Installation-Script, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Explore Dir/MUI AFS-UndeleteV1.6/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Explore Dir/MUI AFS-UndeleteV1.6/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="disk-salv-afsundele1-6-update"></a>AFSUndele1.6 · Update
+
+MUI-AFS-UndeleteV1.6/Installation-Script, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-afile_v403-explorative"></a>AFile_v403 · Explorative
 
 AFile/InstallAFile, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
