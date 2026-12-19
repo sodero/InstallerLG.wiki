@@ -422,6 +422,10 @@ TurboTop/TurboTop_Install, InstallerLG d20775f. Both end alike with nothing inst
 
 INSTALL-MaxonTWIST-HD, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MuchMore" in line 167.".
 
+### <a name="twist-v1-10-average"></a>Twist v1.10 · Average
+
+INSTALL-MaxonTWIST-HD, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MuchMore" in line 167.".
+
 ### <a name="twist2-v2-11-novice"></a>Twist2 v2.11 · Novice
 
 Install-Twist, InstallerLG c1dbe55. Commodore's Installer 44.10 stops at line 20, "SET: Can't change a reserved name": a (set) of MEDIA, the name of a procedure of the script; it runs the script's onerror and changes nothing. InstallerLG goes on; at Novice the serial number question gives an empty answer, which the script's check rejects, so it asks again until the run timed out. Counted as PASS (the user's decision, 2026-12-16).
