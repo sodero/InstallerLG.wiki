@@ -556,6 +556,10 @@ Was FAIL (2020-07-30): InstallerLG then refused a (choices) embedded in (prompt)
 
 GPatch/ExampleScripts/UpdateMyProgram.installer, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="util-misc-gpatch-average"></a>gpatch · Average
+
+GPatch/ExampleScripts/UpdateMyProgram.installer, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="gqview-novice"></a>gqview · Novice
 
 GQview-2.1.5r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
