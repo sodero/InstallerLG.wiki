@@ -162,7 +162,7 @@
 | [MailArchiv38_3](http://aminet.net/comm/mail/MailArchiv38_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-M#comm-mail-mailarchiv38_3-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MailDemon4_11](http://aminet.net/comm/mail/MailDemon4_11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mail-maildemon4_11-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [MailFilter](http://aminet.net/comm/misc/MailFilter.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-24</sub> | Unknown | 1.31 |
-| [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
+| [MailFilter_114](http://aminet.net/comm/misc/MailFilter_114.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-M#comm-misc-mailfilter_114-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MailWatch](http://aminet.net/comm/mail/MailWatch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | Unknown |
 | [Mailchk](http://aminet.net/comm/net/Mailchk.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | 2.01 |
 | MainActor Broadcast v1.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
