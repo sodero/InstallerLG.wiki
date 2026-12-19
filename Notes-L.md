@@ -88,6 +88,10 @@ LW4UP Install/Install-LW4UP, InstallerLG 7c4dce4. Both end alike with nothing in
 
 LW4UP Install/Install-LW4UP, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-3d-lw4up-expert"></a>LW4UP · Expert
+
+LW4UP Install/Install-LW4UP, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-tex-latex-hilfe-novice"></a>LaTeX-Hilfe · Novice
 
 LaTeX-Hilfe/Install-LaTeX-Hilfe, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TEX:help" in line 39.".
