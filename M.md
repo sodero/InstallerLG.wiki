@@ -68,7 +68,7 @@
 | [MEDUtils1_24](http://aminet.net/mus/misc/MEDUtils1_24.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | release 1.231 including MEDPlay |
 | [MEDUtils](http://aminet.net/mus/misc/MEDUtils.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-24</sub> | Unknown | release 1.3 including MEDPlay 2. |
 | [MIDIMaestro](http://aminet.net/mus/midi/MIDIMaestro.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown |
-| [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mail-mimehandlerii-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 1.0 |
+| [MIMEhandlerII](http://aminet.net/comm/mail/MIMEhandlerII.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mail-mimehandlerii-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-M#comm-mail-mimehandlerii-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [MIOHandler](http://aminet.net/util/misc/MIOHandler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
 | [ML-Support](http://aminet.net/comm/mail/ML-Support.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-mail-ml-support-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [MLogBook](http://aminet.net/comm/misc/MLogBook.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 0.70beta |
