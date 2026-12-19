@@ -457,7 +457,7 @@
 | [strange68K](http://aminet.net/comm/www/strange68K.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.23 (8.3.2008) |
 | [strangeMOS](http://aminet.net/comm/www/strangeMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.23 (8.3.2008) |
 | [streamer](http://aminet.net/comm/www/streamer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.13 |
-| [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 52.2 |
+| [streplay_lib](http://aminet.net/util/libs/streplay_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 52.2 |
 | [sundtype](http://aminet.net/util/dtype/sundtype.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | [supermanppc](http://aminet.net/text/misc/supermanppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | 2.0 |
 | [sv128e](http://aminet.net/dev/debug/sv128e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | Unknown | Unknown | Unknown |
