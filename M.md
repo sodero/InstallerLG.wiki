@@ -126,7 +126,7 @@
 | [MUIScrMode1_5](http://aminet.net/util/wb/MUIScrMode1_5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MUISearch1.3PL](http://aminet.net/util/wb/MUISearch1.3PL.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-muisearch1-3pl-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 1.0 |
 | [MUIVideo_236](http://aminet.net/biz/dbase/MUIVideo_236.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.36 |
-| [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
+| [MUIWBPatternFr](http://aminet.net/util/wb/MUIWBPatternFr.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MUIWBPattern](http://aminet.net/util/wb/MUIWBPattern.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | [MUIXAnim10](http://aminet.net/gfx/show/MUIXAnim10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
 | MUIbase-4.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#muibase-4-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
