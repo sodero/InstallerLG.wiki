@@ -998,6 +998,10 @@ Install-TuneUp3, InstallerLG d20775f. Both end alike with nothing installed. Com
 
 Pidgin-2.13.0r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="pidgin-average"></a>pidgin · Average
+
+Pidgin-2.13.0r2/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="pil-novice"></a>pil · Novice
 
 PIL/Install_PIL, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
