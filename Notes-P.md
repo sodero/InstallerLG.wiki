@@ -870,6 +870,10 @@ Install-TuneUp3, InstallerLG d20775f. Both end alike with nothing installed. Com
 
 3.0hUpdate/Install-PageStream3.0h, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-dtp-pgs3h1-average"></a>pgs3h1 · Average
+
+3.0hUpdate/Install-PageStream3.0h, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-dtp-pgs3h21-novice"></a>pgs3h21 · Novice
 
 3.0h2Update/Install-PageStream3.0h2, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
