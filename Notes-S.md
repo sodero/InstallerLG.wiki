@@ -1310,6 +1310,10 @@ install, InstallerLG d20775f. Both end alike with nothing installed.
 
 UXFormats/Install_UXFormats, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B pkg:UXFormats/svobjects (dir ----rwed); only in B pkg:UXFormats/svobjects/UtahRLE.svobject (24392 bytes ----rwed). Commodore's log ends with "DEST: String argument expected in line 47.". Cause: line 47 copies with (dest #svlibdir), but the script sets svlibdir (no #), so #svlibdir is never set. Commodore's Installer 43.3 stops there; InstallerLG takes the unset variable as "", the script's own drawer, and copies the 68020+ objects there. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="gfx-show-svouxformats-average"></a>svoUXFormats · Average
+
+UXFormats/Install_UXFormats, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "DEST: String argument expected in line 47." there too, and that cell is PASS by the user's decision (see its note): only in B pkg:UXFormats/svobjects (dir ----rwed); only in B pkg:UXFormats/svobjects/UtahRLE.svobject (24392 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="comm-mail-sylpheed-novice"></a>sylpheed · Novice
 
 Sylpheed-3.7.0/Install, InstallerLG 5f12afb. Both end alike with nothing installed.
