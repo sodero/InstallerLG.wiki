@@ -80,6 +80,10 @@ UcodeGlyphs4/Install-UcodeGlyphs4, InstallerLG 0092bb1. Both end alike with noth
 
 UcodeGlyphs5/Install-UcodeGlyphs5, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-show-ucodeglyphs5-average"></a>UcodeGlyphs5 · Average
+
+UcodeGlyphs5/Install-UcodeGlyphs5, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-show-ucodeglyphs6-novice"></a>UcodeGlyphs6 · Novice
 
 UcodeGlyphs6/Install-UcodeGlyphs6, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
