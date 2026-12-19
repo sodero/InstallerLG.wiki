@@ -77,7 +77,7 @@
 | PageStream 3 - Postscript Printer Drivers | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#pagestream-3-postscript-printer-drivers-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-P#pagestream-3-postscript-printer-drivers-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | PageStream 3 - TrueType Font Engine | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#pagestream-3-truetype-font-engine-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | PageStream 3 - WordsWorth Filter v1.0a | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#pagestream-3-wordsworth-filter-v1-0a-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-P#pagestream-3-wordsworth-filter-v1-0a-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| PageStream 3 v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
+| PageStream 3 v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | PageStream 3 v1.0a | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-P#pagestream-3-v1-0a-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | PageStream 3 v3.0h - Update Disk | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | PageStream 3 v3.0i | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
