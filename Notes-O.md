@@ -12,6 +12,10 @@ ONline_Check413/Install, InstallerLG d20775f. Both end alike with nothing instal
 
 OS4Emu/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:S/user-startup (content 1326 -> 1326 bytes). Cause: only the case of the name of the block the script adds to S:User-Startup differs: Commodore's Installer 43.3 writes ;BEGIN OS4EMU, InstallerLG ;BEGIN OS4Emu. The script's (startup) has no name; InstallerLG takes the application name, and 43.3 takes a value one of the statement's options leaves behind (here the (help) text; with other options it stops with an error instead). Commodore finds such a block again without regard to case. Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="misc-emu-os4emu-average"></a>OS4Emu · Average
+
+OS4Emu/Install, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:S/user-startup (content 946 -> 946 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="oberon-v3-2-syntax"></a>Oberon v3.2 · Syntax
 
 Install-Oberon lines 15-21: one (set) of several names and values, with a stray character after its first name, so the names and values are out of step and a value stands where a name must be; InstallerLG rejects the statement (it reports line 21). Commodore's Installer 44.10 stops at the same statement when run ("SET: Symbol name expected in line 16", the test machine). Neither installer can run the script; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-14).
