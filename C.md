@@ -281,7 +281,7 @@
 | [clamiga](http://aminet.net/dev/lang/clamiga.lha) | Unknown<br><sub>2026-12-18</sub> | N/A<sup>[*](Notes-C#dev-lang-clamiga-novice)</sup> | Unknown | Unknown | 0.11.0 |
 | [classaction](http://aminet.net/util/wb/classaction.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-classaction-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | 4.40 |
 | claws-mail | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
-| [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dtype-clidt_39-4-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-C#util-dtype-clidt_39-4-average)</sup><br><sub>2026-12-16</sub> | Unknown | 39.4 |
+| [clidt_39.4](http://aminet.net/util/dtype/clidt_39.4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dtype-clidt_39-4-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-C#util-dtype-clidt_39-4-average)</sup><br><sub>2026-12-16</sub> | FAIL<sup>[*](Notes-C#util-dtype-clidt_39-4-expert)</sup><br><sub>2026-12-19</sub> | 39.4 |
 | [clipboard](http://aminet.net/util/dopus/clipboard.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-dopus-clipboard-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-C#util-dopus-clipboard-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [clipper](http://aminet.net/util/wb/clipper.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-19</sub> | Unknown | 5.6 (09/04/2000) |
 | [cmdlst11](http://aminet.net/util/cdity/cmdlst11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
