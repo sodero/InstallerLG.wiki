@@ -118,7 +118,7 @@
 | [Scatterbrain11](http://aminet.net/biz/dbase/Scatterbrain11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-16</sub> | Unknown | Unknown |
 | [Scene-Handler](http://aminet.net/gfx/conv/Scene-Handler.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0.0 |
 | [Sched120](http://aminet.net/biz/misc/Sched120.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-18</sub> | Unknown | Unknown |
-| [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-strat-schlachtfeld-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 2 |
+| [Schlachtfeld](http://aminet.net/game/strat/Schlachtfeld.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#game-strat-schlachtfeld-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-S#game-strat-schlachtfeld-average)</sup><br><sub>2026-12-19</sub> | Unknown | 2 |
 | Schreibmaschine v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [Scion508](http://aminet.net/biz/dbase/Scion508.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#biz-dbase-scion508-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | 5.08 |
 | [ScionDT](http://aminet.net/util/dtype/ScionDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 39.2 |
