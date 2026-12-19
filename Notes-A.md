@@ -3084,6 +3084,10 @@ Part 3 of 3, aweb-3.5.08-plugins-src-bin/plugins/png/Install: PASS. aweb-3.5.08-
 
 AWeb_APL/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "iso-8859-1.charset" in line 276.".
 
+### <a name="comm-www-aweb3-5-09_68k_20070721-expert"></a>aweb3.5.09_68k_20070721 · Expert
+
+AWeb_APL/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "iso-8859-1.charset" in line 276.".
+
 ### <a name="comm-www-aweb_os4-novice"></a>aweb_os4 · Novice
 
 AWebPPC/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
