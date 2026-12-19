@@ -850,6 +850,10 @@ Startmenu/Startmenu.install, InstallerLG 7c4dce4. Both Installers stop at the sa
 
 StartupControl_V2.33/Install english, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "StartupControl_eng.guide" in line 59.".
 
+### <a name="util-boot-startupctrl233-average"></a>StartupCtrl233 · Average
+
+StartupControl_V2.33/Install english, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "StartupControl_eng.guide" in line 59.".
+
 ### <a name="util-wb-startupmngr12-novice"></a>StartupMngr12 · Novice
 
 StartupManager12/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
