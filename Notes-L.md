@@ -316,6 +316,10 @@ LumiWeather/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
 LumiZip/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-edit-luminus10-expert"></a>Luminus10 · Expert
+
+Luminus/Install_Luminus, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-cdity-lupa-novice"></a>Lupa · Novice
 
 Lupa-1.1.12/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/Lupa.vol/Lupa-7CD67D76.idx (content 252 -> 252 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.idx (content 1092 -> 1196 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.sdx (content 26068 -> 26580 bytes); only in B System:WBStartup/Lupa.vol/Share-DCEBBB18.stm (180224 bytes ----rwed); changed System:WBStartup/Lupa.vol/System-0031986A.idx (content 21040 -> 21040 bytes). Cause: the only differences are Lupa's own index files in SYS:WBStartup/Lupa.vol, which Lupa writes while it runs (the script installs it into SYS:WBStartup, and its help says the indexes are kept there), not files the script installs, so not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
