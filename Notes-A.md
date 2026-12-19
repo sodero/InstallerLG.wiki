@@ -194,7 +194,7 @@ aemail230/Install_AEMail, InstallerLG d130bf7. Both Installers stop at the same 
 
 ### <a name="comm-mail-aemail230-average"></a>AEMail230 · Average
 
-aemail230/Install_AEMail, InstallerLG d130bf7. Both Installers stop at the same point and leave the same disk (the same 74 changes): both stay on the page that copies T:AEMfiles/AEMail.info to Work:AEMail until the time limit, with FS-UAE 3.0.5 and 3.2.35 alike. A lead, not checked: at Novice the icon's name comes from an askstring whose default, aem-iconname-dflt, is set only in the user configuration, so the copy may run with newname ".info". PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+aemail230/Install_AEMail, InstallerLG d108431. Both Installers stop at the same point and leave the same disk (the same 74 changes): both answer "Do you want to configure now?" with the script's default, "Yes, Configure Now", and then ask for the POP server, login name and the rest with empty answers, show "Is the following information correct for user AEMail_User_1?" with every field empty, and on the default "No, Enter Again" ask again, until the time limit. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
 ### <a name="dev-basic-aep-syntax"></a>AEP · Syntax
 
