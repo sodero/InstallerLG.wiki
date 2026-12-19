@@ -1590,6 +1590,10 @@ Nothing to install: a Common Lisp package without an installer script (the synta
 
 AmosKittens/Install, InstallerLG 43e727d. The script copies into Work:progs, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "amoskittens" in line 178.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:progs (dir ----rwed); only in B Work:progs/amoskittens (dir ----rwed); only in B Work:progs/amoskittens.info (2811 bytes ----rwed); only in B Work:progs/amoskittens/amoskittens (4421773 bytes ----rwed); only in B Work:progs/amoskittens/amoskittens.info (17420 bytes ----rw-d); only in B Work:progs/amoskittens/docs (dir ----rwed); only in B Work:progs/amoskittens/docs.info (2811 bytes ----rwed); only in B Work:progs/amoskittens/docs/commands.txt (7445 bytes ----rwed); only in B Work:progs/amoskittens/docs/commands.txt.info (11712 bytes ----rw-d); only in B Work:progs/amoskittens/docs/commandsAmal.txt (1499 bytes ----rwed); and 20 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="amoskittens-average"></a>amoskittens · Average
+
+AmosKittens/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="amoskittens-expert"></a>amoskittens · Expert
 
 AmosKittens/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
