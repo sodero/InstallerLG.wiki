@@ -60,6 +60,10 @@ QuickDOS/Installation, InstallerLG d20775f. The only differences are icons for a
 
 QuickFile/Installation, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="biz-dbase-quickfile_3-27-average"></a>QuickFile_3.27 · Average
+
+QuickFile/Installation, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-qdt-novice"></a>qdt · Novice
 
 qtdtimage/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "libqdt.so" in line 19.".
