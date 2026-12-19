@@ -1410,6 +1410,10 @@ Spidersoft_Utilities/Install_Utils, InstallerLG d20775f. Both end alike with not
 
 StarDict-3.0.0r3/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="stardict-average"></a>stardict · Average
+
+StarDict-3.0.0r3/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="stardockbig-novice"></a>stardockbig · Novice
 
 Theme Installer, InstallerLG 43e727d. Both end alike with nothing installed.
