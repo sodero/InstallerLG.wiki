@@ -1,6 +1,6 @@
 | Installer | Syntax            | Novice               | Average | Expert  | Version |
 | :-------  | :---------------- | :------------------- | :------ | :------ | :------ |
-| [CA36](http://aminet.net/util/wb/CA36.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#util-wb-ca36-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [CA36](http://aminet.net/util/wb/CA36.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#util-wb-ca36-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-C#util-wb-ca36-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | [CASCADEv1_0e](http://aminet.net/util/dir/CASCADEv1_0e.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [CASrc](http://aminet.net/util/wb/CASrc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#util-wb-casrc-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [CA_Deutsch](http://aminet.net/util/wb/CA_Deutsch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#util-wb-ca_deutsch-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#util-wb-ca_deutsch-average)</sup><br><sub>2026-12-16</sub> | Unknown | 3.61 |
