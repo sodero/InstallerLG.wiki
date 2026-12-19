@@ -720,6 +720,10 @@ DateLib/Lib-Install, InstallerLG d20775f. Both end alike and leave the same resu
 
 Date&Time Install/Installation/Installconduit.script, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "conduits/date&time.conduit" in line 145.".
 
+### <a name="comm-misc-date_time-expert"></a>Date_Time · Expert
+
+Date&Time Install/Installation/Installconduit.script, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "conduits/date&time.conduit" in line 145.".
+
 ### <a name="comm-bbs-daydreambbs-novice"></a>DayDreamBBS · Novice
 
 DayDream/InstallDD, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed pkg:DayDream/Data/UserBase.DAT (content 300 -> 300 bytes). Cause: the only difference is pkg:DayDream/Data/UserBase.DAT, which the BBS itself writes: the script starts it at line 145 ("DayDream:DayDream n1 lc"). Not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
