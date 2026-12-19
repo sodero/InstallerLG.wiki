@@ -132,6 +132,10 @@ xad/Install, InstallerLG 65fa058. The only differences are icons for a (copyfile
 
 XAreaFix/install-XAreaFix, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "XConfig:XAreaFix" in line 3.".
 
+### <a name="comm-xeno-xaf-average"></a>xaf · Average
+
+XAreaFix/install-XAreaFix, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "XConfig:XAreaFix" in line 3.".
+
 ### <a name="comm-xeno-xareafix-novice"></a>xareafix · Novice
 
 XAreaFix/install-XAreaFix, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "XConfig:XAreaFix" in line 3.".
