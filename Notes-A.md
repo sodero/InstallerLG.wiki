@@ -1748,6 +1748,10 @@ Install ASM-One V1.29, InstallerLG ddd9643. Both end alike with nothing installe
 
 Install ASM-One V1.29, InstallerLG 7128ffa. Both end alike with nothing installed.
 
+### <a name="game-think-asokoban24-update"></a>ASokoban24 · Update
+
+ASokoban2.4/Install, InstallerLG 7128ffa. Both end alike with nothing installed.
+
 ### <a name="text-misc-aspellgui-novice"></a>ASpellGUI · Novice
 
 ASpellGUI/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Data:Docs/" in line 16.".
