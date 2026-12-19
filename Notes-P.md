@@ -830,6 +830,10 @@ camd-dist/Install, InstallerLG 43e727d. Both end alike with nothing installed. C
 
 Install-TuneUp3, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-dtp-pgs32tu3-average"></a>pgs32tu3 · Average
+
+Install-TuneUp3, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-dtp-pgs33a_33-novice"></a>pgs33a_33 · Novice
 
 3.3a/Install-3.3a, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
