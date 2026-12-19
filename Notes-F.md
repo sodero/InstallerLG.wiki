@@ -942,7 +942,7 @@ HDInstall, InstallerLG d20775f. Commodore's Installer ran the script with line 9
 
 ### <a name="final-writer-v2-b-average"></a>Final Writer v2.B · Average
 
-HDInstall, InstallerLG d20775f. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+HDInstall, InstallerLG d108431. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
 ### <a name="util-wb-finalexe-novice"></a>FinalExe · Novice
 
