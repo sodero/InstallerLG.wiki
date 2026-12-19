@@ -48,6 +48,10 @@ UMS/UMS-Install, InstallerLG d20775f. Both end alike and leave the same results.
 
 UMS/UMS-Install, InstallerLG 994aa38. Both end alike and leave the same results.
 
+### <a name="comm-ums-ums11_9_beta-average"></a>UMS11_9_beta · Average
+
+UMS/UMS-Install, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="text-show-ucodeglyphpak1-novice"></a>UcodeGlyphPak1 · Novice
 
 Ucode_GlyphPack1/Install-GlyphPack1, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
