@@ -188,6 +188,10 @@ ST25-Patch/Install-Patch, InstallerLG d20775f. Both end alike with nothing insta
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 90.".
 
+### <a name="stfax-professional-v3-1-average"></a>STFax Professional v3.1 · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 90.".
+
 ### <a name="comm-misc-stfax3032bupd-novice"></a>STFax3032bUpd · Novice
 
 Update STFax, InstallerLG 75ed5d2. Both end alike with nothing installed.
