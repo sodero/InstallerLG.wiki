@@ -446,7 +446,7 @@ TCP-IP-Master.dir/Install_Master_D, InstallerLG d6bb9f9. PASS by design. With no
 
 ### <a name="comm-tcp-master1_772-average"></a>Master1_772 · Average
 
-TCP-IP-Master.dir/Install_Master_D, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed pkg:TCP-IP-Master.dir/TCP-IP-Master.info (content 4009 -> 3252 bytes); only in B pkg:TCP-IP-Master.dir/TCP-IP-Master1.771 (41400 bytes ----rwed); only in B pkg:TCP-IP-Master.dir/TCP-IP-Master1.771.info (4009 bytes ----rwed).
+TCP-IP-Master.dir/Install_Master_D, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed pkg:TCP-IP-Master.dir/TCP-IP-Master.info (content 4009 -> 3252 bytes); only in B pkg:TCP-IP-Master.dir/TCP-IP-Master1.771 (41400 bytes ----rwed); only in B pkg:TCP-IP-Master.dir/TCP-IP-Master1.771.info (4009 bytes ----rwed). Cause, as at Novice: a variable the script never sets; Commodore's Installer 44.10 stops there, InstallerLG takes it as empty and installs, the same files as at Novice. Counted as PASS: the unset-variable rule (2026-12-08/12/13), carried from Novice (#104) (issue #108).
 
 ### <a name="masteriso-v1-26-average"></a>MasterISO v1.26 · Average
 
