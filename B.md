@@ -44,7 +44,7 @@
 | [BeatBox2](http://aminet.net/mus/edit/BeatBox2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | v2.55 |
 | [BeatBoxUPD](http://aminet.net/mus/edit/BeatBoxUPD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | v2.55 |
 | [BeatIt2](http://aminet.net/util/time/BeatIt2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| BeeBase-1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#beebase-1-0-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-B#beebase-1-0-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
+| BeeBase-1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#beebase-1-0-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-B#beebase-1-0-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-B#beebase-1-0-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | [BeeBase-1.2](http://aminet.net/biz/dbase/BeeBase-1.2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-B#biz-dbase-beebase-1-2-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-B#biz-dbase-beebase-1-2-average)</sup><br><sub>2026-12-16</sub> | Unknown | 1.2 |
 | [Bekuna](http://aminet.net/util/boot/Bekuna.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-09</sub> | Unknown | 2.1.3 |
 | [BenchTrash](http://aminet.net/util/wb/BenchTrash.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.80 |
