@@ -156,6 +156,10 @@ SN_UoM/Install_UoM, InstallerLG 75ed5d2. Both end alike with nothing installed. 
 
 superplay-lib/Install_Libs.script, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
 
+### <a name="mus-play-splaylib31-average"></a>SPlayLib31 · Average
+
+superplay-lib/Install_Libs.script, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
+
 ### <a name="driver-print-st210-novice"></a>ST210 · Novice
 
 Studio_Update_V2.10b/Install-StudioUpdate, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StudioDisk_1:lx" in line 179.".
