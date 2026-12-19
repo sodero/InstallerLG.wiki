@@ -1981,3 +1981,7 @@ MySFXToolbar/Install_MySFXToolbar, InstallerLG 236e30a. Both end alike with noth
 ### <a name="util-cli-mykinf-novice"></a>mykinf · Novice
 
 inf25/Install Inf, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 70.".
+
+### <a name="util-cli-mykinf-expert"></a>mykinf · Expert
+
+inf25/Install Inf, InstallerLG 236e30a. Both end alike and leave the same results. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 70.". The rig cancelled the request for volume "man" in InstallerLG's run.
