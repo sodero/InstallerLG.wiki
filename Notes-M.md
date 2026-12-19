@@ -1066,6 +1066,10 @@ MUIPrefsBS/install, InstallerLG d20775f. The only differences are icons for a (c
 
 MQwkID/Install_MQwkID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:MQwkID" in line 16.".
 
+### <a name="comm-mebbs-mqwkid100-average"></a>mqwkid100 · Average
+
+MQwkID/Install_MQwkID, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:MQwkID" in line 16.".
+
 ### <a name="game-misc-mris1_1-novice"></a>mris1_1 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:mris/mris.info (content 1087 -> 1087 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
