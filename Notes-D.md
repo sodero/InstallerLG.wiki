@@ -1224,6 +1224,10 @@ Dune_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with nothing
 
 Dune_Greek/Install_Translation, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="game-patch-dune_greek-expert"></a>Dune_Greek · Expert
+
+Dune_Greek/Install_Translation, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="text-misc-dutch-novice"></a>Dutch · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
