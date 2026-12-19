@@ -1802,6 +1802,10 @@ Install-AXsh, InstallerLG d20775f. The only differences are icons for a (copyfil
 
 AZap/InstallAZap, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="disk-moni-azap_v240-expert"></a>AZap_v240 · Expert
+
+AZap/InstallAZap, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="game-think-a_sweeper_1-05-novice"></a>A_Sweeper_1.05 · Novice
 
 A_SweepDir_1.05/A_Sweeper_Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "HD1:A_Sweeper" in line 60.".
