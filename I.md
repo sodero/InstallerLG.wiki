@@ -155,7 +155,7 @@
 | [InstallerLG.x86_64-aros](http://aminet.net/util/sys/InstallerLG.x86_64-aros.lha) | PASS<br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-I#util-sys-installerlg-x86_64-aros-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-I#util-sys-installerlg-x86_64-aros-average)</sup><br><sub>2026-12-18</sub> | Unknown | 1.0.6 |
 | [InstallerNG](http://aminet.net/util/sys/InstallerNG.lha) | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-I#util-sys-installerng-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-I#util-sys-installerng-average)</sup><br><sub>2026-12-18</sub> | Unknown | 1.5 pre, Feb 20, 2001 |
 | [InstallerTools](http://aminet.net/util/misc/InstallerTools.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 37.2 |
-| [Installer](http://aminet.net/util/misc/Installer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | 43.3 |
+| [Installer](http://aminet.net/util/misc/Installer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 43.3 |
 | [Installer](http://aminet.net/util/sys/Installer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-18</sub> | Unknown | 1.37 |
 | InterBase Pro | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#interbase-pro-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-I#interbase-pro-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
 | InterBase v1.02 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#interbase-v1-02-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-I#interbase-v1-02-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
