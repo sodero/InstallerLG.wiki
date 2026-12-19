@@ -1058,6 +1058,10 @@ SystemPrefs/Install, InstallerLG d20775f. The only differences are icons for a (
 
 sFilter/install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "C4D:sFilter" in line 113.".
 
+### <a name="gfx-edit-sfilter-average"></a>sFilter · Average
+
+sFilter/install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "C4D:sFilter" in line 113.".
+
 ### <a name="dev-c-sc655pch-novice"></a>sc655pch · Novice
 
 Install_6.55_Patch, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SASC_6.50_Disk_1:makegst" in line 25.".
