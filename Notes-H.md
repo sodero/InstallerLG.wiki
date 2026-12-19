@@ -80,6 +80,10 @@ HYDRA/Install, InstallerLG 0092bb1. Both end alike and leave the same results. C
 
 HYDRA/Install, InstallerLG c7cbab5. Both end alike and leave the same results.
 
+### <a name="comm-maxs-hmax200e-expert"></a>HMAX200e · Expert
+
+HYDRA/Install, InstallerLG d130bf7. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.".
+
 ### <a name="game-hint-hp-cheat-novice"></a>HP-Cheat · Novice
 
 HP-Cheat, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SD" in line 54.".
