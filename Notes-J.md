@@ -48,6 +48,10 @@ JamesPond2Install/Install, InstallerLG 3705439. Cannot be compared on the rig: a
 
 JamesPond2Install/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="whdload-de-games-jamespond2-expert"></a>JamesPond2 · Expert
+
+JamesPond2Install/Install, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="disk-cdrom-jukebox-ext-average"></a>JukeBox-Ext · Average
 
 JukeBox-Extensions/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
