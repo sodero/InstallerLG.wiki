@@ -433,7 +433,7 @@
 | [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#mus-play-soundmonplay-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3.0 |
 | [spatch.i386-aros](http://aminet.net/dev/misc/spatch.i386-aros.lha) | PASS<sup>[*](Notes-S#dev-misc-spatch-i386-aros-syntax)</sup><br><sub>2026-12-13</sub> | N/A<sup>[*](Notes-S#dev-misc-spatch-i386-aros-novice)</sup> | N/A | N/A | 6.51 rel 4 |
-| [sphere32](http://aminet.net/game/think/sphere32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 3.2 DEMO |
+| [sphere32](http://aminet.net/game/think/sphere32.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.2 DEMO |
 | [splayer_v1.9sebeta](http://aminet.net/mus/play/splayer_v1.9sebeta.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 1.9se |
 | [sprite_dt](http://aminet.net/util/dtype/sprite_dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | Unknown | Unknown | 2.4 |
 | [spyvsspyinstal](http://aminet.net/game/patch/spyvsspyinstal.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
