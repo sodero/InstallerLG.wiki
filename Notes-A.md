@@ -1220,6 +1220,10 @@ InstallerLG d108431. The seed set the script's two (askdir) defaults, empty in t
 
 Install_AGA, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="amospro-aga-extension-v1-00-build-312-pretend"></a>AMOSPro AGA Extension v1.00 build 312 · Pretend
+
+Install_AGA, InstallerLG 7128ffa. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-amag-ams9601_1b-average"></a>AMS9601_1b · Average
 
 DiskProtection/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
