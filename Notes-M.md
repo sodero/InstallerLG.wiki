@@ -520,6 +520,10 @@ MediaPoint_Install, InstallerLG d20775f. The only differences are icons for a (c
 
 MegaSearch1.01/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="disk-cdrom-megasearch101-average"></a>MegaSearch101 · Average
+
+MegaSearch1.01/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff908-megaview-novice"></a>MegaView-ff908 · Novice
 
 MegaView/Install MegaView, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
