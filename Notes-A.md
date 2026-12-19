@@ -1440,6 +1440,10 @@ APrint/Install_Eng, InstallerLG d20775f. The script copies into System:Libs/comp
 
 APrint/Install_Eng, InstallerLG ddd9643. The script copies into System:Libs/compressors, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "xpkENCO.library" in line 67.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/compressors (dir ----rwed); only in B System:Libs/compressors/xpkENCO.library (1216 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="biz-dbase-aprint3-2-update"></a>APrint3.2 · Update
+
+APrint/Install_Eng, InstallerLG 7128ffa. The script copies into System:Libs/compressors, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "xpkENCO.library" in line 67.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/compressors (dir ----rwed); only in B System:Libs/compressors/xpkENCO.library (1216 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="util-arc-archandler2_0c-novice"></a>ARCHandler2_0c · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Tools/ARCHandler.info (content 1360 -> 1360 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
