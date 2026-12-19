@@ -682,7 +682,7 @@ AMarquee/Install_AMarquee, InstallerLG d20775f. The only differences are icons f
 
 ### <a name="comm-net-amarquee50-explorative"></a>AMarquee50 · Explorative
 
-AMarquee/Install_AMarquee, InstallerLG d108431. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/AMARQUEED_MAXQUEUEDMESSAGES (content 1 -> 2 bytes); changed System:Prefs/Env-Archive/AMARQUEED_PINGRATE (content 1 -> 2 bytes); changed System:Prefs/Env-Archive/AMARQUEED_TOTALMAXCONN (content 10 -> 2 bytes); changed ENV:AMARQUEED_MAXQUEUEDMESSAGES (content 1 -> 2 bytes); changed ENV:AMARQUEED_PINGRATE (content 1 -> 2 bytes); changed ENV:AMARQUEED_TOTALMAXCONN (content 10 -> 2 bytes).
+AMarquee/Install_AMarquee, InstallerLG ddd9643. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/AMarquee.guide (209765 bytes ----rwed); only in B Work:Explore New/Sub/AMarquee.guide.info (1542 bytes ----rwed).
 
 ### <a name="comm-net-amarquee51-average"></a>AMarquee51 · Average
 
