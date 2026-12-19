@@ -220,6 +220,10 @@ AB3DTrainer/AB3DTrainer/Install_AB3DTrainer, InstallerLG 43e727d. Both end alike
 
 AB3DTrainer/AB3DTrainer/Install_AB3DTrainer, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="biz-dbase-abook_10upd-update"></a>ABook_10upd · Update
+
+Install, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-acdplay_16-explorative"></a>ACDPlay_16 · Explorative
 
 acdplay/Install-ACDPlay, InstallerLG d108431. Both end alike with nothing installed.
