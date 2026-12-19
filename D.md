@@ -238,7 +238,7 @@
 | [DisplayBeeeep](http://aminet.net/util/cli/DisplayBeeeep.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-07</sub> | PASS<sup>[*](Notes-D#util-cli-displaybeeeep-expert)</sup><br><sub>2026-12-19</sub> | 0.2 |
 | [DisplayBeep](http://aminet.net/util/cli/DisplayBeep.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 0.3 |
 | Distant Suns v4.2 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#distant-suns-v4-2-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
-| Distant Suns v5.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown |
+| Distant Suns v5.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | PASS<sup>[*](Notes-D#distant-suns-v5-0-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | [DoDIZv3_0](http://aminet.net/comm/misc/DoDIZv3_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 3.0 |
 | [DoDIZv3_0a_pch](http://aminet.net/comm/misc/DoDIZv3_0a_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-dodizv3_0a_pch-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-D#comm-misc-dodizv3_0a_pch-average)</sup><br><sub>2026-12-16</sub> | Unknown | 3.0a |
 | [DoDIZv3_0b_pch](http://aminet.net/comm/misc/DoDIZv3_0b_pch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-misc-dodizv3_0b_pch-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-D#comm-misc-dodizv3_0b_pch-average)</sup><br><sub>2026-12-16</sub> | Unknown | 3.0b |
