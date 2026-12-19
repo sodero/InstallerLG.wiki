@@ -4,6 +4,10 @@ Notes for the [I](I) table.
 
 IBrowse1.0-1.1-68000/Update-IBrowse, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at NOVICE the update script's (askdir) for an installed IBrowse takes its default Work:IBrowse, finds no IBrowse there and asks again in an endless (until) loop, its (message) saying so not being shown at NOVICE; Commodore's shows "Working on installation..." at 5%, InstallerLG's welcome page (5%) stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="comm-www-ibrowse1-0-1-1-68020-novice"></a>IBrowse1.0-1.1-68020 · Novice
+
+IBrowse1.0-1.1-68020/Update-IBrowse, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at NOVICE the update script's (askdir) for an installed IBrowse takes its default Work:IBrowse, finds no IBrowse there and asks again in an endless (until) loop, its (message) saying so not being shown at NOVICE; Commodore's shows "Working on installation..." at 5%, InstallerLG's welcome page (5%) stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="comm-www-ibrowse2-2pl-novice"></a>IBrowse2.2PL · Novice
 
 ibrowse2.2pl/Instalacja, InstallerLG 75ed5d2. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "IBrowse.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/IBrowse.catalog (26468 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
