@@ -159,7 +159,7 @@
 | [vgmstream_tnplug](http://aminet.net/mus/play/vgmstream_tnplug.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#mus-play-vgmstream_tnplug-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-V#mus-play-vgmstream_tnplug-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | [videotitler21](http://aminet.net/gfx/misc/videotitler21.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [viewfont](http://aminet.net/text/font/viewfont.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#text-font-viewfont-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown |
-| [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#text-edit-vim-bin-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 7.0 |
+| [vim-bin](http://aminet.net/text/edit/vim-bin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-V#text-edit-vim-bin-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-V#text-edit-vim-bin-average)</sup><br><sub>2026-12-19</sub> | Unknown | 7.0 |
 | [visual1.00](http://aminet.net/gfx/misc/visual1.00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [visual113](http://aminet.net/gfx/misc/visual113.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [visual](http://aminet.net/gfx/misc/visual.lha) | Unknown<br><sub>2026-12-18</sub> | Unknown | Unknown | Unknown | Unknown |
