@@ -574,7 +574,7 @@
 | [afind](http://aminet.net/util/misc/afind.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [ahelp](http://aminet.net/util/cli/ahelp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [ahiusr_4.18](http://aminet.net/driver/audio/ahiusr_4.18.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-A#driver-audio-ahiusr_4-18-average)</sup><br><sub>2026-12-16</sub> | Unknown | 4.18 |
-| [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | Unknown | 7.2 |
+| [ahxplay](http://aminet.net/mus/play/ahxplay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-20</sub> | PASS<br><sub>2026-12-19</sub> | 7.2 |
 | [aiffdt41](http://aminet.net/util/dtype/aiffdt41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [aiss46](http://aminet.net/util/misc/aiss46.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | 4.6 |
 | [akFAXX-dt](http://aminet.net/util/dtype/akFAXX-dt.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-dtype-akfaxx-dt-novice)</sup><br><sub>2026-12-12</sub> | PASS<sup>[*](Notes-A#util-dtype-akfaxx-dt-average)</sup><br><sub>2026-12-16</sub> | Unknown | 45.65 |
