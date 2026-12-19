@@ -1100,6 +1100,10 @@ FullPalette/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 FullPalette/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="util-wb-fullpalettehu-expert"></a>FullPaletteHU · Expert
+
+FullPalette/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FPPrefs" in line 241.".
+
 ### <a name="comm-irc-funfont2-3-novice"></a>FunFont2.3 · Novice
 
 funfont2.3/INSTALL, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "Amirc:" in line 33.".
