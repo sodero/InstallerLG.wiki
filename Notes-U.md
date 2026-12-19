@@ -208,6 +208,10 @@ User-Editor/INSTALL, InstallerLG d20775f. Commodore's Installer ran the script w
 
 UserID/Install_UserID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:UserID" in line 228.".
 
+### <a name="comm-mebbs-userid201-average"></a>userid201 · Average
+
+UserID/Install_UserID, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:UserID" in line 228.".
+
 ### <a name="game-role-utgv1-novice"></a>utgv1 · Novice
 
 UTGInstall, InstallerLG 65fa058. Commodore's Installer ran the script with line 165: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
