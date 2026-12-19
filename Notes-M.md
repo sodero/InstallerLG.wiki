@@ -860,6 +860,10 @@ MediaPoint_Install, InstallerLG d20775f. The only differences are icons for a (c
 
 MediaPoint_Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/.info; System:Libs/.info; Work:.info; RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed); only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-dir-megacd-expert"></a>MegaCD · Expert
+
+megacd_v1.2/Install_MegaCD, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="disk-cdrom-megasearch101-novice"></a>MegaSearch101 · Novice
 
 MegaSearch1.01/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
