@@ -334,7 +334,7 @@
 | [ds1r2](http://aminet.net/biz/dbase/ds1r2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#biz-dbase-ds1r2-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-D#biz-dbase-ds1r2-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [ds1r3](http://aminet.net/biz/dbase/ds1r3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#biz-dbase-ds1r3-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#biz-dbase-ds1r3-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [dslibrary](http://aminet.net/util/libs/dslibrary.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [dsp3210](http://aminet.net/driver/other/dsp3210.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 4.15 |
+| [dsp3210](http://aminet.net/driver/other/dsp3210.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | 4.15 |
 | [dt2iff](http://aminet.net/gfx/conv/dt2iff.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [dtr-d05](http://aminet.net/comm/bbs/dtr-d05.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-D#comm-bbs-dtr-d05-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-D#comm-bbs-dtr-d05-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | du_xl_maps | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-D#du_xl_maps-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
