@@ -640,6 +640,10 @@ Install-EPSON, InstallerLG d20775f. The only differences are icons for a (copyfi
 
 EqEd/Install EqEd, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Utopia-Regular" in line 139.".
 
+### <a name="misc-math-eqed-expert"></a>EqEd · Expert
+
+EqEd/Install EqEd, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Utopia-Regular" in line 139.".
+
 ### <a name="essence-vol-1-novice"></a>Essence Vol 1 · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (while (= notfound 1)) around an (askdir) for the drawer where Imagine (or Forge) is installed, and leaves when the program is there or when an (askbool) asking to confirm that drawer anyway, with no default, says yes. At Novice neither question is shown: the askdir gives its default, which holds no Imagine on the rig, and the askbool 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
