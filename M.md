@@ -342,7 +342,7 @@
 | [MyMenu](http://aminet.net/util/wb/MyMenu.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-mymenu-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-M#util-wb-mymenu-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | V1.0 |
 | [MyNotes](http://aminet.net/text/edit/MyNotes.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-18</sub> | Unknown | Unknown | Unknown | Unknown | 0.5 |
 | [MysticView](http://aminet.net/gfx/show/MysticView.lha) | Unknown<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | v1.07 |
-| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
+| [m2s_v12](http://aminet.net/mus/misc/m2s_v12.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
 | [m68k-amigaos-ahidev](http://aminet.net/driver/audio/m68k-amigaos-ahidev.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | 6.0 |
 | [m68k-amigaos-ahiusr](http://aminet.net/driver/audio/m68k-amigaos-ahiusr.lha) | Unknown<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | 6.0 |
 | [mAG-cH_11](http://aminet.net/comm/maxs/mAG-cH_11.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#comm-maxs-mag-ch_11-novice)</sup><br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#comm-maxs-mag-ch_11-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
