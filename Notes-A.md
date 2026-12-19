@@ -1164,6 +1164,10 @@ Install_AGA, InstallerLG d20775f. Both end alike with nothing installed. Commodo
 
 InstallerLG d108431. The seed set the script's two (askdir) defaults, empty in the script, to "Work:Explore New/Sub", which does not exist. Commodore's Installer 44.10 stops at line 145, "COPYFILES: Couldn't copy file AGA.lib": it does not make the destination. InstallerLG makes Work:Explore New/Sub, copies the library into it and runs the rest of the script, whose end deletes the five files it first unpacked to RAM:; Commodore's run stopped before that and leaves them (only in A, in RAM:). PASS under the rule for a destination drawer that InstallerLG makes where Commodore's Installer fails (the user, 2026-12-07; for 44.10, 2026-12-13; for Explorative rows, 2026-12-19, issue #134).
 
+### <a name="amospro-aga-extension-v1-00-build-312-update"></a>AMOSPro AGA Extension v1.00 build 312 · Update
+
+Install_AGA, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-amag-ams9601_1b-average"></a>AMS9601_1b · Average
 
 DiskProtection/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
