@@ -56,6 +56,10 @@ PC2Am/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commo
 
 PC2Am/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-misc-pc2am308-expert"></a>PC2Am308 · Expert
+
+PC2Am/Install, InstallerLG 7128ffa. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="pcx-the-professional-x86-emulator-v1-0-novice"></a>PCx - The Professional x86 Emulator v1.0 · Novice
 
 InstallerScript, InstallerLG e467770. Both end alike and leave the same results.
