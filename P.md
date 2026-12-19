@@ -259,7 +259,7 @@
 | perl_amiga_camd | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-P#perl_amiga_camd-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [pgpgoesmui](http://aminet.net/util/crypt/pgpgoesmui.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | Unknown |
 | [pgs12-12a](http://aminet.net/gfx/edit/pgs12-12a.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
-| [pgs30a](http://aminet.net/text/dtp/pgs30a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs30a-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [pgs30a](http://aminet.net/text/dtp/pgs30a.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs30a-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs30a-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [pgs30f](http://aminet.net/text/dtp/pgs30f.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs30f-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [pgs31_10](http://aminet.net/text/dtp/pgs31_10.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs31_10-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown |
 | [pgs31_i1](http://aminet.net/text/dtp/pgs31_i1.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-pgs31_i1-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
