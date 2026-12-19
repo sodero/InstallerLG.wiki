@@ -536,6 +536,10 @@ CheatCodes/.Install/Cruise/Install-English, InstallerLG 0092bb1. Both end alike 
 
 CheatCodes/.Install/Cruise/Install-English, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="game-hint-cheatscodes-expert"></a>CheatsCodes · Expert
+
+CheatCodes/.Install/Cruise/Install-English, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Cruise1:" in line 41.".
+
 ### <a name="comm-www-checkhtml-average"></a>CheckHTML · Average
 
 CheckHTML/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
