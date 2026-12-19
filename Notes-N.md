@@ -222,6 +222,10 @@ NG-nfs-handler/Source/dist/Install-NG-nfs-handler, InstallerLG d20775f. Both Ins
 
 NG-nfs-handler/Source/dist/Install-NG-nfs-handler, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script run is the copy in Source/dist, which does not find the archive's Docs/COPYING beside it, so it loops asking with (askdir) for the archive's NG-nfs-handler drawer; the default SYS: is not it, and both ask again after every Proceed. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="dev-amos-nlw_source-novice"></a>nlw_source · Novice
+
+nlw_source/NL_Merge, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the NL_Winner disks in DF0: and DF1:, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="util-misc-nlwinner-novice"></a>nlwinner · Novice
 
 NL_Winner/NL_Extras/NL_Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NL_Winner:" in line 22.".
