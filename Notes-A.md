@@ -1442,6 +1442,10 @@ AAMP-native/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 AbiWord-2.8.6r4/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="abiword-average"></a>abiword · Average
+
+AbiWord-2.8.6r4/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="abiword-expert"></a>abiword · Expert
 
 AbiWord-2.8.6r4/Install, InstallerLG d20775f. Both end alike with nothing installed.
