@@ -1046,6 +1046,10 @@ MP3-2-HTML/Install_English, InstallerLG d20775f. Both end alike with nothing ins
 
 MP3-2-HTML/Install_Deutsch, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 20.".
 
+### <a name="mus-misc-mp32html_deu-average"></a>mp32html_deu · Average
+
+MP3-2-HTML/Install_Deutsch, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 20.".
+
 ### <a name="util-cdity-mpls_v1_4_demo-novice"></a>mpls_v1_4_demo · Novice
 
 MPLS_Patch_v1.4_DEMO/Install MPLS Patch DEMO, InstallerLG 75ed5d2. Both end alike and leave the same results.
