@@ -1286,6 +1286,10 @@ Theme Installer, InstallerLG 43e727d. Both end alike with nothing installed.
 
 Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Star-Drivers:drivers/Star24Plus" in line 495.".
 
+### <a name="text-print-stardriv-average"></a>stardriv · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Star-Drivers:drivers/Star24Plus" in line 495.".
+
 ### <a name="mus-edit-stonefree2-novice"></a>stonefree2 · Novice
 
 Install-StoneTracker, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StoneTracker.Disk1:StoneTracker" in line 399.".

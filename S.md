@@ -448,7 +448,7 @@
 | [st2iff.i386-aros](http://aminet.net/gfx/conv/st2iff.i386-aros.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.1 |
 | stardict | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-S#stardict-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | stardockbig | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-S#stardockbig-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
-| [stardriv](http://aminet.net/text/print/stardriv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#text-print-stardriv-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [stardriv](http://aminet.net/text/print/stardriv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#text-print-stardriv-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-S#text-print-stardriv-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [starter](http://aminet.net/util/boot/starter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [startmem](http://aminet.net/util/boot/startmem.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-10-13</sub> | Unknown | Unknown |
 | [statemachineppc](http://aminet.net/dev/c/statemachineppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.0 |
