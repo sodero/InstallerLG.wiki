@@ -314,7 +314,7 @@
 | Studio Professional v2.04 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#studio-professional-v2-04-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Studio Professional v2.08 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#studio-professional-v2-08-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Studio Professional v2.10 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#studio-professional-v2-10-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
-| Studio v1.15 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| Studio v1.15 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#studio-v1-15-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | [StudioAppDriv4](http://aminet.net/text/print/StudioAppDriv4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [StudioUp213-II](http://aminet.net/driver/print/StudioUp213-II.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-print-studioup213-ii-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#driver-print-studioup213-ii-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [StudioUp213-I](http://aminet.net/driver/print/StudioUp213-I.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#driver-print-studioup213-i-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#driver-print-studioup213-i-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
