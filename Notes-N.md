@@ -280,6 +280,10 @@ newnet/install-newNET, InstallerLG 994aa38. Both end alike with nothing installe
 
 newnet/install-newNET, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-mail-newnet-expert"></a>newNET · Expert
+
+newnet/install-newNET, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-net-nfs-handler_rs-novice"></a>nfs-handler_rs · Novice
 
 nfs-handler/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
