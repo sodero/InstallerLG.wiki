@@ -1122,6 +1122,10 @@ Commodore's Installer 44.10 stops at line 1122, "STRLEN: String argument expecte
 
 Commodore's Installer 44.10 stops at line 1122, "STRLEN: String argument expected" (Error not trapped). InstallerLG goes on to the end of the script; the unattended run timed out there, because a drawer window the script opens covers its last button. Counted as PASS: Commodore's Installer stops on an error and InstallerLG goes on (the user's decision, 2026-12-17).
 
+### <a name="util-time-sguard-average"></a>sguard · Average
+
+SummertimeGuard/Install-SummertimeGuard, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-mebbs-shellid100-novice"></a>shellid100 · Novice
 
 ShellID/Install_ShellID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:ShellID" in line 53.".
