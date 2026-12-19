@@ -1210,6 +1210,10 @@ sodipodi-0.34r2/Install, InstallerLG 43e727d. Both end alike with nothing instal
 
 sort1.80e/English/Install_Sort, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "sort.guide" in line 99.".
 
+### <a name="util-sys-sort1_80-average"></a>sort1_80 · Average
+
+sort1.80e/English/Install_Sort, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "sort.guide" in line 99.".
+
 ### <a name="comm-thor-sortmail-novice"></a>sortmail · Novice
 
 sortmail/Install SortMail, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

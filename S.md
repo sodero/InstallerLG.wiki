@@ -428,7 +428,7 @@
 | [sofa](http://aminet.net/dev/lang/sofa.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.2 |
 | [sokomond](http://aminet.net/game/think/sokomond.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [soliton200](http://aminet.net/game/think/soliton200.lha) | Unknown | Unknown | Unknown | Unknown | Unknown |
-| [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-sys-sort1_80-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
+| [sort1_80](http://aminet.net/util/sys/sort1_80.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-sys-sort1_80-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-S#util-sys-sort1_80-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [sortmail](http://aminet.net/comm/thor/sortmail.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-thor-sortmail-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | 3.35 |
 | [soundDT41](http://aminet.net/util/dtype/soundDT41.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [soundmonplay](http://aminet.net/mus/play/soundmonplay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#mus-play-soundmonplay-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 3.0 |
