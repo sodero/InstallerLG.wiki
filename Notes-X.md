@@ -76,6 +76,10 @@ XSearch/Install_XSearch, InstallerLG 43e727d. Both end alike with nothing instal
 
 XTrash/Install_XTrash, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:English/XTrash" in line 73.".
 
+### <a name="xenolink-z4-v1-90-1994-03-xenomiga-technology-disk-1-of-2-cr-medellin-novice"></a>XenoLink z4 v1.90 1994-03 Xenomiga Technology Disk 1 of 2 cr Medellin · Novice
+
+Xenolink_190_Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating the program's drawers and copying its files, the script loops until a user name of the right length is entered; at Novice level neither Installer shows that question, the answer stays empty and the loop never ends, so both keep their last copy page on screen. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="gfx-misc-xipaint4-ita-novice"></a>XiPaint4-ITA · Novice
 
 XiPaint-Italiano/Installa traduzione, InstallerLG d4ad6bc. The script copies into Work:XiPaint40, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't create directory "Work:XiPaint40/languages" in line 14.", installing nothing there; InstallerLG creates the drawer and installs (only in B Work:XiPaint40 (dir ----rwed); only in B Work:XiPaint40/languages (dir ----rwed); only in B Work:XiPaint40/languages/Aiuto (46846 bytes ----rwed); only in B Work:XiPaint40/languages/Italiano (9111 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
