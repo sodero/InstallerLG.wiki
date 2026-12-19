@@ -120,6 +120,10 @@ Istar/Install_Istar from dev/misc's archive, InstallerLG ddd9643 (uae_test_rig r
 
 Istar/Install_Istar from dev/misc's archive, InstallerLG ddd9643, the same file byte for byte as Istar.lha. Commodore's Installer 44.10 stops at line 52, "CONFIRM: Integer or string argument expected": the first (copyfiles) ends with (confirm expert), and the script never sets a variable named expert (it means the user level). InstallerLG goes on, so only in B are Libs:iff.library, the assigns in S:user-startup and the rest of Work:Istar: 86 lines, the same list, sizes included, as Istar's. Until 2026-12-19 this row held comm/tcp's archive's results (rig 0d30909). PASS under the rule for an unset variable where Commodore's Installer wants a value (the user, 2026-12-08 and 2026-12-12), as Istar's rows.
 
+### <a name="dev-misc-knowledgesvr-explorative"></a>KnowledgeSvr · Explorative
+
+Istar/Install_Istar, InstallerLG ddd9643. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore/Istar/_svl.html (194 bytes ----rwed); only in B System:Explore/Istar/Docs (dir ----rwed); only in B System:Explore/Istar/Docs.info (2811 bytes ----rwed); only in B System:Explore/Istar/Docs/bugs.html (27571 bytes ----rwed); only in B System:Explore/Istar/Docs/driving.html (31052 bytes ----rwed); only in B System:Explore/Istar/Docs/dyndocs.html (7180 bytes ----rwed); only in B System:Explore/Istar/Docs/history.html (48927 bytes ----rwed); only in B System:Explore/Istar/Docs/index.html (5519 bytes ----rwed); only in B System:Explore/Istar/Docs/inference.html (32442 bytes ----rwed); only in B System:Explore/Istar/Docs/kbs.html (8665 bytes ----rwed); and 76 more. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 52.".
+
 ### <a name="biz-misc-konto-novice"></a>Konto · Novice
 
 konto/Install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 6: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
