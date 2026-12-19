@@ -112,6 +112,10 @@ A1200PlusNetworkDriver/Install, InstallerLG c7cbab5. The script copies into Syst
 
 A1200PlusNetworkDriver/Install, InstallerLG d108431. The script copies into System:Prefs/Env-Archive/sana2 and ENV:sana2, which the rig does not have. Commodore's Installer 44.10 neither creates nor copies into them, with no error, and ends; InstallerLG creates them and installs there. Those drawers and what is in them are all that differ (only in B System:Prefs/Env-Archive/sana2 (dir ----rwed); only in B System:Prefs/Env-Archive/sana2/ksz8851.config (173 bytes ----rwed); only in B ENV:sana2 (dir ----rwed); only in B ENV:sana2/ksz8851.config (173 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07, which holds when Commodore's says nothing too: AF-ArTKanoidSkin, 2026-12-14).
 
+### <a name="driver-net-a1200plusnetworkdriver-update"></a>A1200PlusNetworkDriver · Update
+
+A1200PlusNetworkDriver/Install, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="a4091-scsi-controller-install-disk-novice"></a>A4091 SCSI Controller Install Disk · Novice
 
 A4091Setup/A4091Setup, InstallerLG e0927c1. Both end alike with nothing installed.
