@@ -188,6 +188,10 @@ NetSurf/Install, InstallerLG d20775f. Both finish (rc 0) but leave different res
 
 newnet/install-newNET, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-mail-newnet-average"></a>newNET · Average
+
+newnet/install-newNET, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-net-nfs-handler_rs-novice"></a>nfs-handler_rs · Novice
 
 nfs-handler/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
