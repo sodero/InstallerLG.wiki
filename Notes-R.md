@@ -30,6 +30,10 @@ REDD_Txt/Install, InstallerLG 75ed5d2. The script copies into Work:StarBase, a d
 
 REDFiX/Install_REDFiX, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-ifx-redfix-average"></a>REDFiX · Average
+
+REDFiX/Install_REDFiX, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-fido-rfs275-novice"></a>RFS275 · Novice
 
 Install-RFH, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Can't open file "MAIL:rexx/RFH.REXX" in line 43.".
