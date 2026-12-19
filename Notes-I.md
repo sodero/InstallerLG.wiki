@@ -624,7 +624,7 @@ Istar/Install_Istar, InstallerLG 75ed5d2. Both finish (rc 0) but leave different
 
 ### <a name="dev-misc-istar-expert"></a>Istar · Expert
 
-Istar/Install_Istar, InstallerLG d108431. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/iff.library (3160 bytes ----rwed); changed System:S/user-startup (content 896 -> 975 bytes); only in B Work:Istar/_svl.html (194 bytes ----rwed); only in B Work:Istar/Docs (dir ----rwed); only in B Work:Istar/Docs.info (2811 bytes ----rwed); only in B Work:Istar/Docs/bugs.html (27571 bytes ----rwed); only in B Work:Istar/Docs/driving.html (31052 bytes ----rwed); only in B Work:Istar/Docs/dyndocs.html (7180 bytes ----rwed); only in B Work:Istar/Docs/history.html (48927 bytes ----rwed); only in B Work:Istar/Docs/index.html (5519 bytes ----rwed); and 76 more. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 52.".
+Istar/Install_Istar, InstallerLG d108431. Commodore's Installer 44.10 stops at line 52, "CONFIRM: Integer or string argument expected": the first (copyfiles), of the program, ends with (confirm expert), and the script never sets a variable named expert (it means the user level). InstallerLG goes on, so only in B are Libs:iff.library, the assigns in S:user-startup and the rest of Work:Istar (86 lines in all, the same list, sizes included, as in the Novice run 20261214-120636/-120731). The same differences as at Novice, which the user counted as PASS (an unset variable where Commodore's Installer wants a value, 2026-12-14). PASS under the rule that carries such a result to the other levels (the user, 2026-12-18, issue #104).
 
 ### <a name="driver-other-i2chost-novice"></a>i2cHost · Novice
 
