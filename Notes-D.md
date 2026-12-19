@@ -760,6 +760,10 @@ Decode_Intui/InstallerScript, InstallerLG d4ad6bc. Both end alike with nothing i
 
 Decode_Intui/InstallerScript, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-ums-decode_intui-expert"></a>Decode_intui · Expert
+
+Decode_Intui/InstallerScript, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Decode.intui" in line 74.".
+
 ### <a name="util-wb-deficons44-novice"></a>DefIcons44 · Novice
 
 DefIcons44/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
