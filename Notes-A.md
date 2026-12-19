@@ -482,7 +482,7 @@ AImonc/AImonc-Install.inst, InstallerLG c7cbab5. Commodore's Installer ran the s
 
 ### <a name="comm-tcp-aimonc-explorative"></a>AImonc · Explorative
 
-AImonc/AImonc-Install.inst, InstallerLG d108431. Commodore's Installer ran the script with line 5: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:Explore Dir/AImonc/.info (2811 bytes ----rwed); changed pkg:AImonc/AImonc-Install.inst (content 12577 -> 12582 bytes).
+AImonc/AImonc-Install.inst, InstallerLG d108431. Commodore's Installer ran the script with line 5: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Explore Dir/AImonc/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Explore Dir/AImonc/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="util-cli-akcc-explorative"></a>AKCC · Explorative
 
