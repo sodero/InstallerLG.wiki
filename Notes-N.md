@@ -226,6 +226,10 @@ NovaDock/Install, InstallerLG d20775f. The only differences are icons for a (cop
 
 NovaDock/Install-NovaDock, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="novadock-os3-0-1-average"></a>novadock.OS3.0.1 · Average
+
+NovaDock/Install-NovaDock, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-dtype-nsbmp_dt-novice"></a>nsbmp_dt · Novice
 
 nsbmp_dt/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DEVS:DataTypes/BMP" in line 3.".
