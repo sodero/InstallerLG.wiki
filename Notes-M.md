@@ -20,6 +20,10 @@ M2IUPD5_78/UpDateM2I, InstallerLG d20775f. Both end alike with nothing installed
 
 MAB_Patch103/Install-Patch, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-edit-mabpatch103fix-average"></a>MABPatch103FIX · Average
+
+MAB_Patch103/Install-Patch, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="gfx-edit-mabpatch104-novice"></a>MABPatch104 · Novice
 
 MAB_Patch104/Install-Patch, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".

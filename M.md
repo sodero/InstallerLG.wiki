@@ -4,7 +4,7 @@
 | [M2I5_78](http://aminet.net/util/wb/M2I5_78.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-21</sub> | Unknown | 5.78 (25.05.99) |
 | [M2IUpd76](http://aminet.net/util/wb/M2IUpd76.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-m2iupd76-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-M#util-wb-m2iupd76-average)</sup><br><sub>2026-12-19</sub> | Unknown | 5.76 (24.03.98) |
 | [M2IUpd78](http://aminet.net/util/wb/M2IUpd78.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#util-wb-m2iupd78-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-M#util-wb-m2iupd78-average)</sup><br><sub>2026-12-19</sub> | Unknown | 5.78 (25.05.99) |
-| [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-edit-mabpatch103fix-novice)</sup><br><sub>2026-12-07</sub> | Unknown | Unknown | Unknown |
+| [MABPatch103FIX](http://aminet.net/gfx/edit/MABPatch103FIX.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-edit-mabpatch103fix-novice)</sup><br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-M#gfx-edit-mabpatch103fix-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MABPatch104](http://aminet.net/gfx/edit/MABPatch104.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-edit-mabpatch104-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
 | [MAX-FileGuide](http://aminet.net/comm/maxs/MAX-FileGuide.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown |
 | [MBlank](http://aminet.net/util/blank/MBlank.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-22</sub> | Unknown | 1.22 |
