@@ -128,6 +128,10 @@ VikingChildHD/Install, InstallerLG 3705439. Cannot be compared on the rig: a WHD
 
 Vim/Vim installer, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "uninstal.txt" in line 31.".
 
+### <a name="vim_8-0-i386-aros_801427-average"></a>Vim_8.0-i386-aros_801427 · Average
+
+Vim/Vim installer, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "vim" in line 31.".
+
 ### <a name="vim_8-0-mos_801427-novice"></a>Vim_8.0-mos_801427 · Novice
 
 Vim/Vim installer, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "uninstal.txt" in line 31.".
