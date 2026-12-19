@@ -208,6 +208,10 @@ GeNe1.1-Install/Install, InstallerLG 5e77b27. Both finish (rc 0) but leave diffe
 
 gedeiffel/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="text-edit-gedeiffel-expert"></a>GedEiffel · Expert
+
+gedeiffel/Install, InstallerLG 5e77b27. Both end alike with nothing installed.
+
 ### <a name="text-edit-gedinstaller-novice"></a>GedInstaller · Novice
 
 gedinstaller/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
