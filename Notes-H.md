@@ -673,3 +673,7 @@ Install, InstallerLG d108431. Both end alike with nothing installed.
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1909 -> 1909 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1909 -> 1909 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="util-dtype-hypertext_dtc-expert"></a>hypertext_dtc · Expert
+
+hypertext_dtc/DT-Install, InstallerLG d108431. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Developer/C (dir ----rwed); only in B System:Developer/C.info (2811 bytes ----rwed); only in B System:Developer/C/Include (dir ----rwed); only in B System:Developer/C/Include.info (2811 bytes ----rwed); only in B System:Developer/C/Include/clib (dir ----rwed); only in B System:Developer/C/Include/clib/hypertextdtclass_protos.h (1290 bytes ----rwed); only in B System:Developer/C/Include/Datatypes (dir ----rwed); only in B System:Developer/C/Include/Datatypes/hypertextclass.h (18951 bytes ----rwed); only in B System:Developer/C/Include/inline (dir ----rwed); only in B System:Developer/C/Include/inline.info (2811 bytes ----rwed); and 5 more.
