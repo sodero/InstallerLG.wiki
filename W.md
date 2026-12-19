@@ -75,7 +75,7 @@
 | [WookieChat2.11_OS3](http://aminet.net/comm/irc/WookieChat2.11_OS3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#comm-irc-wookiechat2-11_os3-novice)</sup><br><sub>2026-12-15</sub> | PASS<br><sub>2020-07-08</sub> | Unknown | Unknown | 2.11 |
 | [WookieChat2.11_OS4](http://aminet.net/comm/irc/WookieChat2.11_OS4.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-W#comm-irc-wookiechat2-11_os4-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | 2.11 |
 | [WordConverter](http://aminet.net/text/misc/WordConverter.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown | Unknown |
-| Wordworth v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-W#wordworth-v3-0-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
+| Wordworth v3.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-W#wordworth-v3-0-novice)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-W#wordworth-v3-0-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Wordworth v3.0a | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-W#wordworth-v3-0a-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | Wordworth v3.1SE | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | Wordworth v4SE (1995)(Digita) | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |

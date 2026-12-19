@@ -172,6 +172,10 @@ WookieChat2.11_OS4_Installer/Install, InstallerLG d20775f. The only differences 
 
 PASS by the user's decision (2026-12-15, GitHub issue #79: "PASS with a note"). Run on InstallerLG 3705439 against Commodore's Installer 44.10: Commodore's Installer was reset at about 85%, while the script ran its own unpacking program (7 resets), and never reached the end. InstallerLG ran to the end (102 s). Both left the same 36 changes on System: and Work:, so Commodore's side had done its work there before the reset; RAM: and ENV: could not be compared after the reset.
 
+### <a name="wordworth-v3-0-average"></a>Wordworth v3.0 · Average
+
+InstallerLG d130bf7. Commodore's Installer 44.10 resets the Amiga while the script's own unpacking program runs (its (run) at line 915, or at 3075 for the fonts; Commodore's log is lost in the reset), as at Novice (issue #79); InstallerLG runs on to the end. Both leave the same 36 changes on System: and Work:. PASS under the rule for Commodore's Installer resetting where InstallerLG goes on (the user, 2026-12-16, issue #82), as at Novice.
+
 ### <a name="wordworth-v3-0a-novice"></a>Wordworth v3.0a · Novice
 
 PASS by the user's decision (2026-12-15, GitHub issue #79: "PASS with a note"). Run on InstallerLG 3705439 against Commodore's Installer 44.10: Commodore's Installer was reset at about 85%, while the script ran its own unpacking program (5 resets), and never reached the end. InstallerLG ran to the end (137 s). Both left the same 34 changes on System: and Work:, so Commodore's side had done its work there before the reset; RAM: and ENV: could not be compared after the reset.
