@@ -128,6 +128,10 @@ Commodore's Installer 44.10 refuses the script (line 2) and installs nothing. In
 
 WhizzHD-Install, InstallerLG 994aa38. Both end alike with nothing installed.
 
+### <a name="game-patch-whizz2hd-average"></a>Whizz2HD · Average
+
+WhizzHD-Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="game-patch-whizzhd-novice"></a>WhizzHD · Novice
 
 WhizzHD-Install/WhizzHD-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the message "Please insert the disk labeled 'Whizz 1' in your drive DF0:", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-161851-pkg-commodore and 20261210-162033-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
