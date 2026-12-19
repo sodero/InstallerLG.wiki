@@ -52,7 +52,7 @@
 | [POVAm060](http://aminet.net/gfx/3d/POVAm060.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | 3.02c (30-Nov-1997) |
 | [POVAmFPU](http://aminet.net/gfx/3d/POVAmFPU.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 3.02c (30-Nov-1997) |
 | [PP71B_68020](http://aminet.net/gfx/ppaint/PP71B_68020.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-pp71b_68020-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-pp71b_68020-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-pp71b_680x0_in-novice)</sup><br><sub>2026-12-09</sub> | Unknown | Unknown | Unknown |
+| [PP71B_680x0_in](http://aminet.net/gfx/ppaint/PP71B_680x0_in.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-pp71b_680x0_in-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-pp71b_680x0_in-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [PPAGE4-41UPDT](http://aminet.net/text/dtp/PPAGE4-41UPDT.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#text-dtp-ppage4-41updt-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
 | [PPC68k20](http://aminet.net/dev/asm/PPC68k20.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-14</sub> | Unknown | 2.0 Beta |
 | [PPMC](http://aminet.net/util/pack/PPMC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-pack-ppmc-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
