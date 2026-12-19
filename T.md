@@ -88,7 +88,7 @@
 | [Tinymeter_V431](http://aminet.net/util/wb/Tinymeter_V431.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-16</sub> | Unknown | Unknown |
 | [ToT_Amiga_V0.57](http://aminet.net/game/demo/ToT_Amiga_V0.57.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-17</sub> | Unknown | Unknown | 0.57 R1 |
 | Toaster Toolkit 4000 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#toaster-toolkit-4000-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown |
-| ToasterFX | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| ToasterFX | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [ToolManagerBin](http://aminet.net/util/wb/ToolManagerBin.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#util-wb-toolmanagerbin-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-29</sub> | Unknown | 3.1 |
 | [ToolPaket_01](http://aminet.net/comm/ambos/ToolPaket_01.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-ambos-toolpaket_01-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
 | [ToolType-ff934](https://ftp.funet.fi/pub/amiga/fish/901-1000/ff934/ToolType.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-T#ftp-funet-fi-pub-amiga-fish-901-1000-ff934-tooltype-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
