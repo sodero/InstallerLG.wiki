@@ -249,7 +249,7 @@
 | [camouflage149E](http://aminet.net/mus/midi/camouflage149E.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#mus-midi-camouflage149e-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-C#mus-midi-camouflage149e-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [cannonfodder_nm](http://aminet.net/game/data/cannonfodder_nm.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<sup>[*](Notes-C#game-data-cannonfodder_nm-average)</sup><br><sub>2026-12-16</sub> | Unknown | 0.2 |
 | [capshift_1.00](http://aminet.net/util/cdity/capshift_1.00.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [capus2](http://aminet.net/dev/e/capus2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-e-capus2-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#dev-e-capus2-average)</sup><br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [capus2](http://aminet.net/dev/e/capus2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-C#dev-e-capus2-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-C#dev-e-capus2-average)</sup><br><sub>2026-12-16</sub> | PASS<sup>[*](Notes-C#dev-e-capus2-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | cardtable | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown | Unknown |
 | [catedit12bVF](http://aminet.net/dev/misc/catedit12bVF.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [cazm-1.27](http://aminet.net/dev/cross/cazm-1.27.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 1.27 |
