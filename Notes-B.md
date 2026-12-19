@@ -624,6 +624,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 buttonmenu/Install_ButtonMenu, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-misc-buttonmenu_123-expert"></a>ButtonMenu_123 · Expert
+
+buttonmenu/Install_ButtonMenu, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-time-backclock-average"></a>backclock · Average
 
 backclock/Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Classes/Images/led.image (2788 bytes ----rwed); only in B System:Libs/popupmenu.library (36428 bytes ----rwed); only in B System:Libs/quickhelp.library (3216 bytes ----rwed); only in B System:Libs/rtracker.library (3524 bytes ----rwed); only in B System:Prefs/BackClockDesigner (17464 bytes ----rwed); only in B System:Prefs/BackClockDesigner.info (1379 bytes ----rwed); only in B System:Prefs/BackClockPrefs (35408 bytes ----rwed); only in B System:Prefs/BackClockPrefs.info (2130 bytes ----rwed); only in B System:Prefs/Env-Archive/backclock.prefs (278 bytes ----rwed); only in B System:Prefs/Env-Archive/BACKPREFS_PATH (24 bytes ----rwed); and 27 more. Cause, as at Novice: the script uses a variable it never sets; Commodore's Installer 44.10 stops there, InstallerLG takes it as empty and goes on. Counted as PASS: the unset-variable rule (2026-12-12; the user, 2026-12-16).
