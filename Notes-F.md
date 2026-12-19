@@ -752,6 +752,10 @@ Filter1.5/Install Filter, InstallerLG 0092bb1. Both end alike with nothing insta
 
 Filter1.5/Install Filter, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="comm-mail-filter-expert"></a>Filter · Expert
+
+Filter1.5/Install Filter, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:Filter" in line 15.".
+
 ### <a name="final-calc-19xx-cr-trini-disk-1-of-4-novice"></a>Final Calc 19xx - cr Trini Disk 1 of 4 · Novice
 
 Install-FinalCalc, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
