@@ -546,7 +546,7 @@
 | [AutoStart95_3](http://aminet.net/util/wb/AutoStart95_3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [AutodocV132](http://aminet.net/dev/misc/AutodocV132.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-A#dev-misc-autodocv132-average)</sup><br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | v1.31 |
 | [Ax](http://aminet.net/biz/dbase/Ax.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-22</sub> | PASS<br><sub>2026-12-19</sub> | 1.02 |
-| [aavd15](http://aminet.net/util/wb/aavd15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
+| [aavd15](http://aminet.net/util/wb/aavd15.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [abackup](http://aminet.net/disk/bakup/abackup.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-08</sub> | Unknown | Unknown |
 | [abacus220](http://aminet.net/game/board/abacus220.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-28</sub> | Unknown | Unknown |
 | [abfdik40](http://aminet.net/util/arc/abfdik40.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#util-arc-abfdik40-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-A#util-arc-abfdik40-average)</sup><br><sub>2026-12-16</sub> | Unknown | 4.0 |
