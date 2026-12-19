@@ -66,7 +66,7 @@
 | [LprItaCat](http://aminet.net/comm/tcp/LprItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [Lubricator](http://aminet.net/comm/www/Lubricator.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.4 |
 | [LumiAMP](http://aminet.net/mus/play/LumiAMP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#mus-play-lumiamp-novice)</sup><br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.5 |
-| [LumiBMP](http://aminet.net/util/dtype/LumiBMP.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 47.1 |
+| [LumiBMP](http://aminet.net/util/dtype/LumiBMP.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 47.1 |
 | [LumiFTP](http://aminet.net/comm/tcp/LumiFTP.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#comm-tcp-lumiftp-novice)</sup><br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 1.3 |
 | [LumiGIF](http://aminet.net/util/dtype/LumiGIF.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 47.1 |
 | [LumiGram](http://aminet.net/comm/net/LumiGram.lha) | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-L#comm-net-lumigram-novice)</sup><br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 0.5 |
