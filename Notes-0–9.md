@@ -231,3 +231,7 @@ Install English, InstallerLG 65fa058. The only differences are icons for a (copy
 ### <a name="driver-other-68060systemdisk-expert"></a>68060systemdisk · Expert
 
 Install English, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:68060-Tools/Docs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:68060-Tools/Docs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
+### <a name="driver-other-68060systemdisk-update"></a>68060systemdisk · Update
+
+Install English, InstallerLG ddd9643. Both end alike with nothing installed.
