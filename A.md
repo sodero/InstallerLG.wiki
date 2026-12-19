@@ -635,7 +635,7 @@
 | [atheros5000](http://aminet.net/driver/net/atheros5000.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#driver-net-atheros5000-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | 1.6 |
 | [atlantishd](http://aminet.net/game/patch/atlantishd.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-A#game-patch-atlantishd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | 1.0 |
 | [autorun3](http://aminet.net/disk/misc/autorun3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
-| [autostart](http://aminet.net/disk/misc/autostart.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | Unknown | 2.0 |
+| [autostart](http://aminet.net/disk/misc/autostart.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-17</sub> | PASS<br><sub>2026-12-19</sub> | 2.0 |
 | [availmem2](http://aminet.net/util/cdity/availmem2.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | Unknown |
 | [avalanche_de](http://aminet.net/util/arc/avalanche_de.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-16</sub> | Unknown | 4.1 |
 | avibe_coder | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
