@@ -640,6 +640,10 @@ backclock/Install, InstallerLG d20775f. Both finish (rc 0) but leave different r
 
 BackdropIcons/Install, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/modicon (4948 bytes ----rwed); only in B System:C/runicon (3175 bytes ----rwed); only in B RAM:MakeBDIcons (1294 bytes ----rwed); only in B RAM:MakeBDIcons.info (5223 bytes ----rwed); only in B RAM:MakeGallery (1294 bytes ----rwed); only in B RAM:MakeGallery.info (5223 bytes ----rwed); only in B ENV:save (19 bytes ----rwed). Commodore's log ends with "DEFAULT: String argument expected in line 98.". Cause: a variable the script sets only when a helper program is found in one of five places; on a clean system it is never set, and Commodore's Installer stops at the (askfile) that offers it as its default. InstallerLG goes on; every difference comes from the steps after that line. An unset variable where Commodore's Installer wants a value: PASS by design (the user's decisions, 2026-12-08, 2026-12-12, 2026-12-13 and 2026-12-15).
 
+### <a name="backdropicons-expert"></a>backdropicons · Expert
+
+BackdropIcons/Install, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "DEFAULT: String argument expected in line 98." there too, and that cell is PASS by the user's decision (see its note): only in B System:C/modicon (4948 bytes ----rwed); only in B System:C/runicon (3175 bytes ----rwed); only in B RAM:MakeBDIcons (1294 bytes ----rwed); only in B RAM:MakeBDIcons.info (5223 bytes ----rwed); only in B RAM:MakeGallery (1294 bytes ----rwed); only in B RAM:MakeGallery.info (5223 bytes ----rwed); only in B ENV:save (19 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="battlepong-novice"></a>battlepong · Novice
 
 BattlePong/Install_BattlePong, InstallerLG 43e727d. Both end alike with nothing installed.
