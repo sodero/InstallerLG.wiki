@@ -1210,6 +1210,10 @@ Install AlphaSound, InstallerLG 43e727d. Both end alike with nothing installed.
 
 Install AlphaSound, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 29.".
 
+### <a name="alpha-sound-v1-1-explorative"></a>Alpha Sound v1.1 · Explorative
+
+Install AlphaSound, InstallerLG ddd9643. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:AlphaSound (dir ----rwed); only in B Work:AlphaSound.info (2811 bytes ----rwed); only in B Work:AlphaSound/Lydfiler (dir ----rwed). Commodore's log ends with "SET: Can't change type of an '@' symbol in line 29.". The rig cancelled the request for volume "AlphaSoundV1.0" in InstallerLG's run.
+
 ### <a name="ami-back-plus-tools-average"></a>Ami-Back Plus Tools · Average
 
 Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
