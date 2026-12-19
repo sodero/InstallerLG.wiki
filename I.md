@@ -92,7 +92,7 @@
 | ImageFX v2.0.1758 | PASS<br><sub>2026-12-10</sub> | FAIL<sup>[*](Notes-I#imagefx-v2-0-1758-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | ImageFX v2.1.1978 Update | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
 | ImageFX v2.6.2106 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
-| ImageMaster RT v1.50b | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown |
+| ImageMaster RT v1.50b | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-I#imagemaster-rt-v1-50b-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown |
 | ImageMaster v9.20 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | ImageStudio v2.3.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [ImageStudioPch](http://aminet.net/gfx/conv/ImageStudioPch.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-I#gfx-conv-imagestudiopch-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-I#gfx-conv-imagestudiopch-average)</sup><br><sub>2026-12-18</sub> | Unknown | Unknown |
