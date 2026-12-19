@@ -268,6 +268,10 @@ ImEngV3.41p2/Install_Part_2, InstallerLG 9493985. Both end alike with nothing in
 
 ImEngV3.41p2/Install_Part_2, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="gfx-edit-imengv3-41p2-expert"></a>ImEngV3.41p2 · Expert
+
+ImEngV3.41p2/Install_Part_2, InstallerLG d108431. Both end alike with nothing installed.
+
 ### <a name="apps-amistore-net-imagefx-average"></a>ImageFX · Average
 
 https://morph.zone/modules/newbb_plus/viewtopic.php?forum=9&topic_id=13707&post_id=157922&viewmode=flat&sortorder=0&showonepost=1
