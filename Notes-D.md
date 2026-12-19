@@ -1248,6 +1248,10 @@ DWaRFx-TNG/InstallDFX, InstallerLG 0092bb1. Both end alike with nothing installe
 
 DWaRFx-TNG/InstallDFX, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DWaRFx.Guide" in line 127.".
 
+### <a name="comm-irc-dwarfxnw-expert"></a>DwarfxNW · Expert
+
+DWaRFx-TNG/InstallDFX, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DWaRFx.Guide" in line 127.".
+
 ### <a name="comm-tcp-dwarfx-novice"></a>Dwarfx · Novice
 
 DWaRFx-TNG/InstallDFX, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DWaRFx.Guide" in line 126.".
