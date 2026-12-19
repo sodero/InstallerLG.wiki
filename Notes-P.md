@@ -838,6 +838,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 pnmview_grf/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 9: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GFX:STIMP" in line 62.".
 
+### <a name="gfx-show-pnmview_grf-average"></a>pnmview_grf · Average
+
+pnmview_grf/Install, InstallerLG d20775f. Commodore's Installer ran the script with line 9: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GFX:STIMP" in line 62.".
+
 ### <a name="game-patch-populoushd-novice"></a>populoushd · Novice
 
 Populous/Install, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Populous:" in line 275.".
