@@ -2478,6 +2478,10 @@ ArcDir/Install ArcDir, InstallerLG 3705439. Both end alike with nothing installe
 
 Install_Newsed&Arfir, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "amitcp:bin" in line 16.".
 
+### <a name="comm-tcp-arfnewsbp1-expert"></a>ArfNewsBP1 · Expert
+
+Install_Newsed&Arfir, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "amitcp:bin" in line 16.".
+
 ### <a name="gfx-arteff-artconvert1-6p-novice"></a>ArtConvert1.6P · Novice
 
 artconvert1.6pl/Install, InstallerLG d6bb9f9. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "ArtConvert.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/ArtConvert.catalog (922 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
