@@ -2410,6 +2410,10 @@ AntyDresiarz0/AD0/Instalacja, InstallerLG 75ed5d2. Both end alike and leave the 
 
 AntyDresiarz0/AD0/Instalacja, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="dev-blitz-antydresiarz0s-expert"></a>AntyDresiarz0s · Expert
+
+AntyDresiarz0/AD0/Instalacja, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AntyDresiarz0:MUZYKA" in line 27.".
+
 ### <a name="dev-blitz-antydresiarz1s-novice"></a>AntyDresiarz1s · Novice
 
 AntyDresiarz1/FULL_SOURCE_CODE/AntyDresiarz1-1/Instalacja, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AntyDresiarz1-1:MUZYKA" in line 38.".
