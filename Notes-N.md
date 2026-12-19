@@ -8,6 +8,10 @@ NNTPSpool1.0/Install NNTPSpool, InstallerLG 0812e2e. Both end alike with nothing
 
 NNTPSpool1.0/Install NNTPSpool, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NNTPSpool" in line 33.".
 
+### <a name="nog2-no-guru-2-1-average"></a>NOG2 - No Guru 2.1 · Average
+
+Install_NOG2/install_NOG2, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-www-ns4navbar4ib-novice"></a>NS4NavBar4IB · Novice
 
 NS4 Nav Bar 4 IB/Install, InstallerLG 7c4dce4. Commodore's Installer 43.3 does not get past its first page: the script's welcome text runs over the user level choices and the Proceed button, so the rig cannot find the button, and the machine stops answering (run 20261210-070038-pkg-commodore). InstallerLG goes on and ends at the script's own (abort) "You did not locate the IBrowse directory and program correctly!", since the test machine has no IBrowse, with nothing installed (run 20261210-070241-pkg-installerlg). Counted as PASS: the result is plausible (the user's decision, 2026-12-10: when Commodore's Installer hangs, judge InstallerLG's run on its own).
