@@ -506,7 +506,7 @@ rsys/rsys13.install, InstallerLG c7cbab5. Commodore's Installer ran the script w
 
 ### <a name="misc-amag-am9402_1-explorative"></a>AM9402_1 · Explorative
 
-rsys/rsys13.install, InstallerLG d108431. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed pkg:rsys/rsys13.install (content 21960 -> 21971 bytes). Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:@@@/RSys.info" in line 206.".
+rsys/rsys13.install, InstallerLG d108431. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:@@@/RSys.info" in line 206.".
 
 ### <a name="misc-amag-am9403_4-novice"></a>AM9403_4 · Novice
 
