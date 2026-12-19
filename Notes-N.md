@@ -269,3 +269,7 @@ ntfs3g/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
 ### <a name="dev-c-nuqneh-novice"></a>nuqneh · Novice
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "nuqneH" in line 21.".
+
+### <a name="dev-c-nuqneh-average"></a>nuqneh · Average
+
+Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "nuqneH" in line 21.".
