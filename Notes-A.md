@@ -486,7 +486,7 @@ AImonc/AImonc-Install.inst, InstallerLG d108431. Commodore's Installer ran the s
 
 ### <a name="util-cli-akcc-explorative"></a>AKCC · Explorative
 
-Install_AKCC.script, InstallerLG d108431. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 968 bytes); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/c (dir ----rwed); only in B Work:Explore New/Sub/c.info (500 bytes ----rwed); only in B Work:Explore New/Sub/c/AboutCLI (2976 bytes ----rwed); only in B Work:Explore New/Sub/c/AD (4004 bytes ----rwed); only in B Work:Explore New/Sub/c/CheckExec (11084 bytes ----rwed); only in B Work:Explore New/Sub/c/Comment (3580 bytes ----rwed); only in B Work:Explore New/Sub/c/DateAct (4480 bytes ----rwed); and 96 more. Commodore's log ends with "COPYFILES: Couldn't copy file "c.info" in line 13.".
+Install_AKCC.script, InstallerLG d108431. The seed set the (askdir) for the AKCC commands, which has (newpath), to "Work:Explore New/Sub" (line 22), a drawer that does not exist; both Installers show and keep it. Commodore's Installer 44.10 then stops in the (copyfiles) of line 13, "COPYFILES: Couldn't copy file c.info" ("Unable to locate a file or drawer"): it does not make the destination. InstallerLG makes Work:Explore New/Sub, copies the commands, docs and icons into it (105 entries only in B) and adds the Assign and Path lines for AKCC: to S:User-Startup (896 -> 968 bytes). PASS under the rule for a destination drawer that InstallerLG makes where Commodore's Installer fails (the user, 2026-12-07; for 44.10, 2026-12-13).
 
 ### <a name="misc-amag-am9211_2-novice"></a>AM9211_2 · Novice
 
