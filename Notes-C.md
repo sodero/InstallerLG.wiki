@@ -1392,6 +1392,10 @@ Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="text-misc-czech-expert"></a>Czech · Expert
+
+Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="misc-math-calculus-novice"></a>calculus · Novice
 
 Install_Calculus, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Calculus_0:Macro" in line 223.".
