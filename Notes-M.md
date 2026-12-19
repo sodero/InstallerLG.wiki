@@ -604,6 +604,10 @@ MailDemon/Install&Update, InstallerLG de3896e. The script asks for the install m
 
 mailfilter/Install_MailFilter_MD, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-misc-mailfilter_114-expert"></a>MailFilter_114 · Expert
+
+mailfilter/Install_MailFilter_MD, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="mainactor-broadcast-v1-00-novice"></a>MainActor Broadcast v1.00 · Novice
 
 Install-MAB, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the script loops around an (askdir) for the destination and an (askbool) asking whether to install there, with the default no. At Novice neither is shown and the askbool gives no, so neither Installer leaves the loop: Commodore's Installer 44.10 shows "Working on installation..." at 10%, InstallerLG still its welcome page, where Proceed no longer reacts, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
