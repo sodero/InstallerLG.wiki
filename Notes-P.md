@@ -422,6 +422,10 @@ ProBench3-9/ProBench3-Install-English, InstallerLG d20775f. The only differences
 
 ProGuideList/Install_PGL, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "FOREACH: Can't examine file or drawer "Prometheus:doks/" in line 319.".
 
+### <a name="comm-bbs-proguidelist-average"></a>ProGuideList · Average
+
+ProGuideList/Install_PGL, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "FOREACH: Can't examine file or drawer "Prometheus:doks/" in line 319.".
+
 ### <a name="util-misc-propassword-syntax"></a>ProPassWord · Syntax
 
 Install_PPW line 15: (force) stands at the top level, outside the statement it belongs to, so it is a call of an unknown function, always executed. Commodore's Installer 44.10 stops there too when run ("Executing non-function in line 15", the test machine). Neither installer can run the script; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-14).
