@@ -2104,6 +2104,10 @@ AmiSlate-Source/Install/Install_AmiSlate, InstallerLG d4ad6bc. Both end alike wi
 
 AmiSlate-Source/Install/Install_AmiSlate, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="dev-misc-amislatesource-expert"></a>AmiSlateSource · Expert
+
+AmiSlate-Source/Install/Install_AmiSlate, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:AmiSlate" in line 31.".
+
 ### <a name="util-wb-amistart-novice"></a>AmiStart · Novice
 
 AmiStart.install, InstallerLG 43e727d. Both end alike with nothing installed.
