@@ -264,6 +264,10 @@ TC/Install/Install_TC, InstallerLG 65fa058. Both end alike with nothing installe
 
 TimeEvent_1.1/Install/Installer.script, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="util-time-timee1_1-average"></a>TimeE1_1 · Average
+
+TimeEvent_1.1/Install/Installer.script, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-time-timeguardian-novice"></a>TimeGuardian · Novice
 
 The script checks the MUI version with (if (< MuiVersion Muimas) (abort AbbruchAltesMui)), where MuiVersion is (getversion "LIBS:muimaster.library"), 1245219 (19.35), and Muimas is the string "459725" (7.973). Commodore's Installer 43.3 compares a number with a string as strings, so "1245219" < "459725" is true and it aborts the script ("Aborting script.") with nothing installed. InstallerLG compares them as numbers, passes the check, installs TimeGuardian (16 changes: Tools/TimeGuardian, TGCron, the guide, Env-Archive config) and starts it; the run then times out (100 s) behind TimeGuardian's own "unregistered version" requester. FAIL by the user's decision (2026-12-12).
