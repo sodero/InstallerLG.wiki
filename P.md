@@ -296,7 +296,7 @@
 | pil | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-P#pil-novice)</sup><br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |
 | [pine3.93_base](http://aminet.net/comm/mail/pine3.93_base.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [pinfo_hdtc](http://aminet.net/util/dtype/pinfo_hdtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#util-dtype-pinfo_hdtc-novice)</sup><br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 40.4 |
-| [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-pio_icon-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | 5.17 (15.11.03) |
+| [pio_icon](http://aminet.net/gfx/ppaint/pio_icon.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-pio_icon-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-P#gfx-ppaint-pio_icon-average)</sup><br><sub>2026-12-19</sub> | Unknown | 5.17 (15.11.03) |
 | pioneerstrategygame | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown |
 | [pixman_lib](http://aminet.net/util/libs/pixman_lib.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-06-23</sub> | Unknown | 53.4 |
 | [pl_3_0](http://aminet.net/misc/sci/pl_3_0.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-15</sub> | Unknown | Unknown | Unknown |

@@ -910,6 +910,10 @@ pinfo_hdtc/DT-Install, InstallerLG 5f12afb. Both end alike and leave the same re
 
 pio_icon/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "personal_icon_io.library" in line 53.".
 
+### <a name="gfx-ppaint-pio_icon-average"></a>pio_icon · Average
+
+pio_icon/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "personal_icon_io.library" in line 53.".
+
 ### <a name="misc-sci-pl_pix-novice"></a>pl_pix · Novice
 
 Install-Plan_pix, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Tools/LhA" in line 94.".
