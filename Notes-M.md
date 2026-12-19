@@ -400,6 +400,10 @@ MajorBank/Install_MajorBank, InstallerLG 75ed5d2. Commodore's Installer ran the 
 
 Majordome/Install/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Classes/Gadgets/.info; System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Classes/gadgets.info (2811 bytes ----rwed); only in A System:Classes/Gadgets/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="disk-cdrom-makecd_3-2d-novice"></a>MakeCD_3.2d · Novice
+
+MakeCD_3.2d/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing, the script starts MakeCD (the default answer to its question), and MakeCD's first requester, which asks for Novice or Expert mode, waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
+
 ### <a name="util-cli-man_mw-average"></a>Man_mw · Average
 
 manual/Man.install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
