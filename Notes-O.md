@@ -128,6 +128,10 @@ Origami/install_origami, InstallerLG d20775f. Both finish (rc 0) but leave diffe
 
 ONline_Check41/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.".
 
+### <a name="comm-misc-oc41pro-average"></a>oc41pro · Average
+
+ONline_Check41/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.".
+
 ### <a name="game-patch-onescaprtg-novice"></a>onEscapRTG · Novice
 
 onEscapeeRTGpatch/Install_OnEscapee_Rtg, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Start" in line 62.".
