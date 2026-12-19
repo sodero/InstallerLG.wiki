@@ -464,6 +464,10 @@ MiamiSrpski_Install/Install_Srpski, InstallerLG d20775f. Both end alike with not
 
 MiamiSuomi_Install/Install_Suomi, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-tcp-miami32b-suo-average"></a>Miami32b-suo · Average
+
+MiamiSuomi_Install/Install_Suomi, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-tcp-miami32b-sve-novice"></a>Miami32b-sve · Novice
 
 MiamiSvenska_Install/Install_Svenska, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
