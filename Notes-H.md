@@ -56,6 +56,10 @@ HangInThere!/Install, InstallerLG 7c4dce4. Both end alike with nothing installed
 
 HangInThere!/Install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="game-wb-hit1_0-expert"></a>HIT1_0 · Expert
+
+HangInThere!/Install, InstallerLG d130bf7. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Games:HangInThere!" in line 19.".
+
 ### <a name="comm-www-hlhandler110-novice"></a>HLHandler110 · Novice
 
 Installer, InstallerLG e90b872. Both end alike with nothing installed.
