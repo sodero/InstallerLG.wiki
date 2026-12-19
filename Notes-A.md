@@ -2176,6 +2176,10 @@ Install_AmiWinSASC, InstallerLG d20775f. Both end alike with nothing installed. 
 
 AmigaCheat-Box1.3/SearchGuide/Install/Install_SearchGuide, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="game-hint-amigacheatbox-expert"></a>AmigaCheatBox · Expert
+
+AmigaCheat-Box1.3/SearchGuide/Install/Install_SearchGuide, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-mail-amigasmail3-29-novice"></a>AmigaSmail3-29 · Novice
 
 SMail/install-smail, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "smail" in line 394.".
