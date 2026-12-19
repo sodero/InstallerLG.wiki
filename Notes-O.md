@@ -124,6 +124,10 @@ opusmpega.commodore/Install, InstallerLG d4ad6bc. Both end alike with nothing in
 
 opusmpega.commodore/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.commodore" in line 105.".
 
+### <a name="util-dopus-opusmpega_comm-expert"></a>OpusMPEGA_comm · Expert
+
+opusmpega.commodore/Install, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.commodore" in line 105.". The rig cancelled the request for volume "DOpus5" in both runs.
+
 ### <a name="util-dopus-opusmpega_digi-novice"></a>OpusMPEGA_digi · Novice
 
 opusmpega.digital/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.digital" in line 106.".
