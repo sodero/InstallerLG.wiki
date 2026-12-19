@@ -60,6 +60,10 @@ UMS/UMS-Install, InstallerLG d20775f. Both end alike and leave the same results.
 
 Ucode_GlyphPack1/Install-GlyphPack1, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-show-ucodeglyphpak1-average"></a>UcodeGlyphPak1 · Average
+
+Ucode_GlyphPack1/Install-GlyphPack1, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-show-ucodeglyphs2-novice"></a>UcodeGlyphs2 · Novice
 
 UcodeGlyphs2/Install-UcodeGlyphs2, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
