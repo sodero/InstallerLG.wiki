@@ -132,6 +132,10 @@ A1200PlusNetworkDriver/Install, InstallerLG d108431. The script copies into Syst
 
 A1200PlusNetworkDriver/Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="driver-net-a1200plusnetworkdriver-pretend"></a>A1200PlusNetworkDriver · Pretend
+
+A1200PlusNetworkDriver/Install, InstallerLG ddd9643. Both end alike with nothing installed.
+
 ### <a name="a2386-pc-bridgeboard-install-disk-update"></a>A2386 PC Bridgeboard Install Disk · Update
 
 Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "TOOLTYPE: Icon name string argument expected in line 534.".
