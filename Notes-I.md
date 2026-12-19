@@ -590,6 +590,10 @@ Surfer-Install, InstallerLG 43e727d. Both end alike and leave the same results.
 
 Surfer-Install, InstallerLG d20775f. Both end alike and leave the same results.
 
+### <a name="internet-surfer-package-1996-amiga-technologies-disk-1-of-3-hd-expert"></a>Internet Surfer Package 1996 Amiga Technologies Disk 1 of 3 HD · Expert
+
+Surfer-Install, InstallerLG d108431. Both end alike and leave the same results.
+
 ### <a name="disk-cdrom-interplay41-average"></a>Interplay41 · Average
 
 Interplay4.1/Interplay.Install, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
