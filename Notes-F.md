@@ -972,6 +972,10 @@ FinderV3/Install, InstallerLG d20775f. The only differences are icons for a (cop
 
 Instalacja na dysk twardy/HD_Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="firma-v6-1e-expert"></a>Firma v6.1E · Expert
+
+Instalacja na dysk twardy/HD_Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="game-role-flare_os4-novice"></a>Flare_OS4 · Novice
 
 flare-0.15/Install, InstallerLG de3896e. Both end alike with nothing installed.
