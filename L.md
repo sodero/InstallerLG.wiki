@@ -133,7 +133,7 @@
 | [lsdbase](http://aminet.net/biz/dbase/lsdbase.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-04-24</sub> | Unknown | Unknown | 1.0 |
 | [lsocket](http://aminet.net/gfx/3d/lsocket.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [ltdic_huneng](http://aminet.net/text/misc/ltdic_huneng.lha) | Unknown<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
-| [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 2.3 |
+| [ltools23_demo](http://aminet.net/text/misc/ltools23_demo.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 2.3 |
 | [ltris](http://aminet.net/game/think/ltris.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-L#game-think-ltris-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-15</sub> | Unknown | Unknown | 1.0.11 |
 | [lucyplay5](http://aminet.net/util/libs/lucyplay5.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 5.0 |
 | [lucyplay](http://aminet.net/util/libs/lucyplay.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | 4.0 |
