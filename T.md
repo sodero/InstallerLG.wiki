@@ -227,4 +227,4 @@
 | [tunenet_xmp](http://aminet.net/mus/play/tunenet_xmp.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#mus-play-tunenet_xmp-novice)</sup><br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#mus-play-tunenet_xmp-average)</sup><br><sub>2026-12-19</sub> | Unknown | 3.2 (XMP 3.2.0) |
 | [tv-prog](http://aminet.net/comm/misc/tv-prog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.00 |
 | [tv-prog](http://aminet.net/util/wb/tv-prog.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.82 |
-| [txadreader](http://aminet.net/dev/misc/txadreader.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | Unknown | Unknown | 4.03 |
+| [txadreader](http://aminet.net/dev/misc/txadreader.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | FAIL<sup>[*](Notes-T#dev-misc-txadreader-average)</sup><br><sub>2026-12-19</sub> | Unknown | 4.03 |

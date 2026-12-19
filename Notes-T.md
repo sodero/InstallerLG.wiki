@@ -641,3 +641,7 @@ xmp-tnplug/Install, InstallerLG 0092bb1. Both end alike with nothing installed. 
 ### <a name="mus-play-tunenet_xmp-average"></a>tunenet_xmp · Average
 
 xmp-tnplug/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
+### <a name="dev-misc-txadreader-average"></a>txadreader · Average
+
+txadocreader/install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:ADocReader (126492 bytes ----rwed); only in B System:ADocReader.info (1563 bytes ----rwed); only in B System:history.guide (6043 bytes ----rwed); only in B System:history.guide.info (1611 bytes ----rwed); only in B System:Libs/expname.library (728 bytes ----rwed); only in B System:Libs/identify.library (20936 bytes ----rwed); only in B System:Locale/Catalogs/english/Identify.catalog (6676 bytes ----rwed); only in B System:Structure.Offsets (115558 bytes ----rwed); only in B System:TXADRAPP.info (1515 bytes ----rwed). Commodore's log ends with "CONFIRM: Integer or string argument expected in line 14.".
