@@ -53,7 +53,7 @@
 | [TagoMiga](http://aminet.net/comm/misc/TagoMiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-misc-tagomiga-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 1.3 |
 | Take-2 V.1.7b | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-T#take-2-v-1-7b-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [TalkBoard.adf](http://aminet.net/mus/misc/TalkBoard.adf) | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-T#mus-misc-talkboard-adf-novice)</sup><br><sub>2026-12-14</sub> | PASS<sup>[*](Notes-T#mus-misc-talkboard-adf-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
-| [Tango](http://aminet.net/comm/tcp/Tango.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tango-novice)</sup><br><sub>2026-12-08</sub> | Unknown | Unknown | Unknown |
+| [Tango](http://aminet.net/comm/tcp/Tango.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-T#comm-tcp-tango-novice)</sup><br><sub>2026-12-08</sub> | PASS<sup>[*](Notes-T#comm-tcp-tango-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [TankMouse](http://aminet.net/driver/input/TankMouse.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 0.3 |
 | TapeWorm-FS v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-T#tapeworm-fs-v1-0-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
 | [TaskForce](http://aminet.net/game/think/TaskForce.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-25</sub> | Unknown | 0.39 (28.11.99) |
