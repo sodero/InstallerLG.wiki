@@ -232,6 +232,10 @@ MUIbase/Install-MUIbase, InstallerLG d20775f. Both end alike with nothing instal
 
 install, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 64.".
 
+### <a name="mavi-preview-1-average"></a>MaVi Preview 1 · Average
+
+install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 64.".
+
 ### <a name="gfx-show-mavi1-0t1a-novice"></a>MaVi1-0T1A · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:MaVi.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).

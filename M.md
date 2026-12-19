@@ -132,7 +132,7 @@
 | MUIbase-4.0 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#muibase-4-0-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-M#muibase-4-0-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MUIbase-4.1](http://aminet.net/biz/dbase/MUIbase-4.1.lha) | Unknown | Unknown | PASS<br><sub>2019-03-29</sub> | Unknown | Unknown |
 | [MYST-demo1](http://aminet.net/game/demo/MYST-demo1.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | Unknown | Unknown | Unknown |
-| MaVi Preview 1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#mavi-preview-1-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown |
+| MaVi Preview 1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-M#mavi-preview-1-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-M#mavi-preview-1-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
 | [MaVi1-0T1A](http://aminet.net/gfx/show/MaVi1-0T1A.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-M#gfx-show-mavi1-0t1a-novice)</sup><br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.0A |
 | [MaVi2-1T3](http://aminet.net/gfx/show/MaVi2-1T3.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | 2.1 |
 | [MacPict2-dtc](http://aminet.net/util/dtype/MacPict2-dtc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | Unknown | Unknown | 40.4 |
