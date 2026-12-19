@@ -2196,6 +2196,10 @@ Install_AmiWinUpd, InstallerLG 0092bb1. Both end alike with nothing installed. C
 
 Install_AmiWinUpd, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="misc-x11-amiwin222dupd-expert"></a>AmiWin222dUpd · Expert
+
+Install_AmiWinUpd, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="misc-x11-amiwin222rupd-novice"></a>AmiWin222rUpd · Novice
 
 Install_AmiWinUpd, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
