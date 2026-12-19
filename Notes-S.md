@@ -1238,6 +1238,10 @@ Install line 35: the closing quote of the last (message) text is escaped, so the
 
 SPatch/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:C/spatch (8936 bytes ----rwed). Both refuse the script now: since InstallerLG f78988b a string that is never closed is a syntax error, as in the parser of Commodore's Installer 43.3 (see the Syntax note), so neither installs anything. N/A: no installer script of the package can run (the user's decision, 2026-12-12).
 
+### <a name="mus-play-splayer_v1-9sebeta-average"></a>splayer_v1.9sebeta · Average
+
+SPlayer/Install_SPlayer, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="driver-media-sq101105-novice"></a>sq101105 · Novice
 
 SquirrelSCSI_1.01-1.05/SquirrelUpdate_1.01-1.05, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
