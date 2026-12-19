@@ -976,6 +976,10 @@ MicroDot 1.6/MicroDot-Install/Install-MicroDot, InstallerLG d130bf7. Both end al
 
 MicroDot 1.6/MicroDot-Install/Install-MicroDot, InstallerLG c7cbab5. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="misc-amag-am9412_6-update"></a>AM9412_6 · Update
+
+MicroDot 1.6/MicroDot-Install/Install-MicroDot, InstallerLG 236e30a. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:MicroDot/Rexx.info (2811 bytes ----rwed).
+
 ### <a name="misc-amag-am9503_2-novice"></a>AM9503_2 · Novice
 
 CyberGraphics/Cybershare/CyberGfx_Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "drivers/adpro/CyBERgraphics" in line 777.".
