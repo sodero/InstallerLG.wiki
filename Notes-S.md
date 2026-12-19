@@ -1140,7 +1140,7 @@ SViewII/Install_SViewII, InstallerLG 75ed5d2. Both finish (rc 0) but leave diffe
 
 ### <a name="gfx-misc-svii-1-average"></a>SvII-1 · Average
 
-SViewII/Install_SViewII, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:install_log_file (372 bytes ----rwed); only in A Work:install_log_file.info (528 bytes ----rwed); only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d).
+SViewII/Install_SViewII, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:install_log_file (372 bytes ----rwed); only in A Work:install_log_file.info (528 bytes ----rwed); only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d). Cause, as at Novice: Work:install_log_file is the default log of the Commodore Installer the script starts with (run) for its libraries; ENV:mui/INSTALLERLG.2.prefs the MUI settings of the second InstallerLG it starts. Counted as PASS: log files need not match (the user, 2026-12-12, 2026-12-14) (issue #119).
 
 ### <a name="gfx-misc-svii-ux-average"></a>SvII-UX · Average
 
