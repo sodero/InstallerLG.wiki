@@ -694,6 +694,10 @@ Smartindent/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
 
 Smartindent/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-dir-smarty22-average"></a>Smarty22 · Average
+
+smarty2.2/install/English.install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="sound-probe-v1-76-novice"></a>Sound Probe v1.76 · Novice
 
 Install-Soundprobe, Commodore's Installer 44.10 and InstallerLG 75ed5d2. The script starts its last unlzx with Run, in the background, and exits; the rig saves the disk when the script ends, so the one difference (the sample TangRhapsody.IFF only in B, whose run took 18 s longer) was the rig's timing. Rerun of A with a 60 s wait added before the script's (exit): it has the sample, and every Soundprobe file is identical to B's.
