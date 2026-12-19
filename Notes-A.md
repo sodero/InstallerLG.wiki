@@ -1588,6 +1588,10 @@ aread/Install, InstallerLG ddd9643. The only differences are icons for a (copyfi
 
 aread/Install, InstallerLG 7128ffa. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ARead.guide" in line 31.". The rig cancelled the request for volume "DOCS" in both runs.
 
+### <a name="text-show-aread-pretend"></a>ARead · Pretend
+
+aread/Install, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="dev-misc-arexxportitacat-update"></a>ARexxPortItaCat · Update
 
 ARexxPortItaCat/Install_ARexxPortItaCat, InstallerLG 7128ffa. Both end alike with nothing installed.
