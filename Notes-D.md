@@ -1721,3 +1721,7 @@ DW_Install, InstallerLG 0092bb1. Both end alike and leave the same results. Comm
 ### <a name="util-dir-dw21pch-average"></a>dw21pch · Average
 
 DW_Install, InstallerLG 3705439. Both end alike and leave the same results.
+
+### <a name="util-dir-dw21pch-expert"></a>dw21pch · Expert
+
+DW_Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.".
