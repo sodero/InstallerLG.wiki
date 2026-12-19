@@ -80,6 +80,10 @@ Install_SMSMasterMUI, InstallerLG d20775f. Commodore's Installer ran the script 
 
 Bounce-GL_PPC/Bounce-Script, InstallerLG de3896e. Both end alike with nothing installed.
 
+### <a name="util-libs-sm_bounce_ppc-average"></a>SM_Bounce_PPC · Average
+
+Bounce-GL_PPC/Bounce-Script, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="util-libs-sm_morph3d_ppc-novice"></a>SM_Morph3D_PPC · Novice
 
 Morph-GL_PPC/Morph3D-Script, InstallerLG de3896e. Both end alike with nothing installed.

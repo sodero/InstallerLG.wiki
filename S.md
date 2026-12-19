@@ -31,7 +31,7 @@
 | [SMSMasterMUI](http://aminet.net/comm/tcp/SMSMasterMUI.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#comm-tcp-smsmastermui-novice)</sup><br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-S#comm-tcp-smsmastermui-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0pre |
 | [SMSrc](http://aminet.net/util/boot/SMSrc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | 1.45 |
 | [SM_Bounce_68k](http://aminet.net/util/libs/SM_Bounce_68k.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 1.0 |
-| [SM_Bounce_PPC](http://aminet.net/util/libs/SM_Bounce_PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_bounce_ppc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.0 |
+| [SM_Bounce_PPC](http://aminet.net/util/libs/SM_Bounce_PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_bounce_ppc-novice)</sup><br><sub>2026-12-11</sub> | PASS<sup>[*](Notes-S#util-libs-sm_bounce_ppc-average)</sup><br><sub>2026-12-19</sub> | Unknown | 1.0 |
 | [SM_Morph3D_68k](http://aminet.net/util/libs/SM_Morph3D_68k.lha) | PASS<br><sub>2026-12-06</sub> | Unknown | PASS<br><sub>2020-08-15</sub> | Unknown | 1.0 |
 | [SM_Morph3D_PPC](http://aminet.net/util/libs/SM_Morph3D_PPC.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_morph3d_ppc-novice)</sup><br><sub>2026-12-11</sub> | Unknown | Unknown | 1.0 |
 | [SM_Olympic_68k](http://aminet.net/util/libs/SM_Olympic_68k.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#util-libs-sm_olympic_68k-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | 1.0 |
