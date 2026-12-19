@@ -986,6 +986,10 @@ magic-exchange/Install-Exchange, InstallerLG d20775f. The differences are the on
 
 MFS/MFS-install, InstallerLG 0092bb1. Both end alike and leave the same results.
 
+### <a name="disk-misc-mfs21-average"></a>mfs21 · Average
+
+MFS/MFS-install, InstallerLG d20775f. Both end alike and leave the same results.
+
 ### <a name="comm-tcp-mftp1_34-novice"></a>mftp1_34 · Novice
 
 Install/Install_mftp, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
