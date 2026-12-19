@@ -229,7 +229,7 @@
 | fpc-install.3.2.ppc-ami_320 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown |
 | [fpc-install.3.2.ppc-mos](http://aminet.net/dev/lang/fpc-install.3.2.ppc-mos.lha) | Unknown | Unknown | PASS<br><sub>2019-12-27</sub> | Unknown | Unknown |
 | fpc-install.3.2.ppc-mos_320 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-F#fpc-install-3-2-ppc-mos_320-average)</sup><br><sub>2026-12-19</sub> | PASS<sup>[*](Notes-F#fpc-install-3-2-ppc-mos_320-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
-| freeciv-sdl | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-F#freeciv-sdl-novice)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-F#freeciv-sdl-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown |
+| freeciv-sdl | PASS<br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-F#freeciv-sdl-novice)</sup><br><sub>2026-12-15</sub> | PASS<sup>[*](Notes-F#freeciv-sdl-average)</sup><br><sub>2026-12-19</sub> | PASS<sup>[*](Notes-F#freeciv-sdl-expert)</sup><br><sub>2026-12-19</sub> | Unknown |
 | [freedbMOS](http://aminet.net/comm/tcp/freedbMOS.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-F#comm-tcp-freedbmos-novice)</sup><br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | Unknown | 13.2 |
 | [freedb](http://aminet.net/comm/tcp/freedb.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 13.2 |
 | [freedb_app](http://aminet.net/comm/tcp/freedb_app.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-08</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | 3.1 |

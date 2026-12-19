@@ -1308,6 +1308,10 @@ freeciv-2.3.3/Install, InstallerLG 43e727d. Both end alike with nothing installe
 
 freeciv-2.3.3/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="freeciv-sdl-expert"></a>freeciv-sdl · Expert
+
+freeciv-2.3.3/Install, InstallerLG d20775f. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-freedbmos-novice"></a>freedbMOS · Novice
 
 FreeDBMOS/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NList.mcc" in line 235.".
