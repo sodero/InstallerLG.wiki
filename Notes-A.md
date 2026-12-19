@@ -936,6 +936,10 @@ Both stop at the same point with nothing installed. The script asks with (askdis
 
 ScreenPatch/ScreenPatch/InstallSP, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="misc-amag-am9410_2-update"></a>AM9410_2 · Update
+
+ScreenPatch/ScreenPatch/InstallSP, InstallerLG 236e30a. Both end alike with nothing installed.
+
 ### <a name="misc-amag-am9410_6-explorative"></a>AM9410_6 · Explorative
 
 Battle Field Creator/Install_HD, InstallerLG d108431. The seed answered the (askoptions) for the disks owned with Data Disk 1 and 2 (6) instead of Battle Isle (1); line 85 then does (tackon Pfad1 "MAP_N"), and the script sets Pfad1 only when Battle Isle is ticked. Commodore's Installer 44.10 stops there, "TACKON: String argument expected in line 85"; InstallerLG takes the unset variable as empty and goes on to write the start file, Work:BFC/Battle Field Creator (230 bytes), the only difference. PASS under the rule for an unset variable where Commodore's Installer wants a value (the user, 2026-12-08 and 2026-12-12; for Explorative rows, 2026-12-19, issue #134).
