@@ -124,6 +124,10 @@ CBAdressEinstall/InstallCBAdress, InstallerLG ce697ad. Commodore's Installer ran
 
 CBAdressEinstall/InstallCBAdress, InstallerLG 1cb8f13. Commodore's Installer ran the script with line 3: (set @user-level 0) -> (user 0); line 9: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "CBSoft:" in line 38.". The rig cancelled the request for volume "CBSoft" in both runs.
 
+### <a name="biz-dbase-cbadress200e-pretend"></a>CBAdress200E · Pretend
+
+CBAdressEinstall/InstallCBAdress, InstallerLG 1cb8f13. Commodore's Installer ran the script with line 3: (set @user-level 0) -> (user 0); line 9: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Keyfile" in line 57.".
+
 ### <a name="biz-dbase-cbadress200-novice"></a>CBAdress200 · Novice
 
 CBAdressinstall/InstallCBAdress, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 3: (set @user-level 0) -> (user 0); line 9: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "CBSoft:" in line 38.".
