@@ -2019,3 +2019,7 @@ Install Bud, InstallerLG d20775f. The only differences are icons for a (copyfile
 ### <a name="biz-misc-bud111-update"></a>bud111 · Update
 
 Install Bud, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
+### <a name="game-misc-bulder-update"></a>bulder · Update
+
+InstallBulder, InstallerLG 1cb8f13. Both end alike with nothing installed.
