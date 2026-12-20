@@ -1152,6 +1152,10 @@ BootGauge/Install, InstallerLG d20775f. The only differences are icons for a (co
 
 BootGauge/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Locale/Help/english/.info; System:Prefs/Env-Archive/BootGauge/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Locale/Help/english/.info (2811 bytes ----rwed); only in B System:Prefs/Env-Archive/BootGauge.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/BootGauge/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-boot-bootgauge09-update"></a>BootGauge09 · Update
+
+BootGauge/Install, InstallerLG 1cb8f13. The only differences are drawer icons InstallerLG gives (only in B System:Prefs/Env-Archive/BootGauge.info (2811 bytes ----rwed)). The Update base install, Commodore's first run, named each as its (copyfiles) destination was written, a file named .info (System:Prefs/Env-Archive/BootGauge/.info), which both runs keep alike; InstallerLG gives the drawer itself its icon as well. Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff940-bootman-novice"></a>BootMan-ff940 · Novice
 
 BootMan/InstallBootMan, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
