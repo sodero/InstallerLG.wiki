@@ -888,6 +888,10 @@ Clipper_AWNP/Install-Clipper, InstallerLG 3705439. The only differences are icon
 
 Clipper_AWNP/Install-Clipper, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Devs/DOSDrivers/.info; System:Locale/Help/english/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Devs/DOSDrivers/.info (2811 bytes ----rwed); only in A System:Locale/Help/english/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-wb-clipper_awnp-explorative"></a>Clipper_AWNP · Explorative
+
+Clipper_AWNP/Install-Clipper, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Devs/DOSDrivers/.info; System:Locale/Help/english/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Devs/DOSDrivers/.info (2811 bytes ----rwed); only in A System:Locale/Help/english/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-cnet-cnet305c_d1-novice"></a>Cnet305c_D1 · Novice
 
 InstallCNet, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Disk 1 of CNet Amiga.", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-061057-pkg-commodore and 20261210-061259-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
