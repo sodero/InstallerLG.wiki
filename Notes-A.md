@@ -5390,6 +5390,10 @@ Alkotest/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 allocator/English, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-wb-allocator4_0-pretend"></a>Allocator4_0 · Pretend
+
+allocator/English, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Allocator" in line 36.".
+
 ### <a name="comm-ambos-ambos-demo-novice"></a>AmBoS-Demo · Novice
 
 AmBoS-Install/AmBoS-Demo, InstallerLG 3e30aac. Both end alike and leave the same results.
