@@ -924,6 +924,10 @@ binarydt/Install, InstallerLG 3705439. Both end alike and leave the same results
 
 binarydt/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "include:" in line 94.".
 
+### <a name="util-dtype-binarydt_39-11-explorative"></a>binarydt_39.11 · Explorative
+
+binarydt/Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "include:" in line 94.". The rig cancelled the request for volume "include" in both runs.
+
 ### <a name="util-wb-binstall-novice"></a>binstall · Novice
 
 BlueInstall/Install, InstallerLG 0092bb1. The script copies into System:Locale/Catalogs/ÃeÓtina, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BlueInstall.catalog" in line 64.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/ÃeÓtina (dir ----rwed); only in B System:Locale/Catalogs/ÃeÓtina/BlueInstall.catalog (1286 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
