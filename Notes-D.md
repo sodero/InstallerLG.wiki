@@ -1644,6 +1644,10 @@ LhADir/Install LhADir, InstallerLG ce697ad. Both end alike with nothing installe
 
 Dorkalize/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
+### <a name="dev-c-dorkalize-explorative"></a>Dorkalize · Explorative
+
+Dorkalize/Install, InstallerLG ce697ad. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "dorkafilter.dflt" in line 47.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:System/MUI/Libs/mui/BetterString.mcc (21068 bytes ----rwed); only in B System:System/MUI/Libs/mui/BetterString.mcp (6972 bytes ----rwed); only in B System:System/MUI/Libs/mui/NFloattext.mcc (4584 bytes ----rwed); only in B System:System/MUI/Libs/mui/NList.mcc (137292 bytes ----rwed); only in B System:System/MUI/Libs/mui/NListview.mcc (7488 bytes ----rwed); only in B System:System/MUI/Libs/mui/NListviews.mcp (32220 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New.info (2811 bytes ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); and 13 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="doscontrol-v4-0-syntax"></a>DosControl v4.0 · Syntax
 
 Install_DosControl is not a text file: after a four-letter header it is binary data, packed or encrypted, so it can't be parsed as it is stored. The parser of the Commodore Installer 43.3 rejects the script too ("unexpected character" on line 2), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
