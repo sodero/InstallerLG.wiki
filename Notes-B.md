@@ -1484,6 +1484,10 @@ Install_BurnIt, InstallerLG d20775f. The only differences are icons for a (copyf
 
 Install_BurnIt, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:T/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:T/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="burnit-v1-20-pretend"></a>BurnIt v1.20 · Pretend
+
+Install_BurnIt, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:BurnIt" in line 193.".
+
 ### <a name="burnit-v1-21-1997-04-08-dns-sw-r-novice"></a>BurnIt v1.21 (1997-04-08)(DnS)(SW-R) · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:BurnIt/BurnIt.info (content 4218 -> 4214 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
