@@ -780,6 +780,10 @@ BeeBase/Install-BeeBase, InstallerLG ce697ad. Both end alike with nothing instal
 
 BeeBase/Install-BeeBase, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="biz-dbase-beebase-1-2-pretend"></a>BeeBase-1.2 · Pretend
+
+BeeBase/Install-BeeBase, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="util-boot-bekuna-update"></a>Bekuna · Update
 
 Bekuna213/INSTALL, InstallerLG 1cb8f13. Both end alike with nothing installed.
