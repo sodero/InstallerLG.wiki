@@ -2120,6 +2120,10 @@ CygnusEd_Pro_5-Update2/Update_CygnusEd, InstallerLG d20775f. Both Installers sto
 
 Both stop at the same point with nothing installed. The update asks for the CyberGraphX V4 CD with (askdisk), which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press (Skip would go past a request 43.3 has no way past). Both wait there until the run times out (100 s).
 
+### <a name="text-tex-chktex-explorative"></a>chktex · Explorative
+
+chktex/amiga/ChkTeX.install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="game-edit-civhack-novice"></a>civhack · Novice
 
 CivHackV4/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CivHack" in line 74.".
