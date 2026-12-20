@@ -8520,6 +8520,10 @@ Avibe_Coder_1.1/Install, InstallerLG ce697ad. Both end alike with nothing instal
 
 AView/Install/AView.install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-misc-aview-pretend"></a>aview · Pretend
+
+AView/Install/AView.install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-www-aweb-3-5-08-plugins-novice"></a>aweb-3.5.08-plugins · Novice
 
 aweb-3.5.08-plugins-src-bin/plugins/gif/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
