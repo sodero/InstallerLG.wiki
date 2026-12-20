@@ -5836,6 +5836,10 @@ Install_AmiSlate, InstallerLG 7c4dce4. Commodore's Installer 43.3 does not finis
 
 Install_AmiSlate, InstallerLG d20775f. Average (MINUSER AVERAGE). The package holds only this script and its readme. The (askdir) for where to install has an empty default (no AmiTCP: or inet: assign on the rig), so both Installers take the package's drawer, the script makes AmiSlate in it and copies everything there except the executables and Install#? into it, which includes the new AmiSlate drawer itself. Commodore's copies the readme and then the new drawer into its own copy over and over (hundreds of nested AmiSlate drawers, all "only in A") and the Amiga stops answering the rig's screenshots until the timeout. InstallerLG copies the drawer as it was when the copy began (the readme, the icon, which is the "only in B pkg:AmiSlate/AmiSlate.info", and one empty AmiSlate drawer), finds no AmiSlate_AmiTCP to copy as the package has none, makes the SlateRexx: and SlateScripts: assigns and adds them to S:user-startup (the only System: difference, 896 -> 1006 bytes), skips the network setup for the default None and shows its final message. That is what the script asks for. PASS under the rule for a Commodore hang where InstallerLG's result is plausible (the user, 2026-12-10).
 
+### <a name="comm-tcp-amislatemiami-pretend"></a>AmiSlateMiami · Pretend
+
+Install_AmiSlate, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 114.".
+
 ### <a name="dev-misc-amislatesource-novice"></a>AmiSlateSource · Novice
 
 AmiSlate-Source/Install/Install_AmiSlate, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:AmiSlate" in line 31.".
