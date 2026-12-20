@@ -1447,3 +1447,7 @@ exodus_patch/Exodus_AmigaOS4_Patch_Installer, InstallerLG d20775f. Both end alik
 ### <a name="exodus_patch-expert"></a>exodus_patch · Expert
 
 exodus_patch/Exodus_AmigaOS4_Patch_Installer, InstallerLG d20775f. Both end alike with nothing installed.
+
+### <a name="exodus_patch-explorative"></a>exodus_patch · Explorative
+
+exodus_patch/Exodus_AmigaOS4_Patch_Installer, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
