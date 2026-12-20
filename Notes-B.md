@@ -628,6 +628,10 @@ BootX/Install BootX, InstallerLG d20775f. Both end alike with nothing installed.
 
 BootX/Install BootX, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 20.".
 
+### <a name="ftp-funet-fi-pub-amiga-fish-601-700-ff641-bootx-explorative"></a>BootX-ff641 · Explorative
+
+BootX/Install BootX, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 20.".
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-701-800-ff703-bootx-novice"></a>BootX-ff703 · Novice
 
 BootX/Installer.script, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 60.".
