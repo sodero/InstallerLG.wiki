@@ -4866,6 +4866,10 @@ Install-Aweb2Miami, InstallerLG c4cd559. Both end alike with nothing installed. 
 
 Install-Aweb2Miami, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-www-aweb2miami-update"></a>AWeb2Miami · Update
+
+Install-Aweb2Miami, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-www-aweb31pch-novice"></a>AWeb31pch · Novice
 
 AWeb31/Install-AWeb31, InstallerLG 7c4dce4. Both end alike with nothing installed.
