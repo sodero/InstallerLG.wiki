@@ -1508,6 +1508,10 @@ CobbWeb_Install, InstallerLG 3705439. Both end alike with nothing installed. Com
 
 CobbWeb_Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CobbWeb:CobbWeb" in line 744.".
 
+### <a name="comm-tcp-cobbweb1-update"></a>CobbWeb1 · Update
+
+CobbWeb_Install, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CobbWeb:CobbWeb" in line 744.". The rig cancelled the request for volume "CobbWeb" in both runs.
+
 ### <a name="cocolino-ps-2-mouse-interface-v1-3-average"></a>Cocolino PS-2 Mouse Interface v1.3 · Average
 
 Cocolino-Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
