@@ -148,6 +148,10 @@ mEGA-DLC/INSTALL, InstallerLG d4ad6bc. Commodore's Installer ran the script with
 
 mEGA-DLC/INSTALL, InstallerLG d20775f. Commodore's Installer ran the script with line 19: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="comm-bbs-trsi-mdl-expert"></a>TRSI-MDL · Expert
+
+mEGA-DLC/INSTALL, InstallerLG ce697ad. Commodore's Installer ran the script with line 19: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="turboprint-professional-v4-0-novice"></a>TURBOPrint Professional v4.0 · Novice
 
 InstallerLG 3705439 and before. As in all seven TURBOPrint Professional rows: the run comes to the question for a printer file, which the rig can't answer (in the runs of v4.10 and v7.0 both installers made the same changes up to there). The script then takes the printer name's length minus 4 in a (substr): with no printer file picked the name is empty and the length -4, and Commodore's Installer 44.10 resets the Amiga on that line (shown with marker files on v4.0, 2026-12-16). InstallerLG asks for the printer file again until the rig's timeout. Counted as PASS: a bug in Commodore's Installer (the user, 2026-12-16, issue #82).
