@@ -1006,6 +1006,10 @@ ProfiPacket/Install_HD, InstallerLG 0092bb1. Both finish (rc 0) but leave differ
 
 ProfiPacket/Install_HD, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:ProfiPacket/Data/users.dat (content 678 -> 678 bytes); changed System:ProfiPacket/Data/users.idx (content 32 -> 32 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="comm-misc-profipacket-expert"></a>ProfiPacket · Expert
+
+ProfiPacket/Install_HD, InstallerLG ce697ad. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:ProfiPacket/Data/users.dat (content 678 -> 678 bytes); changed System:ProfiPacket/Data/users.idx (content 32 -> 32 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-cdity-promotor-average"></a>Promotor · Average
 
 Promotor/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/Env-Archive/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
