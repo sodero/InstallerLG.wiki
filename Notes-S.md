@@ -92,6 +92,16 @@ Part 2 of 3, Install-RFH: PASS. Install-RFH, InstallerLG d20775f. Both end alike
 
 Part 3 of 3, XPRS/Install-XPRS: PASS. Both end alike and leave the same results.
 
+### <a name="comm-fido-shelter275-expert"></a>SHELTER275 · Expert
+
+This package has several install scripts and none is the main one: each of its 3 scripts runs on its own (the user, 2026-12-12): Install-GenMailer, Install-RFH, XPRS/Install-XPRS. The cell is PASS only when every one is PASS.
+
+Part 1 of 3, Install-GenMailer: PASS. Install-GenMailer, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "Mail" in both runs.
+
+Part 2 of 3, Install-RFH: PASS. Install-RFH, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Can't open file "MAIL:rexx/RFH.REXX" in line 43.". The rig cancelled the request for volume "MAIL" in both runs.
+
+Part 3 of 3, XPRS/Install-XPRS: PASS. Both end alike and leave the same results.
+
 ### <a name="comm-tcp-smsmastermui-novice"></a>SMSMasterMUI · Novice
 
 Install_SMSMasterMUI, InstallerLG 7373e1d. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
