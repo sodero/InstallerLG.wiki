@@ -1856,6 +1856,10 @@ SMail/install-smail, InstallerLG 7c4dce4. Both end alike and leave the same resu
 
 SMail/install-smail, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "smail" in line 201.".
 
+### <a name="comm-mail-smail2-expert"></a>smail2 · Expert
+
+SMail/install-smail, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "smail" in line 201.". The rig cancelled the request for volume "UUCP" in both runs.
+
 ### <a name="comm-mail-smailsr2-novice"></a>smailsr2 · Novice
 
 SMail/install-smail, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/netsupport.library" in line 177.".
