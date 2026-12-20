@@ -840,6 +840,10 @@ BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG 3705439. Both end alike with no
 
 BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-bbagafix-explorative"></a>bbagafix · Explorative
+
+BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-patch-bbclubhd-novice"></a>bbclubhd · Novice
 
 BostonBombClubHD/Install-Boston, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the Boston Bomb Club game disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
