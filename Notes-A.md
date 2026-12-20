@@ -6268,6 +6268,10 @@ AminetRctInstall, InstallerLG d20775f. Both end alike with nothing installed. Co
 
 AminetRctInstall, InstallerLG 1477f4b. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AminetRct.yam" in line 60.". The rig cancelled the request for volume "YAM" in both runs.
 
+### <a name="comm-mail-aminetrct-update"></a>AminetRct · Update
+
+AminetRctInstall, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AminetRct.yam" in line 60.". The rig cancelled the request for volume "YAM" in both runs.
+
 ### <a name="misc-emu-amithlonupdate-novice"></a>AmithlonUpdate · Novice
 
 AmithlonUpdate/AmithlonUpdate.install, InstallerLG 45635d4. Both end alike with nothing installed.
