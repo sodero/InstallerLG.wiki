@@ -1922,6 +1922,10 @@ DarkSeedHD/Install_DarkSeed, InstallerLG 7c4dce4. Both Installers stop at the sa
 
 DatAGI_PD/Installazione/DagiInstall, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Classes/Gadgets/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Classes/Gadgets.info (2811 bytes ----rwed); only in A System:Classes/Gadgets/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="biz-dbase-datagi21pd-explorative"></a>datagi21pd · Explorative
+
+DatAGI_PD/Installazione/DagiInstall, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Classes/Gadgets/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Classes/Gadgets.info (2811 bytes ----rwed); only in A System:Classes/Gadgets/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="mus-play-dc-mp3r2-novice"></a>dc-mp3r2 · Novice
 
 dc^mp3gui/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 7: (set @user-level 0) -> (user 0); line 17: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
