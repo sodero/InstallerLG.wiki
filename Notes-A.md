@@ -8042,6 +8042,10 @@ AMIS_C/Install, InstallerLG ce697ad. Both end alike with nothing installed. Comm
 
 AMIS_C/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="dev-c-amis_c-pretend"></a>amis_c · Pretend
+
+AMIS_C/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-www-amis_html-novice"></a>amis_html · Novice
 
 AMIS_HTML/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
