@@ -620,6 +620,10 @@ Magic2Morph/Install, InstallerLG d20775f. Both finish (rc 0) but leave different
 
 Magic2Morph/Install, InstallerLG ddd9643. The differences are the ones of the Average cell, the same files the same way, with Commodore's log ending "SOURCE: String argument expected in line 7." there too, and that cell is PASS by the user's decision (see its note): only in B System:C/Magic2Morph (47552 bytes ----rwed); only in B System:Prefs/Env-Archive/Magic2Morph.template (84 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-wb-magic2morph-explorative"></a>Magic2Morph · Explorative
+
+Magic2Morph/Install, InstallerLG 1cb8f13. The differences are the ones of the Average cell, the same files the same way, with Commodore's log ending "SOURCE: String argument expected in line 7." there too, and that cell is PASS by the user's decision (see its note): only in B System:C/Magic2Morph (47552 bytes ----rwed); only in B System:Prefs/Env-Archive/Magic2Morph.template (84 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-wb-magica2024_1_1-novice"></a>MagicA2024_1_1 · Novice
 
 MagicA2024/MagicA2024-Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicA2024.info" in line 49.".
