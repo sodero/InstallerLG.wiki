@@ -912,6 +912,10 @@ Execute/Install, InstallerLG ce697ad. Both end alike with nothing installed. Com
 
 Executive_V2.10/Install, InstallerLG 45635d4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:Executive/DashboardPrefs/Icon (content 612 -> 612 bytes). Cause: DashboardPrefs/Icon is written by the package's own tool, which the script runs to set the icon's default tool before it renames the icon, not by the installer. Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="util-cli-exgexe12-explorative"></a>ExgExe12 · Explorative
+
+ExgExe/Install ExgExe, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 162.".
+
 ### <a name="util-sys-extrainfo-novice"></a>ExtraInfo · Novice
 
 ExtraInfo/ExtraInfo.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 28: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
