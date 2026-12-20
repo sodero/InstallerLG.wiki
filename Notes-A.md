@@ -7558,6 +7558,10 @@ ADDemo/Install1/Install ADash, InstallerLG ce697ad. Both end alike with nothing 
 
 AutodocViewerLite/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-misc-advlite20beta5-pretend"></a>advlite20BETA5 · Pretend
+
+AutodocViewerLite/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-misc-advlite20b117-update"></a>advlite20b117 · Update
 
 advlite20b117/Install, InstallerLG ce697ad. Both end alike with nothing installed.
