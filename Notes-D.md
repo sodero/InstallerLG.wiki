@@ -1632,6 +1632,10 @@ LhADir/Install LhADir, InstallerLG 3705439. Both end alike with nothing installe
 
 LhADir/Install LhADir, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-dopus511-explorative"></a>Dopus511 · Explorative
+
+LhADir/Install LhADir, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-c-dorkalize-average"></a>Dorkalize · Average
 
 Dorkalize/Install, InstallerLG 3705439. Both end alike with nothing installed.
