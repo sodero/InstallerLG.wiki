@@ -268,6 +268,10 @@ CyberUpdate2.25/Tools/CyberBackUp-UnInstall, InstallerLG 3705439. Commodore's In
 
 CyberUpdate2.25/Tools/CyberBackUp-UnInstall, InstallerLG d20775f. Commodore's Installer ran the script with line 17: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="driver-video-cgraphx225u-explorative"></a>CGraphX225u · Explorative
+
+CyberUpdate2.25/Tools/CyberBackUp-UnInstall, InstallerLG ce697ad. Commodore's Installer ran the script with line 17: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="comm-bbs-cl5-demo543-novice"></a>CL5-Demo543 · Novice
 
 CL-Install/InstallCL, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with ";END Connectline".
