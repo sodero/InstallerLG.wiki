@@ -676,6 +676,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Install, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CheckVal.guide" in line 54.". The rig cancelled the request for volume "Guide" in both runs.
 
+### <a name="util-boot-cv101-pretend"></a>CV101 · Pretend
+
+Install, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="cachecdfs-v2-0-novice"></a>CacheCDFS v2.0 · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script runs FindCD, CacheCDFS's own program, whose window waits for a CD device and unit to be picked (it finds none to offer: the rig has no CD drive), under both Installers, until the rig's timeout.
