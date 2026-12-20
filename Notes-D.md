@@ -592,6 +592,10 @@ opus55it/Installa, InstallerLG 3705439. Both end alike with nothing installed.
 
 opus55it/Installa, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-dopus-dopus55it-explorative"></a>DOpus55IT · Explorative
+
+opus55it/Installa, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dopus-dopus55sv-novice"></a>DOpus55SV · Novice
 
 Opus55SV/Installera, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
