@@ -296,6 +296,10 @@ Debug_Update/InstallPatch, InstallerLG ce697ad. Both end alike with nothing inst
 
 Debug_Update/InstallPatch, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gfx-misc-cdg001-pretend"></a>CDG001 · Pretend
+
+Debug_Update/InstallPatch, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="disk-cdrom-cdp_0_771-update"></a>CDP_0_771 · Update
 
 CDP/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
