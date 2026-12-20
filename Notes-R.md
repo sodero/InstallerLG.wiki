@@ -258,6 +258,10 @@ Reminder/Install-Reminder, InstallerLG ce697ad. The differences are the ones of 
 
 Reminder/Install-Reminder, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Utilities/Reminder.info (content 830 -> 843 bytes); changed System:WBStartup/ReminderCheck.info (content 643 -> 656 bytes). Cause: (askfile ... (default "S:Reminder.data")), written as a tool type into both icons: 44.10 gives "S:", InstallerLG the default (13 bytes longer). Counted as PASS: 44.10's (askfile) splits a default at its last '/' (without one the name after ':' is lost, "S:Startup-Sequence" -> "S:"; "X:/name" -> "X:name"; the test machine's probe tests/probes/askfile-split), a quirk the user considers a 44.10 bug; InstallerLG returns the default as given (the user on issue #118, 2026-12-19).
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff945-reminder-expert"></a>Reminder-ff945 · Expert
+
+Reminder/Install-Reminder, InstallerLG ce697ad. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Utilities/Reminder.info (content 830 -> 843 bytes); changed System:WBStartup/ReminderCheck.info (content 643 -> 656 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-libs-reqtoolsusr-novice"></a>ReqToolsUsr · Novice
 
 ReqTools/RexxReqTools/Install, InstallerLG d6bb9f9. Both end alike with nothing installed.
