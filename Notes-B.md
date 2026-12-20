@@ -420,6 +420,10 @@ BeeBase/Install-BeeBase, InstallerLG 3705439. Both end alike with nothing instal
 
 BeeBase/Install-BeeBase, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="beebase-1-0-explorative"></a>BeeBase-1.0 · Explorative
+
+BeeBase/Install-BeeBase, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-beebase-1-2-novice"></a>BeeBase-1.2 · Novice
 
 BeeBase/Install-BeeBase, InstallerLG 7c4dce4. Both end alike with nothing installed.
