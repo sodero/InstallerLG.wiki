@@ -304,6 +304,14 @@ Part 1 of 2, Genetics/AHI/Install AHI: PASS. Genetics/AHI/Install AHI, Installer
 
 Part 2 of 2, Genetics/RTG/Install_Rtgmaster: PASS. Both end alike and leave the same results.
 
+### <a name="game-demo-geneticspecies_demo4-explorative"></a>GeneticSpecies_Demo4 · Explorative
+
+This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): Genetics/AHI/Install AHI, Genetics/RTG/Install_Rtgmaster. The cell is PASS only when every one is PASS.
+
+Part 1 of 2, Genetics/AHI/Install AHI: FAIL. Genetics/AHI/Install AHI, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore/Catalogs (dir ----rwed); only in B System:Explore/Catalogs/Svenska (dir ----rwed); only in B System:Explore/Catalogs/Svenska/ahi.catalog (732 bytes ----rwed); only in B System:Explore/Catalogs/Svenska/ahiprefs.catalog (1490 bytes ----rwed); only in B Work:AudioModes/FILESAVE (580 bytes ----rwed); only in B Work:AudioModes/PAULA (2136 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "filesave.audio" in line 1376.".
+
+Part 2 of 2, Genetics/RTG/Install_Rtgmaster: PASS. Genetics/RTG/Install_Rtgmaster, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="misc-edu-geoworld-devto-novice"></a>GeoWorld-DevTo · Novice
 
 geoworld_developer/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
