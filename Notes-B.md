@@ -1812,6 +1812,10 @@ BlueInstall/Install, InstallerLG ce697ad. The script copies into System:Locale/C
 
 BlueInstall/Install, InstallerLG 1cb8f13. The script copies into System:Locale/Catalogs/ÃeÓtina, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "BlueInstall.catalog" in line 64.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/ÃeÓtina (dir ----rwed); only in B System:Locale/Catalogs/ÃeÓtina/BlueInstall.catalog (1286 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-wb-binstall-pretend"></a>binstall · Pretend
+
+BlueInstall/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-birdbase2-update"></a>birdbase2 · Update
 
 BirdBase/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
