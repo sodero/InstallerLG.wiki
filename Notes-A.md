@@ -8602,6 +8602,10 @@ AWeb_APL/Install, InstallerLG ce697ad. Both end alike and leave the same results
 
 AWeb_APL/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "iso-8859-1.charset" in line 276.".
 
+### <a name="comm-www-aweb3-5-09_68k_20070721-pretend"></a>aweb3.5.09_68k_20070721 · Pretend
+
+AWeb_APL/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-www-aweb_os4-novice"></a>aweb_os4 · Novice
 
 AWebPPC/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
