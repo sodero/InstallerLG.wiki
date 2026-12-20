@@ -6978,6 +6978,10 @@ ArtStudioPatch/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothi
 
 ArtStudioV1/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-wb-aslprefs-update"></a>AslPrefs · Update
+
+AslPrefs/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-wb-assignlist-novice"></a>AssignList · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:WBStartup/AssignList.info (content 1759 -> 1759 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
