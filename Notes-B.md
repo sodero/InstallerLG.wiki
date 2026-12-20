@@ -976,6 +976,10 @@ blitzbank/Install/install, InstallerLG 1cb8f13. Both end alike with nothing inst
 
 blitzbank/Install/install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "/libs/reqtools.library" in line 288.".
 
+### <a name="util-pack-blitzdms-pretend"></a>BlitzDms · Pretend
+
+Blitzdms/Install/BlitzDms-Installer, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="driver-video-blizzardvision_install-novice"></a>BlizzardVision_install · Novice
 
 cgxv3_install, InstallerLG de3896e. Commodore's Installer ran the script with line 30: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
