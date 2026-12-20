@@ -4358,6 +4358,10 @@ Apartee/Install, InstallerLG c4cd559. Both end alike with nothing installed. Com
 
 Apartee/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-irc-apartee-0-8-1-pretend"></a>apartee-0.8.1 · Pretend
+
+Apartee/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for a volume in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="applogviewer-update"></a>applogviewer · Update
 
 AppLogViewer/AppLogViewer.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AppLogViewer/AppLogViewer" in line 163.".
