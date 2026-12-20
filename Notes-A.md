@@ -8018,6 +8018,10 @@ AmIRSay/Install_AmIRSay, InstallerLG ce697ad. Both end alike with nothing instal
 
 AmIRSay/Install_AmIRSay, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "miami" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-irc-amirsay-pretend"></a>amirsay · Pretend
+
+AmIRSay/Install_AmIRSay, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "miami" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-c-amis_c-novice"></a>amis_c · Novice
 
 AMIS_C/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
