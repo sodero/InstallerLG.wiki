@@ -136,6 +136,10 @@ BFLocalizer/Examples/Bridgeboard/Suomi/PCPrefs_patch, InstallerLG d20775f. Both 
 
 BFLocalizer/Examples/Bridgeboard/Suomi/PCPrefs_patch, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-misc-bflocalizer-update"></a>BFLocalizer · Update
+
+BFLocalizer/Examples/Bridgeboard/Suomi/PCPrefs_patch, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-batch-bguimenu-explorative"></a>BGUIMenu · Explorative
 
 BGUIMenu-Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
