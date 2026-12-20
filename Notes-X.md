@@ -208,6 +208,10 @@ XAreaFix/install-XAreaFix, InstallerLG d4ad6bc. Both end alike with nothing inst
 
 XAreaFix/install-XAreaFix, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "XConfig:XAreaFix" in line 3.".
 
+### <a name="comm-xeno-xaf-expert"></a>xaf · Expert
+
+XAreaFix/install-XAreaFix, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "XConfig:XAreaFix" in line 3.". The rig cancelled the request for volume "XConfig" in both runs.
+
 ### <a name="comm-xeno-xareafix-novice"></a>xareafix · Novice
 
 XAreaFix/install-XAreaFix, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "XConfig:XAreaFix" in line 3.".
