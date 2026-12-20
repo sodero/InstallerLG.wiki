@@ -1140,6 +1140,10 @@ EdgeSnap/Install.script, InstallerLG 3705439. Both end alike with nothing instal
 
 EdgeSnap/Install.script, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="edgesnap-i386-aros-0-53-explorative"></a>edgesnap.i386-aros.0.53 · Explorative
+
+EdgeSnap/Install.script, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="edgesnap-i386-aros-0-54-novice"></a>edgesnap.i386-aros.0.54 · Novice
 
 EdgeSnap/Install.script, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
