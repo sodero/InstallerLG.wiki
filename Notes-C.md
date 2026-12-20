@@ -1564,6 +1564,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="codecraft-v1-15-update"></a>Codecraft v1.15 · Update
+
+Install, InstallerLG 145bf72. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-misc-codecraft-adf-novice"></a>Codecraft.adf · Novice
 
 Install, InstallerLG de3896e. Both end alike with nothing installed.
