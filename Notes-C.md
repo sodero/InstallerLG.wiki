@@ -80,6 +80,10 @@ ClassAction/CA_3.5_(MUI)/Installa-Italiano, InstallerLG ce697ad. Both end alike 
 
 ClassAction/CA_3.5_(MUI)/Installa-Italiano, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 124.".
 
+### <a name="util-wb-ca_italian-pretend"></a>CA_Italian · Pretend
+
+ClassAction/CA_3.5_(MUI)/Installa-Italiano, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 124.". The rig cancelled the request for volume "CAHOME" in Commodore's run.
+
 ### <a name="util-wb-ca_nederlands-novice"></a>CA_Nederlands · Novice
 
 Installeer-Nederlands, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 121.".
