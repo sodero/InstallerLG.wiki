@@ -228,6 +228,10 @@ cdb/CDB_Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 cdb/CDB_Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-cdcat22-pretend"></a>CDCat22 · Pretend
+
+CDCat22/Install/Installer_script, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-cdcat22_hu-update"></a>CDCat22_HU · Update
 
 CDCat22/Install/Installer_script, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/CDCat" in line 785.".
