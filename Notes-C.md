@@ -408,6 +408,10 @@ Install, InstallerLG 3705439. Both end alike and leave the same results.
 
 Install, InstallerLG d20775f. Both end alike and leave the same results.
 
+### <a name="cando-v3-0-explorative"></a>CanDo v3.0 · Explorative
+
+Install, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for a volume in both runs.
+
 ### <a name="cando-v3-0-1994-11-inovatronics-disk-1-of-4-hd-novice"></a>CanDo v3.0 1994-11 Inovatronics Disk 1 of 4 HD · Novice
 
 Install, InstallerLG 9493985. Both stop at the same point and leave the same results: the 342 files and drawers from the first disk, alike in both. At 60% the script asks with (askdisk) for CanDo's second disk, which this row does not have (it is disk 1 of 4; the other disks are rows of their own). Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
