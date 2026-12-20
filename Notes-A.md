@@ -4710,6 +4710,10 @@ AudioEvolution4/InstallAudioEvolution, InstallerLG ce697ad. Both end alike with 
 
 Avalanche/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="misc-sci-avl-update"></a>AVL · Update
+
+AVL/Install AVL, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="text-dtp-aw-filter11-novice"></a>AW-Filter11 · Novice
 
 AmigaWriter-Filter/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
