@@ -124,6 +124,10 @@ SysdudeSend/Install_SysdudeSend, InstallerLG 3705439. Both end alike with nothin
 
 SysdudeSend/Install_SysdudeSend, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BBS:Commands/BBS.CMD" in line 242.".
 
+### <a name="comm-amiex-bk-ss153-explorative"></a>BK-SS153 · Explorative
+
+SysdudeSend/Install_SysdudeSend, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SS.info" in line 266.". The rig cancelled the request for volume "Doors" and volume "BBS" in Commodore's run; for volume "BBS" in InstallerLG's run.
+
 ### <a name="disk-cdrom-bmcdda_player-expert"></a>BMCDDA_Player · Expert
 
 BMCDDAPlayer/install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Locale/Help/.info (2811 bytes ----rwed); changed System:WBStartup/BMCDDA_Player.info (content 1923 -> 1935 bytes); changed pkg:BMCDDAPlayer/BMCDDA_Player.info (content 1923 -> 1935 bytes). Cause: line 123, (askfile ... (default "devs:atapi.device")), written as the DEVICE tool type: 44.10 gives "devs:", InstallerLG the default; A's System:Locale/Help/.info is the .info rule's case (2026-12-14). Listed in issue #114, following #118. Counted as PASS: 44.10's (askfile) splits a default at its last '/' (without one the name after ':' is lost, "S:Startup-Sequence" -> "S:"; "X:/name" -> "X:name"; the test machine's probe tests/probes/askfile-split), a quirk the user considers a 44.10 bug; InstallerLG returns the default as given (the user on issue #118, 2026-12-19).
