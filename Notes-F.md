@@ -1268,6 +1268,10 @@ Install FinalWriter-030, InstallerLG 3705439. Both end alike with nothing instal
 
 Install FinalWriter-030, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="finalfax95-finalwriter-patch-for-68030-explorative"></a>FinalFax95 & FinalWriter Patch for 68030 · Explorative
+
+Install FinalWriter-030, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="finalwrapper-v3-0-novice"></a>FinalWrapper v3.0 · Novice
 
 Install, InstallerLG 9493985. Both end alike with nothing installed.
