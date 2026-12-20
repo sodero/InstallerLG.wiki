@@ -6518,6 +6518,10 @@ amplifier2.33pl/Install, InstallerLG ce697ad. Both end alike with nothing instal
 
 Amster_Install/Install_Amster, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-tcp-amster-main-pretend"></a>Amster-main · Pretend
+
+Amster_Install/Install_Amster, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-amster-novice"></a>Amster · Novice
 
 Amster_Install/Install_Amster, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
