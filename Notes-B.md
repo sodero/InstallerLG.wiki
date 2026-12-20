@@ -232,6 +232,10 @@ BallMasterUpdate/Update, InstallerLG 3705439. Both end alike with nothing instal
 
 BallMasterUpdate/Update, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-boot-bangermenu-explorative"></a>BangerMenu · Explorative
+
+bangermenu/BangerMenu.install, InstallerLG ce697ad. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "BangerMenuDisk" in line 288.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/C (dir ----rwed); only in B Work:Explore New/Sub/C/BangerMenuDisk (1992 bytes ----rwed); only in B Work:Explore New/Sub/C/BangerMonitorID (812 bytes ----rwed); only in B Work:Explore New/Sub/C/BangerMonitorID.info (666 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="game-demo-barkanoid2demo-novice"></a>Barkanoid2Demo · Novice
 
 Barkanoid II Demo/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
