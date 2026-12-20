@@ -8384,6 +8384,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 ascii_hdtc/DT-Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-dtype-ascii_hdtc-pretend"></a>ascii_hdtc · Pretend
+
+ascii_hdtc/DT-Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-misc-ascview20-update"></a>ascview20 · Update
 
 Install_Ascii_View, InstallerLG ce697ad. Both end alike with nothing installed.
