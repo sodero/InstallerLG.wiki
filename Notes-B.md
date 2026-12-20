@@ -1988,6 +1988,10 @@ Bomb/Instalar_Bomb, InstallerLG d20775f. Both Installers stop at the same point 
 
 Bomb!2.0_install/Bomb!_Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="comm-mail-bomb20-pretend"></a>bomb20 · Pretend
+
+Bomb!2.0_install/Bomb!_Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="util-dtype-bonk_dt-update"></a>bonk_dt · Update
 
 bonk_dt/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
