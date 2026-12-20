@@ -3058,6 +3058,10 @@ AmiTradeCenter_FR/Install_Catalog, InstallerLG ce697ad. Both end alike with noth
 
 AmiTranslateItaCat/Install_AmiTranslateItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="text-misc-amitranslateitacat-pretend"></a>AmiTranslateItaCat · Pretend
+
+AmiTranslateItaCat/Install_AmiTranslateItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amiga-client-software-for-novell-netware-v1-4-expert"></a>Amiga Client Software for Novell NetWare v1.4 · Expert
 
 Install_ACS, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Network/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Network/.info (129 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
