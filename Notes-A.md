@@ -8162,6 +8162,10 @@ AMS/install, InstallerLG ce697ad. The only differences are icons for a (copyfile
 
 AMS/install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-dtype-ams-pretend"></a>ams · Pretend
+
+AMS/install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-amtalk-novice"></a>amtalk · Novice
 
 AmTalk-23/Install_AmTalk-2, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:AmTalk-2" in line 249.".
