@@ -5256,6 +5256,10 @@ AHI/Install AHI, InstallerLG 3705439. The only differences are icons for a (copy
 
 AHI/Install AHI, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="driver-audio-ahiusr_4-18-explorative"></a>ahiusr_4.18 · Explorative
+
+AHI/Install AHI, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore/AudioModes/FILESAVE (812 bytes ----rwed); only in B System:Explore/AudioModes/PAULA (2136 bytes ----rwed); only in B Work:Catalogs (dir ----rwed); only in B Work:Catalogs/Svenska (dir ----rwed); only in B Work:Catalogs/Svenska/ahi.catalog (732 bytes ----rwed); only in B Work:Catalogs/Svenska/ahiprefs.catalog (1490 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "filesave.audio" in line 1390.".
+
 ### <a name="util-misc-aiss46-average"></a>aiss46 · Average
 
 AISS4.6/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
