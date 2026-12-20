@@ -6714,6 +6714,10 @@ AppISizer_0.78a/Install/Install_AppISizer, InstallerLG ce697ad. Both end alike w
 
 AppTrashcan11/Install, InstallerLG 9910756. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:Explore Dir/AppTrashcan.info (content 1655 -> 1670 bytes); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/AppTrashcan.Guide (7179 bytes ----rwed); only in B Work:Explore New/Sub/AppTrashcan.Guide.info (1590 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "AppTrashcan.Guide" in line 49.". Cause: the Explorative seed answered the guide question's drawer with Work:Explore New/Sub, which does not exist. Commodore's Installer 44.10 cannot copy the guide there and stops (line 49). InstallerLG makes the drawer, copies the guide and its icon into it and goes on with the script: the seed also answered yes to the FTPMount question, so InstallerLG adds the tooltype AVOID=FTPMount: to the program's icon (the 15 bytes more in Work:Explore Dir/AppTrashcan.info). Everything else is the same. PASS under the rule for a destination drawer that Commodore's Installer cannot copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13).
 
+### <a name="util-app-apptrashcan-update"></a>AppTrashcan · Update
+
+AppTrashcan11/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="misc-sci-aquasim1_0-novice"></a>AquaSim1_0 · Novice
 
 InstallAquaSim/AquaSimInstaller, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:AQUA/Aquaria/SamplAquarium.aqm (content 454 -> 454 bytes); changed RAM:T/TempAquarium (content 454 -> 454 bytes). Cause: the only differences are the aquarium file and RAM:T/TempAquarium, which the package's TouchAquarium writes: the script runs it on RAM:AQUASIM/Aquaria/SamplAquarium.aqm (line 83) before copying the drawer. Not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
