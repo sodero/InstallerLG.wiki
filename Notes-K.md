@@ -48,6 +48,10 @@ Install_KFracPlus.script line 19: (dirs) stands at the top level, outside the (c
 
 KFracPlus/Install_KFracPlus.script, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 19.".
 
+### <a name="gfx-fract-kfrac50-explorative"></a>KFrac50 · Explorative
+
+KFracPlus/Install_KFracPlus.script, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 19.".
+
 ### <a name="game-wb-krsnake-novice"></a>KRSNAke · Novice
 
 KRSNAke/Install KRSNAke, InstallerLG 75ed5d2. Both end alike and leave the same results.
