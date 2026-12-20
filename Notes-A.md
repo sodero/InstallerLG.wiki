@@ -4096,7 +4096,7 @@ AmigaInputAnywhere/Install, InstallerLG d20775f. The only differences are icons 
 
 ### <a name="amigainputanywhere-update"></a>amigainputanywhere · Update
 
-AmigaInputAnywhere/Install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/Catalogs.info (2811 bytes ----rwed).
+AmigaInputAnywhere/Install, InstallerLG ce697ad. The only differences are drawer icons InstallerLG gives (only in B System:Locale/Catalogs.info (2811 bytes ----rwed)). The Update base install, Commodore's first run, named each as its (copyfiles) destination was written, a file named .info (System:Locale/Catalogs/.info), which both runs keep alike; InstallerLG gives the drawer itself its icon as well. Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="util-misc-amigaohm_rus-update"></a>amigaohm_rus · Update
 
