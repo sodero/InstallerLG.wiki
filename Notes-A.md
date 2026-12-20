@@ -7966,6 +7966,10 @@ AmIndex/Install, InstallerLG ce697ad. The script copies into System:Locale/Catal
 
 AmIndex/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-net-amipx1_24-pretend"></a>amipx1_24 · Pretend
+
+amipx1_24/amipx.install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-irc-amirc-novice"></a>amirc · Novice
 
 AmIRC_35/Install_AmIRC, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 346.".
