@@ -7298,6 +7298,10 @@ Installation/Install_ABackup, InstallerLG ce697ad. Both finish (rc 0) but leave 
 
 Abacus/Abacus-Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="game-board-abacus220-pretend"></a>abacus220 · Pretend
+
+Abacus/Abacus-Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-arc-abfdik40-novice"></a>abfdik40 · Novice
 
 abfdikv4.0/required_pd_progs/dms2.04/Install DMS, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Device Masher International:Libs/reqtools.library" in line 36.".
