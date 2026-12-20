@@ -832,6 +832,10 @@ BeyondTheDark/Install, InstallerLG 1cb8f13. Both end alike with nothing installe
 
 BibVision/Install-BibVision, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="text-show-bibvision-pretend"></a>BibVision · Pretend
+
+BibVision/Install-BibVision, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="util-time-bigtime-update"></a>BigTime · Update
 
 bigtime/Install-BigTime, InstallerLG 1cb8f13. Both end alike with nothing installed.
