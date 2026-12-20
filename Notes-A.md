@@ -4818,6 +4818,10 @@ Audacious-3.2/Install, InstallerLG ce697ad. Both end alike with nothing installe
 
 AudioEvolution4/InstallAudioEvolution, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="audioevolution4-pretend"></a>audioevolution4 · Pretend
+
+AudioEvolution4/InstallAudioEvolution, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-arc-avalanche-update"></a>avalanche · Update
 
 Avalanche/Install, InstallerLG ce697ad. Both end alike with nothing installed.
