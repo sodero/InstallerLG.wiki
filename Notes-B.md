@@ -1820,6 +1820,10 @@ BlueInstall/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 BirdBase/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="biz-dbase-birdbase2-pretend"></a>birdbase2 · Pretend
+
+BirdBase/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-bitskim-novice"></a>bitskim · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/Env-Archive/BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
