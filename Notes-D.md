@@ -1846,6 +1846,10 @@ dRE!tOP_PUB/Install/INSTALL_DRETOP, InstallerLG 3705439. Both end alike with not
 
 dRE!tOP_PUB/Install/INSTALL_DRETOP, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "FAME:MODULES/UTILS" in line 116.".
 
+### <a name="comm-bbs-d_top10-explorative"></a>d_top10 · Explorative
+
+dRE!tOP_PUB/Install/INSTALL_DRETOP, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore.info (2811 bytes ----rwed); only in B System:Explore/dRE!tOP.guide (20672 bytes ----rwed); only in B System:Explore/dRE!tOP.guide.info (1908 bytes ----rwed); only in B System:Explore/Pictures (dir ----rwed); only in B System:Explore/Pictures/Bull1.iff (21428 bytes ----rwed); only in B System:Explore/Pictures/Bull2.iff (21098 bytes ----rwed); only in B System:Explore/Pictures/Bull3.iff (18134 bytes ----rwed); only in B System:Explore/Pictures/Bull4.iff (18712 bytes ----rwed); only in B System:Explore/Pictures/Bull5.iff (16026 bytes ----rwed); only in B System:Explore/Pictures/Bull6.iff (15638 bytes ----rwed); and 5 more. Commodore's log ends with "COPYFILES: No help text specified in line 120.".
+
 ### <a name="comm-bbs-d_who120-novice"></a>d_who120 · Novice
 
 dRE!NEW_PUB/Install/who.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!WhO" in line 105.".
