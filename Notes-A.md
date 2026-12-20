@@ -6224,6 +6224,10 @@ AmigaTNC/Install_HD, InstallerLG ce697ad. Both end alike and leave the same resu
 
 AmigaTNC/Install_HD, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-misc-amigatncdevel-pretend"></a>AmigaTNCdevel · Pretend
+
+AmigaTNC/Install_HD, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-lang-amigatalk-novice"></a>AmigaTalk · Novice
 
 AmigaTalk.install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing, the script runs the AmigaTalk configurator, which opens its window and waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
