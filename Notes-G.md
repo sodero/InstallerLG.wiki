@@ -590,7 +590,7 @@ GetMail/Install, InstallerLG ce697ad. Both end alike with nothing installed. Com
 
 ### <a name="comm-tcp-getmailv1-explorative"></a>GetMailv1 · Explorative
 
-GetMail/Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68000.v4" in line 50.".
+GetMail/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68000.v4" in line 50.". The rig cancelled the request for volume "AmiTCP" in both runs.
 
 ### <a name="comm-www-getmailv1-novice"></a>GetMailv1 · Novice
 
