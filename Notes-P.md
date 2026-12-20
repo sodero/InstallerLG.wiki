@@ -1222,6 +1222,10 @@ PinballDreams/Install-Pinball, InstallerLG 0092bb1. Both end alike and leave the
 
 PinballDreams/Install-Pinball, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-pdreamhd-expert"></a>pdreamhd · Expert
+
+PinballDreams/Install-Pinball, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="perl_amiga_camd-novice"></a>perl_amiga_camd · Novice
 
 camd-dist/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
