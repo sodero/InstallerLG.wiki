@@ -440,6 +440,10 @@ bangermenu/BangerMenu.install, InstallerLG f42facb. Both end alike with nothing 
 
 BarNone/Install/Install-BarNone, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-wb-barnone-update"></a>BarNone · Update
+
+BarNone/Install/Install-BarNone, InstallerLG f42facb. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "IFF.Arrow-Up" in line 199.".
+
 ### <a name="game-demo-barkanoid2demo-novice"></a>Barkanoid2Demo · Novice
 
 Barkanoid II Demo/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
