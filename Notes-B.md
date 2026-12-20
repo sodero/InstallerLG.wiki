@@ -732,6 +732,10 @@ UpdateBeatBox2/Update.BeatBox2, InstallerLG 1cb8f13. Both end alike with nothing
 
 BeatIt2/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="util-time-beatit2-pretend"></a>BeatIt2 · Pretend
+
+BeatIt2/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="beebase-1-0-novice"></a>BeeBase-1.0 · Novice
 
 BeeBase/Install-BeeBase, InstallerLG e0927c1. Both end alike with nothing installed.
