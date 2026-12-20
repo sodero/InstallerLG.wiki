@@ -532,6 +532,10 @@ battleduel1.7pl/Install, InstallerLG 1cb8f13. Both end alike with nothing instal
 
 BattleDuel/BattleDuel_Install, InstallerLG 06a16d5. Both end alike with nothing installed.
 
+### <a name="game-2play-battleduel-pretend"></a>BattleDuel · Pretend
+
+BattleDuel/BattleDuel_Install, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for volume "BD" in Commodore's run.
+
 ### <a name="util-wb-beam68-novice"></a>Beam68 · Novice
 
 Beam68/Install, InstallerLG 0a72954. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Utilities/Beam68/Beam68.index (content 5696 -> 5696 bytes). Cause: Beam68.index is written by Beam68 itself, which the script starts at the end, and both hold the same entries; only SYS:System/MUI/Libs comes before SYS:System/MUI/Docs in InstallerLG's, on every run. Most likely the rig, not the Installer: FS-UAE lists a host directory partly in the order the Amiga looked things up, and InstallerLG, a MUI program, loads its classes from MUI:Libs/mui first. Not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
