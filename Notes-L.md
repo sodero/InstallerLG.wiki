@@ -412,6 +412,10 @@ LumiGram/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Co
 
 LumiGram/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="lumigram_os4-0-4-explorative"></a>LumiGram_OS4.0.4 · Explorative
+
+LumiGram/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dtype-lumijxl-novice"></a>LumiJXL · Novice
 
 LumiJXL/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
