@@ -578,6 +578,10 @@ InstallPhotogenics, InstallerLG d20775f. Both Installers stop at the same point 
 
 Install Photogenics, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="photogenics-v1-2-rev-1-252-expert"></a>Photogenics v1.2 rev 1.252 · Expert
+
+Install Photogenics, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="photogenics-v1-2a-rev-1-307-average"></a>Photogenics v1.2a rev 1.307 · Average
 
 Install Photogenics, InstallerLG d20775f. Both end alike with nothing installed.
