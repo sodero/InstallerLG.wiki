@@ -796,6 +796,10 @@ BenchTrash/Install_BenchTrash, InstallerLG ce697ad. The only differences are ico
 
 BenchTrash/Install_BenchTrash, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="util-wb-benchtrash-pretend"></a>BenchTrash · Pretend
+
+BenchTrash/Install_BenchTrash, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="driver-other-betascan3_pl-novice"></a>BetaScan3_PL · Novice
 
 BetaScan3_PL/BetaScan_v3_AmigaPL, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
