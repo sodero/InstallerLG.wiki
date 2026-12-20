@@ -122,6 +122,10 @@ RadeonGL/Install, InstallerLG ddd9643. Both end alike with nothing installed. Co
 
 RadeonGL/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-boot-rainboot3-expert"></a>Rainboot3 · Expert
+
+Rainboot3/RainbootInstallation, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:C/Rainboot3 (15736 bytes ----rwed).
+
 ### <a name="text-dtp-rashumon3demo-novice"></a>Rashumon3Demo · Novice
 
 Install_HD, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rashumon_Installer:Rashumon_Drawer" in line 47.".
