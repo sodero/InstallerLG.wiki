@@ -298,6 +298,10 @@ the documentation's askdir default is Docs:, which the rig does not have; the "P
 
 RevCo/Install_RevCo, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "RevCo.guide" in line 83.".
 
+### <a name="dev-c-revco10-expert"></a>RevCo10 · Expert
+
+RevCo/Install_RevCo, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "RevCo.guide" in line 83.". The rig cancelled the request for volume "Docs" in both runs.
+
 ### <a name="rexecute-novice"></a>Rexecute · Novice
 
 Rexecute_install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script installs everything and, as its last step, starts the manual viewer in the background; the viewer's window covers the screen and waits for its user, with the Installer's window behind it (Commodore's run shows its closing message just before the viewer opens). Both time out there. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
