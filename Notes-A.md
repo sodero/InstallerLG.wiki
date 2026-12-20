@@ -4828,6 +4828,10 @@ assignprefs/install assignprefs, InstallerLG 3705439. The only differences are i
 
 assignprefs/install assignprefs, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-boot-assignprefs-explorative"></a>AssignPrefs · Explorative
+
+assignprefs/install assignprefs, InstallerLG 320b3f2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 964 bytes); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/AssignPrefs.c (17580 bytes ----rwed); only in B Work:Explore New/Sub/AssignPrefs.c.info (477 bytes ----rwed); only in B Work:Explore New/Sub/gadgets.c (7492 bytes ----rwed); only in B Work:Explore New/Sub/gadgets.c.info (477 bytes ----rwed); only in B Work:Explore New/Sub/gadgets.h (2219 bytes ----rwed); only in B Work:Explore New/Sub/gadgets.h.info (477 bytes ----rwed); and 6 more. Commodore's log ends with "COPYFILES: Couldn't create directory "Work:Explore New/Sub" in line 84.".
+
 ### <a name="util-time-assistant-100-expert"></a>Assistant-100 · Expert
 
 install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
