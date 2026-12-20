@@ -1508,6 +1508,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Install_BurnIt, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="burnit-v1-21-demo-1997-04-08-dns-sw-pretend"></a>BurnIt v1.21 (demo) (1997-04-08)(DnS)(SW) · Pretend
+
+Install_BurnIt, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-burnit_demo-update"></a>BurnIt_Demo · Update
 
 BurnIt_Demo/Install_BurnIt_V2, InstallerLG 1cb8f13. Both end alike with nothing installed.
