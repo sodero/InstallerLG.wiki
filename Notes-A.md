@@ -7626,6 +7626,10 @@ AHI/Install AHI, InstallerLG ce697ad. Both finish (rc 0) but leave different res
 
 AHI/Install AHI, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="driver-audio-ahiusr_4-18-pretend"></a>ahiusr_4.18 · Pretend
+
+AHI/Install AHI, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="mus-play-ahxplay-update"></a>ahxplay · Update
 
 ahxplay/Install, InstallerLG ce697ad. Both end alike with nothing installed.
