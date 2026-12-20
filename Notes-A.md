@@ -3122,6 +3122,10 @@ Cluster Install, InstallerLG ddd9643. Both end alike with nothing installed. Com
 
 AmigaBackupItaCat/Install_AmigaBackupItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="disk-bakup-amigabackupitacat-pretend"></a>AmigaBackupItaCat · Pretend
+
+AmigaBackupItaCat/Install_AmigaBackupItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amigacash-professional-v1-0-update"></a>AmigaCash Professional v1.0 · Update
 
 ACash_Install, InstallerLG ce697ad. Both end alike with nothing installed.
