@@ -1256,6 +1256,10 @@ Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
 
 Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="text-misc-spanish-expert"></a>Spanish · Expert
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
+
 ### <a name="spectrapaint-v1-2-upgrade-disk-novice"></a>SpectraPaint v1.2 - Upgrade Disk · Novice
 
 SPaint1.2_install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
