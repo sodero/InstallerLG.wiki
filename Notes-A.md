@@ -1982,6 +1982,10 @@ install-avt, InstallerLG d20775f. The only differences are icons for a (copyfile
 
 install-avt, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:AVT_5/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:AVT_5/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-misc-avt-adf-pretend"></a>AVT.adf · Pretend
+
+install-avt, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 66.".
+
 ### <a name="comm-www-aweb_apl34_full_020-novice"></a>AWeb_APL34_full_020 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/courier.font (content 1824 -> 1824 bytes; known: the same font sizes in another order); changed System:Fonts/times.font (content 1824 -> 1824 bytes; known: the same font sizes in another order).
