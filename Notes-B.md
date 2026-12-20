@@ -488,6 +488,10 @@ BarNone/Install/Install-BarNone, InstallerLG f42facb. Both end alike with nothin
 
 BarNone/Install/Install-BarNone, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="dev-asm-barflydisk2_00-pretend"></a>BarflyDisk2_00 · Pretend
+
+Barfly/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="game-demo-barkanoid2demo-novice"></a>Barkanoid2Demo · Novice
 
 Barkanoid II Demo/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
