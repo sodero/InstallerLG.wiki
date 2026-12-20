@@ -1200,6 +1200,10 @@ Install FinalWriter-030, InstallerLG d20775f. Both end alike with nothing instal
 
 Install, InstallerLG 9493985. Both end alike with nothing installed.
 
+### <a name="finalwrapper-v3-0-explorative"></a>FinalWrapper v3.0 · Explorative
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-wb-finderv3-expert"></a>FinderV3 · Expert
 
 FinderV3/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
