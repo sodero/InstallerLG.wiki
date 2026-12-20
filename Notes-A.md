@@ -7062,6 +7062,10 @@ ArtStudioPatch/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothi
 
 ArtStudioV1/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="gfx-misc-artstudiov1-0-pretend"></a>ArtStudioV1.0 · Pretend
+
+ArtStudioV1/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-wb-aslprefs-update"></a>AslPrefs · Update
 
 AslPrefs/Install, InstallerLG ce697ad. Both end alike with nothing installed.
