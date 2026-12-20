@@ -142,6 +142,10 @@ Install_HD, InstallerLG ce697ad. Both end alike and leave the same results. Comm
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); changed System:Fonts/RattyM.font (content 1304 -> 1304 bytes; known: the same font sizes in another order); changed System:Fonts/RattyP.font (content 1304 -> 1304 bytes; known: the same font sizes in another order).
 
+### <a name="text-bfont-rattyfont-expert"></a>RattyFont · Expert
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); changed System:Fonts/RattyM.font (content 1304 -> 1304 bytes; known: the same font sizes in another order); changed System:Fonts/RattyP.font (content 1304 -> 1304 bytes; known: the same font sizes in another order).
+
 ### <a name="util-boot-rawstartup1_01-average"></a>RawStartup1_01 · Average
 
 RawStartup/Install_RawStartup, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
