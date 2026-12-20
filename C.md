@@ -83,7 +83,7 @@
 | CanonDisk v3.01 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | PASS<sup>[*](Notes-C#canondisk-v3-01-explorative)</sup><br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown |
 | CanonDisk v3.10 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | PASS<sup>[*](Notes-C#canondisk-v3-10-explorative)</sup><br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown |
 | CanonDisk v3.50 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | PASS<sup>[*](Notes-C#canondisk-v3-50-explorative)</sup><br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown |
-| CanonDisk v3.95 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
+| CanonDisk v3.95 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | PASS<sup>[*](Notes-C#canondisk-v3-95-explorative)</sup><br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown |
 | CanonDisk v3.97 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
 | CanonDisk v3.98 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
 | CanonDisk v3.99 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
