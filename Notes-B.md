@@ -1600,6 +1600,10 @@ barney/install/install_2.1+/Install Barney, InstallerLG d20775f. The only differ
 
 barney/install/install_2.1+/Install Barney, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="misc-emu-bas2tap-i386-aros-update"></a>bas2tap.i386-aros · Update
+
+bas2tap/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="battlepong-novice"></a>battlepong · Novice
 
 BattlePong/Install_BattlePong, InstallerLG 43e727d. Both end alike with nothing installed.
