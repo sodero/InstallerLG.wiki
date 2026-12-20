@@ -1938,6 +1938,10 @@ dc^mp3gui/Install, InstallerLG 3705439. Commodore's Installer ran the script wit
 
 dc^mp3gui/Install, InstallerLG d20775f. Commodore's Installer ran the script with line 7: (set @user-level 0) -> (user 0); line 17: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="mus-play-dc-mp3r2-explorative"></a>dc-mp3r2 · Explorative
+
+dc^mp3gui/Install, InstallerLG ce697ad. Commodore's Installer ran the script with line 7: (set @user-level 0) -> (user 0); line 17: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="comm-bbs-dcall105-novice"></a>dcall105 · Novice
 
 Dreamcall/dcall_install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 34.".
