@@ -7766,6 +7766,10 @@ akNAIL-Datatype/akDT_Install, InstallerLG d20775f. Commodore's Installer ran the
 
 akNAIL-Datatype/akDT_Install, InstallerLG ce697ad. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-dtype-aknail-dt-pretend"></a>akNAIL-dt · Pretend
+
+akNAIL-Datatype/akDT_Install, InstallerLG ce697ad. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "classes/datatypes/akNAIL.datatype.030" in line 643.".
+
 ### <a name="util-dtype-akpng-dt-novice"></a>akPNG-dt · Novice
 
 akPNG-Datatype/akDT_Install, InstallerLG 43e727d. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
