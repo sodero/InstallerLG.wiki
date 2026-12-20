@@ -844,6 +844,10 @@ ClipTool/Installer-stuff (unfinished)/Install_ClipTool, InstallerLG 3705439. Bot
 
 ClipTool/Installer-stuff (unfinished)/Install_ClipTool, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-cdity-cliptool38_1-explorative"></a>ClipTool38_1 · Explorative
+
+ClipTool/Installer-stuff (unfinished)/Install_ClipTool, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-cdity-clipwiz-v1-1-expert"></a>ClipWiz-V1.1 · Expert
 
 ClipWizard-V1.1/Install-ClipWizard, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Prefs/Env-Archive/Matchfile (414 bytes ----rwed); only in B System:Prefs/Matchfile (414 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed); changed Work:ClipWizard.info (content 530 -> 534 bytes); only in A ENV:Matchfile (414 bytes ----rwed). Cause: (askfile ... (default "ENVARC:/Matchfile")) (lines 39-55): 44.10 makes it "ENVARC:Matchfile", InstallerLG keeps it (SYS:Prefs/Matchfile); A's Work:.info is the .info rule's case (2026-12-14). Counted as PASS: 44.10's (askfile) splits a default at its last '/' (without one the name after ':' is lost, "S:Startup-Sequence" -> "S:"; "X:/name" -> "X:name"; the test machine's probe tests/probes/askfile-split), a quirk the user considers a 44.10 bug; InstallerLG returns the default as given (the user on issue #118, 2026-12-19).
