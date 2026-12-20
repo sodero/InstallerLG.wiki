@@ -110,6 +110,10 @@ Install_SMSMasterMUI, InstallerLG 7373e1d. Commodore's Installer ran the script 
 
 Install_SMSMasterMUI, InstallerLG d20775f. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="comm-tcp-smsmastermui-expert"></a>SMSMasterMUI · Expert
+
+Install_SMSMasterMUI, InstallerLG ce697ad. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-libs-sm_bounce_68k-novice"></a>SM_Bounce_68k · Novice
 
 Bounce-GL_68K/Bounce-Script, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after setting the MESA variables the script starts the bounce demo, which fails with a Software Failure (error 8000000B) in both runs, so the script does not go on. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
