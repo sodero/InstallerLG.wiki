@@ -280,6 +280,10 @@ bprefs1.31iso/Install, InstallerLG ce697ad. The script copies into System:Locale
 
 bprefs1.31iso/Install, InstallerLG 1ba562e. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "bprefs.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/bprefs.catalog (3522 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-misc-bprefs1-31iso-pretend"></a>BPrefs1.31ISO · Pretend
+
+bprefs1.31iso/Install, InstallerLG f42facb. Both end alike with nothing installed.
+
 ### <a name="util-misc-bprefs1-31pl-novice"></a>BPrefs1.31PL · Novice
 
 bprefs1.31pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "bprefs.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/bprefs.catalog (3522 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
