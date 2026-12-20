@@ -390,6 +390,10 @@ Ref3install, InstallerLG 7c4dce4. Both end alike and leave the same results. Com
 
 Ref3install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Demo1:lhex" in line 99.".
 
+### <a name="gfx-3d-refdemo1-expert"></a>refdemo1 · Expert
+
+Ref3install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Demo1:lhex" in line 99.". The rig cancelled the request for volume "Demo1" in both runs.
+
 ### <a name="mus-play-resid_tnplug-novice"></a>resid_tnplug · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
