@@ -3390,6 +3390,10 @@ InstallAW, InstallerLG ce697ad. Both end alike with nothing installed.
 
 install-aa, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="archos-overdrive-cd-overcd-v11-0-update"></a>Archos Overdrive-CD OverCD v11.0 · Update
+
+OverCD_1200.install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="archos-overdrive-cd-overcd-v9-novice"></a>Archos Overdrive-CD OverCD v9 · Novice
 
 OverCD_1200.install, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "OverCD:Libs/nonvolatile.library" in line 17.".
