@@ -820,6 +820,10 @@ BED/LocalizationKit/Install, InstallerLG d20775f. Both end alike with nothing in
 
 BED/LocalizationKit/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="blacks-editor-v1-01-update"></a>Blacks Editor v1.01 · Update
+
+BED/LocalizationKit/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="text-edit-blackseditor-explorative"></a>BlacksEditor · Explorative
 
 BlacksEditor/Install_BED, InstallerLG ce697ad. The script copies into Work:Explore New, which the rig does not have. Commodore's Installer 44.10 neither creates nor copies into them, with no error, and ends; InstallerLG creates them and installs there. Those drawers and what is in them are all that differ (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/AddChars.bed (594 bytes ----rwed); only in B Work:Explore New/Sub/ASpell.bed (17765 bytes ----rwed); only in B Work:Explore New/Sub/BED.guide (184364 bytes ----rwed); only in B Work:Explore New/Sub/BedCmdHelp.bed (294 bytes ----rwed); only in B Work:Explore New/Sub/CmdShell.bed (1302 bytes ----rwed); only in B Work:Explore New/Sub/CommentBlk.bed (1121 bytes ----rwed); only in B Work:Explore New/Sub/CountWords.bed (406 bytes ----rwed); and 27 more). Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07, which holds when Commodore's says nothing too: AF-ArTKanoidSkin, 2026-12-14).
