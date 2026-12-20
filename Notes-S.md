@@ -146,6 +146,10 @@ Morph-GL_PPC/Morph3D-Script, InstallerLG de3896e. Both end alike with nothing in
 
 Morph-GL_PPC/Morph3D-Script, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-libs-sm_morph3d_ppc-expert"></a>SM_Morph3D_PPC · Expert
+
+Morph-GL_PPC/Morph3D-Script, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-libs-sm_olympic_68k-novice"></a>SM_Olympic_68k · Novice
 
 Both stop at the same point and leave the same results (the same 5 files, alike in both): at its end the script runs the Olympic demo it installed (with (execute)), which stops with a Software Failure, error #8000000B (a line-F trap, as from an FPU instruction; the rig's 68030 has no FPU), under both Installers, until the rig's timeout.
