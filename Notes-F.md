@@ -68,6 +68,10 @@ F1GP-Ed_341to343/Patch_F1GP-Ed, InstallerLG 3705439. Both end alike with nothing
 
 F1GP-Ed_341to343/Patch_F1GP-Ed, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="game-edit-f1gp-ed_upd341-explorative"></a>F1GP-Ed_Upd341 · Explorative
+
+F1GP-Ed_341to343/Patch_F1GP-Ed, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="game-edit-f1gp-ed_upd342-novice"></a>F1GP-Ed_Upd342 · Novice
 
 F1GP-Ed_342to344/Patch_F1GP-Ed, InstallerLG 75ed5d2. Both end alike with nothing installed.
