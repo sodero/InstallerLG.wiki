@@ -1724,6 +1724,10 @@ SViewIV/Install_SViewIV, InstallerLG 75ed5d2. Both finish (rc 0) but leave diffe
 
 SViewIV/Install_SViewIV, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:install_log_file (372 bytes ----rwed); only in A Work:install_log_file.info (528 bytes ----rwed); only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d). As SvII-1 at Average (issue #119): Work:install_log_file is the default log of the Commodore Installer the script starts with (run) for its libraries, ENV:mui/INSTALLERLG.2.prefs the MUI settings of the second InstallerLG it starts. PASS under the rule that log files need not match (the user, 2026-12-12, 2026-12-14).
 
+### <a name="gfx-misc-sviv-1-expert"></a>SvIV-1 · Expert
+
+SViewIV/Install_SViewIV, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:install_log_file (372 bytes ----rwed); only in A Work:install_log_file.info (528 bytes ----rwed); only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d).
+
 ### <a name="util-blank-swazblanker240-novice"></a>SwazBlanker240 · Novice
 
 SwazBlanker/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:SwazBlanker/SwazBlanker.info (content 4075 -> 4091 bytes). Cause: line 722 deletes the tool type DONOTWAIT with (settooltype "DONOTWAIT"), and the icon has a bare DONOTWAIT. Commodore's Installer 43.3 mishandles a tool type found by its whole text and deletes the icon's last tool type, "(Icon by Osma Ahvenlampi)", instead (4075 bytes); InstallerLG deletes DONOTWAIT (4091 bytes), as for BrowserII. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
