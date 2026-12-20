@@ -7290,6 +7290,10 @@ aavd/install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Installation/Install_ABackup, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/ABackup/Catalogs/english/abackup.catalog" in line 288.".
 
+### <a name="disk-bakup-abackup-pretend"></a>abackup · Pretend
+
+Installation/Install_ABackup, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Libs/compressors (dir ----rwed); only in A System:Libs/compressors/xpkBLZW.library (2128 bytes ----rwed); only in A System:Libs/compressors/xpkCBR0.library (1300 bytes ----rwed); only in A System:Libs/compressors/xpkCRM2.library (1112 bytes ----rwed); only in A System:Libs/compressors/xpkCRMS.library (1124 bytes ----rwed); only in A System:Libs/compressors/xpkDLTA.library (960 bytes ----rwed); only in A System:Libs/compressors/xpkDUKE.library (3280 bytes ----rwed); only in A System:Libs/compressors/xpkENCO.library (1216 bytes ----rwed); only in A System:Libs/compressors/xpkFAST.library (2148 bytes ----rwed); only in A System:Libs/compressors/xpkFEAL.library (2760 bytes ----rwed); and 23 more. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/ABackup/Catalogs/english/abackup.catalog" in line 288.".
+
 ### <a name="game-board-abacus220-update"></a>abacus220 · Update
 
 Abacus/Abacus-Install, InstallerLG ce697ad. Both end alike with nothing installed.
