@@ -2714,6 +2714,10 @@ Both Installers stop at the same point and leave the same disk: the package's ow
 
 AmiOwnCloud/Install-AmiOwnCloud, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="amiowncloud-os3-0-10-pretend"></a>AmiOwnCloud.OS3.0.10 · Pretend
+
+AmiOwnCloud/Install-AmiOwnCloud, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-net-amirocket-novice"></a>AmiRocket · Novice
 
 AmiRocket/Install, InstallerLG de3896e. Both end alike with nothing installed.
