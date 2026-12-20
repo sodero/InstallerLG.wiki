@@ -4250,6 +4250,10 @@ Apartee/Install, InstallerLG c4cd559. Both end alike with nothing installed. Com
 
 Apartee/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="applogviewer-update"></a>applogviewer · Update
+
+AppLogViewer/AppLogViewer.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AppLogViewer/AppLogViewer" in line 163.".
+
 ### <a name="util-dir-arbor-novice"></a>arbor · Novice
 
 arbor/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
