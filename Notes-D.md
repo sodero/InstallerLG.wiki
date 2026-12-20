@@ -2282,6 +2282,10 @@ DUDemo_Install/DUDemo-Install, InstallerLG 3705439. Both end alike with nothing 
 
 DUDemo_Install/DUDemo-Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:DUDemo.info" in line 55.".
 
+### <a name="misc-sci-dudemo-explorative"></a>dudemo · Explorative
+
+DUDemo_Install/DUDemo-Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:DUDemo.info" in line 55.".
+
 ### <a name="gfx-show-dvplayer-demo-novice"></a>dvplayer-demo · Novice
 
 DvPlayer/DvPlayer_Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
