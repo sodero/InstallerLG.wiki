@@ -1396,6 +1396,10 @@ Install BriefDeluxe II, InstallerLG 1cb8f13. Both end alike with nothing install
 
 Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="brilliance-v1-0-pretend"></a>Brilliance v1.0 · Pretend
+
+Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="brilliance-v2-0-update"></a>Brilliance v2.0 · Update
 
 Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
