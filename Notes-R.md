@@ -124,7 +124,7 @@ RadeonGL/Install, InstallerLG ce697ad. Both end alike with nothing installed. Co
 
 ### <a name="util-boot-rainboot3-expert"></a>Rainboot3 · Expert
 
-Rainboot3/RainbootInstallation, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:C/Rainboot3 (15736 bytes ----rwed).
+Rainboot3/RainbootInstallation, InstallerLG f42facb. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/Rainboot3 (15736 bytes ----rwed).
 
 ### <a name="text-dtp-rashumon3demo-novice"></a>Rashumon3Demo · Novice
 
