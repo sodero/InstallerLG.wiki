@@ -164,6 +164,10 @@ Kuang Eleven 3/Install Kuang Eleven, InstallerLG 1cb8f13. Both end alike with no
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Utilities/KCXPrinter.info (content 986 -> 982 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-cdity-kcx25a_ok-explorative"></a>kcx25a_ok · Explorative
+
+KCommodity/Install-KCommodity, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="game-jump-keen4-novice"></a>keen4 · Novice
 
 keen4-amiga/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
