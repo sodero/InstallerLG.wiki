@@ -2426,6 +2426,10 @@ MUINList.MiamiPanel/Install, InstallerLG d20775f. Both end alike with nothing in
 
 MUINList.MiamiPanel/Install, InstallerLG fcdba66. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUINList.MiamiPanel" in line 94.". The rig cancelled the request for volume "MIAMI" in both runs.
 
+### <a name="comm-tcp-muinlpanel-explorative"></a>muinlpanel · Explorative
+
+MUINList.MiamiPanel/Install, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore/MUINList.MiamiPanel.guide (10369 bytes ----rwed); only in B System:Explore/MUINList.MiamiPanel.guide.info (2060 bytes ----rwed); only in B Work:Explore Dir/BWin.mcc (19568 bytes ----rwed); only in B Work:Explore Dir/BWin.mcp (14420 bytes ----rwed); only in B Work:Explore Dir/NList.mcc (130600 bytes ----rwed); only in B Work:Explore Dir/NListview.mcc (5828 bytes ----rwed); only in B Work:Explore Dir/NListviews.mcp (30252 bytes ----rwed); only in B Work:Explore Dir/SpeedBar.mcc (14928 bytes ----rwed); only in B Work:Explore Dir/SpeedBar.mcp (17840 bytes ----rwed); only in B Work:Explore Dir/SpeedBarCfg.mcc (3328 bytes ----rwed); and 4 more. Commodore's log ends with "COPYFILES: Couldn't create directory "MIAMI:LIBS/Pics" in line 100.". The rig cancelled the request for volume "MIAMI" in both runs.
+
 ### <a name="comm-tcp-muipanelmos-novice"></a>muipanelMOS · Novice
 
 MUI.MiamiPanel/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 95.".
