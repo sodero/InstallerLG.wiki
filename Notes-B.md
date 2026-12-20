@@ -1908,6 +1908,10 @@ Install English, InstallerLG d20775f. The only differences are icons for a (copy
 
 Install English, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="driver-other-blizzard2060systemdisk-pretend"></a>blizzard2060systemdisk · Pretend
+
+Install English, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="blobwars_upd-novice"></a>blobwars_upd · Novice
 
 Blobwars Update/BlobwarsUpdater, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Ask Question: Result was "Abort".".
