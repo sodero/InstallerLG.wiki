@@ -5864,6 +5864,10 @@ AmiStart.install, InstallerLG 43e727d. Both end alike with nothing installed.
 
 AmiStart.install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-wb-amistart-update"></a>AmiStart · Update
+
+AmiStart.install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-wb-amistart_pl-novice"></a>AmiStart_PL · Novice
 
 AmiStart_063PL/Instalacja, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
