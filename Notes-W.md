@@ -76,6 +76,10 @@ RAM:T/Warden.log differs in content (same size): Warden, started by the script, 
 
 Warden/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed RAM:T/Warden.log (content 158 -> 158 bytes). Cause, as at Novice: RAM:T/Warden.log is written by Warden, which the script starts (the same size, other content; two runs of Commodore's Installer differ the same way), not a file the script installs. Counted as PASS: files written by programs (issue #121).
 
+### <a name="util-cdity-warden-expert"></a>Warden · Expert
+
+Warden/Install, InstallerLG ce697ad. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed RAM:T/Warden.log (content 158 -> 158 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="game-role-warhammer-novice"></a>Warhammer · Novice
 
 Warhammer/HD_Instalacja, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Warhammer:Warhammer" in line 126.".
