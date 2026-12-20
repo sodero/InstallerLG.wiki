@@ -1218,7 +1218,7 @@ HDInstall, InstallerLG ddd9643. The differences are the ones of the Average cell
 
 ### <a name="megalosound-v1-39-explorative"></a>MegaloSound v1.39 · Explorative
 
-HDInstall, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:.info (2811 bytes ----rwed); only in B Work:Explore Dir.info (2811 bytes ----rwed); changed Work:Explore Dir/.info (content 2811 -> 26 bytes).
+HDInstall, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:.info (2811 bytes ----rwed); only in B Work:Explore Dir.info (2811 bytes ----rwed); changed Work:Explore Dir/.info (content 2811 -> 26 bytes). Cause, as in MegaloSound v1.35 at this level: the destinations are (tackon DRAWER ""), so they end in a slash; Commodore's Installer 44.10 names each (copyfiles (infos)) destination's icon as written (Work:Explore Dir/.info, and Work:.info for the volume itself), InstallerLG gives the drawer its own icon (Work:Explore Dir.info) and none to the volume. InstallerLG's 26-byte Work:Explore Dir/.info is the Samples drawer's own file named .info, which its (pattern "#?") copies (issue #109: "#? is #?"). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="util-arc-menu-lzx_lha-average"></a>Menu-Lzx_Lha · Average
 
