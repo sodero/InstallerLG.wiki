@@ -3022,6 +3022,10 @@ Install_AmiTCP, InstallerLG e0927c1. Both end alike and leave the same results. 
 
 Install_AmiTCP, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="amitcp-ip-v4-2-pretend"></a>AmiTCP-IP v4.2 · Pretend
+
+Install_AmiTCP, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B RAM:T/start-config-script (146 bytes ----rwed). Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "AmiTCP" in both runs.
+
 ### <a name="util-cdity-amitimekeeper-explorative"></a>AmiTimeKeeper · Explorative
 
 AmiTimeKeeper_1.14/Install, InstallerLG ddd9643. The seed answers No to the daylight saving question (line 228), and the script sets #tz-dst-opt only for Yes (line 264). Commodore's Installer 44.10 then stops at line 289, "SELECT: Integer argument expected", on (select #tz-dst-opt ...). InstallerLG goes on, so only in B are Work:Explore Dir/AmiTimeKeeper with its icon (14 entries) and AmiTimeKeeper's lines in System:S/user-startup (896 -> 988 bytes). PASS under the rule for an unset variable where Commodore's Installer wants a value (the user, 2026-12-08 and 2026-12-12; for Explorative rows, 2026-12-19, issue #134).
