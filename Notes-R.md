@@ -450,6 +450,10 @@ RunArgs/Install, InstallerLG 2e47acd. Both end alike with nothing installed.
 
 RunArgs/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/wbstart.library (1760 bytes ----rwed). Cause: lines 135-139, 44.10's (copylib) skips wbstart.library, which has no $VER and its RomTag at 1652 of 1760 bytes, after the code; InstallerLG installs it. Counted as PASS (issue #83: "PASS with a note."; issue #117).
 
+### <a name="util-wb-runargs-expert"></a>runargs · Expert
+
+RunArgs/Install, InstallerLG ce697ad. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Libs/wbstart.library (1760 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-wb-rzreqstring427-average"></a>rzreqstring427 · Average
 
 RequestString427/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
