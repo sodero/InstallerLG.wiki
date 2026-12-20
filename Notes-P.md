@@ -538,6 +538,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 PetitChimiste_V2.1/Install-PetitChimiste, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="misc-sci-petitchimiste-expert"></a>PetitChimiste · Expert
+
+PetitChimiste_V2.1/Install-PetitChimiste, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="biz-dbase-phonelist-novice"></a>PhoneList · Novice
 
 PhoneList/install-pl, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
