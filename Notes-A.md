@@ -2190,6 +2190,10 @@ The run's script, InstallerLG ddd9643, with the seed's answers. Commodore's Inst
 
 Install AlphaSound, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 29.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="alpha-sound-v1-1-pretend"></a>Alpha Sound v1.1 · Pretend
+
+Install AlphaSound, InstallerLG 1477f4b. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 29.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-irc-amirc_fr-update"></a>AmIRC_FR · Update
 
 AmIRC_FR/Install_Catalog, InstallerLG c4cd559. Both end alike with nothing installed.
