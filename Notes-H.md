@@ -104,6 +104,10 @@ HP-Cheat, InstallerLG d130bf7. Both end alike with nothing installed. Commodore'
 
 HQMM/Install_with_Installer, InstallerLG 43e727d. Both end alike and leave the same results.
 
+### <a name="util-libs-hsmathlibs_040-explorative"></a>HSMathLibs_040 · Explorative
+
+HSMathLibs_040/HSML-Installer, InstallerLG ce697ad. Commodore's Installer 44.10 finishes (rc 0); InstallerLG ends with Amiga rc . Commodore's log ends with "GETSUM: Problem with file "S:HSMathLibs" in line 286.".
+
 ### <a name="text-hyper-html-heaven-average"></a>HTML-Heaven · Average
 
 HTML-Heaven/Install, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
