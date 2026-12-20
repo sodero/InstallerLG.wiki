@@ -1748,6 +1748,10 @@ BibCard/Install, InstallerLG ce697ad. The script copies into Work:Explore New, a
 
 BibCard/Install, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="text-tex-bibcard_13-pretend"></a>bibcard_13 · Pretend
+
+BibCard/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="misc-emu-bin2tap-i386-aros-update"></a>bin2tap.i386-aros · Update
 
 bin2tap/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
