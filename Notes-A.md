@@ -6056,6 +6056,10 @@ Install_AmiWinUpd, InstallerLG d20775f. Both end alike with nothing installed. C
 
 Install_AmiWinUpd, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-x11-amiwin222rupd-update"></a>AmiWin222rUpd · Update
+
+Install_AmiWinUpd, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "X11" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-x11-amiwinsasc216-novice"></a>AmiWinSASC216 · Novice
 
 Install_AmiWinSASC, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
