@@ -51,7 +51,7 @@
 | DV Lab - Digital Video Laboratory v0.79 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-D#dv-lab-digital-video-laboratory-v0-79-novice)</sup><br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
 | DataChrome v1.0a | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
 | Datastore v1.0r2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown |
-| Datastore v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
+| Datastore v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown |
 | Datastore v2.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
 | DePack! v38.411 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
 | DePack! v38.893 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
