@@ -174,7 +174,7 @@
 | [Sid4Amiga](http://aminet.net/mus/play/Sid4Amiga.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-12</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | 3.32 |
 | Siegfried AWAC v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | Siegfried AWAC v1.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
-| Siegfried Alpha v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-S#siegfried-alpha-v1-0-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
+| Siegfried Alpha v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-S#siegfried-alpha-v1-0-average)</sup><br><sub>2026-12-19</sub> | PASS<sup>[*](Notes-S#siegfried-alpha-v1-0-expert)</sup><br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | Siegfried Antivirus Professional v1.0 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
 | Siegfried Antivirus Professional v1.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
 | Siegfried Antivirus Professional v1.4 1995-08-03 Siegfried Soft DE de-en | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
