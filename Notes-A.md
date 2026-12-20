@@ -5976,6 +5976,10 @@ AmiTCP-41-to-42-pch/Patch_AmiTCP_4.1, InstallerLG d20775f. Both end alike and le
 
 AmiTCP-41-to-42-pch/Patch_AmiTCP_4.1, InstallerLG 1477f4b. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-tcp-amitcp41-42pch-update"></a>AmiTCP41-42pch · Update
+
+AmiTCP-41-to-42-pch/Patch_AmiTCP_4.1, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-misc-amitel210b-average"></a>AmiTEL210b · Average
 
 AmiTEL.install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
