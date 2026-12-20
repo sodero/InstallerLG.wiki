@@ -5558,6 +5558,10 @@ AmiCAD/Install English, InstallerLG 1477f4b. Both end alike with nothing install
 
 AmiCAD/Install English, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-amicdrom-morphos-update"></a>AmiCDROM-MorphOS · Update
+
+AmiCDROM/AmiCDROM.Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-net-amicomsys-novice"></a>AmiComSys · Novice
 
 AmiComSys/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
