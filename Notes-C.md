@@ -1728,6 +1728,10 @@ Connect/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Connect/Install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "Miami" in Commodore's run.
 
+### <a name="comm-misc-connect-update"></a>Connect · Update
+
+Connect/Install, InstallerLG 91b22c0. Both end alike with nothing installed. The rig cancelled the request for volume "Miami" in Commodore's run.
+
 ### <a name="game-think-connexion-novice"></a>Connexion · Novice
 
 Connexion/Install_Connexion, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
