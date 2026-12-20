@@ -96,6 +96,10 @@ QScintilla-gpl-2.6/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing
 
 QScintilla-gpl-2.6/Install-OS4, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Qt:lib/so-installer" in line 14.".
 
+### <a name="dev-lib-qscintilla2-expert"></a>qscintilla2 · Expert
+
+QScintilla-gpl-2.6/Install-OS4, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Qt:lib/so-installer" in line 14.". The rig cancelled the request for volume "Qt" in both runs.
+
 ### <a name="qt-minimal-novice"></a>qt-minimal · Novice
 
 Qt4.7-Minimal/Extras/qtdtimage/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "libqdt.so" in line 19.".
