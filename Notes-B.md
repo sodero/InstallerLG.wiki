@@ -136,6 +136,10 @@ BBase13a_060pch/Update_eng, InstallerLG ce697ad. Both end alike with nothing ins
 
 BBase13a_060pch/Update_eng, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="biz-misc-bbase_060_pch-pretend"></a>BBase_060_pch · Pretend
+
+BBase13a_060pch/Update_eng, InstallerLG 1ba562e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-cdity-bexchange12-update"></a>BExchange12 · Update
 
 BExchange12/Install_English, InstallerLG ce697ad. Both end alike with nothing installed.
