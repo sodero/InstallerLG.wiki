@@ -3434,6 +3434,10 @@ Install Ami-Express, InstallerLG 236e30a. The only differences are icons for a (
 
 Install Ami-Express, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B ENV:STATS@1 (38 bytes ----rwed); only in B ENV:STATS@2 (38 bytes ----rwed); only in B ENV:STATS@3 (38 bytes ----rwed). Cause: the rig, not the Installers. The Update base install put the package's control program (ACP) into WBStartup, so it starts at boot on both sides (the first screen of each run) and runs while the Installer works. It writes the ENV:STATS@N files itself, one per node it has looked at by then: STATS@0 on Commodore's side, STATS@0 to 3 on InstallerLG's. The script writes none of them. Left FAIL until the user decides (IRC, 2026-12-20), with AmigaGPT_2.16.0's Update cell.
 
+### <a name="comm-amiex-amix561-pretend"></a>Amix561 · Pretend
+
+Install Ami-Express, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="ancos-v1-0-novice"></a>AnCoS v1.0 · Novice
 
 Installation/AnCoS_Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
