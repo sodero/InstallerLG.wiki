@@ -1940,6 +1940,10 @@ Blobwars Update/BlobwarsUpdater, InstallerLG 1cb8f13. Both end alike with nothin
 
 blockquest-gl/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="game-misc-blockquest-gl-pretend"></a>blockquest-gl · Pretend
+
+blockquest-gl/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="game-misc-blockquest-minigl-update"></a>blockquest-minigl · Update
 
 blockquest-minigl/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
