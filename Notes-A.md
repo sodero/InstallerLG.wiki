@@ -2786,6 +2786,10 @@ AmiRocket/Install, InstallerLG ddd9643. Both end alike with nothing installed. T
 
 AmiRocket/Install, InstallerLG 320b3f2. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="amirocket-os3-0-2-pretend"></a>AmiRocket.OS3.0.2 · Pretend
+
+AmiRocket/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="amissl-4-1-update"></a>AmiSSL-4.1 · Update
 
 AmiSSL/Install-AmiSSL, InstallerLG ce697ad. Both end alike with nothing installed.
