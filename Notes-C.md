@@ -216,6 +216,10 @@ CD32/Make HD Startup, InstallerLG ce697ad. Both end alike with nothing installed
 
 CD32/Make HD Startup, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="cd32-emulator-pretend"></a>CD32-Emulator · Pretend
+
+CD32/Make HD Startup, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-sci-cdb_106-update"></a>CDB_106 · Update
 
 cdb/CDB_Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
