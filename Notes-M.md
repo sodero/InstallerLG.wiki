@@ -2078,6 +2078,10 @@ memake/Install, InstallerLG d20775f. Commodore's Installer ran the script with l
 
 memake/Install, InstallerLG ddd9643. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="dev-misc-memake-explorative"></a>memake · Explorative
+
+memake/Install, InstallerLG 4655a72. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-cdity-mereset-novice"></a>mereset · Novice
 
 mereset/Install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
