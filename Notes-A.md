@@ -5612,7 +5612,7 @@ asl_v42.0/Install/Install, InstallerLG d20775f. Both finish (rc 0) but leave dif
 
 ### <a name="util-libs-asl_v42-0-explorative"></a>asl_v42.0 · Explorative
 
-asl_v42.0/Install/Install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Prefs/.info (2811 bytes ----rwed); only in B RAM:T/LTZ5AI.0000 (0 bytes ----rw-d); only in A RAM:T/LZY1AI.0000 (0 bytes ----rw-d). Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+asl_v42.0/Install/Install, InstallerLG ce697ad. The differences are the ones of the Expert cell, the same files the same way, with Commodore's log ending "Script aborted in line 0." there too, and that cell is PASS by the user's decision (see its note): only in A System:Prefs/.info (2811 bytes ----rwed); only in B RAM:T/LTZ5AI.0000 (0 bytes ----rw-d); only in A RAM:T/LZY1AI.0000 (0 bytes ----rw-d). The temporary files in RAM:T have another random name each run. PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
 ### <a name="util-wb-assmas-expert"></a>assmas · Expert
 
