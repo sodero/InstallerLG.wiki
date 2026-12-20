@@ -8432,6 +8432,10 @@ Installer, InstallerLG d20775f. Both end alike with nothing installed. Commodore
 
 Installer, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "UUMAIL" in Commodore's run.
 
+### <a name="comm-tcp-aswpop12a-update"></a>aswpop12a · Update
+
+Installer, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:aswpop" in line 32.". The rig cancelled the request for volume "AMITCP" in both runs.
+
 ### <a name="driver-net-atheros5000-novice"></a>atheros5000 · Novice
 
 atheros5000/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
