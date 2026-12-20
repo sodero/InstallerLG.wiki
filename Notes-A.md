@@ -2966,6 +2966,10 @@ INSTALL, InstallerLG d20775f. Both end alike with nothing installed. Commodore's
 
 INSTALL, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="amiga-envoy-3-update"></a>Amiga Envoy 3 · Update
+
+INSTALL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="amiga-cluster-v2-00-novice"></a>Amiga-Cluster v2.00 · Novice
 
 Cluster Install, InstallerLG 9493985. Both finish (rc 0) and install the same files; the one difference counted: the protection of one icon in Work: (----rw-d -> ----rwed; A: Commodore's Installer 43.3, B: InstallerLG). Cause: the script copies a program and its icon from the first disk, where the icon is ----rwed, and then changes that icon with a (tooltype). Both icons end with the source's content (the same icon as on the disk), but Commodore's Installer 43.3 writes the icon back as a new file, which loses its e bit; InstallerLG keeps the copied file's protection. The same as GlobalTrash, which the user counted as PASS (a bug in 43.3, 2026-12-09). Counted as PASS: a bug in Commodore's Installer 43.3 (the user's decision, 2026-12-12).
