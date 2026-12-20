@@ -476,6 +476,10 @@ InstallerScript, InstallerLG 3705439. Both end alike and leave the same results.
 
 InstallerScript, InstallerLG d20775f. Both end alike and leave the same results.
 
+### <a name="emplant-mac-emulation-pro-v1-4-1996-05-21-utilities-unlimited-hd-emulator-explorative"></a>Emplant MAC Emulation Pro v1.4 1996-05-21 Utilities Unlimited HD emulator · Explorative
+
+InstallerScript, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "MacII" in both runs.
+
 ### <a name="emplant-mac-emulation-v3-7-novice"></a>Emplant MAC Emulation v3.7 · Novice
 
 InstallerScript, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:EMPLANT/c/" in line 130.".
