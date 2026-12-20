@@ -4650,7 +4650,7 @@ InstallAquaSim/AquaSimInstaller, InstallerLG d20775f. The differences are the on
 
 ### <a name="misc-sci-aquasim1_0-explorative"></a>AquaSim1_0 · Explorative
 
-InstallAquaSim/AquaSimInstaller, InstallerLG d052ecd. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:AQUA/Aquaria/SamplAquarium.aqm (content 454 -> 454 bytes); changed RAM:T/TempAquarium (content 454 -> 454 bytes).
+InstallAquaSim/AquaSimInstaller, InstallerLG d052ecd. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed Work:AQUA/Aquaria/SamplAquarium.aqm (content 454 -> 454 bytes); changed RAM:T/TempAquarium (content 454 -> 454 bytes). The Explorative seed's drawer Work:Explore New/Sub (Rig:explore.txt), which does not exist: both Installers offered Work: and the package went there, so Work: stands for RAM: there (issue #134). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
 ### <a name="util-dopus-arcdir-novice"></a>ArcDir · Novice
 
