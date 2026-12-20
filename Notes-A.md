@@ -3658,6 +3658,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 Both Installers stop at the same point and leave the same disk: the package's own tool for finding the CD-ROM drive, which the script starts, waits in front of both for a drive to be chosen, which the rig does not do. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="asimcdfs-v2-0-1994-03-11-asimware-innovations-pretend"></a>AsimCDFS v2.0 (1994-03-11)(Asimware Innovations) · Pretend
+
+Install-AsimCDFS, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "AsimTunes" in both runs.
+
 ### <a name="asimcdfs-v2-0-1994-03-30-asimware-innovations-novice"></a>AsimCDFS v2.0 (1994-03-30)(Asimware Innovations) · Novice
 
 Install-AsimCDFS, InstallerLG 7373e1d. Both stop at the same point: the script asks whether to use the package's SCSI inquiry tool to find the CD-ROM drive, and with the tool's window open over it the question waits; both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
