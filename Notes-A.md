@@ -3478,6 +3478,10 @@ install-aa, InstallerLG ce697ad. Both end alike with nothing installed.
 
 install-aa, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="archos-overdrive-cd-overcd-v10-0-pretend"></a>Archos Overdrive-CD OverCD v10.0 · Pretend
+
+OverCD_1200.install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="archos-overdrive-cd-overcd-v11-0-update"></a>Archos Overdrive-CD OverCD v11.0 · Update
 
 OverCD_1200.install, InstallerLG ce697ad. Both end alike with nothing installed.
