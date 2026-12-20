@@ -1048,6 +1048,10 @@ BootController/Install, InstallerLG 3705439. Both end alike and leave the same r
 
 BootController/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "BootController.guide" in line 40.".
 
+### <a name="util-boot-bootcontroller-update"></a>BootController · Update
+
+BootController/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "BootController.guide" in line 40.". The rig cancelled the request for volume "Guides" in both runs.
+
 ### <a name="util-boot-bootdockv2-06-novice"></a>BootDockV2.06 · Novice
 
 BootDock/Install-BootDock, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Wollen Sie BootDock im Verzeichnis System:Tools/BootDock installiert bekommen?", whose buttons (Ja, weitermachen; Nein, neu wählen) the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-092212-pkg-commodore and 20261210-092617-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
