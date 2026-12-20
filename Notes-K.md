@@ -104,6 +104,10 @@ KingFisher-Distribution/Install-KingFisher, InstallerLG d20775f. Both end alike 
 
 KingFisher-Distribution/Install-KingFisher, InstallerLG d108431. Both end alike and leave the same results. Commodore's log ends with "FOREACH: Can't examine file or drawer "KF2-Inst-1:" in line 316.".
 
+### <a name="biz-dbase-kingfisher2ex-explorative"></a>KingFisher2ex · Explorative
+
+KingFisher-Distribution/Install-KingFisher, InstallerLG 1cb8f13. Both end alike and leave the same results. Commodore's log ends with "FOREACH: Can't examine file or drawer "KF2-Inst-1:" in line 316.". The rig cancelled the request for volume "KF2-Inst-1" in both runs.
+
 ### <a name="game-think-klondikeiii_1-novice"></a>KlondikeIII_1 · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "REKO01:" in line 47.".
