@@ -1196,6 +1196,10 @@ chaospro/InstallCP, InstallerLG d20775f. Both end alike with nothing installed. 
 
 chaospro/InstallCP, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Anims.info" in line 57.".
 
+### <a name="gfx-fract-chaospro-pretend"></a>ChaosPro · Pretend
+
+chaospro/InstallCP, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="text-font-charmap-novice"></a>CharMap · Novice
 
 CharMap/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
