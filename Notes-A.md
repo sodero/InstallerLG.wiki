@@ -3046,6 +3046,10 @@ AmiTimeKeeper_1.14/Install, InstallerLG ce697ad. Both end alike with nothing ins
 
 AmiTradeCenter_FR/Install_Catalog, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-tcp-amitradecenter_fr-pretend"></a>AmiTradeCenter_FR · Pretend
+
+AmiTradeCenter_FR/Install_Catalog, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="text-misc-amitranslateitacat-update"></a>AmiTranslateItaCat · Update
 
 AmiTranslateItaCat/Install_AmiTranslateItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
