@@ -1024,6 +1024,10 @@ Config_CP4.x, InstallerLG d20775f. Both end alike and leave the same results.
 
 Config_CP4.x, InstallerLG d20775f. Both end alike and leave the same results.
 
+### <a name="comm-tcp-config_cp4-x-explorative"></a>Config_CP4.x · Explorative
+
+Config_CP4.x, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "amitcp" in Commodore's run.
+
 ### <a name="comm-misc-connect-novice"></a>Connect · Novice
 
 Connect/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
