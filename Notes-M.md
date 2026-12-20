@@ -912,6 +912,10 @@ Install-MasterISO, InstallerLG d20775f. The only differences are icons for a (co
 
 Install-MasterISO, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:MasterISO/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:MasterISO/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="masteriso-v1-26-explorative"></a>MasterISO v1.26 · Explorative
+
+Install-MasterISO, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="masteriso-v1-29-novice"></a>MasterISO v1.29 · Novice
 
 Install-MasterISO, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (only the fonts the script unpacks first): the script starts a picture viewer on the package's logo in the background and unpacks its fonts; after that neither Installer draws another page, and both stay behind the viewer's window with their first copy page until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
