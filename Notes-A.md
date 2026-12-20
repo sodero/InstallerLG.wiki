@@ -7446,6 +7446,10 @@ ADoc/InstallADoc, InstallerLG d20775f. The only differences are icons for a (cop
 
 ADoc/InstallADoc, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "ADOC" in both runs.
 
+### <a name="dev-misc-adocart-update"></a>adocart · Update
+
+AutoDocArt/Install/install.script, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "/libs/ToolBar.mcc" in line 45.".
+
 ### <a name="mus-play-adplug_tnplug-novice"></a>adplug_tnplug · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
