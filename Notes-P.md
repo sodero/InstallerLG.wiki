@@ -1062,6 +1062,10 @@ PureBasic_Update_2.32/Install, InstallerLG 0092bb1. Both end alike with nothing 
 
 PureBasic_Update_2.32/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="dev-basic-purebasic_upd2-expert"></a>PureBasic_Upd2 · Expert
+
+PureBasic_Update_2.32/Install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
+
 ### <a name="dev-basic-purebasic_upd-novice"></a>PureBasic_Upd · Novice
 
 PureBasic_Update1.60/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
