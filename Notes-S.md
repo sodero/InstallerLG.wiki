@@ -1116,6 +1116,10 @@ SkySetData/Installation, InstallerLG 0812e2e. Both end alike with nothing instal
 
 SkySetData/Installation, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.".
 
+### <a name="comm-bbs-skysetdata-expert"></a>SkySetData · Expert
+
+SkySetData/Installation, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.". The rig cancelled the request for volume "prometheus" in both runs.
+
 ### <a name="comm-bbs-skysetdupechk-novice"></a>SkySetDupeChk · Novice
 
 SkySetDupeCheck1_3/Installation, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools/SkySetDupeCheck" in line 18.".
