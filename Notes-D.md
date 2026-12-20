@@ -1068,6 +1068,10 @@ deliplaymodule/Module-Install, InstallerLG 3705439. Both end alike with nothing 
 
 deliplaymodule/Module-Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:" in line 30.".
 
+### <a name="util-dopus-deliplay1-1-explorative"></a>DeliPlay1.1 · Explorative
+
+deliplaymodule/Module-Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:" in line 30.". The rig cancelled the request for volume "DOpus5" in both runs.
+
 ### <a name="mus-play-delitracker232-average"></a>DeliTracker232 · Average
 
 DeliTracker_II/Install-DT_II, InstallerLG 3705439. Both end alike with nothing installed.
