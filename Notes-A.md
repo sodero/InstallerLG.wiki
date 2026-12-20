@@ -3966,6 +3966,10 @@ Amaya11.3.1/Install, InstallerLG 7128ffa. Both end alike with nothing installed.
 
 Amaya11.3.1/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-tcp-ami2ha-0-3-1-update"></a>ami2ha-0.3.1 · Update
+
+ami2ha/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="misc-x11-amicygnix-base-novice"></a>amicygnix-base · Novice
 
 AmiCygnix-Base/Install, InstallerLG de3896e. Both end alike with nothing installed.
