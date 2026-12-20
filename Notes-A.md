@@ -5700,6 +5700,10 @@ AmiMUD/Install_AmiMUD, InstallerLG 1477f4b. The only differences are icons for a
 
 AmiMUD/Install_AmiMUD, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-net-amimud-pretend"></a>AmiMUD · Pretend
+
+AmiMUD/Install_AmiMUD, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="misc-sci-amipcbitacat-update"></a>AmiPCBItaCat · Update
 
 AmiPCBItaCat/Install_AmiPCBItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
