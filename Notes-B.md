@@ -1836,6 +1836,10 @@ BitSkim/Install, InstallerLG 3705439. Both end alike and leave the same results.
 
 BitSkim/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="comm-tcp-bitskim-pretend"></a>bitskim · Pretend
+
+BitSkim/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ENVARC:BitSkim/BitSkim.prefs" in line 271.".
+
 ### <a name="bitskim-os3-0-1-novice"></a>bitskim.OS3.0.1 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/Env-Archive/BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
