@@ -8412,6 +8412,10 @@ AssignMaster/Install, InstallerLG d20775f. The only differences are icons for a 
 
 AssignMaster/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-wb-assmas-update"></a>assmas · Update
+
+AssignMaster/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-aswpop12a-novice"></a>aswpop12a · Novice
 
 Installer, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:aswpop" in line 32.".
