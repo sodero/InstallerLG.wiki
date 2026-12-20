@@ -752,6 +752,10 @@ CallMan/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 CallMan/Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="comm-misc-callman13-pretend"></a>CallMan13 · Pretend
+
+CallMan/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="comm-misc-callman13_loc-explorative"></a>CallMan13_Loc · Explorative
 
 CallMan/Install, InstallerLG ce697ad. Both end alike with nothing installed.
