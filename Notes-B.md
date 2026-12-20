@@ -12,6 +12,10 @@ bah3.6/Install.script, InstallerLG 3705439. Both end alike with nothing installe
 
 bah3.6/Install.script, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "BAH" in line 221.".
 
+### <a name="text-edit-bah-update"></a>BAH · Update
+
+bah3.6/Install.script, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "BAH" in line 221.". The rig cancelled the request for volume "BED" in both runs.
+
 ### <a name="biz-misc-bbase13apch1-novice"></a>BBase13aPch1 · Novice
 
 BBase13a_pch/Update_eng, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
