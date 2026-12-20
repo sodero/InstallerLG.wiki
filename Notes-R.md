@@ -310,6 +310,10 @@ Rexecute_install, InstallerLG d20775f. Both Installers stop at the same point an
 
 RexxLocalDates/Install-RexxLocalDates, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-rexx-rexxlocaldates-expert"></a>RexxLocalDates · Expert
+
+RexxLocalDates/Install-RexxLocalDates, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-net-rexxnet-novice"></a>RexxNet · Novice
 
 RexxNet/Install-RexxNet, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "Can't open file "Work:db/services" in line 219.".
