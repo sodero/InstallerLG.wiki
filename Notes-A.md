@@ -3726,6 +3726,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 Both Installers stop at the same point and leave the same disk: the package's own tool for finding the CD-ROM drive, which the script starts, waits in front of both for a drive to be chosen, which the rig does not do. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-cli-asplit_os4-update"></a>Asplit_OS4 · Update
+
+ASplit/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff913-assignprefs-novice"></a>AssignPrefs-ff913 · Novice
 
 AssignPrefs/install assignprefs, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
