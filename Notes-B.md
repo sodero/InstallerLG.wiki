@@ -1444,6 +1444,10 @@ burngui/BurnGUI_Install, InstallerLG d20775f. The only differences are icons for
 
 burngui/BurnGUI_Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="util-arc-burngui-pretend"></a>BurnGUI · Pretend
+
+burngui/BurnGUI_Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="burnit-v1-00-novice"></a>BurnIt v1.00 · Novice
 
 Both stop at the same point and leave the same results (the same 2 files and drawers, alike in both): the script runs BurnIt, whose registration window waits for a name and address, until the rig's timeout.
