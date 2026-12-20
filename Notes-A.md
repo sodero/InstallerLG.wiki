@@ -7162,6 +7162,10 @@ AsteroidsTR_Install/AsteroidsTR.Install, InstallerLG d20775f. Both Installers st
 
 AsteroidsTR_Install/AsteroidsTR.Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="driver-media-atapi_pnp300-pretend"></a>Atapi_PnP300 · Pretend
+
+atapi_pnp300/Install.English, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-misc-atlantis11-explorative"></a>Atlantis11 · Explorative
 
 Atlantis/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
