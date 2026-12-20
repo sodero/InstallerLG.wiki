@@ -5892,6 +5892,10 @@ AmiStart_063PL/Instalacja, InstallerLG d20775f. Both end alike with nothing inst
 
 AmiStart_063PL/Instalacja, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-wb-amistart_pl-pretend"></a>AmiStart_PL · Pretend
+
+AmiStart_063PL/Instalacja, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-misc-amisuperlotto-novice"></a>AmiSuperLotto · Novice
 
 AmiSuperLotto/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmiSuperLotto" in line 91.".
