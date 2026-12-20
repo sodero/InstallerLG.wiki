@@ -5640,6 +5640,10 @@ AmiDisk/Install, InstallerLG 1477f4b. Both end alike with nothing installed.
 
 AmiDisk/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-dir-amidisk_2-02-pretend"></a>AmiDisk_2.02 · Pretend
+
+AmiDisk/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-cross-amiexec-expert"></a>AmiExec · Expert
 
 AmiExec/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:AmiExec/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:AmiExec/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14). Commodore's run is 20261219-011453-pkg-commodore, from an earlier round with the same package, settings and rig.
