@@ -508,6 +508,10 @@ CManager/Install, InstallerLG 4655a72. Both end alike with nothing installed. Co
 
 CManager_PL/Install_CManager_PL, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="cnet-pro-v3-03-update"></a>CNet Pro v3.03 · Update
+
+InstallCNet, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:CNet/dict (149268 bytes ----rwed); only in A Work:CNet/dict.index (520 bytes ----rwed); only in A Work:CNet/dict_expand (5568 bytes ----rwed); only in A Work:CNet/dict_pack (5936 bytes ----rwed); only in A Work:CNet/PFiles/iuumail (12808 bytes ----rwed); only in A Work:CNet/PFiles/iuunews (13452 bytes ----rwed).
+
 ### <a name="dev-c-cprfix-novice"></a>CPRFiX · Novice
 
 CPRFiX/Install_CPRFiX, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
