@@ -3506,6 +3506,10 @@ Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) d
 
 Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-boot-alertpatch30-explorative"></a>AlertPatch30 · Explorative
+
+AlertPatch/Install, InstallerLG c4cd559. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore/AlertPatch (15756 bytes ----rwed); only in B System:Explore/AlertPatch.info (1567 bytes ----rwed); only in B System:Libs/matrix.library (43384 bytes ----rwed); only in B System:System/MUI/Locale/Catalogs/français/matrix (dir ----rwed); only in B System:System/MUI/Locale/Catalogs/français/matrix/alertpatch.catalog (1332 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't create directory "LOCALE:catalogs/français/matrix/" in line 74.".
+
 ### <a name="mus-misc-algomusic2_4-novice"></a>AlgoMusic2_4 · Novice
 
 AlgoMusic/Install, InstallerLG 43e727d. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
