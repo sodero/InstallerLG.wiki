@@ -2986,6 +2986,10 @@ Install_AmiTCP, InstallerLG ddd9643. Both end alike and leave the same results. 
 
 Install_AmiTCP, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="amitcp-v4-22-1994-nsdi-cr-netgods-disk-1-of-2-hd-pretend"></a>AmiTCP v4.22 1994 NSDi cr NetGods Disk 1 of 2 HD · Pretend
+
+Install_AmiTCP, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B RAM:T/start-config-script (146 bytes ----rwed). Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "AmiTCP" in both runs.
+
 ### <a name="amitcp-ip-pro-v4-3-novice"></a>AmiTCP-IP Pro v4.3 · Novice
 
 Install_AmiTCP, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
