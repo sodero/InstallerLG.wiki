@@ -2000,6 +2000,10 @@ bonk_dt/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 bonk_dt/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="util-misc-bootute_v2-7-pretend"></a>bootute_v2.7 · Pretend
+
+BootUte_2/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="game-patch-boulderkithd-novice"></a>boulderkithd · Novice
 
 BoulderDash/Install_BoulderDash, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Boulder Dash disk in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-030651-pkg-commodore and 20261210-030833-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
