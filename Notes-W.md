@@ -352,6 +352,10 @@ webpdt/Install.script, InstallerLG de3896e. Both end alike with nothing installe
 
 webpdt/Install.script, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-dtype-webpdt-mos-expert"></a>webpdt-MOS · Expert
+
+webpdt/Install.script, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-dtype-webpdt-os4-novice"></a>webpdt-OS4 · Novice
 
 webpdt/Install.script, InstallerLG de3896e. Both end alike with nothing installed.
