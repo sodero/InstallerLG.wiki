@@ -8102,6 +8102,10 @@ AMIPopUp/INSTALL, InstallerLG ce697ad. Both end alike with nothing installed. Th
 
 amr_dt-os3/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-dtype-amr_dt-os3-pretend"></a>amr_dt-os3 · Pretend
+
+amr_dt-os3/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-dtype-amr_dt-update"></a>amr_dt · Update
 
 amr_dt/Install, InstallerLG ce697ad. Both end alike with nothing installed.
