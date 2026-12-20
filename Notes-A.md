@@ -3474,6 +3474,10 @@ InstallAW, InstallerLG ce697ad. Both end alike with nothing installed.
 
 install-aa, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="text-hyper-apassist-adf-pretend"></a>ApAssist.adf · Pretend
+
+install-aa, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="archos-overdrive-cd-overcd-v11-0-update"></a>Archos Overdrive-CD OverCD v11.0 · Update
 
 OverCD_1200.install, InstallerLG ce697ad. Both end alike with nothing installed.
