@@ -1592,6 +1592,10 @@ Install_DosControl, InstallerLG 3705439. The only differences are icons for a (c
 
 Install_DosControl, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:.info (2811 bytes ----rwed); only in B System:C/chdir (1888 bytes ----rwed); only in B System:Devs/dms.device (8012 bytes ----rwed); only in B System:Devs/dms.mountlist (367 bytes ----rwed). Commodore's log ends with "COPYFILES: No help text specified in line 163.". Cause: at line 163 the script has a (copyfiles) with a (prompt) and (confirm) but no (help); at Expert Commodore's Installer 44.10 shows the confirm, then stops with "COPYFILES: No help text specified in line 163.". InstallerLG goes on and copies chdir, dms.device and dms.mountlist; A's System:.info is the .info rule's case (2026-12-14). Counted as PASS (the user's decision on issue #128, 2026-12-19).
 
+### <a name="doscontrol-v5-2-explorative"></a>DosControl v5.2 · Explorative
+
+Install_DosControl, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DF0:c" in line 46.". The rig cancelled the request for a volume in both runs.
+
 ### <a name="doscontrol-v6-0m-novice"></a>DosControl v6.0m · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:DosControl.info (content 661 -> 661 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
