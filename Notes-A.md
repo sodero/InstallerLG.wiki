@@ -6232,6 +6232,10 @@ AmigaTNC/Install_HD, InstallerLG ce697ad. Both end alike with nothing installed.
 
 AmigaTalk.install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing, the script runs the AmigaTalk configurator, which opens its window and waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="dev-lang-amigatalk-pretend"></a>AmigaTalk · Pretend
+
+AmigaTalk.install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="misc-edu-amigatrainer23-explorative"></a>AmigaTrainer23 · Explorative
 
 AmigaTrainer_v23/Installer-Skript, InstallerLG 1477f4b. Both end alike with nothing installed.
