@@ -5134,6 +5134,10 @@ Acuario/Instalador, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Address/Install-Address, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="game-role-adom_020-update"></a>Adom_020 · Update
+
+Adom/Adom_Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="game-race-aerialracersa-novice"></a>AerialRacersA · Novice
 
 AR.Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the blank disk AerialRacers1 in DF0:, which it means to install the game onto and the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
