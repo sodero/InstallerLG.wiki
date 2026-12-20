@@ -1236,6 +1236,18 @@ Part 3 of 4, Prefs1.1/InstallPrefs: PASS. Prefs1.1/InstallPrefs, InstallerLG d20
 
 Part 4 of 4, Sfx1.0/InstallSfx: PASS. Sfx1.0/InstallSfx, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="game-misc-diamondtools17-explorative"></a>DiamondTools17 · Explorative
+
+This package has several install scripts and none is the main one: each of its 4 scripts runs on its own (the user, 2026-12-12): Editor1.1/InstallEditor, Gfx1.0/InstallGfx, Prefs1.1/InstallPrefs, Sfx1.0/InstallSfx. The cell is PASS only when every one is PASS.
+
+Part 1 of 4, Editor1.1/InstallEditor: PASS. Editor1.1/InstallEditor, InstallerLG ce697ad. Both end alike with nothing installed.
+
+Part 2 of 4, Gfx1.0/InstallGfx: PASS. Gfx1.0/InstallGfx, InstallerLG ce697ad. Both end alike with nothing installed.
+
+Part 3 of 4, Prefs1.1/InstallPrefs: PASS. Prefs1.1/InstallPrefs, InstallerLG ce697ad. Both end alike with nothing installed.
+
+Part 4 of 4, Sfx1.0/InstallSfx: PASS. Sfx1.0/InstallSfx, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="digital-image-average"></a>Digital Image · Average
 
 Installation, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
