@@ -6120,6 +6120,10 @@ Install_AmiWinSASC, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 Amicygnix_FR/Install_dans_Amicygnix, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="misc-x11-amicygnix_fr-pretend"></a>Amicygnix_FR · Pretend
+
+Amicygnix_FR/Install_dans_Amicygnix, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-amigabase26-update"></a>AmigaBase26 · Update
 
 AmigaBase/Install-AB/Install-AB, InstallerLG ce697ad. Both end alike with nothing installed.
