@@ -2212,6 +2212,10 @@ install, InstallerLG 5f12afb. Both end alike with nothing installed.
 
 install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="biz-misc-stp96pch-expert"></a>stp96pch · Expert
+
+install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "CD0" in both runs.
+
 ### <a name="gfx-show-svouxformats-novice"></a>svoUXFormats · Novice
 
 UXFormats/Install_UXFormats, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B pkg:UXFormats/svobjects (dir ----rwed); only in B pkg:UXFormats/svobjects/UtahRLE.svobject (24392 bytes ----rwed). Commodore's log ends with "DEST: String argument expected in line 47.". Cause: line 47 copies with (dest #svlibdir), but the script sets svlibdir (no #), so #svlibdir is never set. Commodore's Installer 43.3 stops there; InstallerLG takes the unset variable as "", the script's own drawer, and copies the 68020+ objects there. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). Counted as PASS (the user's decision, 2026-12-12).
