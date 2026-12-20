@@ -56,6 +56,10 @@ HFMounter2_2/Install_HFM, InstallerLG c7cbab5. Commodore's Installer 44.10 stops
 
 HFMounter2_2/Install_HFM, InstallerLG d130bf7. Commodore's Installer 44.10 stops at line 391, "COPYFILES: Couldn't copy file HFM.guide": the destination (tackon "locale:help/deutsch/" "") does not exist. InstallerLG makes the drawer, copies the guide and runs the lines after it, so only in B: System:Locale/Help/deutsch with HFM.guide and its icon, the user-startup lines and the FMS: assign; and icons named .info only in A (System:C/.info, System:Storage/DOSDrivers/.info) against System:C.info in B. The same differences as at Average, which the user counted as PASS (issue #103). PASS under the rule that carries such a result to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="disk-misc-hfm2_2-explorative"></a>HFM2_2 · Explorative
+
+HFMounter2_2/Install_HFM, InstallerLG 1ba562e. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Explore/.info; Work:.info; Work:Explore Dir/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Explore.info (2811 bytes ----rwed); only in A System:Explore/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed); only in B Work:Explore Dir.info (2811 bytes ----rwed); only in A Work:Explore Dir/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="game-wb-hit1_0-novice"></a>HIT1_0 · Novice
 
 HangInThere!/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Games:HangInThere!" in line 19.".
