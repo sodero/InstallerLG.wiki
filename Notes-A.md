@@ -8242,6 +8242,10 @@ APlayer/HDInstall, InstallerLG d20775f. Both end alike with nothing installed.
 
 APlayer/HDInstall, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="mus-play-aplay222-update"></a>aplay222 · Update
+
+APlayer/HDInstall, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="game-wb-arcanoid26-27-novice"></a>arcanoid26-27 · Novice
 
 MAPatch26-%3e27/Patch.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
