@@ -272,6 +272,10 @@ CDCat30/Install/Installer_script, InstallerLG 4655a72. Both end alike with nothi
 
 CDDBItaCat/Install_CDDBItaCat, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="comm-misc-cddbitacat-pretend"></a>CDDBItaCat · Pretend
+
+CDDBItaCat/Install_CDDBItaCat, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-cdg001-novice"></a>CDG001 · Novice
 
 Debug_Update/InstallPatch, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
