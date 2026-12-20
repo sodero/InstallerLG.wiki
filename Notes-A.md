@@ -6970,6 +6970,10 @@ ArtStudioPatch/Install_ArtStudio, InstallerLG 320b3f2. Both end alike with nothi
 
 ArtStudioPatch/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:ArtStudio" in line 68.". The rig cancelled the request for volume "ArtStudioCD" in Commodore's run; for volume "ArtStudioCD" and volume "ArtStudio" in InstallerLG's run.
 
+### <a name="gfx-misc-artstudiov1-0-update"></a>ArtStudioV1.0 · Update
+
+ArtStudioV1/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-wb-assignlist-novice"></a>AssignList · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:WBStartup/AssignList.info (content 1759 -> 1759 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
