@@ -796,6 +796,10 @@ Git_Installer/Install-Git, InstallerLG 43e727d. Both end alike with nothing inst
 
 Git_Installer/Install-Git, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="git_installer-expert"></a>git_installer · Expert
+
+Git_Installer/Install-Git, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-lib-glib_os4-novice"></a>glib_os4 · Novice
 
 glib-2.30.1/Install-OS4, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
