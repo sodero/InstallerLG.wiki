@@ -3566,6 +3566,10 @@ Action/Install Action, InstallerLG 43e727d. Both finish (rc 0) but leave differe
 
 Action/Install Action, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/FileID.library (25392 bytes ----rwed); only in B System:Libs/Gui.Library (46948 bytes ----rwed); only in A System:Prefs/.info (2811 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "Action.guide" in line 57.". Cause, as at Average (PASS 2026-12-15): line 57 copies Action.guide into the script's own drawer, onto itself; Commodore's Installer 44.10 stops there, InstallerLG leaves it and goes on; System:Prefs/.info only in A is a destination icon as written (the .info rule, 2026-12-14). Counted as PASS: a copy onto itself (2026-12-08), carried from Average (#104) (issue #108).
 
+### <a name="util-misc-action-explorative"></a>Action · Explorative
+
+Action/Install Action, InstallerLG c4cd559. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-cdity-activity-novice"></a>Activity · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:activity.info (content 883 -> 883 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
