@@ -5788,6 +5788,10 @@ AmiPodder/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 InstallProgram, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-misc-amireadmegen-pretend"></a>AmiReadMeGen · Pretend
+
+InstallProgram, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-misc-amisearch11-update"></a>AmiSearch11 · Update
 
 AmiSearch11/Installation-English, InstallerLG ce697ad. Both end alike with nothing installed.
