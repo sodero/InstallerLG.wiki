@@ -2008,6 +2008,10 @@ SquirrelSCSI_1.01-1.05/SquirrelUpdate_1.01-1.05, InstallerLG de3896e. Both end a
 
 SquirrelSCSI_1.01-1.05/SquirrelUpdate_1.01-1.05, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-media-sq101105-expert"></a>sq101105 · Expert
+
+SquirrelSCSI_1.01-1.05/SquirrelUpdate_1.01-1.05, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-media-sq102105-novice"></a>sq102105 · Novice
 
 SquirrelSCSI_1.02-1.05/SquirrelUpdate_1.02-1.05, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
