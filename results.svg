@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-20 05:14</title>
-<desc id="d">Novice: 4,788 PASS, 0 FAIL, 17 N/A, 262 Unknown. Average: 4,522 PASS, 0 FAIL, 15 N/A, 530 Unknown. Expert: 2,890 PASS, 0 FAIL, 15 N/A, 2,162 Unknown. Explorative: 740 PASS, 2 FAIL, 0 N/A, 4,325 Unknown. Update: 263 PASS, 2 FAIL, 0 N/A, 4,802 Unknown. Pretend: 252 PASS, 4 FAIL, 0 N/A, 4,811 Unknown. 145 tests/h (down from 164), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-20 05:13.</desc>
+<desc id="d">Novice: 4,788 PASS, 0 FAIL, 17 N/A, 262 Unknown. Average: 4,522 PASS, 0 FAIL, 15 N/A, 530 Unknown. Expert: 2,890 PASS, 0 FAIL, 15 N/A, 2,162 Unknown. Explorative: 741 PASS, 2 FAIL, 0 N/A, 4,324 Unknown. Update: 263 PASS, 2 FAIL, 0 N/A, 4,802 Unknown. Pretend: 252 PASS, 4 FAIL, 0 N/A, 4,811 Unknown. 142 tests/h (down from 168), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-20 05:14.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -23,11 +23,11 @@
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
 <text x="20" y="56" font-size="12" class="ink2">2026-12-20 05:14</text>
 <line x1="20" y1="74.5" x2="760" y2="74.5" class="rule"/>
-<polygon points="750.5,26.8 759.5,26.8 755.0,34.2" class="FAIL"/>
+<polygon points="750.5,34.2 759.5,34.2 755.0,26.8" class="PASS"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,26.8 639.5,26.8 635.0,34.2" class="FAIL"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">145</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">142</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -75,10 +75,10 @@
 <rect x="164.9" y="252" width="2.0" height="28" rx="1.0" class="FAIL"/>
 <rect x="168.9" y="252" width="272.1" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="176.9" y="270.5" font-size="12" font-weight="600" class="num on-UNKNOWN">85%</text>
-<text x="520" y="270.5" font-size="13" text-anchor="end" class="num ink">740</text>
+<text x="520" y="270.5" font-size="13" text-anchor="end" class="num ink">741</text>
 <text x="593" y="270.5" font-size="13" text-anchor="end" class="num ink">2</text>
 <text x="663" y="270.5" font-size="13" text-anchor="end" class="num ink2">0</text>
-<text x="760" y="270.5" font-size="13" text-anchor="end" class="num ink">4,325</text>
+<text x="760" y="270.5" font-size="13" text-anchor="end" class="num ink">4,324</text>
 <text x="20" y="314.5" font-size="13" class="ink">Update</text>
 <rect x="116.0" y="296" width="16.7" height="28" rx="4.0" class="PASS"/>
 <rect x="134.7" y="296" width="2.0" height="28" rx="1.0" class="FAIL"/>
