@@ -3374,6 +3374,10 @@ HDInstall, InstallerLG ce697ad. Commodore's Installer ran the script with line 1
 
 PetMate/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="gfx-edit-amigapetmate0-8-3-pretend"></a>AmigaPetMate0.8.3 · Pretend
+
+PetMate/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amigavision-professional-v2-04-update"></a>AmigaVision Professional v2.04 · Update
 
 Install_AV, InstallerLG ce697ad. Both end alike with nothing installed.
