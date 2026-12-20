@@ -68,6 +68,10 @@ Hard Drive Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Hard Drive Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="quarterback-v6-0-expert"></a>Quarterback v6.0 · Expert
+
+Hard Drive Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="text-hyper-quickbrowser-novice"></a>QuickBrowser · Novice
 
 quickbrowser/install/English, InstallerLG 75ed5d2. Both end alike with nothing installed.
