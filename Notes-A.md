@@ -6842,6 +6842,10 @@ ArcDir/Install ArcDir, InstallerLG 320b3f2. Both end alike with nothing installe
 
 ArcDir/Install ArcDir, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-arcdir-pretend"></a>ArcDir · Pretend
+
+ArcDir/Install ArcDir, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-arc-arcextract1_6-update"></a>ArcExtract1_6 · Update
 
 ArcExtract/Install, InstallerLG ce697ad. Both end alike with nothing installed.
