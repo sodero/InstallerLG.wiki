@@ -1636,6 +1636,10 @@ barney/install/install_2.1+/Install Barney, InstallerLG 1cb8f13. Both end alike 
 
 bas2tap/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="misc-emu-bas2tap-i386-aros-pretend"></a>bas2tap.i386-aros · Pretend
+
+bas2tap/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="util-conv-base64-i386-aros-update"></a>base64.i386-aros · Update
 
 base64/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
