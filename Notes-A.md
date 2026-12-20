@@ -3382,6 +3382,10 @@ PetMate/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Install_AV, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="amigavision-professional-v2-04-pretend"></a>AmigaVision Professional v2.04 · Pretend
+
+Install_AV, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amigavision-professional-v2-04-1992-imsatt-corp-disk-1-of-5-hd-novice"></a>AmigaVision Professional v2.04 1992 IMSATT Corp Disk 1 of 5 HD · Novice
 
 Both stop at the same point and leave the same results (the same 14 files and drawers, alike in both): the script asks with (askdisk) for the AV_Program disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
