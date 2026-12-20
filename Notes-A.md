@@ -5462,6 +5462,10 @@ Install_AmFinger, InstallerLG ce697ad. Both end alike with nothing installed. Co
 
 AmTagEd/Install_AmTagEd, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="mus-misc-amtaged-pretend"></a>AmTagEd · Pretend
+
+AmTagEd/Install_AmTagEd, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-amtelnet-spa-update"></a>AmTelnet-SPA · Update
 
 AmTelnet-SPA/Instalar, InstallerLG ce697ad. Both end alike with nothing installed.
