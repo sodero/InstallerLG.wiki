@@ -308,6 +308,10 @@ Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="telegazeta-v1-39-expert"></a>TeleGazeta v1.39 · Expert
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="telegazeta-v1-57-novice"></a>TeleGazeta v1.57 · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
