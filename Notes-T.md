@@ -606,6 +606,10 @@ Install MaxonTWIST, InstallerLG 75ed5d2. Both end alike and leave the same resul
 
 Install MaxonTWIST, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "TWIST3" in line 170.".
 
+### <a name="twist3-v3-00-expert"></a>Twist3 v3.00 · Expert
+
+Install MaxonTWIST, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "TWIST3" in line 170.". The rig cancelled the request for volume "TWIST" in both runs.
+
 ### <a name="biz-dbase-twst203221-novice"></a>Twst203221 · Novice
 
 UpdateTwist2, InstallerLG 75ed5d2. Both end alike with nothing installed.
