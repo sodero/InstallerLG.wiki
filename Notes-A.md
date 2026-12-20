@@ -2550,6 +2550,10 @@ AmiGemini/AmiGemini-Install, InstallerLG d20775f. The only differences are icons
 
 AmiGemini/AmiGemini-Install, InstallerLG 1477f4b. Both end alike with nothing installed.
 
+### <a name="comm-net-amigemini-pretend"></a>AmiGemini · Pretend
+
+AmiGemini/AmiGemini-Install, InstallerLG 320b3f2. Both end alike with nothing installed.
+
 ### <a name="comm-mail-amigmail-update"></a>AmiGmail · Update
 
 AmiGmail/Install-AmiGmail, InstallerLG 1477f4b. Both end alike with nothing installed.
