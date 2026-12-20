@@ -2066,6 +2066,10 @@ MCDP/MCDP_Install, InstallerLG d20775f. The only differences are icons for a (co
 
 MCDP/MCDP_Install, InstallerLG 236e30a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="disk-cdrom-mcdplay-explorative"></a>mcdplay · Explorative
+
+MCDP/MCDP_Install, InstallerLG 4655a72. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Explore Dir/MCDP/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B Work:Explore Dir/MCDP.info (2811 bytes ----rwed); only in A Work:Explore Dir/MCDP/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-news-md2_14-novice"></a>md2_14 · Novice
 
 MicroDot-II-14/Install_MicroDot-II, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MicroDot21.4" in line 201.".
