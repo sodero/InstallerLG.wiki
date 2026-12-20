@@ -3822,6 +3822,10 @@ AssignPrefs/install assignprefs, InstallerLG ce697ad. Both end alike with nothin
 
 AssignPrefs/install assignprefs, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="mus-edit-audioevolution320_bin-pretend"></a>AudioEvolution320_bin · Pretend
+
+AudioEvolution320_bin/Install_AE3/InstallAE3_680x0, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-mui-audioplayer-update"></a>AudioPlayer · Update
 
 MCC_AudioPlayer/Install-MCC_AudioPlayer, InstallerLG ce697ad. Both end alike with nothing installed.
