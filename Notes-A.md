@@ -2126,6 +2126,10 @@ The run's script, InstallerLG ddd9643, with the seed's answers. Commodore's Inst
 
 Install AlphaSound, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 29.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-irc-amirc_fr-update"></a>AmIRC_FR · Update
+
+AmIRC_FR/Install_Catalog, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="ami-back-plus-tools-average"></a>Ami-Back Plus Tools · Average
 
 Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
