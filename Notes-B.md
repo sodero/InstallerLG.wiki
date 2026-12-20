@@ -1496,6 +1496,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Install_BurnIt, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="burnit-v1-21-1997-04-08-dns-sw-r-pretend"></a>BurnIt v1.21 (1997-04-08)(DnS)(SW-R) · Pretend
+
+Install_BurnIt, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="burnit-v1-21-demo-1997-04-08-dns-sw-novice"></a>BurnIt v1.21 (demo) (1997-04-08)(DnS)(SW) · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:BurnIt/BurnIt.info (content 4218 -> 4214 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
