@@ -976,6 +976,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's
 
 DateLib/Lib-Install, InstallerLG d20775f. Both end alike and leave the same results.
 
+### <a name="util-libs-datelib-explorative"></a>DateLib · Explorative
+
+DateLib/Lib-Install, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "Include", volume "AINC", volume "EMODULES", volume "M2" and volume "Oberon" in both runs.
+
 ### <a name="comm-misc-date_time-novice"></a>Date_Time · Novice
 
 Date&Time Install/Installation/Installconduit.script, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "conduits/date&time.conduit" in line 145.".
