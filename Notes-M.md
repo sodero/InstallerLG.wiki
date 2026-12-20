@@ -296,6 +296,10 @@ MOSNet-Server/Install_Server, InstallerLG 75ed5d2. Both end alike with nothing i
 
 MOSNet-Server/Install_Server, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="comm-tcp-mosnet-server-explorative"></a>MOSNet-Server · Explorative
+
+MOSNet-Server/Install_Server, InstallerLG 1cb8f13. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-tcp-mosnet-usergroup-novice"></a>MOSNet-Usergroup · Novice
 
 MOSNet-Usergroup/Install_Usergroup, InstallerLG 75ed5d2. Both end alike with nothing installed.
