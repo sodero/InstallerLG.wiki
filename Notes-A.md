@@ -5054,6 +5054,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 aweb32demo/Install, InstallerLG ce697ad. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): System:Fonts/courier.font (content 1824 -> 1824 bytes; known: the same font sizes in another order); System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); System:Fonts/times.font (content 1824 -> 1824 bytes; known: the same font sizes in another order).
 
+### <a name="comm-www-aweb-pretend"></a>AWeb · Pretend
+
+aweb32demo/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-shell-axsh1_32-novice"></a>AXsh1_32 · Novice
 
 Install-AXsh, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
