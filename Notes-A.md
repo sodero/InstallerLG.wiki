@@ -6928,11 +6928,11 @@ artconvert1.6pl/Install, InstallerLG ce697ad. Both end alike with nothing instal
 
 ### <a name="gfx-arteff-arteffect26-pretend"></a>ArtEffect26 · Pretend
 
-ArtEffect26.Demo/ArtEffect Install-Script, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 971 -> 896 bytes); only in A assign ARTEFFECT: Rig:pkg/ArtEffect26.Demo.
+ArtEffect26.Demo/ArtEffect Install-Script, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 971 -> 896 bytes); only in A assign ARTEFFECT: Rig:pkg/ArtEffect26.Demo. Cause: issue #175. Lines 52-76 save @user-level (0 before the welcome page on both), set (user 1), restore the saved 0 and call (welcome). Commodore's Installer 44.10 then offers and selects Novice despite the rig's MINUSER AVERAGE, so it shows no options page and installs for real (S:User-Startup and the ARTEFFECT: assign); InstallerLG keeps MINUSER and the rig picks its dry run. FAIL until #175 is decided.
 
 ### <a name="gfx-arteff-arteffect4demo-pretend"></a>ArtEffect4Demo · Pretend
 
-ArtEffect4-Demo/ArtEffect Install-Script, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 970 -> 896 bytes); only in A assign ARTEFFECT: Rig:pkg/ArtEffect4-Demo.
+ArtEffect4-Demo/ArtEffect Install-Script, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 970 -> 896 bytes); only in A assign ARTEFFECT: Rig:pkg/ArtEffect4-Demo. Cause: issue #175. Lines 52-76 save @user-level (0 before the welcome page on both), set (user 1), restore the saved 0 and call (welcome). Commodore's Installer 44.10 then offers and selects Novice despite the rig's MINUSER AVERAGE, so it shows no options page and installs for real (S:User-Startup and the ARTEFFECT: assign); InstallerLG keeps MINUSER and the rig picks its dry run. FAIL until #175 is decided.
 
 ### <a name="gfx-conv-artpro1-20-update"></a>ArtPRO1.20 · Update
 
