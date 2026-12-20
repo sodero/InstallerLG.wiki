@@ -180,6 +180,10 @@ CDVDFS/CDVDFS.Install, InstallerLG ce697ad. Both finish (rc 0) but leave differe
 
 CDVDFS/CDVDFS.Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Charsets" in line 511.".
 
+### <a name="disk-cdrom-cdvdfs-1-10-amigaos-explorative"></a>CDVDFS-1.10-AmigaOS · Explorative
+
+CDVDFS/CDVDFS.Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Charsets" in line 511.".
+
 ### <a name="util-dopus-cd_mm_opus5-novice"></a>CD_MM_OPUS5 · Novice
 
 cd_mm_opus5/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
