@@ -856,6 +856,10 @@ Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 Install, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="dev-cross-hypass10-explorative"></a>hypass10 · Explorative
+
+Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="util-dtype-hypertext_dtc-novice"></a>hypertext_dtc · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1909 -> 1909 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
