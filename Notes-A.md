@@ -6478,6 +6478,10 @@ Amster_Install/Install_Amster, InstallerLG d20775f. Both end alike with nothing 
 
 Amster_Install/Install_Amster, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-tcp-amster-update"></a>Amster · Update
+
+Amster_Install/Install_Amster, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-board-amyboardbin-novice"></a>AmyBoardBin · Novice
 
 AmyBoard-3.3.pl0/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at NOVICE the script's (askbool) whether GNU Chess is installed takes its default, yes, and its (while) loop asking with (askfile) for the gnuchessx binary does not end, as the default path does not exist on the rig; both keep their last copy page drawn while they loop. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
