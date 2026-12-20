@@ -1056,6 +1056,10 @@ BoardsLib/BoardsLibInstall, InstallerLG 1cb8f13. Both end alike with nothing ins
 
 BoardsLib/BoardsLibInstall, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="dev-amos-bobclip-pretend"></a>BobClip · Pretend
+
+bobclip/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="mus-misc-boingcast-explorative"></a>BoingCast · Explorative
 
 BoingCast/Install, InstallerLG ce697ad. Both end alike with nothing installed.
