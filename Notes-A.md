@@ -2538,6 +2538,10 @@ AmiMAIL Free/Install-AmiMAIL, InstallerLG 1477f4b. Both end alike with nothing i
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:AmiMatters/Rexx.info (content 880 -> 876 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="comm-net-amimatters-update"></a>AmiMatters · Update
+
+AmiMatters/Install, InstallerLG 1477f4b. Both end alike with nothing installed.
+
 ### <a name="comm-net-aminetxduo-1-0-0-beta8-novice"></a>AmiNetXDuo-1.0.0-beta8 · Novice
 
 AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
