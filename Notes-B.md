@@ -630,7 +630,7 @@ Beam68/Install, InstallerLG d20775f. Both finish (rc 0) but leave different resu
 
 ### <a name="beam68-os3-0-6-update"></a>Beam68.OS3.0.6 · Update
 
-Beam68/Install, InstallerLG 1cb8f13. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Utilities/Beam68/Beam68.index.new (14504 bytes ----rwed).
+Beam68/Install, InstallerLG 1cb8f13. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Utilities/Beam68/Beam68.index.new (14504 bytes ----rwed). Cause: not the Installers'. The script starts the program it installs in the background and waits for it through its control tool; the program writes its own index file, Beam68.index.new, and then puts it in place. Commodore's Installer 44.10's run ended while the program was between the two (a .new of 14504 bytes beside the 15355-byte index the base install left); in InstallerLG's run it had finished. Both Installers ran the same commands. Asked _lg_fix_ (2026-12-20).
 
 ### <a name="whdload-de-games-beast3-novice"></a>Beast3 · Novice
 
