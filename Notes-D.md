@@ -1084,6 +1084,10 @@ DeliTracker_II/Install-DT_II, InstallerLG 3705439. Both end alike with nothing i
 
 DeliTracker_II/Install-DT_II, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="mus-play-delitracker232-explorative"></a>DeliTracker232 · Explorative
+
+DeliTracker_II/Install-DT_II, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="deluxe-music-2-average"></a>Deluxe Music 2 · Average
 
 Full version. The Aminet archive lacks an installer
