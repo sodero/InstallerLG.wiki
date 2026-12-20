@@ -1644,6 +1644,10 @@ bas2tap/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 base64/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="util-conv-base64-i386-aros-pretend"></a>base64.i386-aros · Pretend
+
+base64/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="battlepong-novice"></a>battlepong · Novice
 
 BattlePong/Install_BattlePong, InstallerLG 43e727d. Both end alike with nothing installed.
