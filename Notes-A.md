@@ -8492,6 +8492,10 @@ AtlantisFix/Install_Atlantis, InstallerLG 7c4dce4. Both Installers stop at the s
 
 AutoRun3/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AutoRun.guide" in line 44.".
 
+### <a name="disk-misc-autorun3-pretend"></a>autorun3 · Pretend
+
+AutoRun3/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="disk-misc-autostart-update"></a>autostart · Update
 
 Autostart/Install_Autostart, InstallerLG ce697ad. Both end alike with nothing installed.
