@@ -350,7 +350,7 @@ Backbone_Install, InstallerLG ce697ad. Both end alike with nothing installed. Co
 
 ### <a name="dev-misc-backbone_main-update"></a>Backbone_main · Update
 
-Backbone_Install, InstallerLG f42facb. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/Bone.Library (46948 bytes ----rwed).
+Backbone_Install, InstallerLG f42facb. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/Bone.Library (46948 bytes ----rwed). Cause: as Backbone_Full at this level (the same library and script): issue #171 and PR #176 (merged 2026-12-20, in this build). Libs/Bone.Library's version string is "$VER: 2.00", with no name, so Commodore's Installer 44.10 reads no version, and LIBS: has none: 44.10 skips the (copylib) without a log line, InstallerLG copies it, as the user decided on #171 ("Copy versionless when destination is missing"). Left to _lg_fix_ to mark.
 
 ### <a name="util-wb-background-average"></a>Background · Average
 
