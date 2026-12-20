@@ -372,6 +372,10 @@ Install-MPImage, InstallerLG 75ed5d2. Both finish (rc 0) but leave different res
 
 Install-MPImage, InstallerLG ddd9643. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Libs/MPImage.library (94076 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="gfx-conv-mpimage82-explorative"></a>MPImage82 · Explorative
+
+Install-MPImage, InstallerLG 1cb8f13. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:MPImage.library (94076 bytes ----rwed).
+
 ### <a name="gfx-conv-mpimage82s-novice"></a>MPImage82s · Novice
 
 Install-MPImage, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 211.".
