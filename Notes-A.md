@@ -2850,6 +2850,10 @@ AAMP-native/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 AAMP-native/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="comm-www-aamp-explorative"></a>aamp · Explorative
+
+AAMP-native/Install, InstallerLG c4cd559. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="abiword-novice"></a>abiword · Novice
 
 AbiWord-2.8.6r4/Install, InstallerLG 43e727d. Both end alike with nothing installed.
