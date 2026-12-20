@@ -1720,6 +1720,10 @@ bcm5780_eth/Install, InstallerLG ce697ad. Both end alike and leave the same resu
 
 bcm5780_eth/Install, InstallerLG 1cb8f13. Both end alike and leave the same results. The rig cancelled the request for volume "MOSSYS" in Commodore's run.
 
+### <a name="driver-net-bcm5780_eth-pretend"></a>bcm5780_eth · Pretend
+
+bcm5780_eth/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for volume "MOSSYS" in Commodore's run.
+
 ### <a name="util-conv-bde64-i386-aros-update"></a>bde64.i386-aros · Update
 
 bde64/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
