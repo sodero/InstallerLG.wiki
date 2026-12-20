@@ -1700,6 +1700,10 @@ Config_CP4.x, InstallerLG ce697ad. Both end alike and leave the same results. Th
 
 Config_CP4.x, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="comm-bbs-connectline-update"></a>ConnectLine · Update
+
+InstallCL, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with ";END Connectline".
+
 ### <a name="comm-misc-connect-novice"></a>Connect · Novice
 
 Connect/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
