@@ -5400,6 +5400,10 @@ AMIS_HTML/Install, InstallerLG d20775f. Both end alike with nothing installed. C
 
 AMIS_HTML/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-www-amis_html-explorative"></a>amis_html · Explorative
+
+AMIS_HTML/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-misc-ampop140-novice"></a>ampop140 · Novice
 
 AMIPopUp/INSTALL, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PrepMail" in line 256.".
