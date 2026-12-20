@@ -7418,6 +7418,10 @@ Programming/Projects/acdb_patch/install, InstallerLG ce697ad. Both end alike wit
 
 Programming/Projects/acdb_patch/install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-acdb_pch-pretend"></a>acdb_pch · Pretend
+
+Programming/Projects/acdb_patch/install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="mus-play-acm_tnplug-novice"></a>acm_tnplug · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
