@@ -470,6 +470,10 @@ Install-Toolkit, InstallerLG 75ed5d2. Both finish (rc 0) but leave different res
 
 Install-Toolkit, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "COPYFILES: Couldn't copy file "Config.info" in line 30." there too, and that cell is PASS by the user's decision (see its note): changed pkg:ToasterToolkit.info (content 632 -> 628 bytes); only in B assign TTKTPE2: TTK1:ToasterToolkit/ToasterProjectEditor; only in B assign TTKTPE1: TTK1:ToasterToolkit/ToasterProjectEditor. PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="toaster-toolkit-4000-expert"></a>Toaster Toolkit 4000 · Expert
+
+Install-Toolkit, InstallerLG ce697ad. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "COPYFILES: Couldn't copy file "Config.info" in line 30." there too, and that cell is PASS by the user's decision (see its note): changed pkg:ToasterToolkit.info (content 632 -> 628 bytes); only in B assign TTKTPE2: TTK1:ToasterToolkit/ToasterProjectEditor; only in B assign TTKTPE1: TTK1:ToasterToolkit/ToasterProjectEditor. PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-wb-toolmanagerbin-novice"></a>ToolManagerBin · Novice
 
 ToolManager/Install/Install_ToolManager, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
