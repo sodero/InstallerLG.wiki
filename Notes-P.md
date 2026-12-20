@@ -1074,6 +1074,10 @@ PureBasic_Update1.60/Install, InstallerLG 0092bb1. Both end alike with nothing i
 
 PureBasic_Update1.60/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="dev-basic-purebasic_upd-expert"></a>PureBasic_Upd · Expert
+
+PureBasic_Update1.60/Install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
+
 ### <a name="game-demo-puzzlebobs_dem-novice"></a>PuzzleBOBS_Dem · Novice
 
 PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
