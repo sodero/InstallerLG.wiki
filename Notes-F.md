@@ -1804,6 +1804,10 @@ frumSPlugs/Install frumSPlugs, InstallerLG 238591a. Both end alike with nothing 
 
 frumSPlugs/Install frumSPlugs, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "EModules:Plugins" in line 45.".
 
+### <a name="dev-e-frumsplugs11-explorative"></a>frumSPlugs11 · Explorative
+
+frumSPlugs/Install frumSPlugs, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="text-print-ftree0-3-syntax"></a>ftree0.3 · Syntax
 
 install-ftree line 153: missing ')' at the end of line 151, (set execrel ...). The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
