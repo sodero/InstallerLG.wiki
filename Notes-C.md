@@ -644,6 +644,10 @@ CadaverInstall/Install, InstallerLG d20775f. Both end alike with nothing install
 
 CadaverInstall/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="whdload-de-games-cadaver-update"></a>Cadaver · Update
+
+CadaverInstall/Install, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="caligari-broadcast-v3-1-novice"></a>Caligari Broadcast v3.1 · Novice
 
 Both stop at the same point and leave the same results (the same 360 files and drawers, alike in both): both stay at the step that unpacks the sample objects: the program the script runs to unpack does not return, until the rig's timeout.
