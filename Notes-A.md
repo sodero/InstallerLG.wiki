@@ -6020,6 +6020,10 @@ AmiTEL.install, InstallerLG d20775f. Both finish (rc 0) but leave different resu
 
 AmiTEL.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-term-amitel310-pretend"></a>AmiTEL310 · Pretend
+
+AmiTEL.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-tcp-amitradecenter-novice"></a>AmiTradeCenter · Novice
 
 AmiTradeCenter/Install, InstallerLG d20775f (uae_test_rig runs 20261219-014618 and 20261219-014945). Both make the same 31 changes on disk. At the end Commodore's Installer 44.10 shows the .guide with (showmedia ... 'wordwrap' 'panel') in a window that covers its last page, so its run times out there; InstallerLG shows only pictures with (showmedia), skips the guide and finishes. Counted as PASS (the user's decision on issue #129, 2026-12-19; showing other media is a feature request).
