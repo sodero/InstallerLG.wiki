@@ -1568,6 +1568,10 @@ Install-PSModule, InstallerLG d20775f. Commodore's Installer ran the script with
 
 Install-PSModule, InstallerLG ddd9643. Commodore's Installer ran the script with line 7: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. The rig cancelled the request for volume "PS_TO_MTFONT" in both runs.
 
+### <a name="montage-postscript-module-explorative"></a>Montage Postscript Module · Explorative
+
+Install-PSModule, InstallerLG 4655a72. Commodore's Installer ran the script with line 7: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. The rig cancelled the request for volume "PS_TO_MTFONT" in both runs.
+
 ### <a name="montage-v1-02-novice"></a>Montage v1.02 · Novice
 
 Install-Montage, InstallerLG e467770. Commodore's Installer ran the script with line 7: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
