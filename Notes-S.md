@@ -1772,6 +1772,10 @@ Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodo
 
 SFSMui/Install-SFSMui, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/english/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/english/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="disk-misc-sfsmui-expert"></a>sfsmui · Expert
+
+SFSMui/Install-SFSMui, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/english/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/english/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="sftphandler-novice"></a>sftphandler · Novice
 
 SFTPHandler/Install, InstallerLG 43e727d. Both end alike with nothing installed.
