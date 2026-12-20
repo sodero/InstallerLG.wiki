@@ -7142,6 +7142,10 @@ Atlantis/Install, InstallerLG ce697ad. The only differences are icons for a (cop
 
 Atlantis/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-misc-atoz-update"></a>AtoZ · Update
+
+AtoZ/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-blank-auror15a-novice"></a>Auror15a · Novice
 
 Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Aurora_Install:Libs" in line 75.".
