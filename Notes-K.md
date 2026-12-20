@@ -204,6 +204,10 @@ Install.KENO, InstallerLG d20775f. Both end alike and leave the same results.
 
 Install.KENO, InstallerLG d108431. Both end alike and leave the same results.
 
+### <a name="misc-misc-keno-belge-explorative"></a>keno-belge · Explorative
+
+Install.KENO, InstallerLG 1cb8f13. Both end alike and leave the same results. The rig cancelled the request for volume "KENO-DEMO-BELGE" in both runs.
+
 ### <a name="misc-misc-keno-francais-novice"></a>keno-francais · Novice
 
 Install.KENO, InstallerLG 9493985. Both end alike and leave the same results.
