@@ -694,6 +694,10 @@ InstalacjaHD, InstallerLG ce697ad. The only differences are icons for a (copyfil
 
 Install-Planetarium, InstallerLG ddd9643. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-sci-pl_2_51-expert"></a>Pl_2_51 · Expert
+
+Install-Planetarium, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="disk-cdrom-playcdda_norsk-novice"></a>PlayCDDA_Norsk · Novice
 
 playcdda_norsk/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
