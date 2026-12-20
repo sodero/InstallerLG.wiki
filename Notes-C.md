@@ -1484,6 +1484,10 @@ CutNPaste/Install Cut'n'Paste, InstallerLG 3705439. Both end alike with nothing 
 
 CutNPaste/Install Cut'n'Paste, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-cdity-cxpx-explorative"></a>CxPX · Explorative
+
+CxPX/Install, InstallerLG ce697ad. The script copies into System:Locale/Catalogs/magyar, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "cxpx.catalog" in line 387.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Explore/CxPX_Blank.cd (10872 bytes ----rwed); only in B System:Libs/gtlayout.library (105964 bytes ----rwed); only in B System:Libs/screennotify.library (2608 bytes ----rwed); only in B System:Locale/Catalogs/magyar (dir ----rwed); only in B System:Locale/Catalogs/magyar/cxpx.catalog (3766 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="dev-misc-cyberavi_qt_sr-novice"></a>CyberAVI_QT_Sr · Novice
 
 This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): CyberAVI_QT_Src/distrib/Install CyberAVI, CyberAVI_QT_Src/distrib/Install CyberQT. The cell is PASS only when every one is PASS.
