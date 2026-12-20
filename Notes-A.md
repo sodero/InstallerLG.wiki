@@ -7994,6 +7994,10 @@ AmIRC_35/Install_AmIRC, InstallerLG ce697ad. Both end alike with nothing install
 
 AmIRC_20/Install_AmIRC, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-tcp-amirc_real-pretend"></a>amirc_real · Pretend
+
+AmIRC_20/Install_AmIRC, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AmIRC2.0" in line 198.".
+
 ### <a name="comm-irc-amirsay-novice"></a>amirsay · Novice
 
 AmIRSay/Install_AmIRSay, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
