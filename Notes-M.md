@@ -2394,6 +2394,10 @@ muchmore46/Install_MuchMore, InstallerLG d20775f. The only differences are icons
 
 muchmore46/Install_MuchMore, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="dev-mui-mui20usr-explorative"></a>mui20usr · Explorative
+
+MUI/MUI-Install, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:Explore New/Sub/MUI.info (514 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "MUI" in line 88.".
+
 ### <a name="dev-mui-mui36loc-novice"></a>mui36loc · Novice
 
 mui36loc/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
