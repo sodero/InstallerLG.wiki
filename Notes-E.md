@@ -304,6 +304,10 @@ install, InstallerLG 3705439. The only differences are icons for a (copyfiles) d
 
 install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="eagleplayer-v1-52-explorative"></a>EaglePlayer v1.52 · Explorative
+
+install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:S/EP_AboutEP.rexx (71 bytes ----rwed); only in B System:S/EP_AddPlayer.dopus (302 bytes ----rwed); only in B System:S/EP_AddPlayer.rexx (229 bytes ----rwed); only in B System:S/EP_AddPlDir.dopus (370 bytes ----rwed); only in B System:S/EP_AddPlDir.rexx (131 bytes ----rwed); only in B System:S/EP_AddUserPrg.dopus (316 bytes ----rwed); only in B System:S/EP_AddUserPrg.rexx (244 bytes ----rwed); only in B System:S/EP_Append.rexx (87 bytes ----rwed); only in B System:S/EP_AppIcon.rexx (186 bytes ----rwed); only in B System:S/EP_AppItem.rexx (187 bytes ----rwed); and 145 more. Commodore's log ends with "COPYFILES: Couldn't copy file "Eagleplayer.Doc.Guide" in line 981.".
+
 ### <a name="eagleplayer-v1-52b-average"></a>EaglePlayer v1.52b · Average
 
 install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
