@@ -2148,6 +2148,10 @@ Theme Installer, InstallerLG 43e727d. Both end alike with nothing installed.
 
 Theme Installer, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="stardockbig-expert"></a>stardockbig · Expert
+
+Theme Installer, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="text-print-stardriv-novice"></a>stardriv · Novice
 
 Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Star-Drivers:drivers/Star24Plus" in line 495.".
