@@ -7198,6 +7198,10 @@ AutoSend/Installation, InstallerLG d20775f. Both end alike with nothing installe
 
 AutoSend/Installation, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.". The rig cancelled the request for volume "prometheus" in both runs.
 
+### <a name="comm-bbs-autosend-update"></a>AutoSend · Update
+
+AutoSend/Installation, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.". The rig cancelled the request for volume "prometheus" in both runs.
+
 ### <a name="dev-misc-autodocv132-average"></a>AutodocV132 · Average
 
 AutodocViewer/Install, InstallerLG 3705439. Both end alike and leave the same results.
