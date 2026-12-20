@@ -166,7 +166,7 @@ mEGA-DLC/INSTALL, InstallerLG ce697ad. Commodore's Installer ran the script with
 
 ### <a name="util-rexx-trx-tools-expert"></a>TRX-Tools · Expert
 
-TritonRexx-Tools/Install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/FlushTRX (2124 bytes ----rwed); only in B System:C/HandleCX (864 bytes ----rwed); only in B System:S/Break.rexx (3856 bytes ----rwed); only in B System:S/ChangeSTARTPRI.rexx (11083 bytes ----rwed); only in B System:S/Exchange.rexx (17192 bytes ----rwed); only in B System:S/PGP2GUI.rexx (24860 bytes ----rwed).
+TritonRexx-Tools/Install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/FlushTRX (2124 bytes ----rwed); only in B System:C/HandleCX (864 bytes ----rwed); only in B System:S/Break.rexx (3856 bytes ----rwed); only in B System:S/ChangeSTARTPRI.rexx (11083 bytes ----rwed); only in B System:S/Exchange.rexx (17192 bytes ----rwed); only in B System:S/PGP2GUI.rexx (24860 bytes ----rwed). Cause: line 111 is a (copyfiles) with (confirm) and an empty (prompt) but no (help); at Expert Commodore's Installer 44.10 stops there with "COPYFILES: No help text specified". InstallerLG asks, installs the ARexx scripts and goes on to copy HandleCX and FlushTRX to C:. Counted as PASS (the user's decision on issue #170, 2026-12-20, as #128).
 
 ### <a name="turboprint-professional-v4-0-novice"></a>TURBOPrint Professional v4.0 · Novice
 
