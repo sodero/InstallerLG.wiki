@@ -2184,6 +2184,10 @@ Clipboard/Install, InstallerLG d20775f. Both end alike with nothing installed. C
 
 Clipper/Install-Clipper, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Locale/Help/english/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Locale/Help/english/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-wb-clipper-explorative"></a>clipper · Explorative
+
+Clipper/Install-Clipper, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Locale/Help/english/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Locale/Help/english/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-cnet-cnet4demo-novice"></a>cnet4demo · Novice
 
 cnetdemo/InstallCNet_Dist, InstallerLG 7c4dce4. Both end alike and leave the same results.
