@@ -7030,6 +7030,10 @@ ArtStudioProDisk/Install_ArtStudio, InstallerLG 320b3f2. Both end alike with not
 
 ArtStudioProDisk/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "ArtStudioProCD" in both runs.
 
+### <a name="gfx-misc-artstudioproup-pretend"></a>ArtStudioProUp · Pretend
+
+ArtStudioProDisk/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "ArtStudioProCD" in InstallerLG's run.
+
 ### <a name="gfx-misc-artstudioupd-novice"></a>ArtStudioUpd · Novice
 
 ArtStudioPatch/Install_ArtStudio, InstallerLG 43e727d. Both end alike with nothing installed.
