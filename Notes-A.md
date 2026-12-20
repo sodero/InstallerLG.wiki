@@ -8432,6 +8432,10 @@ AssignMaster/Install, InstallerLG ce697ad. Both end alike with nothing installed
 
 AssignMaster/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-boot-astart-pretend"></a>astart · Pretend
+
+astart/Install.script, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:startup-sequence" in line 59.".
+
 ### <a name="comm-tcp-aswpop12a-novice"></a>aswpop12a · Novice
 
 Installer, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:aswpop" in line 32.".
