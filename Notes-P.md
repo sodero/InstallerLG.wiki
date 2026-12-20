@@ -1670,6 +1670,10 @@ pnmview_grf/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script w
 
 pnmview_grf/Install, InstallerLG d20775f. Commodore's Installer ran the script with line 9: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GFX:STIMP" in line 62.".
 
+### <a name="gfx-show-pnmview_grf-expert"></a>pnmview_grf · Expert
+
+pnmview_grf/Install, InstallerLG ce697ad. Commodore's Installer ran the script with line 9: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GFX:STIMP" in line 62.". The rig cancelled the request for volume "GFX" in both runs.
+
 ### <a name="misc-edu-polyglot-average"></a>polyglot · Average
 
 Polyglot/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
