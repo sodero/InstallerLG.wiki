@@ -5991,3 +5991,7 @@ AWebLastPages/Install-ALP, InstallerLG 3705439. Both end alike with nothing inst
 ### <a name="comm-www-aweblastpages-expert"></a>aweblastpages · Expert
 
 AWebLastPages/Install-ALP, InstallerLG d20775f. Both end alike with nothing installed.
+
+### <a name="comm-www-aweblastpages-explorative"></a>aweblastpages · Explorative
+
+AWebLastPages/Install-ALP, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "AWeb3" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
