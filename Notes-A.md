@@ -4094,6 +4094,10 @@ AmigaInputAnywhere/Install, InstallerLG d20775f. The only differences are icons 
 
 AmigaInputAnywhere/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Catalogs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Locale/Catalogs.info (2811 bytes ----rwed); only in A System:Locale/Catalogs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="amigainputanywhere-update"></a>amigainputanywhere · Update
+
+AmigaInputAnywhere/Install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/Catalogs.info (2811 bytes ----rwed).
+
 ### <a name="dev-lang-amilisp-novice"></a>amilisp · Novice
 
 Nothing to install: a Common Lisp package without an installer script (the syntax test skips Lisp sources). On 43.3 the test machine ran the 0.12.0 archive's lib/quicklisp-install.lisp, a Lisp source, under both Installers: Commodore's parser refused it, InstallerLG installed nothing. N/A (the user's decision, 2026-12-13; again for the 0.13.0 upload, 2026-12-15).
