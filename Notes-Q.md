@@ -40,6 +40,10 @@ QSendFile/Install_SendFile, InstallerLG e90b872. Both end alike and leave the sa
 
 QSendFile/Install_SendFile, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-net-qsendfile1-00b-expert"></a>QSendFile1.00B · Expert
+
+QSendFile/Install_SendFile, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="game-data-quake_fin-novice"></a>Quake_FIN · Novice
 
 Quake_FIN/Asenna, InstallerLG 7c4dce4. Both end alike with nothing installed.
