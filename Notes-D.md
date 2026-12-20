@@ -12,6 +12,10 @@ INSTALL, InstallerLG 3705439. Both end alike with nothing installed.
 
 INSTALL, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="d-access-v2-0-explorative"></a>D-Access v2.0 · Explorative
+
+INSTALL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dtype-damap-dt-expert"></a>DAMAP-DT · Expert
 
 DAMAP-DT/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Classes/DataTypes/damap.datatype (4192 bytes ----rwed). Cause: 44.10's (copylib) skips damap.datatype 43.1, its RomTag at 3956 and $VER at 4000 of 4192 bytes, after the code; InstallerLG installs it. Counted as PASS (issue #83: "PASS with a note."; issue #121).
