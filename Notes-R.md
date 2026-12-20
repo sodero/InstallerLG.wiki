@@ -322,6 +322,10 @@ RexxNet/Install-RexxNet, InstallerLG 7c4dce4. Commodore's Installer ran the scri
 
 RexxNet/Install-RexxNet, InstallerLG d20775f. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "Can't open file "Work:db/services" in line 219.".
 
+### <a name="comm-net-rexxnet-expert"></a>RexxNet · Expert
+
+RexxNet/Install-RexxNet, InstallerLG ce697ad. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "Can't open file "Work:db/services" in line 219.".
+
 ### <a name="util-dopus-rndpic1-3-novice"></a>RndPic1.3 · Novice
 
 rndpic/Module-Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:Help/" in line 70.".
