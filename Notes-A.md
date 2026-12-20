@@ -7106,6 +7106,10 @@ assignprefs/install assignprefs, InstallerLG 320b3f2. Both finish (rc 0) but lea
 
 assignprefs/install assignprefs, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-boot-assignprefs-pretend"></a>AssignPrefs · Pretend
+
+assignprefs/install assignprefs, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-cdity-assignzitacat-update"></a>AssignZItaCat · Update
 
 AssignZItaCat/Install_AssignZItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
