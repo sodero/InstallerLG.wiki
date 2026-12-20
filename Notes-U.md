@@ -368,6 +368,10 @@ UserID/Install_UserID, InstallerLG ce697ad. Both end alike with nothing installe
 
 UTGInstall, InstallerLG 65fa058. Commodore's Installer ran the script with line 165: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="game-role-utgv1-expert"></a>utgv1 · Expert
+
+UTGInstall, InstallerLG ce697ad. Commodore's Installer ran the script with line 165: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="game-board-uzemicz1-novice"></a>uzemicz1 · Novice
 
 Instalace, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Uzemi_A:Ramos" in line 29.".
