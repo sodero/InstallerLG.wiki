@@ -60,6 +60,10 @@ TGuestbook/Install, InstallerLG 0812e2e. Both end alike with nothing installed. 
 
 TGuestbook/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "guestbook" in line 70.".
 
+### <a name="comm-tcp-tguestbook-expert"></a>TGuestbook · Expert
+
+TGuestbook/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "guestbook" in line 70.". The rig cancelled the request for volume "Apache" in both runs.
+
 ### <a name="util-wb-the-novice"></a>THE · Novice
 
 T.H.E%2e/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
