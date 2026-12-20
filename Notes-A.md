@@ -2430,6 +2430,10 @@ HDInstall, InstallerLG ddd9643. Commodore's Installer ran the script with line 1
 
 HDInstall, InstallerLG 1477f4b. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="amiatlas-v1-0-pretend"></a>AmiAtlas v1.0 · Pretend
+
+HDInstall, InstallerLG d052ecd. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="dev-c-amiblocks-amicc23-free-update"></a>AmiBlocks-AmiCC23-free · Update
 
 Install-AmiBlocks-Free, InstallerLG 1477f4b. Both end alike with nothing installed.
