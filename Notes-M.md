@@ -76,6 +76,10 @@ MAX-FileGuide1.0/Install, InstallerLG 1cb8f13. The only differences are icons fo
 
 MBlank.install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after the welcome page the script loops on an (askdir) until the chosen drawer exists; at Novice level the (askdir) is not shown and returns its default "Select a path:", which does not exist, so the loop never ends. Commodore's leaves its welcome page ghosted, InstallerLG's leaves it drawn. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-blank-mblank-explorative"></a>MBlank · Explorative
+
+MBlank.install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc-install-novice"></a>MCC-Install · Novice
 
 MCC-Install/MCC-Install, InstallerLG 5f12afb. Both end alike with nothing installed.
