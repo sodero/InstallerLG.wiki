@@ -2294,6 +2294,10 @@ DvPlayer/DvPlayer_Install, InstallerLG 75ed5d2. Both end alike with nothing inst
 
 DvPlayer/DvPlayer_Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-show-dvplayer-demo-explorative"></a>dvplayer-demo · Explorative
+
+DvPlayer/DvPlayer_Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dir-dw21pch-novice"></a>dw21pch · Novice
 
 DW_Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.".
