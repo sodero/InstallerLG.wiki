@@ -1612,6 +1612,10 @@ Install_DosControl, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:DosControl.info (content 661 -> 661 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-dir-doscontrol60-explorative"></a>DosControl60 · Explorative
+
+Install_DosControl, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 4.".
+
 ### <a name="comm-www-downloadzeit-novice"></a>DownLoadZeit · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order).
