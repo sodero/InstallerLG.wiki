@@ -1004,6 +1004,10 @@ Install-driver, InstallerLG ce697ad. Both end alike with nothing installed. Comm
 
 Install-driver, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Driver:CanonBJC-600.000" in line 19.". The rig cancelled the request for volume "Driver" in both runs.
 
+### <a name="driver-print-canon31-pretend"></a>Canon31 · Pretend
+
+Install-driver, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Driver:CanonBJC-600.000" in line 19.". The rig cancelled the request for volume "Driver" in both runs.
+
 ### <a name="canondisk-v3-01-explorative"></a>CanonDisk v3.01 · Explorative
 
 CanonDisk_V301/Install-Driver, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
