@@ -316,6 +316,10 @@ HB_4.40/HB.install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
 HB_4.40/HB.install, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="comm-misc-homebank_sk-explorative"></a>Homebank_SK · Explorative
+
+HB_4.40/HB.install, InstallerLG 15147af. Both end alike with nothing installed. The rig cancelled the request for volume "Multiterm" in Commodore's run.
+
 ### <a name="util-wb-homer15-expert"></a>Homer15 · Expert
 
 Homer/Install, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Homer/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Homer/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
