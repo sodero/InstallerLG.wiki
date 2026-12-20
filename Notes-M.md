@@ -2048,6 +2048,10 @@ MarbleMadness2/Install_MarbleMadness, InstallerLG ddd9643. Both end alike and le
 
 MarbleMadness2/Install_MarbleMadness, InstallerLG 4655a72. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MarbleMadness!:" in line 44.". The rig cancelled the request for volume "MarbleMadness!" in both runs.
 
+### <a name="util-dtype-markdown_dt-explorative"></a>markdown_dt · Explorative
+
+markdown_dt/Install-markdown_dt, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-mcdplay-novice"></a>mcdplay · Novice
 
 Naked 'nofail' and 'force'.
