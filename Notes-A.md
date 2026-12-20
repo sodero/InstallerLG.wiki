@@ -4178,6 +4178,10 @@ AmigaNetCenter_install, InstallerLG d20775f. Both end alike with nothing install
 
 AmigaNetCenter_install, InstallerLG c4cd559. Both end alike with nothing installed.
 
+### <a name="anc_update-update"></a>anc_update · Update
+
+AmigaNetCenter_install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="aos-iconsupdate5-novice"></a>aos-iconsupdate5 · Novice
 
 AOS-IconsUpdate5/Icons/AOS-NetSurf-Icon/Install-Theme, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NetSurf.info" in line 69.".
