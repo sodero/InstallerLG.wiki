@@ -2166,6 +2166,10 @@ Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) d
 
 Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="ami-back-tools-v1-00-update"></a>Ami-Back Tools v1.00 · Update
+
+Install ABTools, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="ami-back-tools-v1-05-novice"></a>Ami-Back Tools v1.05 · Novice
 
 Install ABTools, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:C/Assign (content 6272 -> 6272 bytes); changed System:C/Copy (content 8632 -> 8632 bytes); only in B RAM:Clipboards (dir ----rwed); only in B RAM:Disk.info (728 bytes ----rw-d); only in B RAM:T (dir ----rwed). Cause: a virus. This disk image is infected (Hitch Hiker 4.11), and at its end the script runs a program from the disk, as both installers did. The virus then infected the first commands the test machine ran afterwards to record the results, C:Assign and C:Copy (its code varies, so the two sides differ), and the infected Copy saved nothing of RAM: after Commodore's run. Both installers installed the same files. Counted as PASS (the user's decision, 2026-12-12).
