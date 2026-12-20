@@ -826,6 +826,10 @@ PowerWEB/Install_PowerWEB, InstallerLG 2e47acd. Both end alike with nothing inst
 
 PowerWEB/Install_PowerWEB, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PowerWEB" in line 87.".
 
+### <a name="comm-tcp-powerweb-expert"></a>PowerWEB · Expert
+
+PowerWEB/Install_PowerWEB, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PowerWEB" in line 87.". The rig cancelled the request for volume "Miami" in both runs.
+
 ### <a name="util-misc-powerwindowsup-novice"></a>PowerWindowsUp · Novice
 
 Both stop at the same point with nothing installed. After the welcome the script loops until the chosen drawer holds PowerWindows.pio (an installed PowerWindows): at Novice (askdir) returns the default each time and the (message) saying it was not found is not shown, so the loop never ends, in both Installers alike, until the run times out (100 s).
