@@ -1962,6 +1962,10 @@ AUSH/InstallAUSH, InstallerLG ddd9643. The only differences are icons for a (cop
 
 AUSH/InstallAUSH, InstallerLG c4cd559. Both end alike with nothing installed.
 
+### <a name="util-shell-aush_v317-pretend"></a>AUSH_v317 · Pretend
+
+AUSH/InstallAUSH, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="comm-misc-avt-adf-novice"></a>AVT.adf · Novice
 
 install-avt, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:AVT_5/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:AVT_5/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
