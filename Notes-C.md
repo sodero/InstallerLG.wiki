@@ -180,6 +180,10 @@ CD32/Make HD Startup, InstallerLG 1cb8f13. Both end alike with nothing installed
 
 cdb/CDB_Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-cdcat22_hu-update"></a>CDCat22_HU · Update
+
+CDCat22/Install/Installer_script, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/CDCat" in line 785.".
+
 ### <a name="disk-cdrom-cdcat30pl-novice"></a>CDCat30PL · Novice
 
 cdcat3.0pl/Instalacja, InstallerLG 75ed5d2. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "cdcat.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/cdcat.catalog (12656 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
