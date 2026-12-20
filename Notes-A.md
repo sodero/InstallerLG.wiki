@@ -3338,6 +3338,10 @@ Installation/AnCoS_Install, InstallerLG 236e30a. Both end alike with nothing ins
 
 Installation/AnCoS_Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="anim-workshop-v2-01-update"></a>Anim Workshop v2.01 · Update
+
+InstallAW, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="archos-overdrive-cd-overcd-v9-novice"></a>Archos Overdrive-CD OverCD v9 · Novice
 
 OverCD_1200.install, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "OverCD:Libs/nonvolatile.library" in line 17.".
