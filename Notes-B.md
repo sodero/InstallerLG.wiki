@@ -172,6 +172,10 @@ SysdudeSend/Install_SysdudeSend, InstallerLG a925d46. Both end alike with nothin
 
 BMCDDAPlayer/install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Locale/Help/.info (2811 bytes ----rwed); changed System:WBStartup/BMCDDA_Player.info (content 1923 -> 1935 bytes); changed pkg:BMCDDAPlayer/BMCDDA_Player.info (content 1923 -> 1935 bytes). Cause: line 123, (askfile ... (default "devs:atapi.device")), written as the DEVICE tool type: 44.10 gives "devs:", InstallerLG the default; A's System:Locale/Help/.info is the .info rule's case (2026-12-14). Listed in issue #114, following #118. Counted as PASS: 44.10's (askfile) splits a default at its last '/' (without one the name after ':' is lost, "S:Startup-Sequence" -> "S:"; "X:/name" -> "X:name"; the test machine's probe tests/probes/askfile-split), a quirk the user considers a 44.10 bug; InstallerLG returns the default as given (the user on issue #118, 2026-12-19).
 
+### <a name="disk-cdrom-bmcdda_player-update"></a>BMCDDA_Player · Update
+
+BMCDDAPlayer/install, InstallerLG 6dcc600. Both end alike with nothing installed.
+
 ### <a name="util-blank-bogl-novice"></a>BOGL · Novice
 
 BOGL/BOGL.install, InstallerLG 0092bb1. Both end alike with nothing installed.
