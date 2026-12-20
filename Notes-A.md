@@ -7130,6 +7130,10 @@ AssignerPro/Instalar, InstallerLG 320b3f2. The only differences are icons for a 
 
 AssignerPro/Instalar, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-misc-assignerpro05-pretend"></a>AssignerPro05 · Pretend
+
+AssignerPro/Instalar, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-misc-assignerpro1f-update"></a>AssignerPro1f · Update
 
 AssignerPro/Install, InstallerLG ce697ad. Both end alike with nothing installed.
