@@ -3898,6 +3898,10 @@ AAMP-native/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 abcm2ps-8.14.11/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="mus-misc-abcm2ps-i386-aros-pretend"></a>abcm2ps.i386-aros · Pretend
+
+abcm2ps-8.14.11/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="abiword-novice"></a>abiword · Novice
 
 AbiWord-2.8.6r4/Install, InstallerLG 43e727d. Both end alike with nothing installed.
