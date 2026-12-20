@@ -8358,6 +8358,10 @@ MAPatch28-%3e29/Patch.install, InstallerLG ce697ad. Both end alike with nothing 
 
 MAPatch28-%3e29/Patch.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-wb-arcanoid28-29-pretend"></a>arcanoid28-29 · Pretend
+
+MAPatch28-%3e29/Patch.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-wb-arcanoid-update"></a>arcanoid · Update
 
 MiniArcanoid/MiniArcanoid.install, InstallerLG ce697ad. Both end alike with nothing installed.
