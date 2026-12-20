@@ -127,7 +127,7 @@
 | Picasso Software v1.7 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-P#picasso-software-v1-7-average)</sup><br><sub>2026-12-19</sub> | PASS<sup>[*](Notes-P#picasso-software-v1-7-expert)</sup><br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | Picasso Software v1.71 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-P#picasso-software-v1-71-average)</sup><br><sub>2026-12-19</sub> | PASS<sup>[*](Notes-P#picasso-software-v1-71-expert)</sup><br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | Picasso Software v2.0 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
-| Picasso Software v2.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-P#picasso-software-v2-2-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
+| Picasso Software v2.2 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<sup>[*](Notes-P#picasso-software-v2-2-average)</sup><br><sub>2026-12-19</sub> | PASS<sup>[*](Notes-P#picasso-software-v2-2-expert)</sup><br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | [Picasso96](http://aminet.net/driver/video/Picasso96.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | 2.0 |
 | Picasso96 Install v1.33 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
 | Picasso96-2_1.e | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
