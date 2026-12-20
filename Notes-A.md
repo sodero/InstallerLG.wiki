@@ -8496,6 +8496,10 @@ AutoRun3/Install, InstallerLG ce697ad. Both end alike with nothing installed. Co
 
 Autostart/Install_Autostart, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-arc-avalanche_de-update"></a>avalanche_de · Update
+
+Avalanche_DE/Installation_AOS3, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-www-aweb-3-5-08-plugins-novice"></a>aweb-3.5.08-plugins · Novice
 
 aweb-3.5.08-plugins-src-bin/plugins/gif/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
