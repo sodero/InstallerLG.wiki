@@ -180,6 +180,10 @@ BGUIMenu-Install, InstallerLG ce697ad. The only differences are icons for a (cop
 
 BGUIMenu-Install, InstallerLG a925d46. Both end alike with nothing installed.
 
+### <a name="util-batch-bguimenu-pretend"></a>BGUIMenu · Pretend
+
+BGUIMenu-Install, InstallerLG f42facb. Both end alike with nothing installed.
+
 ### <a name="comm-amiex-bk-ss153-novice"></a>BK-SS153 · Novice
 
 SysdudeSend/Install_SysdudeSend, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BBS:Commands/BBS.CMD" in line 242.".
