@@ -492,6 +492,10 @@ DM_MinMax/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 DM_MinMax/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-cdity-dm_workbench-explorative"></a>DM_Workbench · Explorative
+
+DM_Workbench/Install, InstallerLG ce697ad. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Explore New/Sub/Catalogs" in line 60.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/Catalogs (dir ----rwed); only in B Work:Explore New/Sub/Catalogs.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/Catalogs/español (dir ----rwed); only in B Work:Explore New/Sub/Catalogs/español/Workbench.module.catalog (206 bytes ----rwed); only in B Work:Explore New/Sub/Catalogs/italiano (dir ----rwed); only in B Work:Explore New/Sub/Catalogs/italiano/Workbench.module.catalog (208 bytes ----rwed); only in B Work:Explore New/Sub/Catalogs/magyar (dir ----rwed); only in B Work:Explore New/Sub/Catalogs/magyar/Workbench.module.catalog (170 bytes ----rwed); and 18 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="game-patch-dna2hd-novice"></a>DNA2HD · Novice
 
 DNA_Installer/DNA.Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert DNA disk 1", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-093444-pkg-commodore and 20261210-093647-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
