@@ -2914,6 +2914,10 @@ AmiSSL/Install-AmiSSL, InstallerLG ce697ad. Both end alike with nothing installe
 
 AmiSSL/Install-AmiSSL, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-libs-amissl-v6-os3-pretend"></a>AmiSSL-v6-OS3 · Pretend
+
+AmiSSL/Install-AmiSSL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:AmiSSL/Libs/AmiSSL" in line 442.".
+
 ### <a name="amissl-v6-os3-6-1-update"></a>AmiSSL-v6-OS3.6.1 · Update
 
 AmiSSL/Install-AmiSSL, InstallerLG ce697ad. Both end alike with nothing installed.
