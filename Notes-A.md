@@ -3074,6 +3074,10 @@ Install_ACS, InstallerLG ddd9643. The only differences are icons for a (copyfile
 
 Install_ACS, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="amiga-client-software-for-novell-netware-v1-4-pretend"></a>Amiga Client Software for Novell NetWare v1.4 · Pretend
+
+Install_ACS, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amiga-envoy-3-novice"></a>Amiga Envoy 3 · Novice
 
 INSTALL, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
