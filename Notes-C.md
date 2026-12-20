@@ -1180,6 +1180,10 @@ AIFL/AIFL_v1.53/Installation, InstallerLG 91b22c0. Both end alike with nothing i
 
 chaos/Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="game-board-chaos5_5bin-pretend"></a>Chaos5_5bin · Pretend
+
+chaos/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="gfx-fract-chaospro-novice"></a>ChaosPro · Novice
 
 chaospro/InstallCP, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Anims.info" in line 57.".
