@@ -2462,6 +2462,10 @@ MUI.MiamiPanel/Install, InstallerLG d20775f. Both end alike with nothing install
 
 MUI.MiamiPanel/Install, InstallerLG fcdba66. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 95.". The rig cancelled the request for volume "MIAMI" in both runs.
 
+### <a name="comm-tcp-muipanel-explorative"></a>muipanel · Explorative
+
+MUI.MiamiPanel/Install, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore/Busy.mcc (10908 bytes ----rwed); only in B System:Explore/Busy.mcp (12596 bytes ----rwed); only in B System:Explore/BWin.mcc (17560 bytes ----rwed); only in B System:Explore/BWin.mcp (12912 bytes ----rwed); only in B System:Explore/lamp.mcc (7856 bytes ----rwed); only in B System:Explore/lamp.mcp (8204 bytes ----rwed); only in B System:Explore/TheBar.mcc (34560 bytes ----rwed); only in B System:Explore/TheBar.mcp (54976 bytes ----rwed); only in B System:Explore/TheBar.mcp.info (831 bytes ----rwed); only in B System:Explore/TheBarVirt.mcc (34576 bytes ----rwed); and 5 more. Commodore's log ends with "COPYFILES: Couldn't create directory "MIAMI:LIBS/Pics" in line 101.". The rig cancelled the request for volume "MIAMI" in both runs.
+
 ### <a name="text-dtp-muipiccatalog-novice"></a>muipiccatalog · Novice
 
 MUIPictureCatalog/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIPictureCatalog" in line 75.".
