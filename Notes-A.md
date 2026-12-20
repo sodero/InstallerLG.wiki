@@ -4910,6 +4910,10 @@ AmigaWriter_PL/AmigaWriter_PL, InstallerLG c4cd559. Both end alike with nothing 
 
 AmigaWriter_PL/AmigaWriter_PL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "AmigaWriter" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-dtp-aw22-polski-pretend"></a>AW22-polski · Pretend
+
+AmigaWriter_PL/AmigaWriter_PL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "AmigaWriter" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-tcp-awebmailtoyam-novice"></a>AWEBmailtoYAM · Novice
 
 AWEBmailtoYAM/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
