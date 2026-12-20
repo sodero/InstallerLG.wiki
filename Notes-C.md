@@ -128,6 +128,10 @@ ModemUpdate_CanDo/InstallPatch, InstallerLG 3705439. Both end alike with nothing
 
 ModemUpdate_CanDo/InstallPatch, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="gfx-misc-cd3008-explorative"></a>CD3008 · Explorative
+
+ModemUpdate_CanDo/InstallPatch, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="cd32-emulator-novice"></a>CD32-Emulator · Novice
 
 CD32/Make HD Startup, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
