@@ -2850,6 +2850,10 @@ AmiSnip/Install-AmiSnip, InstallerLG ce697ad. Both end alike with nothing instal
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/AmiSnipPrefs.info (content 366 -> 362 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="amisnip-os3-1-2-update"></a>AmiSnip.OS3.1.2 · Update
+
+AmiSnip/Install-AmiSnip, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amitcp-v4-22-1994-nsdi-cr-netgods-disk-1-of-2-hd-novice"></a>AmiTCP v4.22 1994 NSDi cr NetGods Disk 1 of 2 HD · Novice
 
 Install_AmiTCP, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
