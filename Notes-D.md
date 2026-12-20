@@ -1432,6 +1432,10 @@ Disect.Install, InstallerLG 3705439. The only differences are icons for a (copyf
 
 Disect.Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Disect/.info; System:Disect/Document/.info; System:Disect/Prefs/.info; System:Disect/SysSymbol/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Disect/.info (2811 bytes ----rwed); only in A System:Disect/Document/.info (2811 bytes ----rwed); only in A System:Disect/Prefs/.info (2811 bytes ----rwed); only in A System:Disect/SysSymbol/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="dev-debug-disectv20b-explorative"></a>Disectv20b · Explorative
+
+Disect.Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Disect/.info; Work:Disect/Document/.info; Work:Disect/Prefs/.info; Work:Disect/SysSymbol/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Disect/.info (2811 bytes ----rwed); only in A Work:Disect/Document/.info (2811 bytes ----rwed); only in A Work:Disect/Prefs/.info (2811 bytes ----rwed); only in A Work:Disect/SysSymbol/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="disk-misc-diskfull_v15-expert"></a>DiskFull_v15 · Expert
 
 DiskFull/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
