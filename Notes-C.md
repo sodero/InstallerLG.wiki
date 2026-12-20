@@ -216,6 +216,10 @@ CFNC/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
 CFNC/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="game-data-cfnc-explorative"></a>CFNC · Explorative
+
+CFNC/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="driver-video-cgraphx223u-novice"></a>CGraphX223u · Novice
 
 CyberUpdate2.23/Tools/CyberBackUp-UnInstall, InstallerLG de3896e. Commodore's Installer ran the script with line 17: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
