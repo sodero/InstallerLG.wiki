@@ -1640,6 +1640,10 @@ collector3.5pl/Install, InstallerLG 91b22c0. The script copies into System:Local
 
 Install-Collector, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="gfx-misc-collector-update"></a>Collector · Update
+
+Install-Collector, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="game-patch-colonizationpl-novice"></a>ColonizationPL · Novice
 
 ColonizationPL/Instaluj Colonization PL, InstallerLG 75ed5d2. Both end alike with nothing installed.
