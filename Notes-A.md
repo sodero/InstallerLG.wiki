@@ -2626,6 +2626,10 @@ AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 320b3f2. Both end alike with nothing 
 
 AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-net-aminetxduo-1-0-0-rc7-update"></a>AmiNetXDuo-1.0.0-rc7 · Update
+
+AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-wb-aminotis-average"></a>AmiNotis · Average
 
 AmiNotis/Install, InstallerLG 3705439. Both end alike and leave the same results.
