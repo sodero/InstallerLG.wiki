@@ -2318,6 +2318,10 @@ Install Ami-Back, InstallerLG ddd9643. Commodore's Installer ran the script with
 
 Install Ami-Back, InstallerLG c4cd559. Commodore's Installer ran the script with line 107: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="ami-back-v2-0f-1-pretend"></a>Ami-Back v2.0f.1 · Pretend
+
+Install Ami-Back, InstallerLG 1477f4b. Commodore's Installer ran the script with line 107: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="driver-print-amiairprint-update"></a>AmiAirPrint · Update
 
 AmiAirPrint/Install-AmiAirPrint, InstallerLG c4cd559. Both end alike with nothing installed.
