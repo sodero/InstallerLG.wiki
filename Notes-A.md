@@ -4702,6 +4702,10 @@ Audacious-3.2/Install, InstallerLG ce697ad. Both end alike with nothing installe
 
 AudioEvolution4/InstallAudioEvolution, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-arc-avalanche-update"></a>avalanche · Update
+
+Avalanche/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="text-dtp-aw-filter11-novice"></a>AW-Filter11 · Novice
 
 AmigaWriter-Filter/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
