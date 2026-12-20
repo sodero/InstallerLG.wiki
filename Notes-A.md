@@ -6682,6 +6682,10 @@ Apache-1.3.34_php5/Install_Apache, InstallerLG ce697ad. Both end alike with noth
 
 Apdf/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="gfx-show-apdf_common-update"></a>Apdf_common · Update
+
+Apdf/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-app-appisizer-explorative"></a>AppISizer · Explorative
 
 AppISizer_0.78a/Install/Install_AppISizer, InstallerLG 9910756. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "AppISizer" in line 100.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore Dir.info (2811 bytes ----rwed); only in B Work:Explore Dir/AppISizer.guide (25086 bytes ----rwed); only in B Work:Explore Dir/AppISizer.guide.info (1474 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/AppISizer (dir ----rwed); only in B Work:Explore New/Sub/AppISizer/AppISizer (17552 bytes ----rwed); only in B Work:Explore New/Sub/AppISizer/AppISizer.info (985 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
