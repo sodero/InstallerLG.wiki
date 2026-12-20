@@ -6344,6 +6344,10 @@ AminetRctInstall, InstallerLG ce697ad. Both end alike with nothing installed. Co
 
 AmisED/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="text-edit-amised-pretend"></a>AmisED · Pretend
+
+AmisED/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="misc-emu-amithlonupdate-novice"></a>AmithlonUpdate · Novice
 
 AmithlonUpdate/AmithlonUpdate.install, InstallerLG 45635d4. Both end alike with nothing installed.
