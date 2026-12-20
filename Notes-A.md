@@ -2686,6 +2686,10 @@ AmiNotis/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 AmiNotis/Install, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="aminotis-os3-0-1-pretend"></a>AmiNotis.OS3.0.1 · Pretend
+
+AmiNotis/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-net-amiowncloud-novice"></a>AmiOwnCloud · Novice
 
 AmiOwnCloud/Install-AmiOwnCloud, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: near its end the script runs SYS:Prefs/AmiOwnCloudPrefs, the settings program it has installed, which opens its window and waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
