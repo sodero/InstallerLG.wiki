@@ -350,6 +350,10 @@ Install-Release-2-Patch, InstallerLG 7c4dce4. Both Installers stop at the same p
 
 Install-Release-2-Patch, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Changes.doc" in line 111.".
 
+### <a name="util-dir-rushpch2-expert"></a>RushPch2 · Expert
+
+Install-Release-2-Patch, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Changes.doc" in line 111.". The rig cancelled the request for volume "rush_release_1" and volume "Rush_release_1" in both runs.
+
 ### <a name="game-race-racer_up-novice"></a>racer_up · Novice
 
 HDInstall_RACER_V1.1, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "RacerLores" in line 11.".
