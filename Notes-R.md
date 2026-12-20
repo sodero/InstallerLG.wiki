@@ -74,6 +74,10 @@ InstallerScript, InstallerLG ce697ad. Both end alike with nothing installed. Com
 
 RSND-DT/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Classes/DataTypes/rsnd.datatype (6300 bytes ----rwed). Cause: line 43, 44.10's (copylib) skips rsnd.datatype (no line for it in its log), whose RomTag is at 5968 of 6300 bytes, after the code; InstallerLG installs it. Counted as PASS (issue #83: "PASS with a note."; issue #114).
 
+### <a name="util-dtype-rsnd-dt-expert"></a>RSND-DT · Expert
+
+RSND-DT/Install, InstallerLG ce697ad. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Classes/DataTypes/rsnd.datatype (6300 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="game-patch-rtinstall-novice"></a>RTInstall · Novice
 
 RTInstall/RTInstall/Install_R-Type, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
