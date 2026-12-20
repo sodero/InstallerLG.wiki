@@ -1852,6 +1852,10 @@ ASokoban2.4/Install, InstallerLG c4cd559. Both end alike with nothing installed.
 
 ASokoban/Install, InstallerLG 7128ffa. Both end alike with nothing installed.
 
+### <a name="game-think-asokoban3-pretend"></a>ASokoban3 · Pretend
+
+ASokoban/Install, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="text-misc-aspellgui-novice"></a>ASpellGUI · Novice
 
 ASpellGUI/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Data:Docs/" in line 16.".
