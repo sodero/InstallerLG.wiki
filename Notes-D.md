@@ -1144,6 +1144,10 @@ Gfx1.1/InstallGfx, InstallerLG 3705439. Both end alike with nothing installed.
 
 Gfx1.1/InstallGfx, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="game-misc-diamondgfx1_1-explorative"></a>DiamondGfx1_1 · Explorative
+
+Gfx1.1/InstallGfx, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="game-misc-diamondpref1-3-novice"></a>DiamondPref1.3 · Novice
 
 Prefs1.3/InstallPrefs, InstallerLG d4ad6bc. Both end alike with nothing installed.
