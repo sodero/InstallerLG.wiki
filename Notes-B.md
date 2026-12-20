@@ -1208,6 +1208,10 @@ install, InstallerLG ce697ad. The Explorative seed answered a drawer that does n
 
 BootScreen/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="bootute-v2-4-update"></a>BootUte v2.4 · Update
+
+Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-601-700-ff641-bootx-novice"></a>BootX-ff641 · Novice
 
 BootX/Install BootX, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 20.".
