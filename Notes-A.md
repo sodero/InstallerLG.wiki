@@ -5470,6 +5470,10 @@ AmTagEd/Install_AmTagEd, InstallerLG ce697ad. Both end alike with nothing instal
 
 AmTelnet-SPA/Instalar, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-tcp-amtelnet-spa-pretend"></a>AmTelnet-SPA · Pretend
+
+AmTelnet-SPA/Instalar, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-term-amterm11-novice"></a>AmTerm11 · Novice
 
 AmTerm/Install_AmTerm, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 210.".
