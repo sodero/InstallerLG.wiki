@@ -402,6 +402,10 @@ Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="mus-play-resid_tnplug-expert"></a>resid_tnplug · Expert
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="misc-emu-retgindx-average"></a>retgindx · Average
 
 Retro_index.install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info; RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed); only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
