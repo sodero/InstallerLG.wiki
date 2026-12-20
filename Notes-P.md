@@ -722,6 +722,10 @@ Plugged/Install_Plugged, InstallerLG ce697ad. Both end alike and leave the same 
 
 Install-PowerPlayer, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="mus-play-popl4_1-expert"></a>PoPl4_1 · Expert
+
+Install-PowerPlayer, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-wb-pointereyes4-4-novice"></a>PointerEyes4.4 · Novice
 
 PointerEyesV4.4&3.12/PointerEyes4.4/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PointerEyes.guide" in line 95.".
