@@ -3966,6 +3966,14 @@ Part 1 of 2, ACE_FTP/prgs/astro/satpos/Install-SATPOS: PASS. ACE_FTP/prgs/astro/
 
 Part 2 of 2, ACE_FTP/prgs/misc/Cypher/Install-Cypher: PASS. ACE_FTP/prgs/misc/Cypher/Install-Cypher, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="ace_ftp-pretend"></a>ace_ftp · Pretend
+
+This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): ACE_FTP/prgs/astro/satpos/Install-SATPOS, ACE_FTP/prgs/misc/Cypher/Install-Cypher. The cell is PASS only when every one is PASS.
+
+Part 1 of 2, ACE_FTP/prgs/astro/satpos/Install-SATPOS: PASS. ACE_FTP/prgs/astro/satpos/Install-SATPOS, InstallerLG ce697ad. Both end alike with nothing installed.
+
+Part 2 of 2, ACE_FTP/prgs/misc/Cypher/Install-Cypher: PASS. ACE_FTP/prgs/misc/Cypher/Install-Cypher, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="misc-emu-afid-i386-aros-update"></a>afid.i386-aros · Update
 
 Afid/Install, InstallerLG ce697ad. Both end alike with nothing installed.
