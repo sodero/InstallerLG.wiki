@@ -512,6 +512,10 @@ CharMap/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Charon/Install_Charon, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-net-charon-expert"></a>Charon · Expert
+
+Charon/Install_Charon, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-bbs-chatwizard20-novice"></a>ChatWizard20 · Novice
 
 CHATWizard/CHATWizard-Install, InstallerLG 33c19ec. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Extras/CHATWizard" in line 408.".
