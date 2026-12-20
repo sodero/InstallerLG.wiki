@@ -7394,6 +7394,10 @@ ACD/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Crossword_Deluxe_NL/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="game-think-acd_nl-pretend"></a>acd_nl · Pretend
+
+Crossword_Deluxe_NL/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-acdb_pch-novice"></a>acdb_pch · Novice
 
 Programming/Projects/acdb_patch/install, InstallerLG 0812e2e. Both end alike with nothing installed.
