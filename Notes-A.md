@@ -7438,6 +7438,10 @@ ADoc/InstallADoc, InstallerLG 3705439. The only differences are icons for a (cop
 
 ADoc/InstallADoc, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="text-hyper-adoc-update"></a>adoc · Update
+
+ADoc/InstallADoc, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "ADOC" in both runs.
+
 ### <a name="mus-play-adplug_tnplug-novice"></a>adplug_tnplug · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
