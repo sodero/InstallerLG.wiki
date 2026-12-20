@@ -6200,6 +6200,10 @@ SMail/install-smail, InstallerLG ce697ad. Both end alike with nothing installed.
 
 SMail/install-smail, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="text-edit-amigated48-pretend"></a>AmigaTEd48 · Pretend
+
+amigatedv48/InstallEnglish, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-misc-amigatnc-explorative"></a>AmigaTNC · Explorative
 
 AmigaTNC_V1.3/Install_HD, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
