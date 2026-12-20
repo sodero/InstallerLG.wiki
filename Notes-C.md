@@ -528,6 +528,10 @@ CL-Install/InstallCL, InstallerLG ce697ad. Both end alike and leave the same res
 
 CL-Install/InstallCL, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with ";END Connectline".
 
+### <a name="comm-bbs-cl51_demo-pretend"></a>CL51_Demo · Pretend
+
+CL-Install/InstallCL, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with ";END Connectline". The rig cancelled the request for volume "CONNECTLINE" in Commodore's run.
+
 ### <a name="comm-misc-cmanagermos-novice"></a>CManagerMOS · Novice
 
 CManager/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CManager" in line 179.".
