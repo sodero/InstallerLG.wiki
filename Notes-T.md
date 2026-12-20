@@ -96,6 +96,10 @@ TIFF40.1/Install, InstallerLG ce697ad. The only differences are icons for a (cop
 
 TrapListPrefs/Install_TrapListPrefs, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="comm-fido-tlprefs12-expert"></a>TLPrefs12 · Expert
+
+TrapListPrefs/Install_TrapListPrefs, InstallerLG ce697ad. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="comm-misc-tnet-avon-average"></a>TNet-Avon · Average
 
 TNet-Avon/Install-Lib/Install, InstallerLG d20775f. Both end alike with nothing installed.
