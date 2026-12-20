@@ -5422,6 +5422,10 @@ AmBoS-Install/AmBoS-Update, InstallerLG c4cd559. Both end alike with nothing ins
 
 AmBoS-Install/AmBoS-Update, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Backup:2.98k" in line 783.". The rig cancelled the request for volume "Backup" in both runs.
 
+### <a name="comm-ambos-ambos-update-pretend"></a>AmBoS-Update · Pretend
+
+AmBoS-Install/AmBoS-Update, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-tcp-amftp191-novice"></a>AmFTP191 · Novice
 
 AmFTP/Install_AmFTP, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 232.".
