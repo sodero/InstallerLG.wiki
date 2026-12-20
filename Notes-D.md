@@ -40,6 +40,10 @@ dcn!msgscan/INSTALL, InstallerLG 3705439. Both end alike with nothing installed.
 
 dcn!msgscan/INSTALL, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-bbs-dcn_ms10-explorative"></a>DCN_MS10 · Explorative
+
+dcn!msgscan/INSTALL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "FAME" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-bbs-dcsxc100-novice"></a>DCSXC100 · Novice
 
 Both stop at the same point with the same files (apart from the case of some icon names, which the rig does not count: Dev.Guide.info and Dev.GUIDE.info). During the copy a program the script runs asks "Enter your alias/handle" in a string requester, which the rig does not answer, in both Installers alike, until the run times out (100 s).
