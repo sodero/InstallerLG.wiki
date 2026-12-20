@@ -4098,6 +4098,10 @@ AmigaInputAnywhere/Install, InstallerLG d20775f. The only differences are icons 
 
 AmigaInputAnywhere/Install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/Catalogs.info (2811 bytes ----rwed).
 
+### <a name="util-misc-amigaohm_rus-update"></a>amigaohm_rus · Update
+
+AmigaOhm_rus/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-lang-amilisp-novice"></a>amilisp · Novice
 
 Nothing to install: a Common Lisp package without an installer script (the syntax test skips Lisp sources). On 43.3 the test machine ran the 0.12.0 archive's lib/quicklisp-install.lisp, a Lisp source, under both Installers: Commodore's parser refused it, InstallerLG installed nothing. N/A (the user's decision, 2026-12-13; again for the 0.13.0 upload, 2026-12-15).
