@@ -368,6 +368,10 @@ cd_mm_opus5/Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
 CDproV3.5/Install_English, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="biz-dbase-cdprov3-5-pretend"></a>CDproV3.5 · Pretend
+
+CDproV3.5/Install_English, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="game-data-cfnc-novice"></a>CFNC · Novice
 
 CFNC/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
