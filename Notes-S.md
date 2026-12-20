@@ -1176,6 +1176,10 @@ SpamFryerPatch/Patch, InstallerLG 75ed5d2. Both end alike with nothing installed
 
 SpamFryerPatch/Patch, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-mail-spamfryerpatch-expert"></a>SpamFryerPatch · Expert
+
+SpamFryerPatch/Patch, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-mail-spamfryersmrx-novice"></a>SpamFryerSMRX · Novice
 
 SpamFryerSMRX/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
