@@ -1016,6 +1016,10 @@ Gimp-2.6.11-loaders-2/Install, InstallerLG d20775f. Both end alike with nothing 
 
 Gimp-2.6.11-loaders-2/Install, InstallerLG d130bf7. Both end alike with nothing installed.
 
+### <a name="gimp-loaders-2-explorative"></a>gimp-loaders-2 · Explorative
+
+Gimp-2.6.11-loaders-2/Install, InstallerLG 6dcc600. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gimp-plugin-pack-novice"></a>gimp-plugin-pack · Novice
 
 Gimp-2.6.11-plugin-pack/Install, InstallerLG 43e727d. Both end alike with nothing installed.
