@@ -3782,6 +3782,10 @@ Avalanche_FR/Install_Catalog, InstallerLG ce697ad. Both end alike with nothing i
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/Keymaps/f-nf.info (content 2330 -> 2326 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="misc-emu-a2tools-i386-aros-update"></a>a2tools.i386-aros · Update
+
+A2Tools/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-www-aamp-novice"></a>aamp · Novice
 
 AAMP-native/Install, InstallerLG 43e727d. Both end alike with nothing installed.
