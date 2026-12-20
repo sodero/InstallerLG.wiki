@@ -2002,6 +2002,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 AWeb_APL_020/Install, InstallerLG c4cd559. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): System:Fonts/courier.font (content 1824 -> 1824 bytes; known: the same font sizes in another order); System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); System:Fonts/times.font (content 1824 -> 1824 bytes; known: the same font sizes in another order).
 
+### <a name="comm-www-aweb_apl34_full_020-pretend"></a>AWeb_APL34_full_020 · Pretend
+
+AWeb_APL_020/Install, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="comm-www-aweb_apl34_full_030-novice"></a>AWeb_APL34_full_030 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/courier.font (content 1824 -> 1824 bytes; known: the same font sizes in another order); changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); changed System:Fonts/times.font (content 1824 -> 1824 bytes; known: the same font sizes in another order).
