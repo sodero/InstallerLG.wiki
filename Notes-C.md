@@ -424,6 +424,10 @@ CL-Install/InstallCL, InstallerLG d20775f. Both end alike and leave the same res
 
 CL-Install/InstallCL, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with ";END Connectline". The rig cancelled the request for volume "CONNECTLINE" in Commodore's run.
 
+### <a name="comm-bbs-cl5-demo543-update"></a>CL5-Demo543 · Update
+
+CL-Install/InstallCL, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with ";END Connectline".
+
 ### <a name="comm-bbs-cl51_demo-novice"></a>CL51_Demo · Novice
 
 CL-Install/InstallCL, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with ";END Connectline".
