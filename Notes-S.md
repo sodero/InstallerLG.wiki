@@ -1036,6 +1036,10 @@ SkyLastCaller/Installation, InstallerLG de3896e. Both end alike with nothing ins
 
 SkyLastCaller/Installation, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools" in line 18.".
 
+### <a name="comm-bbs-skylastcaller-expert"></a>SkyLastCaller · Expert
+
+SkyLastCaller/Installation, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools" in line 18.". The rig cancelled the request for volume "Prometheus" in both runs.
+
 ### <a name="comm-bbs-skylister-novice"></a>SkyLister · Novice
 
 SkyLister1_3/Installation, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools" in line 19.".
