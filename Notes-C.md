@@ -532,6 +532,10 @@ cannon2cheater/cannonfodder2-installer/Install_Cannon2, InstallerLG ce697ad. Bot
 
 Install-Driver, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="canon-driver-disk-v3-40-explorative"></a>Canon Driver Disk v3.40 · Explorative
+
+Install-Driver, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-print-canon31-novice"></a>Canon31 · Novice
 
 Install-driver, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Driver:CanonBJC-600.000" in line 19.".
