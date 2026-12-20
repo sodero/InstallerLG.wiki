@@ -172,6 +172,10 @@ DOSBox/AHI/Install AHI, InstallerLG 3705439. The only differences are icons for 
 
 DOSBox/AHI/Install AHI, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="dosbox_rtg_074009-explorative"></a>DOSBox_RTG_074009 · Explorative
+
+DOSBox/AHI/Install AHI, InstallerLG ce697ad. The script copies into System:Explore/Catalogs, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "System:Explore/Catalogs/Svenska" in line 1433.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Explore/Catalogs (dir ----rwed); only in B System:Explore/Catalogs/Svenska (dir ----rwed); only in B System:Explore/Catalogs/Svenska/ahi.catalog (732 bytes ----rwed); only in B System:Explore/Catalogs/Svenska/ahiprefs.catalog (1490 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="dosbox_rtg_074010-average"></a>DOSBox_RTG_074010 · Average
 
 DOSBox/AHI/Install AHI, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
