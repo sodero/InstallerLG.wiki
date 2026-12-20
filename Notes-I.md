@@ -1056,6 +1056,10 @@ Installa ItaCats, InstallerLG d20775f. Both end alike and leave the same results
 
 Installa ItaCats, InstallerLG d108431. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AssignWedge.CT" in line 135.".
 
+### <a name="util-misc-itacats-explorative"></a>itacats · Explorative
+
+Installa ItaCats, InstallerLG 1cb8f13. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AssignWedge.CT" in line 135.". The rig cancelled the request for volume "CT" in both runs.
+
 ### <a name="gfx-misc-ivdemo-novice"></a>ivdemo · Novice
 
 Install_IV, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "IV_Install_1.0:Fonts" in line 70.".
