@@ -5616,6 +5616,10 @@ AmIndex/Install, InstallerLG 3705439. Both finish (rc 0) but leave different res
 
 AmIndex/Install, InstallerLG d20775f. The script copies into System:Locale/Catalogs/ÃeÓtina, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "AmIndex.catalog" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/medplayer.library (19928 bytes ----rwed); only in B System:Locale/Catalogs/ÃeÓtina (dir ----rwed); only in B System:Locale/Catalogs/ÃeÓtina/AmIndex.catalog (1342 bytes ----rwed); only in B Work:AmIndex/AmIndex_cz.guide (8683 bytes ----rwed); only in B Work:AmIndex/AmIndex_cz.guide.info (1576 bytes ----rwed); only in B Work:AmIndex/AmIndex_e2.guide (8683 bytes ----rwed); only in B Work:AmIndex/AmIndex_e2.guide.info (1576 bytes ----rwed); only in B Work:AmIndex/AmIndex_eng.guide (7814 bytes ----rwed); only in B Work:AmIndex/AmIndex_eng.guide.info (1576 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-misc-amindex-explorative"></a>amindex · Explorative
+
+AmIndex/Install, InstallerLG ce697ad. The script copies into System:Locale/Catalogs/çeský, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "AmIndex.catalog" in line 77.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/medplayer.library (19928 bytes ----rwed); only in B System:Locale/Catalogs/çeský (dir ----rwed); only in B System:Locale/Catalogs/çeský/AmIndex.catalog (1340 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="comm-irc-amirc-novice"></a>amirc · Novice
 
 AmIRC_35/Install_AmIRC, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 346.".
