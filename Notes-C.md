@@ -648,6 +648,10 @@ Catapults/Install, InstallerLG 3705439. The only differences are icons for a (co
 
 Catapults/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="game-2play-catapults-explorative"></a>Catapults · Explorative
+
+Catapults/Install, InstallerLG ce697ad. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Catapults" in line 10.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/Catapults (70628 bytes ----rwed); only in B Work:Explore New/Sub/Catapults.info (662 bytes ----rwed); only in B Work:Explore New/Sub/Doc (14412 bytes ----rwed); only in B Work:Explore New/Sub/Doc.info (817 bytes ----rwed); only in B Work:Explore New/Sub/EBA000 (35572 bytes ----rwed); only in B Work:Explore New/Sub/EBA001 (1484 bytes ----rwed); only in B Work:Explore New/Sub/EBA002 (24456 bytes ----rwed); and 4 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="gfx-fract-chaospro-novice"></a>ChaosPro · Novice
 
 chaospro/InstallCP, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Anims.info" in line 57.".
