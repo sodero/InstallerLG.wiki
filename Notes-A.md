@@ -7554,6 +7554,10 @@ advlite20beta8/Install, InstallerLG ce697ad. Both end alike with nothing install
 
 AFile/InstallAFile, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-misc-afind-update"></a>afind · Update
+
+AFind/Install/AFind.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "//AFind.info" in line 843.".
+
 ### <a name="driver-audio-ahiusr_4-18-average"></a>ahiusr_4.18 · Average
 
 AHI/Install AHI, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
