@@ -6036,6 +6036,10 @@ AmiTradeCenter/Install, InstallerLG d20775f (uae_test_rig runs 20261219-014618 a
 
 Installieren, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="biz-dbase-amivideo-pretend"></a>AmiVideo · Pretend
+
+Installieren, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="misc-x11-amiwin222dupd-novice"></a>AmiWin222dUpd · Novice
 
 Install_AmiWinUpd, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
