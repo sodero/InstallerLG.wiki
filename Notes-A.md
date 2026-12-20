@@ -4290,6 +4290,10 @@ AmigaNetCenter_install, InstallerLG c4cd559. Both end alike with nothing install
 
 AmigaNetCenter_install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="anc_update-pretend"></a>anc_update · Pretend
+
+AmigaNetCenter_install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="anotice_lite-update"></a>anotice_lite · Update
 
 ANoticev2_Lite/ANotice_v2/ANotice Installation, InstallerLG ce697ad. Both end alike with nothing installed.
