@@ -7070,6 +7070,10 @@ ArtStudioV1/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothing 
 
 AslPrefs/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-wb-aslprefs-pretend"></a>AslPrefs · Pretend
+
+AslPrefs/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="mus-edit-assampler-update"></a>Assampler · Update
 
 Assampler/Install Assampler, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "catalogs/english" in line 109.".
