@@ -812,6 +812,10 @@ Install, InstallerLG 3705439. Both end alike with nothing installed.
 
 Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Cinemorph/Cinemorph.guide" in line 41.".
 
+### <a name="cinemorph-v1-01-explorative"></a>Cinemorph v1.01 · Explorative
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Cinemorph/Cinemorph.guide" in line 41.".
+
 ### <a name="game-edit-civpatcher2-1-novice"></a>CivPatcher2.1 · Novice
 
 CivPatcher2/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): RAM:T/CivPatcher2/Civil.2.info (content 546 -> 546 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
