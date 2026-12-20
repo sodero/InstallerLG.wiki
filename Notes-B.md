@@ -1932,6 +1932,10 @@ Blobwars Update/BlobwarsUpdater, InstallerLG ce697ad. Both end alike with nothin
 
 Blobwars Update/BlobwarsUpdater, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Ask Question: Result was "Abort".".
 
+### <a name="blobwars_upd-pretend"></a>blobwars_upd · Pretend
+
+Blobwars Update/BlobwarsUpdater, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Ask Question: Result was "Abort".".
+
 ### <a name="game-misc-blockquest-gl-update"></a>blockquest-gl · Update
 
 blockquest-gl/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
