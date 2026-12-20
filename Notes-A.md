@@ -5076,7 +5076,7 @@ Install-AXsh, InstallerLG ce697ad. Both end alike with nothing installed. Commod
 
 ### <a name="util-shell-axsh1_32-pretend"></a>AXsh1_32 · Pretend
 
-Install-AXsh, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B assign AXsh: Rig:pkg.
+Install-AXsh, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B assign AXsh: Rig:pkg. Cause: issue #169. Line 130 asks for the disk AXshPack, which the script has made an assign, with (newname "AXsh") (assigns). InstallerLG assigns AXsh: to what it found; Commodore's Installer 44.10 looks the name up among volumes only and makes no AXsh:. In a normal run a later (makeassign "AXsh" ...) makes it on both sides, so only the dry run shows it. FAIL until #169 is decided.
 
 ### <a name="disk-moni-azap_v240-average"></a>AZap_v240 · Average
 
