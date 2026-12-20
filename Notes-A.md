@@ -8066,6 +8066,10 @@ AMIS_HTML/Install, InstallerLG ce697ad. Both end alike with nothing installed. C
 
 AMIS_HTML/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-www-amis_html-pretend"></a>amis_html · Pretend
+
+AMIS_HTML/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-edit-amisounded-update"></a>amisounded · Update
 
 AmiSoundED/Install, InstallerLG ce697ad. Both end alike with nothing installed.
