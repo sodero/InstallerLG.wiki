@@ -2626,6 +2626,10 @@ AmiMAIL Free/Install-AmiMAIL, InstallerLG ce697ad. Both end alike with nothing i
 
 AmiMAIL Free/Install-AmiMAIL, InstallerLG 1477f4b. Both end alike with nothing installed.
 
+### <a name="amimail-os3-2-4-0-pretend"></a>AmiMAIL.OS3.2.4.0 · Pretend
+
+AmiMAIL Free/Install-AmiMAIL, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-net-amimatters-novice"></a>AmiMatters · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:AmiMatters/Rexx.info (content 880 -> 876 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
