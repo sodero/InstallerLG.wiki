@@ -2526,6 +2526,10 @@ AmiDrop/Install-AmiDrop, InstallerLG 320b3f2. Both end alike with nothing instal
 
 AmiDrop_MUI/Install-AmiDrop, InstallerLG 1477f4b. Both end alike with nothing installed.
 
+### <a name="comm-net-amidrop_mui-pretend"></a>AmiDrop_MUI · Pretend
+
+AmiDrop_MUI/Install-AmiDrop, InstallerLG 320b3f2. Both end alike with nothing installed.
+
 ### <a name="amiexpress-professional-v4-0-update"></a>AmiExpress Professional v4.0 · Update
 
 INSTALL, InstallerLG 1477f4b. Both end alike with nothing installed.
