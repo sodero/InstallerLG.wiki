@@ -3818,6 +3818,10 @@ AssignPrefs/install assignprefs, InstallerLG d20775f. The only differences are i
 
 AssignPrefs/install assignprefs, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff913-assignprefs-pretend"></a>AssignPrefs-ff913 · Pretend
+
+AssignPrefs/install assignprefs, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-mui-audioplayer-update"></a>AudioPlayer · Update
 
 MCC_AudioPlayer/Install-MCC_AudioPlayer, InstallerLG ce697ad. Both end alike with nothing installed.
