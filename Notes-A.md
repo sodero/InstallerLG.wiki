@@ -1910,6 +1910,10 @@ AmiSuperLotto/Install, InstallerLG 7128ffa. Both end alike with nothing installe
 
 AmiSuperLotto/Install, InstallerLG c4cd559. Both end alike with nothing installed.
 
+### <a name="util-blank-aswarmii2_0-pretend"></a>ASwarmII2_0 · Pretend
+
+ASwarmII/ASwarmII-Install, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-atc_install-novice"></a>ATC_Install · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
