@@ -724,6 +724,10 @@ Both stop at the same point and leave the same results (the same 13 files and dr
 
 CallMan/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-misc-callman13-update"></a>CallMan13 · Update
+
+CallMan/Install, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="comm-misc-callman13_loc-explorative"></a>CallMan13_Loc · Explorative
 
 CallMan/Install, InstallerLG ce697ad. Both end alike with nothing installed.
