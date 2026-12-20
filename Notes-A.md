@@ -6618,6 +6618,10 @@ AnimGIF_Update/Install, InstallerLG ce697ad. Both end alike with nothing install
 
 animated/AnimatED.install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="gfx-edit-animated1_50-pretend"></a>AnimatED1_50 · Pretend
+
+animated/AnimatED.install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-animated1_52-update"></a>AnimatED1_52 · Update
 
 animated/AnimatED.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AED_OrderForm" in line 43.".
