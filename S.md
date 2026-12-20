@@ -227,7 +227,7 @@
 | [Sound2Motion](http://aminet.net/gfx/show/Sound2Motion.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | [SoundBoxItaCat](http://aminet.net/mus/misc/SoundBoxItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | 1.2 |
 | [SoundBox](http://aminet.net/mus/misc/SoundBox.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
-| [SoundBox_FR](http://aminet.net/mus/misc/SoundBox_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | 0.12 |
+| [SoundBox_FR](http://aminet.net/mus/misc/SoundBox_FR.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-07</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | 0.12 |
 | [SoundConvertItaCat](http://aminet.net/mus/edit/SoundConvertItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-03-31</sub> | Unknown | Unknown | Unknown | Unknown | 1.0 |
 | [SoundConvert](http://aminet.net/mus/edit/SoundConvert.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
 | [SoundPalette](http://aminet.net/mus/midi/SoundPalette.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-15</sub> | Unknown | Unknown | Unknown | Unknown | 1.1 |
