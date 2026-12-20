@@ -372,6 +372,10 @@ LotanLibs/Libs.install, InstallerLG ce697ad. Both end alike with nothing install
 
 LotanLibs/Libs.install, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for volume "BlitzLibs" and volume "Blitz2" in both runs.
 
+### <a name="util-blank-lotsablankers-explorative"></a>LotsaBlankers · Explorative
+
+LotsaBlankers/Install LotsaBlankers, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-misc-loves-novice"></a>Loves · Novice
 
 Loves/Install-Loves, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the script repeats its drawer and icon questions (until) an (askbool) asking "Is this OK?", with no default, says yes. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 44.10 shows "Working on installation...", InstallerLG still its welcome page, where Proceed no longer reacts, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
