@@ -2046,6 +2046,10 @@ AWeb_APL_040/Install, InstallerLG ddd9643. Both end alike with nothing installed
 
 AWeb_APL_040/Install, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-www-aweb_apl34_full_040-pretend"></a>AWeb_APL34_full_040 · Pretend
+
+AWeb_APL_040/Install, InstallerLG 1477f4b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-www-aweb_apl34_full_060-novice"></a>AWeb_APL34_full_060 · Novice
 
 AWeb_APL_060/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
