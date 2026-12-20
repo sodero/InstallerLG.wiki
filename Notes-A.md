@@ -5246,6 +5246,10 @@ Address/Install-Address, InstallerLG ce697ad. Both end alike with nothing instal
 
 Adom/Adom_Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="game-role-adom_020-pretend"></a>Adom_020 · Pretend
+
+Adom/Adom_Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="game-role-adom_040-update"></a>Adom_040 · Update
 
 Adom/Adom_Install, InstallerLG ce697ad. Both end alike with nothing installed.
