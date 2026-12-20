@@ -604,6 +604,10 @@ BootMan/InstallBootMan, InstallerLG d20775f. The only differences are icons for 
 
 install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-boot-bootmanager-explorative"></a>BootManager · Explorative
+
+install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore.info (2811 bytes ----rwed); only in B System:Explore/BootManager.guide (5085 bytes ----rwed); only in B System:Explore/BootManager.guide.info (1226 bytes ----rwed); changed System:S/Startup-Sequence (content 1362 -> 1473 bytes); only in B System:S/startup-sequence.bak (1362 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/BMPrefs (11 bytes ----rwed); only in B Work:Explore New/Sub/BMPrefs.info (1506 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "BMPrefs" in line 20.".
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-601-700-ff641-bootx-novice"></a>BootX-ff641 · Novice
 
 BootX/Install BootX, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 20.".
