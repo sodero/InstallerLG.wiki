@@ -108,6 +108,10 @@ Deutsch/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Com
 
 Deutsch/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="mus-play-ep_deutsch-explorative"></a>EP_Deutsch · Explorative
+
+Deutsch/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-play-ep_hrvatski-novice"></a>EP_Hrvatski · Novice
 
 Hrvatski/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
