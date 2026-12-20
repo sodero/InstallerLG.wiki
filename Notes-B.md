@@ -72,6 +72,10 @@ BBase13a_030pch/Update_eng, InstallerLG d20775f. Both end alike with nothing ins
 
 BBase13a_030pch/Update_eng, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="biz-misc-bbase_030_pch-update"></a>BBase_030_pch · Update
+
+BBase13a_030pch/Update_eng, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="biz-misc-bbase_040_pch-novice"></a>BBase_040_pch · Novice
 
 BBase13a_040pch/Update_eng, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
