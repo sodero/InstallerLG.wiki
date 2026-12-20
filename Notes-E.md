@@ -156,6 +156,10 @@ Nederlands/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. 
 
 Nederlands/Install, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="mus-play-ep_nederlands-explorative"></a>EP_Nederlands · Explorative
+
+Nederlands/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-play-ep_norsk-novice"></a>EP_Norsk · Novice
 
 Norsk/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
