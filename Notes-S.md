@@ -2048,6 +2048,10 @@ sort1.80e/English/Install_Sort, InstallerLG 75ed5d2. Both end alike and leave th
 
 sort1.80e/English/Install_Sort, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "sort.guide" in line 99.".
 
+### <a name="util-sys-sort1_80-expert"></a>sort1_80 · Expert
+
+sort1.80e/English/Install_Sort, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "sort.guide" in line 99.". The rig cancelled the request for volume "Docs" in both runs.
+
 ### <a name="comm-thor-sortmail-novice"></a>sortmail · Novice
 
 sortmail/Install SortMail, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
