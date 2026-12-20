@@ -1388,6 +1388,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Install BriefDeluxe II, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="brief-deluxe-ii-v1-12-pretend"></a>Brief Deluxe II v1.12 · Pretend
+
+Install BriefDeluxe II, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="brilliance-v1-0-update"></a>Brilliance v1.0 · Update
 
 Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
