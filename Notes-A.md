@@ -7230,6 +7230,10 @@ AutodocViewer/Install, InstallerLG ce697ad. Both end alike with nothing installe
 
 Ax/Install_Ax, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-wb-aavd15-update"></a>aavd15 · Update
+
+aavd/install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-arc-abfdik40-novice"></a>abfdik40 · Novice
 
 abfdikv4.0/required_pd_progs/dms2.04/Install DMS, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Device Masher International:Libs/reqtools.library" in line 36.".
