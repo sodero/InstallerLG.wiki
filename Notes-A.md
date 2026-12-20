@@ -6112,6 +6112,10 @@ Installation/Flight-Install, InstallerLG ce697ad. Both end alike with nothing in
 
 AGPrefs/Install_AGPrefs, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-misc-amigancpbackup-update"></a>AmigaNCPBackup · Update
+
+AmigaNCP-Backup/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-mail-amigasmail3-29-novice"></a>AmigaSmail3-29 · Novice
 
 SMail/install-smail, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "smail" in line 394.".
