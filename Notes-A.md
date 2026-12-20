@@ -6080,6 +6080,10 @@ Install_AmiWinSASC, InstallerLG 320b3f2. Both end alike with nothing installed. 
 
 Install_AmiWinSASC, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "X11" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-x11-amicygnix_fr-update"></a>Amicygnix_FR · Update
+
+Amicygnix_FR/Install_dans_Amicygnix, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="game-hint-amigacheatbox-average"></a>AmigaCheatBox · Average
 
 AmigaCheat-Box1.3/SearchGuide/Install/Install_SearchGuide, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
