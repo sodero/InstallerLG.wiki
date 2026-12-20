@@ -6794,6 +6794,10 @@ AppTrashcan11/Install, InstallerLG 9910756. Both finish (rc 0) but leave differe
 
 AppTrashcan11/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-app-apptrashcan-pretend"></a>AppTrashcan · Pretend
+
+AppTrashcan11/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="misc-sci-aquasim1_0-novice"></a>AquaSim1_0 · Novice
 
 InstallAquaSim/AquaSimInstaller, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:AQUA/Aquaria/SamplAquarium.aqm (content 454 -> 454 bytes); changed RAM:T/TempAquarium (content 454 -> 454 bytes). Cause: the only differences are the aquarium file and RAM:T/TempAquarium, which the package's TouchAquarium writes: the script runs it on RAM:AQUASIM/Aquaria/SamplAquarium.aqm (line 83) before copying the drawer. Not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
