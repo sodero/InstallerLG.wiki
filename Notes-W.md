@@ -531,3 +531,7 @@ wu-ftpd/Install_FTPD, InstallerLG 7c4dce4. Both end alike with nothing installed
 ### <a name="comm-tcp-wu-ftpd-37-21-average"></a>wu-ftpd-37.21 · Average
 
 wu-ftpd/Install_FTPD, InstallerLG d20775f. Both end alike with nothing installed.
+
+### <a name="comm-tcp-wu-ftpd-37-21-expert"></a>wu-ftpd-37.21 · Expert
+
+wu-ftpd/Install_FTPD, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
