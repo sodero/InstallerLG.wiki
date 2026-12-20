@@ -380,6 +380,10 @@ Webworld/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 werbe-maker_Installer, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="comm-bbs-werbemaker-expert"></a>werbemaker · Expert
+
+werbe-maker_Installer, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "prometheus" in both runs.
+
 ### <a name="util-wb-wet_update-novice"></a>wet_update · Novice
 
 Wet_update/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
