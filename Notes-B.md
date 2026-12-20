@@ -412,6 +412,10 @@ BackgroundV2.0/background-install, InstallerLG d20775f. The only differences are
 
 BackgroundV2.0/background-install, InstallerLG f42facb. Both end alike with nothing installed. Commodore's log ends with "Can't open file "DH1:Prefs/Presets/background.conf" in line 525.".
 
+### <a name="util-wb-background-pretend"></a>Background · Pretend
+
+BackgroundV2.0/background-install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="disk-bakup-backuprestore-expert"></a>BackupRestore · Expert
 
 Backup_Restore/Install-Backup, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Backup/Backup.info (content 7264 -> 7299 bytes); changed System:Backup/Restore.info (content 6623 -> 6643 bytes). Cause: the (askfile) defaults "S:Backup.TapeDriveData" and "T:Backup_DiskSave", written as tool types: 44.10 gives "S:" and "T:", InstallerLG the defaults. Counted as PASS: 44.10's (askfile) splits a default at its last '/' (without one the name after ':' is lost, "S:Startup-Sequence" -> "S:"; "X:/name" -> "X:name"; the test machine's probe tests/probes/askfile-split), a quirk the user considers a 44.10 bug; InstallerLG returns the default as given (the user on issue #118, 2026-12-19).
