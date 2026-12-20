@@ -484,6 +484,10 @@ BarNone/Install/Install-BarNone, InstallerLG ce697ad. Both end alike with nothin
 
 BarNone/Install/Install-BarNone, InstallerLG f42facb. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "IFF.Arrow-Up" in line 199.".
 
+### <a name="util-wb-barnone-pretend"></a>BarNone · Pretend
+
+BarNone/Install/Install-BarNone, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="game-demo-barkanoid2demo-novice"></a>Barkanoid2Demo · Novice
 
 Barkanoid II Demo/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
