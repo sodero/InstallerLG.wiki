@@ -7882,6 +7882,10 @@ ami2d_dist/Install_Ami2D, InstallerLG ce697ad. Both end alike with nothing insta
 
 agdemo_1.3/HD_Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "More" in line 78.".
 
+### <a name="misc-kids-amiag13-pretend"></a>amiag13 · Pretend
+
+agdemo_1.3/HD_Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "More" in line 78.".
+
 ### <a name="misc-kids-amiag1dm-update"></a>amiag1dm · Update
 
 agdemo/HD_Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "More" in line 78.".
