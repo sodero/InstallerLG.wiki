@@ -270,6 +270,10 @@ SPlayer_1.9e/Install_SPlayer, InstallerLG ce697ad. The only differences are icon
 
 SQLMan/Install_SQLMan, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="biz-dbase-sqlman-expert"></a>SQLMan · Expert
+
+SQLMan/Install_SQLMan, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="gfx-3d-ssprodisk1a-novice"></a>SSProDisk1a · Novice
 
 Install-SSPro, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the master program disk "SSPro_Install", which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
