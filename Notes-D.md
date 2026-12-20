@@ -1516,6 +1516,10 @@ Update_DoDIZv3, InstallerLG 3705439. Both end alike with nothing installed.
 
 Update_DoDIZv3, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-misc-dodizv3_0b_pch-explorative"></a>DoDIZv3_0b_pch · Explorative
+
+Update_DoDIZv3, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-misc-docma_1-6-average"></a>DocMa_1.6 · Average
 
 DocMa/Install-DocMa, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
