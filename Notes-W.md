@@ -392,6 +392,10 @@ Wet_update/Install, InstallerLG 0092bb1. Both end alike with nothing installed. 
 
 Wet_update/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-wb-wet_update-expert"></a>wet_update · Expert
+
+Wet_update/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-3d-wfmhcybergfx-novice"></a>wfmhcybergfx · Novice
 
 wfmhcybergfx_r3d/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "wfmhcybergfx_r3d.library" in line 184.".
