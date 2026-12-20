@@ -206,6 +206,10 @@ SN_MaintRec/Install_MaintRec, InstallerLG ce697ad. Both end alike and leave the 
 
 SN_RTFRI/Install_RTFRI, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_RTFRI" in line 29.".
 
+### <a name="comm-cnet-sn_rfi10-expert"></a>SN_RFI10 · Expert
+
+SN_RTFRI/Install_RTFRI, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_RTFRI" in line 29.". The rig cancelled the request for volume "PFiles" in both runs.
+
 ### <a name="comm-cnet-sn_run31-novice"></a>SN_Run31 · Novice
 
 SN_Run/Install_Run, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_Run" in line 23.".
