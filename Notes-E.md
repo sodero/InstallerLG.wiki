@@ -144,6 +144,10 @@ Magyar/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Comm
 
 Magyar/Install, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="mus-play-ep_magyar-explorative"></a>EP_Magyar · Explorative
+
+Magyar/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-play-ep_nederlands-novice"></a>EP_Nederlands · Novice
 
 Nederlands/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
