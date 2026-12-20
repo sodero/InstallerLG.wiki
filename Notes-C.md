@@ -312,6 +312,10 @@ cd_mm_opus5/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 cd_mm_opus5/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="biz-dbase-cdprov3-5-update"></a>CDproV3.5 · Update
+
+CDproV3.5/Install_English, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="game-data-cfnc-novice"></a>CFNC · Novice
 
 CFNC/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
