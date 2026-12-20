@@ -88,6 +88,10 @@ HYDRA/Install, InstallerLG c7cbab5. Both end alike and leave the same results.
 
 HYDRA/Install, InstallerLG d130bf7. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.".
 
+### <a name="comm-maxs-hmax200e-explorative"></a>HMAX200e · Explorative
+
+HYDRA/Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.". The rig cancelled the request for volume "BBS" in both runs.
+
 ### <a name="game-hint-hp-cheat-novice"></a>HP-Cheat · Novice
 
 HP-Cheat, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SD" in line 54.".
