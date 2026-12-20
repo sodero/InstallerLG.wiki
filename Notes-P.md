@@ -1106,6 +1106,10 @@ Python-1.5/Install_Python, InstallerLG ce697ad. Both end alike with nothing inst
 
 Python-1.6/Install_Python, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="dev-lang-python16-expert"></a>Python16 · Expert
+
+Python-1.6/Install_Python, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-lang-python_14-average"></a>Python_14 · Average
 
 Python1.4/install_python, InstallerLG d20775f. Both end alike with nothing installed.
