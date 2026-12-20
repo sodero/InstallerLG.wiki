@@ -5362,6 +5362,10 @@ AmFTP/Install_AmFTP, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 AmFTP/Install_AmFTP, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 232.".
 
+### <a name="comm-tcp-amftp191-update"></a>AmFTP191 · Update
+
+AmFTP/Install_AmFTP, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 232.".
+
 ### <a name="comm-tcp-amfinger1-5-novice"></a>AmFinger1.5 · Novice
 
 Install_AmFinger, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 178.".
