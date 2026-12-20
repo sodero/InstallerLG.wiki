@@ -176,6 +176,10 @@ NewLibrarySet_V1.10/Install, InstallerLG 236e30a. The differences are the ones o
 
 Commodore's Installer 44.10 refuses the script (line 17) and installs nothing. InstallerLG runs it and installs nl in C: with its settings in ENVARC:. Counted as PASS: Commodore's Installer refuses the script and InstallerLG installs (the user's decision, 2026-12-17).
 
+### <a name="util-wb-newpointers-explorative"></a>NewPointers · Explorative
+
+Pointers/Installer, InstallerLG 145bf72. Both end alike and leave the same results. The rig cancelled the request for a volume in both runs.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff985-newtool-novice"></a>NewTool-ff985 · Novice
 
 NewTool/Install NewTool, InstallerLG 43e727d. Both end alike and leave the same results.
