@@ -5322,6 +5322,10 @@ AlertPatch/Install, InstallerLG c4cd559. Both finish (rc 0) but leave different 
 
 AlertPatch/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-boot-alertpatch30-pretend"></a>AlertPatch30 · Pretend
+
+AlertPatch/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="mus-misc-algomusic2_4-novice"></a>AlgoMusic2_4 · Novice
 
 AlgoMusic/Install, InstallerLG 43e727d. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
