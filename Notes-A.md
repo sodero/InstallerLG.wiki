@@ -6694,6 +6694,10 @@ AntyDresiarz2/AntyDresiarz/Instalacja, InstallerLG 3705439. Both end alike and l
 
 AntyDresiarz2/AntyDresiarz/Instalacja, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Can't open file "RAM:AntyDresiarz2/AntyDresiarz2" in line 166.".
 
+### <a name="dev-blitz-antydresiarz3s-pretend"></a>AntyDresiarz3s · Pretend
+
+AntyDresiarz3/AntyDresiarz/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AntydResiarz2.info" in line 149.".
+
 ### <a name="comm-bbs-anubispub0551-update"></a>AnubisPub0551 · Update
 
 AnubisPub0551/ANUBIS-Install, InstallerLG ce697ad. Both end alike with nothing installed.
