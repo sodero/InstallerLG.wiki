@@ -1308,6 +1308,10 @@ BootX5.23/Installer.script, InstallerLG ce697ad. Both end alike with nothing ins
 
 BootX5.23/Installer.script, InstallerLG 1cb8f13. The script copies into Work:Utilities, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "BootX" in line 93.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/explode.library (1876 bytes ----rwed); only in B System:Libs/powerpacker.library (6076 bytes ----rwed); only in B Work:Utilities (dir ----rwed); only in B Work:Utilities.info (2811 bytes ----rwed); only in B Work:Utilities/BootX (79772 bytes ----rwed); only in B Work:Utilities/BootX.Alarm (16202 bytes ----rwed); only in B Work:Utilities/BootX.Alarm.info (372 bytes ----rwed); only in B Work:Utilities/BootX.BBLib (3188 bytes ----rwed); only in B Work:Utilities/BootX.BBLib.info (712 bytes ----rwed); only in B Work:Utilities/BootX.Brain (32868 bytes ----rwed); and 12 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-virus-bootx_v5-23-pretend"></a>BootX_V5.23 · Pretend
+
+BootX5.23/Installer.script, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="game-patch-breathless060-novice"></a>Breathless060 · Novice
 
 Install_English, InstallerLG 75ed5d2. Both end alike and leave the same results.
