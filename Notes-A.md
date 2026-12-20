@@ -5732,6 +5732,10 @@ AmiPC_BiBack_v1.26_DEMO/Version 68020+/Install_68020+, InstallerLG 1477f4b. Both
 
 AmiPC_BiBack_v1.26_DEMO/Version 68020+/Install_68020+, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="disk-bakup-amipc_1_26-pretend"></a>AmiPC_1_26 · Pretend
+
+AmiPC_BiBack_v1.26_DEMO/Version 68020+/Install_68020+, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-net-amiphone1-92-novice"></a>AmiPhone1.92 · Novice
 
 AmiPhone/Install_AmiPhone, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
