@@ -4770,6 +4770,10 @@ aspell-sv-0.51-0/Install, InstallerLG 7128ffa. Both end alike with nothing insta
 
 aspell-sv-0.51-0/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="aspell-dict_swe-pretend"></a>aspell-dict_swe · Pretend
+
+aspell-sv-0.51-0/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-cli-asplit-i386-aros-update"></a>asplit.i386-aros · Update
 
 Asplit/Install, InstallerLG ce697ad. Both end alike with nothing installed.
