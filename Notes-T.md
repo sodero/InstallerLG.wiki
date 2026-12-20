@@ -942,6 +942,10 @@ dRE!WEEk_PUB/Install/Weektop.install, InstallerLG d4ad6bc. Both end alike with n
 
 dRE!WEEk_PUB/Install/Weektop.install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="comm-bbs-trsi-dw2-expert"></a>trsi-dw2 · Expert
+
+dRE!WEEk_PUB/Install/Weektop.install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "DOORS" in both runs.
+
 ### <a name="comm-misc-trsi-m34-novice"></a>trsi-m34 · Novice
 
 mEGA-vIEW/INSTALL, InstallerLG 0092bb1. Commodore's Installer ran the script with line 23: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
