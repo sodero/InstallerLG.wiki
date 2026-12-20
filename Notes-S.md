@@ -1692,6 +1692,10 @@ SViewII/Install_SViewII, InstallerLG 75ed5d2. Both finish (rc 0) but leave diffe
 
 SViewII/Install_SViewII, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:install_log_file (372 bytes ----rwed); only in A Work:install_log_file.info (528 bytes ----rwed); only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d). Cause, as at Novice: Work:install_log_file is the default log of the Commodore Installer the script starts with (run) for its libraries; ENV:mui/INSTALLERLG.2.prefs the MUI settings of the second InstallerLG it starts. Counted as PASS: log files need not match (the user, 2026-12-12, 2026-12-14) (issue #119).
 
+### <a name="gfx-misc-svii-1-expert"></a>SvII-1 · Expert
+
+SViewII/Install_SViewII, InstallerLG ce697ad. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in A Work:install_log_file (372 bytes ----rwed); only in A Work:install_log_file.info (528 bytes ----rwed); only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="gfx-misc-svii-ux-average"></a>SvII-UX · Average
 
 UXFormats/Install_UXFormats, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:UXFormats/svobjects (dir ----rwed); only in B pkg:UXFormats/svobjects/UtahRLE.svobject (24392 bytes ----rwed). Commodore's log ends with "DEST: String argument expected in line 47.". Cause: lines 42-50 copy to #svlibdir, which is never set (the script sets svlibdir, without the #); Commodore's Installer 44.10 stops there, InstallerLG takes it as empty and copies to the current drawer. Counted as PASS: the unset-variable rule (2026-12-12; the user, 2026-12-16) (issue #119).
