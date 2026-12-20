@@ -2396,7 +2396,7 @@ muchmore46/Install_MuchMore, InstallerLG ddd9643. The only differences are icons
 
 ### <a name="dev-mui-mui20usr-explorative"></a>mui20usr · Explorative
 
-MUI/MUI-Install, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:Explore New/Sub/MUI.info (514 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "MUI" in line 88.".
+MUI/MUI-Install, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:Explore New/Sub/MUI.info (514 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "MUI" in line 88.". Cause: the seed gives one drawer for every (askdir); the classes go into a drawer MUI there, then line 88's (copylib) copies the preferences program, a file MUI, into the same drawer. Commodore's Installer 44.10 copies its icon and stops; InstallerLG skips the copy without a log line and finishes. Asked the user in issue #191 (2026-12-21).
 
 ### <a name="dev-mui-mui36loc-novice"></a>mui36loc · Novice
 
