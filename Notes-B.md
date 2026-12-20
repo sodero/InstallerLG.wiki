@@ -704,6 +704,10 @@ ShadowOfTheBeast3Install/Install, InstallerLG ce697ad. Both end alike with nothi
 
 ShadowOfTheBeast3Install/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="whdload-de-games-beast3-pretend"></a>Beast3 · Pretend
+
+ShadowOfTheBeast3Install/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-edit-beatbox2-update"></a>BeatBox2 · Update
 
 BeatBoxII/Install.BeatBox2, InstallerLG 1cb8f13. Both end alike with nothing installed.
