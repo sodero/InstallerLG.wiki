@@ -28,6 +28,10 @@ QBox/Install, InstallerLG ce697ad. The only differences are icons for a (copyfil
 
 QMaster/QMInstall, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "QMaster" in line 48.".
 
+### <a name="mus-misc-qmaster-expert"></a>QMaster · Expert
+
+QMaster/QMInstall, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "QMaster" in line 48.". The rig cancelled the request for volume "Studio16_3" in both runs.
+
 ### <a name="comm-net-qsendfile1-00b-novice"></a>QSendFile1.00B · Novice
 
 QSendFile/Install_SendFile, InstallerLG e90b872. Both end alike and leave the same results.
