@@ -1068,6 +1068,10 @@ CatchDisk/english/Install, InstallerLG 4655a72. Both end alike with nothing inst
 
 cd2guide/Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="game-board-chaos5_5bin-update"></a>Chaos5_5bin · Update
+
+chaos/Install, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="gfx-fract-chaospro-novice"></a>ChaosPro · Novice
 
 chaospro/InstallCP, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Anims.info" in line 57.".
