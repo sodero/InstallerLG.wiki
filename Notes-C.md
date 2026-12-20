@@ -568,6 +568,10 @@ CanonDisk_V301/Install-Driver, InstallerLG ce697ad. Both end alike with nothing 
 
 CanonDisk_CaPSL_V310/Install-Driver, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="canondisk-v3-50-explorative"></a>CanonDisk v3.50 · Explorative
+
+Install-Driver, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-print-canonst216up-novice"></a>CanonSt216Up · Novice
 
 CanonStudio_Update_V2.16/Install-CanonStudio, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
