@@ -652,6 +652,10 @@ libtiff/Install-OS4, InstallerLG d20775f. Both end alike with nothing installed.
 
 libtiff/Install-OS4, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
 
+### <a name="dev-lib-libtiff-explorative"></a>libtiff · Explorative
+
+libtiff/Install-OS4, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.". The rig cancelled the request for volume "SObjs" in both runs.
+
 ### <a name="dev-lib-libtre-novice"></a>libtre · Novice
 
 libtre/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
