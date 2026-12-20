@@ -3894,6 +3894,10 @@ AmiComSys/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
 AmiComSys/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="comm-net-amicomsys-explorative"></a>AmiComSys · Explorative
+
+AmiComSys/Install, InstallerLG 1477f4b. Both end alike with nothing installed.
+
 ### <a name="util-dir-amidisk_2-02-novice"></a>AmiDisk_2.02 · Novice
 
 Source dir is the same as choice file.
