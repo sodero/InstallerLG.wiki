@@ -3270,6 +3270,10 @@ Install_AV, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Both stop at the same point and leave the same results (the same 14 files and drawers, alike in both): the script asks with (askdisk) for the AV_Program disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
+### <a name="amigavision-professional-v2-04-1992-imsatt-corp-disk-5-of-5-hd-update"></a>AmigaVision Professional v2.04 1992 IMSATT Corp Disk 5 of 5 HD · Update
+
+Install_AVPlayer, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amilopedia-v1-0-average"></a>Amilopedia v1.0 · Average
 
 HD_Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
