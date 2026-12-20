@@ -1360,6 +1360,10 @@ Install BriefDeluxe II, InstallerLG 1cb8f13. Both end alike with nothing install
 
 Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="brilliance-v2-0-update"></a>Brilliance v2.0 · Update
+
+Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="brilliance-v2-0-199x-cr-skid-row-disk-1-of-3-novice"></a>Brilliance v2.0 199x - cr Skid Row Disk 1 of 3 · Novice
 
 Both stop at the same point and leave the same results (the same 6 files and drawers, alike in both): the script asks with (askdisk) for the set's second disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
