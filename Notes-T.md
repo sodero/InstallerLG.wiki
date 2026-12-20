@@ -538,6 +538,10 @@ td3/Install-HD, InstallerLG ce697ad. Both end alike and leave the same results. 
 
 TrapListPrefs/Install_TrapListPrefs, InstallerLG 65fa058. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="comm-fido-traplistprefs-expert"></a>TrapListPrefs · Expert
+
+TrapListPrefs/Install_TrapListPrefs, InstallerLG ce697ad. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="comm-fido-trapprefs1_4d-novice"></a>TrapPrefs1_4d · Novice
 
 TrapPrefs/Install_TrapPrefs, InstallerLG 65fa058. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
