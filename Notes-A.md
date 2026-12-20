@@ -2138,6 +2138,10 @@ Action/Install Action, InstallerLG d20775f. The only differences are icons for a
 
 Action/Install Action, InstallerLG c4cd559. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff905-action-pretend"></a>Action-ff905 · Pretend
+
+Action/Install Action, InstallerLG 1477f4b. Both end alike with nothing installed.
+
 ### <a name="dev-mui-actiontexteditor-update"></a>ActionTextEditor · Update
 
 MCC_ActionTextEditor/Install-MCC_ActionTextEditor, InstallerLG c4cd559. Both end alike with nothing installed.
