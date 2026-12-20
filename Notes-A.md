@@ -4082,6 +4082,10 @@ ami2ha/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 ami2ha/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-tcp-ami2ha-0-4-pretend"></a>ami2ha-0.4 · Pretend
+
+ami2ha/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-ami2ha-0-5-update"></a>ami2ha-0.5 · Update
 
 ami2ha/Install, InstallerLG ce697ad. Both end alike with nothing installed.
