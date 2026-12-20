@@ -152,6 +152,10 @@ jng_dt/Install, InstallerLG d20775f. Both end alike and leave the same results.
 
 jng_dt/Install, InstallerLG d108431. Both end alike and leave the same results.
 
+### <a name="util-dtype-jng_dt-explorative"></a>jng_dt · Explorative
+
+jng_dt/Install, InstallerLG 1cb8f13. Both end alike and leave the same results. The rig cancelled the request for volume "SObjs" in both runs.
+
 ### <a name="game-patch-jst_hdinstalls-novice"></a>jst_hdinstalls · Novice
 
 installers/Millenium/WarlockAvenger/Install-WarlockAvenger, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
