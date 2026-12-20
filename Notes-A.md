@@ -6738,6 +6738,10 @@ InstallAquaSim/AquaSimInstaller, InstallerLG d20775f. The differences are the on
 
 InstallAquaSim/AquaSimInstaller, InstallerLG d052ecd. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed Work:AQUA/Aquaria/SamplAquarium.aqm (content 454 -> 454 bytes); changed RAM:T/TempAquarium (content 454 -> 454 bytes). The Explorative seed's drawer Work:Explore New/Sub (Rig:explore.txt), which does not exist: both Installers offered Work: and the package went there, so Work: stands for RAM: there (issue #134). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="misc-sci-aquasim1_0-update"></a>AquaSim1_0 · Update
+
+InstallAquaSim/AquaSimInstaller, InstallerLG ce697ad. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed RAM:AQUA/Aquaria/SamplAquarium.aqm (content 454 -> 454 bytes); changed RAM:T/TempAquarium (content 454 -> 454 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-dopus-arcdir-novice"></a>ArcDir · Novice
 
 ArcDir/Install ArcDir, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
