@@ -6310,7 +6310,7 @@ AWeb_APL/Install, InstallerLG d20775f. Both end alike with nothing installed. Co
 
 ### <a name="comm-www-aweb3-5-09_68k_20070721-explorative"></a>aweb3.5.09_68k_20070721 · Explorative
 
-AWeb_APL/Install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:AWeb_APL/AWeb.developer (718980 bytes ----rwed). Commodore's log ends with "COPYFILES: Problem with source file/drawer "Catalogs/ÃeÓtina" in line 228.".
+AWeb_APL/Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Catalogs/ÃeÓtina" in line 228.".
 
 ### <a name="comm-www-aweb_os4-novice"></a>aweb_os4 · Novice
 
