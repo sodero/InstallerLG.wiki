@@ -1804,6 +1804,10 @@ DWaRFx-TNG/InstallDFX, InstallerLG d20775f. Both end alike with nothing installe
 
 DWaRFx-TNG/InstallDFX, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DWaRFx.Guide" in line 126.".
 
+### <a name="comm-tcp-dwarfx-explorative"></a>Dwarfx · Explorative
+
+DWaRFx-TNG/InstallDFX, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AmIRC:" in line 325.". The rig cancelled the request for volume "amirc" and volume "AmIRC" in both runs.
+
 ### <a name="util-dir-dzdir-novice"></a>DzDir · Novice
 
 DzDir/Install_DzDir, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 17.".
