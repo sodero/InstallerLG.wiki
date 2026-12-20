@@ -4230,6 +4230,10 @@ AmigaInputAnywhere/Install, InstallerLG ce697ad. Both end alike with nothing ins
 
 AmigaOhm_rus/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-misc-amigaohm_rus-pretend"></a>amigaohm_rus · Pretend
+
+AmigaOhm_rus/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amigaohm_spa-update"></a>amigaohm_spa · Update
 
 AmigaOhm/Installer, InstallerLG ce697ad. Both end alike with nothing installed.
