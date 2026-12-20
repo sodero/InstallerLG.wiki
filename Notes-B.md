@@ -404,6 +404,10 @@ ShadowOfTheBeast3Install/Install, InstallerLG d20775f. Both end alike with nothi
 
 ShadowOfTheBeast3Install/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="mus-edit-beatboxupd-explorative"></a>BeatBoxUPD · Explorative
+
+UpdateBeatBox2/Update.BeatBox2, InstallerLG ce697ad. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "BeatBox2" in line 159.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/english/BeatBox2.catalog (2056 bytes ----rwed); only in B System:System/MUI/Locale/Catalogs/français/BeatBox2.catalog (2082 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/BeatBox2 (dir ----rwed); only in B Work:Explore New/Sub/BeatBox2/BeatBox2 (256720 bytes ----rwed); only in B Work:Explore New/Sub/BeatBox2/BeatBox2.key (512 bytes ----rwed); only in B Work:Explore New/Sub/BeatBox2/BeatBox2.Prefs (52364 bytes ----rwed); only in B Work:Explore New/Sub/BeatBox2/Docs (dir ----rwed); only in B Work:Explore New/Sub/BeatBox2/Docs/BeatBox2.guide (47522 bytes ----rwed); and 1 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="beebase-1-0-novice"></a>BeeBase-1.0 · Novice
 
 BeeBase/Install-BeeBase, InstallerLG e0927c1. Both end alike with nothing installed.
