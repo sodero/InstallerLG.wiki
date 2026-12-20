@@ -948,6 +948,10 @@ Install, InstallerLG 3705439. Both end alike with nothing installed.
 
 Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.".
 
+### <a name="biz-dbase-datasatpro13-explorative"></a>DataSATPro13 · Explorative
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.". The rig cancelled the request for a volume in both runs.
+
 ### <a name="biz-dbase-datasatpro-novice"></a>DataSATPro · Novice
 
 Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.".
