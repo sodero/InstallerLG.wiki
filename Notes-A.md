@@ -2998,6 +2998,10 @@ Cluster Install, InstallerLG d20775f. The only differences are icons for a (copy
 
 Cluster Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="disk-bakup-amigabackupitacat-update"></a>AmigaBackupItaCat · Update
+
+AmigaBackupItaCat/Install_AmigaBackupItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amigacash-professional-v1-0-1994-08-30-individual-software-solutions-disk-2-of-2-novice"></a>AmigaCash Professional v1.0 1994-08-30 Individual Software Solutions Disk 2 of 2 · Novice
 
 Both stop at the same point and leave the same results (the same 7 files and drawers, alike in both): the script asks with (askdisk) for disk 1 of the program set, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
