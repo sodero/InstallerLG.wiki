@@ -5538,6 +5538,10 @@ AmiBoard_V1.0/Install, InstallerLG ce697ad. Both end alike with nothing installe
 
 AmiBoard_V1.0/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="biz-misc-amibroker320-pretend"></a>AmiBroker320 · Pretend
+
+AmiBroker320/Install-AmiBroker, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-amicad_2-27-novice"></a>AmiCAD_2.27 · Novice
 
 AmiCAD/Install English, InstallerLG 0092bb1. Both end alike with nothing installed.
