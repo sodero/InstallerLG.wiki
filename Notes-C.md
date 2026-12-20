@@ -1460,6 +1460,10 @@ install, InstallerLG 3705439. Commodore's Installer ran the script with line 739
 
 install, InstallerLG d20775f. Commodore's Installer ran the script with line 739: (set @user-level 0) -> (user 0), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":devs/mfm.device.gary" in line 321.".
 
+### <a name="crossmac-v1-05-explorative"></a>CrossMAC v1.05 · Explorative
+
+install, InstallerLG ce697ad. Commodore's Installer ran the script with line 739: (set @user-level 0) -> (user 0), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":devs/mfm.device.gary" in line 321.".
+
 ### <a name="misc-emu-crossmac103-novice"></a>CrossMAC103 · Novice
 
 Patcher, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the update script asks with (askdisk) for the CrossMAC: product disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. Before that, Commodore's (getversion) of a file on CrossMAC: brings up the system's request to insert that volume (cancelled by the driver); InstallerLG's does not. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
