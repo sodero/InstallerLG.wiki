@@ -2206,6 +2206,10 @@ AmIRC_FR/Install_Catalog, InstallerLG 1477f4b. Both end alike with nothing insta
 
 Extras/xfd_User/Install, InstallerLG c4cd559. Both end alike with nothing installed.
 
+### <a name="mus-play-ambiancemc-pretend"></a>AmbianceMC · Pretend
+
+Extras/xfd_User/Install, InstallerLG 1477f4b. Both end alike with nothing installed.
+
 ### <a name="ambiancemc-os3-0-9-2-update"></a>AmbianceMC.OS3.0.9.2 · Update
 
 Extras/xfd_User/Install, InstallerLG c4cd559. Both end alike with nothing installed.
