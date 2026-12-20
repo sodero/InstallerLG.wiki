@@ -1778,6 +1778,10 @@ ProPoint/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Co
 
 ProPoint/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.".
 
+### <a name="comm-bbs-propoint224-expert"></a>propoint224 · Expert
+
+ProPoint/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.". The rig cancelled the request for volume "Prometheus" in both runs.
+
 ### <a name="text-print-prtman39_gr-novice"></a>prtman39_gr · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PrintManager" in line 80.".
