@@ -4674,6 +4674,10 @@ aspell-no-0.50-2/Install, InstallerLG 7128ffa. Both end alike with nothing insta
 
 aspell-no-0.50-2/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="aspell-dict_nor-pretend"></a>aspell-dict_nor · Pretend
+
+aspell-no-0.50-2/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="aspell-dict_pol-novice"></a>aspell-dict_pol · Novice
 
 aspell6-pl-6.0_20061121-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
