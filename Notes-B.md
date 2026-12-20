@@ -540,6 +540,10 @@ Beam68/Install, InstallerLG d20775f. The differences are the ones of the Novice 
 
 Beam68/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="beam68-0-1-os3-update"></a>Beam68-0.1.OS3 · Update
+
+Beam68/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="util-wb-beam68-0-2-novice"></a>Beam68-0.2 · Novice
 
 Beam68/Install, InstallerLG 7c4dce4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Utilities/Beam68/Beam68.index (content 5486 -> 5486 bytes). Cause: the Beam68.index files are written by Beam68 itself, which the script starts at the end, not by the installer, as in Beam68 (PASS, 2026-12-09). Counted as PASS (the user's decision, 2026-12-12).
