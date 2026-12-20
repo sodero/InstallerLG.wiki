@@ -2458,6 +2458,10 @@ AmiGemini/AmiGemini-Install, InstallerLG d20775f. The only differences are icons
 
 AmiGemini/AmiGemini-Install, InstallerLG 1477f4b. Both end alike with nothing installed.
 
+### <a name="comm-mail-amigmail-update"></a>AmiGmail · Update
+
+AmiGmail/Install-AmiGmail, InstallerLG 1477f4b. Both end alike with nothing installed.
+
 ### <a name="util-wb-amihass-novice"></a>AmiHASS · Novice
 
 AmiHASS/Install, InstallerLG 43e727d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed RAM:T/AmiHASS-Service.log (content 84 -> 84 bytes). Cause: RAM:T/AmiHASS-Service.log is written by the package's service program, which the script runs (its helper, service and SetupStartup, with (run)); each line starts with the time, which differs. Counted as PASS: a file written by a program the script runs, not by the installer (the user's decision of 2026-12-12 for the local AmiHASS rows; set by the user 2026-12-14, and again 2026-12-15 after this rerun wrote over it).
