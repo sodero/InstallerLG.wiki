@@ -3534,6 +3534,10 @@ Action1.0/Install Action, InstallerLG 43e727d. The only differences are icons fo
 
 Action1.0/Install Action, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-cli-action1_0-explorative"></a>Action1_0 · Explorative
+
+Action1.0/Install Action, InstallerLG c4cd559. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/WhatIs.library (11888 bytes ----rwed); only in B System:Prefs/Env-Archive/Action (dir ----rwed); only in B System:Prefs/Env-Archive/Action/Action.UnPack (85 bytes ----rwed); only in B System:Prefs/Env-Archive/Action/Action.View (463 bytes ----rwed); only in B System:S/FileTypes (3043 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/Action (7272 bytes --p-rwed); only in B Work:Explore New/Sub/Action.info (893 bytes ----rwed); and 3 more. Commodore's log ends with "COPYFILES: Couldn't copy file "Action" in line 22.".
+
 ### <a name="util-misc-action-novice"></a>Action · Novice
 
 Action/Install Action, InstallerLG d4ad6bc. PASS by design. At NOVICE line 57 copies Action.guide into (askdir ... (default "")), which is the script's own drawer, so onto itself. Commodore's Installer 43.3 stops there with "COPYFILES: Couldn't copy file "Action.guide""; InstallerLG leaves the file as it is and goes on, so only it installs the next steps, Libs:Gui.Library and Libs:FileID.library. InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08).
