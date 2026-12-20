@@ -3438,6 +3438,10 @@ Install Ami-Express, InstallerLG ce697ad. Both finish (rc 0) but leave different
 
 Install Ami-Express, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-amiex-amix570-pretend"></a>Amix570 · Pretend
+
+Install Ami-Express, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="ancos-v1-0-novice"></a>AnCoS v1.0 · Novice
 
 Installation/AnCoS_Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
