@@ -400,6 +400,10 @@ vbcc_bin_powerup/Install, InstallerLG 0092bb1. Both end alike with nothing insta
 
 vbcc_bin_powerup/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="dev-c-vbcc_bin_powerup-expert"></a>vbcc_bin_powerup · Expert
+
+vbcc_bin_powerup/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="vbcc_bin_powerup_09f-novice"></a>vbcc_bin_powerup_09f · Novice
 
 vbcc_bin_powerup/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
