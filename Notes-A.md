@@ -6406,6 +6406,10 @@ AmosMultiEnv/Install_AMOSMultiEnv, InstallerLG d20775f. Both end alike and leave
 
 AmosMultiEnv/Install_AMOSMultiEnv, InstallerLG 9910756. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="dev-amos-amosmultienv11-update"></a>AmosMultiEnv11 · Update
+
+AmosMultiEnv/Install_AMOSMultiEnv, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "AMOS" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-play-amplifier2-21p-novice"></a>Amplifier2.21P · Novice
 
 amplifier2.21pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "Amplifier.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Amplifier.catalog (1834 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
