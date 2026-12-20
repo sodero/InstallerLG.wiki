@@ -1052,6 +1052,10 @@ BoardsLib/BoardsLibInstall, InstallerLG ce697ad. The only differences are icons 
 
 BoardsLib/BoardsLibInstall, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="util-libs-boardslib-pretend"></a>BoardsLib · Pretend
+
+BoardsLib/BoardsLibInstall, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="mus-misc-boingcast-explorative"></a>BoingCast · Explorative
 
 BoingCast/Install, InstallerLG ce697ad. Both end alike with nothing installed.
