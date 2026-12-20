@@ -3218,6 +3218,10 @@ AmigaGPT/Install-AmigaGPT, InstallerLG 236e30a. The only differences are icons f
 
 AmigaGPT/Install-AmigaGPT, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="amigagpt_2-11-2-pretend"></a>AmigaGPT_2.11.2 · Pretend
+
+AmigaGPT/Install-AmigaGPT, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amigagpt_2-12-0-expert"></a>AmigaGPT_2.12.0 · Expert
 
 AmigaGPT/Install-AmigaGPT, InstallerLG d20775f. Both end alike and leave the same results.
