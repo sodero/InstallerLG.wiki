@@ -384,6 +384,10 @@ Both stop at the same point and leave the same results (the same 86 files and dr
 
 Both stop at the same point and leave the same results (the same 86 files and drawers; four icons differ only in the order of their tool types, which is not counted): the script asks with an (askbool) asking for a disk to format in the first floppy drive (Format, Back, default Back) and asks again after Back. The rig answers with the default, so both go round this question until the rig's timeout.
 
+### <a name="diffmaster-os3-1-2-explorative"></a>DiffMaster.OS3.1.2 · Explorative
+
+DiffMaster/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="misc-edu-digiochmann09-novice"></a>DIGIOchmann09 · Novice
 
 OchmannInstall/Install DIGIOchmann, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
