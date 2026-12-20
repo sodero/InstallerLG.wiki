@@ -2962,6 +2962,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 AmiSnip/Install-AmiSnip, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="amisnip-os3-1-2-pretend"></a>AmiSnip.OS3.1.2 · Pretend
+
+AmiSnip/Install-AmiSnip, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amitcp-v4-22-1994-nsdi-cr-netgods-disk-1-of-2-hd-novice"></a>AmiTCP v4.22 1994 NSDi cr NetGods Disk 1 of 2 HD · Novice
 
 Install_AmiTCP, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
