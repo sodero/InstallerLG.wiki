@@ -308,6 +308,10 @@ MOSNet-Usergroup/Install_Usergroup, InstallerLG 75ed5d2. Both end alike with not
 
 MOSNet-Usergroup/Install_Usergroup, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="comm-tcp-mosnet-usergroup-explorative"></a>MOSNet-Usergroup · Explorative
+
+MOSNet-Usergroup/Install_Usergroup, InstallerLG 1cb8f13. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="disk-cdrom-mos_cdplayer-novice"></a>MOS_CDPlayer · Novice
 
 CD Player/Install, InstallerLG 75ed5d2. Both end alike and leave the same results.
