@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-20 02:52</title>
-<desc id="d">Novice: 4,788 PASS, 0 FAIL, 17 N/A, 262 Unknown. Average: 4,522 PASS, 0 FAIL, 15 N/A, 530 Unknown. Expert: 2,875 PASS, 0 FAIL, 15 N/A, 2,177 Unknown. Explorative: 522 PASS, 0 FAIL, 0 N/A, 4,545 Unknown. Update: 204 PASS, 0 FAIL, 0 N/A, 4,863 Unknown. Pretend: 193 PASS, 0 FAIL, 0 N/A, 4,874 Unknown. 157 tests/h (down from 173), success rate 100% (unchanged), 1 hour to 2026-12-20 02:51.</desc>
+<desc id="d">Novice: 4,788 PASS, 0 FAIL, 17 N/A, 262 Unknown. Average: 4,522 PASS, 0 FAIL, 15 N/A, 530 Unknown. Expert: 2,875 PASS, 0 FAIL, 15 N/A, 2,177 Unknown. Explorative: 523 PASS, 0 FAIL, 0 N/A, 4,544 Unknown. Update: 204 PASS, 0 FAIL, 0 N/A, 4,863 Unknown. Pretend: 193 PASS, 0 FAIL, 0 N/A, 4,874 Unknown. 157 tests/h (down from 173), success rate 100% (unchanged), 1 hour to 2026-12-20 02:52.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -73,10 +73,10 @@
 <rect x="116.0" y="252" width="33.3" height="28" rx="4.0" class="PASS"/>
 <rect x="151.3" y="252" width="289.7" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="159.3" y="270.5" font-size="12" font-weight="600" class="num on-UNKNOWN">90%</text>
-<text x="520" y="270.5" font-size="13" text-anchor="end" class="num ink">522</text>
+<text x="520" y="270.5" font-size="13" text-anchor="end" class="num ink">523</text>
 <text x="593" y="270.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="663" y="270.5" font-size="13" text-anchor="end" class="num ink2">0</text>
-<text x="760" y="270.5" font-size="13" text-anchor="end" class="num ink">4,545</text>
+<text x="760" y="270.5" font-size="13" text-anchor="end" class="num ink">4,544</text>
 <text x="20" y="314.5" font-size="13" class="ink">Update</text>
 <rect x="116.0" y="296" width="13.0" height="28" rx="4.0" class="PASS"/>
 <rect x="131.0" y="296" width="310.0" height="28" rx="4.0" class="UNKNOWN"/>
