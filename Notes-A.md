@@ -4914,6 +4914,10 @@ awebpng/Install, InstallerLG d20775f. Both end alike with nothing installed. Com
 
 awebpng/Install, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "AWeb3" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-www-awebpng-update"></a>AWebPNG · Update
+
+awebpng/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "AWeb3" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-www-aweb-novice"></a>AWeb · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/courier.font (content 1824 -> 1824 bytes; known: the same font sizes in another order); changed System:Fonts/times.font (content 1824 -> 1824 bytes; known: the same font sizes in another order).
