@@ -3790,6 +3790,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 Both Installers stop at the same point and leave the same disk: the package's own tool for finding the CD-ROM drive, which the script starts, waits in front of both for a drive to be chosen, which the rig does not do. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="asimcdfs-v3-9-pretend"></a>AsimCDFS v3.9 · Pretend
+
+Install-AsimCDFS, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "AsimCDFS" in both runs.
+
 ### <a name="util-cli-asplit_os4-update"></a>Asplit_OS4 · Update
 
 ASplit/Install, InstallerLG ce697ad. Both end alike with nothing installed.
