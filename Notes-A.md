@@ -2266,6 +2266,10 @@ Install ABTools, InstallerLG 1477f4b. Both end alike with nothing installed.
 
 Install ABTools, InstallerLG c4cd559. Both end alike with nothing installed.
 
+### <a name="ami-back-tools-v1-02-pretend"></a>Ami-Back Tools v1.02 · Pretend
+
+Install ABTools, InstallerLG 1477f4b. Both end alike with nothing installed.
+
 ### <a name="ami-back-tools-v1-04-update"></a>Ami-Back Tools v1.04 · Update
 
 Install ABTools, InstallerLG c4cd559. Both end alike with nothing installed.
