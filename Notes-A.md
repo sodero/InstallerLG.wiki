@@ -2834,6 +2834,10 @@ AmiSSL/Install-AmiSSL, InstallerLG ce697ad. Both end alike with nothing installe
 
 AmiSSL/Install-AmiSSL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Libs/AmigaOS3/amisslmaster.library" in line 391.".
 
+### <a name="amissl-v6-os4-6-1-update"></a>AmiSSL-v6-OS4.6.1 · Update
+
+AmiSSL/Install-AmiSSL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Libs/AmigaOS3/amisslmaster.library" in line 391.".
+
 ### <a name="util-cdity-amisnip-novice"></a>AmiSnip · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/AmiSnipPrefs.info (content 366 -> 362 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
