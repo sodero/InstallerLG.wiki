@@ -854,6 +854,10 @@ Powermonger Install/Install, InstallerLG 3705439. Cannot be compared on the rig:
 
 Powermonger Install/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="whdload-de-games-powermonger-expert"></a>Powermonger · Expert
+
+Powermonger Install/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-audio-preludesoftwarebundlev4-novice"></a>PreludeSoftwareBundleV4 · Novice
 
 PreludeSoftwareBundleV4/Install Prelude Bundle, InstallerLG de3896e. Both end alike with nothing installed.
