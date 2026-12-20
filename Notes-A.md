@@ -7478,6 +7478,10 @@ Address HD Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 adm-fw-fax/Install_ADM-FW-FAX, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="text-fwrit-adm-fw-fax-pretend"></a>adm-fw-fax · Pretend
+
+adm-fw-fax/Install_ADM-FW-FAX, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="text-hyper-adoc-novice"></a>adoc · Novice
 
 ADoc/InstallADoc, InstallerLG d6bb9f9. Both end alike and leave the same results.
