@@ -388,6 +388,10 @@ webpdt/Install.script, InstallerLG 3e30aac. Both end alike with nothing installe
 
 webpdt/Install.script, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-dtype-webpdt-ppc-morphos-expert"></a>webpdt.ppc-morphos · Expert
+
+webpdt/Install.script, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-www-webview21ibeta-average"></a>webview21ibeta · Average
 
 WebView/WebView21i_Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
