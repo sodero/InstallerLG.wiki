@@ -3234,6 +3234,10 @@ HDInstall, InstallerLG 43e727d. Commodore's Installer ran the script with line 1
 
 HDInstall, InstallerLG 236e30a. Commodore's Installer ran the script with line 15: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="amigakonto-2-2-update"></a>AmigaKonto 2.2 · Update
+
+HDInstall, InstallerLG ce697ad. Commodore's Installer ran the script with line 15: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="amigavision-professional-v2-04-1992-imsatt-corp-disk-1-of-5-hd-novice"></a>AmigaVision Professional v2.04 1992 IMSATT Corp Disk 1 of 5 HD · Novice
 
 Both stop at the same point and leave the same results (the same 14 files and drawers, alike in both): the script asks with (askdisk) for the AV_Program disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
