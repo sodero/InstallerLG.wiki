@@ -7590,6 +7590,10 @@ advlite20beta8/Install, InstallerLG ce697ad. Both end alike with nothing install
 
 AFile/InstallAFile, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="biz-dbase-afile-pretend"></a>afile · Pretend
+
+AFile/InstallAFile, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-misc-afind-update"></a>afind · Update
 
 AFind/Install/AFind.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "//AFind.info" in line 843.".
