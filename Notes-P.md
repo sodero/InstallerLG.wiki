@@ -1950,6 +1950,10 @@ TuneNet is not installed, so the askdir default is the relative "Plugins": both 
 
 Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="mus-play-ptplay_tnplug-expert"></a>ptplay_tnplug · Expert
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="game-think-puzle_00-novice"></a>puzle_00 · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "PUZLE_00:libs/amos.library" in line 109.".
