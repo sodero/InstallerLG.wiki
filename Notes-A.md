@@ -2850,6 +2850,10 @@ AmiSSL/Install-AmiSSL, InstallerLG ce697ad. Both end alike with nothing installe
 
 AmiSSL/Install-AmiSSL, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="amissl-v5-os3_5-25-pretend"></a>AmiSSL-v5-OS3_5.25 · Pretend
+
+AmiSSL/Install-AmiSSL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:AmiSSL/Libs/AmiSSL" in line 442.".
+
 ### <a name="util-libs-amissl-v5-os4-update"></a>AmiSSL-v5-OS4 · Update
 
 AmiSSL/Install-AmiSSL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Libs/AmigaOS3/amisslmaster.library" in line 391.".
