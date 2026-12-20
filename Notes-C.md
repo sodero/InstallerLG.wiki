@@ -640,6 +640,10 @@ CPRFiX/Install_CPRFiX, InstallerLG 4655a72. Both end alike with nothing installe
 
 CP/Install_CP, InstallerLG 4655a72. Both end alike and leave the same results. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-kids-cp-pretend"></a>CP · Pretend
+
+CP/Install_CP, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="driver-media-cs-scsi-tools-31-novice"></a>CS-SCSI-Tools-31 · Novice
 
 Install_SCSI, InstallerLG 75ed5d2. Both end alike with nothing installed.
