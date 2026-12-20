@@ -600,6 +600,10 @@ Install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
 Install, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 107.".
 
+### <a name="comm-bbs-hardchecker1_8-explorative"></a>hardchecker1_8 · Explorative
+
+Install, InstallerLG 1cb8f13. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/checkExe (3796 bytes ----rwed); only in B System:C/checkPic (79392 bytes ----rwed); only in B System:C/dmsdescript (16156 bytes ----rwed); only in B System:C/MP3info (15504 bytes ----rwed). Commodore's log ends with "Run Program: "InstallCommand BN=HardEditor A="Work:Explore Dir/harded $PO P" SC=5 Kommentar="Online Konfig-Editor fuer den HardChecker" SB B T=2 G=SYSOP"". The rig cancelled the request for volume "prometheus" in both runs.
+
 ### <a name="comm-bbs-hardchecker-novice"></a>hardchecker · Novice
 
 update, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 40.".
