@@ -820,6 +820,10 @@ BetaScan3_PL/BetaScan_v3_AmigaPL, InstallerLG d20775f. Both end alike with nothi
 
 BetaScan3_PL/BetaScan_v3_AmigaPL, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="driver-other-betascan3_pl-pretend"></a>BetaScan3_PL · Pretend
+
+BetaScan3_PL/BetaScan_v3_AmigaPL, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-show-bibvision-update"></a>BibVision · Update
 
 BibVision/Install-BibVision, InstallerLG 1cb8f13. Both end alike with nothing installed.
