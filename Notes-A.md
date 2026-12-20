@@ -6570,6 +6570,10 @@ AnimGIF_Update/Install, InstallerLG ce697ad. Both end alike with nothing install
 
 animated/AnimatED.install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="gfx-edit-animated1_52-update"></a>AnimatED1_52 · Update
+
+animated/AnimatED.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AED_OrderForm" in line 43.".
+
 ### <a name="dev-blitz-antydresiarz0s-novice"></a>AntyDresiarz0s · Novice
 
 AntyDresiarz0/AD0/Instalacja, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AntyDresiarz0:MUZYKA" in line 27.".
