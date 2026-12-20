@@ -940,6 +940,10 @@ eTeacherPL_5.20-5.50/UpdateElectronicTeacherGB, InstallerLG 3705439. Both end al
 
 eTeacherPL_5.20-5.50/UpdateElectronicTeacherGB, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="misc-edu-eteacherpl5-50-explorative"></a>eTeacherPL5.50 · Explorative
+
+eTeacherPL_5.20-5.50/UpdateElectronicTeacherGB, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="easytag-novice"></a>easytag · Novice
 
 EasyTAG-2.1.8r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
