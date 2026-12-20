@@ -1056,6 +1056,10 @@ Installation, InstallerLG 3705439. The only differences are icons for a (copyfil
 
 Installation, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Fonts/.info; System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="communications-unlimited-v1-0-explorative"></a>Communications Unlimited v1.0 · Explorative
+
+Installation, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Fonts/.info; System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="disk-cdrom-compactplayer-novice"></a>CompactPlayer · Novice
 
 CompactPlayer/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Gadgets/string.gadget (content 4056 -> 20052 bytes). Cause: 44.10's (copylib) put the package's older string.gadget (40.19, 4,056 bytes) over the rig's own (45.7, 20,052 bytes; its version in the RomTag's ID string, no "$VER:"), with a plain "Copy file" in its log; 44.10's own (getversion) reads 45.7 from the rig's file, as InstallerLG does, which keeps the rig's file. Counted as PASS: a version bug of Commodore's Installer 44.10, which reads a version it can't find as 0; InstallerLG reads it and keeps the newer file, which is what (copylib) is for (set by the user 2026-12-14).
