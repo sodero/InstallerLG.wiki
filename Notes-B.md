@@ -932,6 +932,10 @@ Blanker/Install, InstallerLG ce697ad. The only differences are icons for a (copy
 
 Blanker/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for volume "DEV" in both runs.
 
+### <a name="util-blank-blanker2-6-pretend"></a>Blanker2.6 · Pretend
+
+Blanker/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="blitz-support-suite-v2-5-novice"></a>Blitz Support Suite v2.5 · Novice
 
 Install, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "Blitz2:SupportSuite" in line 834.".
