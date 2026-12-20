@@ -2482,6 +2482,10 @@ AmiCloud/Install-AmiCloud, InstallerLG d20775f. Both Installers stop at the same
 
 AmiCloud/Install-AmiCloud, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="comm-net-amicloud-pretend"></a>AmiCloud · Pretend
+
+AmiCloud/Install-AmiCloud, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ENVARC:amicloud.cfg" in line 268.".
+
 ### <a name="amicloud-os3-0-10-novice"></a>AmiCloud.OS3.0.10 · Novice
 
 AmiCloud/Install-AmiCloud, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing its files the script asks with an (askbool), default yes, whether to start the package's settings editor; at Novice it takes the default and starts it, and the editor waits for its user in both runs until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
