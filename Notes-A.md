@@ -3558,6 +3558,10 @@ Hard-Install, InstallerLG 3705439. Both end alike and leave the same results.
 
 Hard-Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="art-expression-v1-0-pretend"></a>Art Expression v1.0 · Pretend
+
+Hard-Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="art-expression-v1-04-novice"></a>Art Expression v1.04 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:ArtExpression.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:ArtExpression/BME.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
