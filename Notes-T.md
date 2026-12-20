@@ -20,6 +20,10 @@ Install_TAFileTagger, InstallerLG 7c4dce4. Both end alike with nothing installed
 
 Install_TAFileTagger, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TAFileTagger" in line 101.".
 
+### <a name="comm-bbs-tafiletagger-expert"></a>TAFileTagger · Expert
+
+Install_TAFileTagger, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TAFileTagger" in line 101.". The rig cancelled the request for volume "BBS" in both runs.
+
 ### <a name="dev-asm-tbsource-novice"></a>TBSource · Novice
 
 VoiceShell/Final/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 70.".
