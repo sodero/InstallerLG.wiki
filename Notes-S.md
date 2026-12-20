@@ -1652,6 +1652,10 @@ Studio_Update_V2.15c/Install-StudioUpdate, InstallerLG de3896e. Both end alike a
 
 Studio_Update_V2.15c/Install-StudioUpdate, InstallerLG d20775f. Both end alike and leave the same results.
 
+### <a name="driver-print-studioupv215c-expert"></a>StudioUpV215c · Expert
+
+Studio_Update_V2.15c/Install-StudioUpdate, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "StudioDisk_1" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-print-studioupv216c-novice"></a>StudioUpV216c · Novice
 
 Studio_Update_V2.16c/Install-StudioUpdate, InstallerLG de3896e. Both end alike and leave the same results.
