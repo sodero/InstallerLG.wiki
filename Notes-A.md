@@ -5992,6 +5992,10 @@ AmiTEL.install, InstallerLG d20775f. The only differences are icons for a (copyf
 
 AmiTEL.install, InstallerLG 1477f4b. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AmiTEL" in line 53.".
 
+### <a name="comm-misc-amitel210b-update"></a>AmiTEL210b · Update
+
+AmiTEL.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Libs/OwnDevUnit.library" in line 276.".
+
 ### <a name="comm-term-amitel310-novice"></a>AmiTEL310 · Novice
 
 AmiTEL.install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
