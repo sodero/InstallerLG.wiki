@@ -640,6 +640,10 @@ Install/Install-BootDock, InstallerLG d20775f. Commodore's Installer ran the scr
 
 Install/Install-BootDock, InstallerLG d20775f. Commodore's Installer ran the script with line 258: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="util-boot-bootdock_v2-explorative"></a>BootDock_V2 · Explorative
+
+Install/Install-BootDock, InstallerLG ce697ad. Commodore's Installer ran the script with line 258: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-boot-bootgauge09-expert"></a>BootGauge09 · Expert
 
 BootGauge/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Locale/Help/english/.info; System:Prefs/Env-Archive/BootGauge/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Locale/Help/english/.info (2811 bytes ----rwed); only in B System:Prefs/Env-Archive/BootGauge.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/BootGauge/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
