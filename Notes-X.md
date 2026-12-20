@@ -244,6 +244,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 XRef/Install/install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="dev-misc-xref_v1-1-expert"></a>xref_v1.1 · Expert
+
+XRef/Install/install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="xsane-novice"></a>xsane · Novice
 
 XSane-0.999r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
