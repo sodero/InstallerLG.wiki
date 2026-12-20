@@ -766,6 +766,10 @@ PowerGuide/AMINET15, InstallerLG d20775f. Both end alike with nothing installed.
 
 PowerGuide/AMINET15, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PowerGuide" in line 27.". The rig cancelled the request for volume "AMINET15" in both runs.
 
+### <a name="mus-play-powerplayer-expert"></a>PowerPlayer · Expert
+
+PowerPlayer/Install-PowerPlayer, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff960-powerplayer-average"></a>PowerPlayer-ff960 · Average
 
 PowerPlayer/Install-PowerPlayer, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
