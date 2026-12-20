@@ -904,6 +904,10 @@ BibCard/Install, InstallerLG 3705439. The only differences are icons for a (copy
 
 BibCard/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="text-tex-bibcard_13-explorative"></a>bibcard_13 · Explorative
+
+BibCard/Install, InstallerLG ce697ad. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "BibCard.info" in line 60.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/BibCard (75868 bytes ----rwed); only in B Work:Explore New/Sub/BibCard.guide (30889 bytes ----rwed); only in B Work:Explore New/Sub/BibCard.guide.info (840 bytes ----rwed); only in B Work:Explore New/Sub/BibCard.info (502 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="util-dtype-binarydt_39-11-novice"></a>binarydt_39.11 · Novice
 
 binarydt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "include:" in line 94.".
