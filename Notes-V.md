@@ -488,6 +488,10 @@ Install_Software, InstallerLG d20775f. The only differences are icons for a (cop
 
 Version/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "version.module" in line 149.".
 
+### <a name="util-dopus-version-expert"></a>version · Expert
+
+Version/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "version.module" in line 149.". The rig cancelled the request for volume "DOpus5" in both runs.
+
 ### <a name="mus-play-vgmstream_tnplug-novice"></a>vgmstream_tnplug · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
