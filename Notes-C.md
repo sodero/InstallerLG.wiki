@@ -376,6 +376,10 @@ CDproV3.5/Install_English, InstallerLG 4655a72. Both end alike with nothing inst
 
 CED_HTML/install.script, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="game-edit-cfme-pretend"></a>CFME · Pretend
+
+cannon_editor/CFME_Install, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:fodder" in line 162.".
+
 ### <a name="game-data-cfnc-novice"></a>CFNC · Novice
 
 CFNC/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
