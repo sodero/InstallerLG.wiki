@@ -7526,6 +7526,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="mus-play-adplug_tnplug-pretend"></a>adplug_tnplug · Pretend
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 32.".
+
 ### <a name="util-blank-adshdemo-novice"></a>adshdemo · Novice
 
 ADDemo/Install1/Install ADash, InstallerLG 65fa058. Both end alike and leave the same results.
