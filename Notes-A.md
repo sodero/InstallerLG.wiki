@@ -7158,6 +7158,10 @@ install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 AsteroidsTR_Install/AsteroidsTR.Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the Setups/Audioconverter program the script runs to convert its music fails with a Software Failure (error #8000000B) under both, and the system's requester waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="game-shoot-asteroidstr-pretend"></a>AsteroidsTR · Pretend
+
+AsteroidsTR_Install/AsteroidsTR.Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-misc-atlantis11-explorative"></a>Atlantis11 · Explorative
 
 Atlantis/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
