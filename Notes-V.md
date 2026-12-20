@@ -160,6 +160,10 @@ Install_VT_4.04, InstallerLG 75ed5d2. Both end alike and leave the same results.
 
 Install_VT_4.04, InstallerLG d20775f. Both end alike and leave the same results.
 
+### <a name="video-toaster-v4-04-expert"></a>Video Toaster v4.04 · Expert
+
+Install_VT_4.04, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "Flyer_CD_4.0" in both runs.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff940-videomaxe-novice"></a>VideoMaxe-ff940 · Novice
 
 VideoMaxe/InstallVM, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:VideoMaxe" in line 227.".
