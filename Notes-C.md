@@ -1898,6 +1898,20 @@ Part 4 of 5, capus2/WhatView/Executables/Install-WhatView: PASS. Both end alike 
 
 Part 5 of 5, capus2/ZiqBoom!/Executables/Install-ZiqBoom!: PASS. Both end alike and leave the same results.
 
+### <a name="dev-e-capus2-explorative"></a>capus2 · Explorative
+
+This package has several install scripts and none is the main one: each of its 5 scripts runs on its own (the user, 2026-12-12): capus2/3DView/Executables/Install-3DView, capus2/ClickCx/Executables/Install-ClickCx, capus2/CxXref/Executables/Install-CxXref, capus2/WhatView/Executables/Install-WhatView, capus2/ZiqBoom!/Executables/Install-ZiqBoom!. The cell is PASS only when every one is PASS.
+
+Part 1 of 5, capus2/3DView/Executables/Install-3DView: PASS. Both end alike and leave the same results.
+
+Part 2 of 5, capus2/ClickCx/Executables/Install-ClickCx: PASS. Both end alike and leave the same results.
+
+Part 3 of 5, capus2/CxXref/Executables/Install-CxXref: PASS. Both end alike and leave the same results.
+
+Part 4 of 5, capus2/WhatView/Executables/Install-WhatView: PASS. Both end alike and leave the same results.
+
+Part 5 of 5, capus2/ZiqBoom!/Executables/Install-ZiqBoom!: PASS. Both end alike and leave the same results.
+
 ### <a name="dev-misc-catedit12bvf-expert"></a>catedit12bVF · Expert
 
 CatEdit/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Libs/reqtools.library (content 43628 -> 46148 bytes). Cause: Commodore's Installer 44.10 puts the package's older reqtools.library (38.1266) over the rig's newer one (38.1436); InstallerLG keeps the newer. Counted as PASS: 44.10's version bug (CompactPlayer, 2026-12-14), as CatEdit1_2b (issues #120, #121).
