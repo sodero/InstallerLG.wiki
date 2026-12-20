@@ -1684,6 +1684,10 @@ INSTALL2_0, InstallerLG d20775f. Commodore's Installer ran the script with line 
 
 INSTALL2_0, InstallerLG ddd9643. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="movieguide-v3-0-explorative"></a>MovieGuide v3.0 · Explorative
+
+INSTALL2_0, InstallerLG 4655a72. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="biz-dbase-msqllib-average"></a>MsqlLib · Average
 
 MsqlLib/install_script, InstallerLG d20775f. Both end alike and leave the same results.
