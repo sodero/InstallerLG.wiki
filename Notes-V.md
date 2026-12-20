@@ -108,6 +108,10 @@ VersCheck/VersCheckInstallScript, InstallerLG de3896e. Commodore's Installer 43.
 
 Install_Vertex, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Vertex/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Vertex/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="vertex-v2-01-1-expert"></a>Vertex v2.01.1 · Expert
+
+Install_Vertex, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Vertex/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Vertex/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="gfx-3d-vertex2-0_demo-novice"></a>Vertex2.0_Demo · Novice
 
 Install_Vertex_Demo, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Vertex/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Vertex/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
