@@ -5066,6 +5066,10 @@ Action1.0/Install Action, InstallerLG d20775f. The only differences are icons fo
 
 Action1.0/Install Action, InstallerLG c4cd559. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Action" in line 22.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/WhatIs.library (11888 bytes ----rwed); only in B System:Prefs/Env-Archive/Action (dir ----rwed); only in B System:Prefs/Env-Archive/Action/Action.UnPack (85 bytes ----rwed); only in B System:Prefs/Env-Archive/Action/Action.View (463 bytes ----rwed); only in B System:S/FileTypes (3043 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/Action (7272 bytes --p-rwed); only in B Work:Explore New/Sub/Action.info (893 bytes ----rwed); and 3 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-cli-action1_0-update"></a>Action1_0 · Update
+
+Action1.0/Install Action, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-misc-action-novice"></a>Action · Novice
 
 Action/Install Action, InstallerLG d4ad6bc. PASS by design. At NOVICE line 57 copies Action.guide into (askdir ... (default "")), which is the script's own drawer, so onto itself. Commodore's Installer 43.3 stops there with "COPYFILES: Couldn't copy file "Action.guide""; InstallerLG leaves the file as it is and goes on, so only it installs the next steps, Libs:Gui.Library and Libs:FileID.library. InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08).
