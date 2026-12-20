@@ -4842,6 +4842,10 @@ AWEBmailtoYAM/Install, InstallerLG c4cd559. Both end alike with nothing installe
 
 AWEBmailtoYAM/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "YAM" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="dev-misc-awnp_2-54-update"></a>AWNP_2-54 · Update
+
+AWNP/Install-AWNPipe, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-www-aweb2miami-novice"></a>AWeb2Miami · Novice
 
 Install-Aweb2Miami, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
