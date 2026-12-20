@@ -1130,6 +1130,10 @@ Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 72.".
 
+### <a name="comm-bbs-p_hc19f-expert"></a>p_hc19f · Expert
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 72.". The rig cancelled the request for volume "prometheus" in both runs.
+
 ### <a name="util-dopus-parent-novice"></a>parent · Novice
 
 Parent/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "parent.module" in line 149.".
