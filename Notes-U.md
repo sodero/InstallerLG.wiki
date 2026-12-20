@@ -324,6 +324,10 @@ Install, InstallerLG 0092bb1. Both end alike with nothing installed.
 
 Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="text-misc-ukacd-expert"></a>ukacd · Expert
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
+
 ### <a name="comm-ums-umsrfc1_0-novice"></a>umsrfc1_0 · Novice
 
 UMS/Install/Install_UMS-RFC, InstallerLG 7c4dce4. Both end alike with nothing installed.
