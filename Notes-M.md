@@ -2412,7 +2412,7 @@ mui36loc/Install, InstallerLG fcdba66. Both end alike with nothing installed.
 
 ### <a name="dev-mui-mui36loc-explorative"></a>mui36loc · Explorative
 
-mui36loc/Install, InstallerLG ddd9643. Both end alike with nothing installed.
+mui36loc/Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
 ### <a name="util-libs-mui36loc-novice"></a>mui36loc · Novice
 
