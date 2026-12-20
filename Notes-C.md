@@ -1276,6 +1276,10 @@ Install, InstallerLG 3705439. Commodore's Installer ran the script with line 484
 
 Install, InstallerLG d20775f. Commodore's Installer ran the script with line 484: (set @user-level 0) -> (user 0), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "SUBSTR: String argument expected in line 547.".
 
+### <a name="crossdos-7-gold-v7-02-explorative"></a>CrossDOS 7 Gold v7.02 · Explorative
+
+Install, InstallerLG ce697ad. Commodore's Installer ran the script with line 484: (set @user-level 0) -> (user 0), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "SUBSTR: String argument expected in line 547.".
+
 ### <a name="crossdos-7-gold-v7-04-novice"></a>CrossDOS 7 Gold v7.04 · Novice
 
 Install, InstallerLG e0927c1. Commodore's Installer ran the script with line 484: (set @user-level 0) -> (user 0), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "SUBSTR: String argument expected in line 547.".
