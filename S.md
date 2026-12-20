@@ -153,7 +153,7 @@
 | [SetBuf128](http://aminet.net/util/wb/SetBuf128.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-08-11</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
 | [SetDST](http://aminet.net/util/time/SetDST.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<sup>[*](Notes-S#util-time-setdst-average)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | 1.9 |
 | [SetupLJ](http://aminet.net/text/print/SetupLJ.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-S#text-print-setuplj-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | 1.0 |
-| [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | 1.1 |
+| [ShadowofTimeD](http://aminet.net/game/demo/ShadowofTimeD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | 1.1 |
 | [ShadowofTime_D](http://aminet.net/game/demo/ShadowofTime_D.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-09</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | 1.1 |
 | [Shania](http://aminet.net/util/wb/Shania.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-03</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
 | [ShazzaN](http://aminet.net/gfx/show/ShazzaN.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | 1.0 |
