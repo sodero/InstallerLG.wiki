@@ -4766,6 +4766,10 @@ AmigaWriterPatch2.20/AW-Patch Install-Script, InstallerLG d20775f. Both end alik
 
 AmigaWriterPatch2.20/AW-Patch Install-Script, InstallerLG c4cd559. Both end alike with nothing installed. The rig cancelled the request for volume "AmigaWriter" in Commodore's run.
 
+### <a name="text-dtp-aw2-20-patch-update"></a>AW2.20-Patch · Update
+
+AmigaWriterPatch2.20/AW-Patch Install-Script, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "AmigaWriter" in Commodore's run.
+
 ### <a name="text-dtp-aw22-polski-novice"></a>AW22-polski · Novice
 
 AmigaWriter_PL/AmigaWriter_PL, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
