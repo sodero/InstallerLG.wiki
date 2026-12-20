@@ -66,6 +66,10 @@ HardDisk_Install, InstallerLG ce697ad. The only differences are icons for a (cop
 
 Install-RFH, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Can't open file "MAIL:rexx/RFH.REXX" in line 43.".
 
+### <a name="comm-fido-rfs275-expert"></a>RFS275 · Expert
+
+Install-RFH, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Can't open file "MAIL:rexx/RFH.REXX" in line 43.". The rig cancelled the request for volume "MAIL" in both runs.
+
 ### <a name="comm-ambos-rkarclist-novice"></a>RKArcList · Novice
 
 FMS-Install, InstallerLG 75ed5d2. Both end alike and leave the same results.
