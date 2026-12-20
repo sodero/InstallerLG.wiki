@@ -5092,7 +5092,7 @@ Action/Install Action, InstallerLG c4cd559. The only differences are icons for a
 
 ### <a name="util-misc-action-update"></a>Action · Update
 
-Action/Install Action, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/FileID.library (25392 bytes ----rwed); only in B System:Libs/Gui.Library (46948 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "Action.guide" in line 57.".
+Action/Install Action, InstallerLG ce697ad. The differences are the ones of the Expert cell, the same files the same way, with Commodore's log ending "COPYFILES: Couldn't copy file "Action.guide" in line 57." there too, and that cell is PASS by the user's decision (see its note): only in B System:Libs/FileID.library (25392 bytes ----rwed); only in B System:Libs/Gui.Library (46948 bytes ----rwed). Set aside from that cell: System:Prefs/.info only in A there, a file named .info that the Update base install left on both sides here (the .info rule, the user, 2026-12-14). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
 ### <a name="util-cdity-activity-novice"></a>Activity · Novice
 
