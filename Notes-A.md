@@ -6156,6 +6156,10 @@ SMail/install-smail, InstallerLG ce697ad. Both end alike with nothing installed.
 
 AmigaTNC_V1.3/Install_HD, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-amigatnc-update"></a>AmigaTNC · Update
+
+AmigaTNC_V1.3/Install_HD, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-misc-amigatncdevel-explorative"></a>AmigaTNCdevel · Explorative
 
 AmigaTNC/Install_HD, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
