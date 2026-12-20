@@ -256,6 +256,10 @@ InstallBOMB, InstallerLG d20775f. The only differences are icons for a (copyfile
 
 InstallBOMB, InstallerLG 6dcc600. Both end alike with nothing installed.
 
+### <a name="game-2play-bombv1_2-pretend"></a>BOMBv1_2 · Pretend
+
+InstallBOMB, InstallerLG f42facb. Both end alike with nothing installed.
+
 ### <a name="util-misc-bprefs1-31iso-novice"></a>BPrefs1.31ISO · Novice
 
 bprefs1.31iso/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "bprefs.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/bprefs.catalog (3522 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
