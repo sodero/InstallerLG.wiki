@@ -716,6 +716,10 @@ BeeBase/Install-BeeBase, InstallerLG ce697ad. Both end alike with nothing instal
 
 BeeBase/Install-BeeBase, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="util-boot-bekuna-update"></a>Bekuna · Update
+
+Bekuna213/INSTALL, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="util-wb-benchtrash-explorative"></a>BenchTrash · Explorative
 
 BenchTrash/Install_BenchTrash, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
