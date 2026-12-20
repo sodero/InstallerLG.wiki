@@ -692,6 +692,10 @@ Scalos-OPM/Install_OS3.5, InstallerLG 75ed5d2. Both end alike with nothing insta
 
 Scalos-OPM/Install_OS3.5, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpendrawerMUI" in line 59.".
 
+### <a name="util-wb-scalos-opm-expert"></a>Scalos-OPM · Expert
+
+Scalos-OPM/Install_OS3.5, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpendrawerMUI" in line 59.". The rig cancelled the request for volume "Scalos" in both runs.
+
 ### <a name="util-wb-scalos_informa-novice"></a>Scalos_Informa · Novice
 
 Scalos_Info/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Information.module" in line 57.".
