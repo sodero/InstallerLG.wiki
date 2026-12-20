@@ -1432,6 +1432,10 @@ Both stop at the same point and leave the same results (the same 2 files and dra
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:BurnIt/BurnIt.info (content 4218 -> 4214 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="burnit-v1-07-update"></a>BurnIt v1.07 · Update
+
+Install_BurnIt, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="burnit-v1-20-novice"></a>BurnIt v1.20 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:BurnIt/BurnIt.info (content 4218 -> 4214 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
