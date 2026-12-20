@@ -5090,6 +5090,10 @@ AZap/InstallAZap, InstallerLG d20775f. The only differences are icons for a (cop
 
 AZap/InstallAZap, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "/libs/reqtools.library20" in line 99.".
 
+### <a name="disk-moni-azap_v240-pretend"></a>AZap_v240 · Pretend
+
+AZap/InstallAZap, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="game-think-a_sweeper_1-05-novice"></a>A_Sweeper_1.05 · Novice
 
 A_SweepDir_1.05/A_Sweeper_Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "HD1:A_Sweeper" in line 60.".
