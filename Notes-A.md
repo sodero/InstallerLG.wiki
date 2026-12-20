@@ -6064,6 +6064,10 @@ Install_AmiWinUpd, InstallerLG ce697ad. Both end alike with nothing installed. C
 
 Install_AmiWinUpd, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "X11" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-x11-amiwin222d-pretend"></a>AmiWin222d · Pretend
+
+Install_AmiWin, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ENV:AMIWIN/AWOPTIONS" in line 155.".
+
 ### <a name="misc-x11-amiwin222rupd-novice"></a>AmiWin222rUpd · Novice
 
 Install_AmiWinUpd, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
