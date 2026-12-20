@@ -7550,6 +7550,10 @@ ADDemo/Install1/Install ADash, InstallerLG ce697ad. Both end alike and leave the
 
 ADDemo/Install1/Install ADash, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "Install1", volume "Install2" and volume "Install3" in both runs.
 
+### <a name="util-blank-adshdemo-pretend"></a>adshdemo · Pretend
+
+ADDemo/Install1/Install ADash, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "Install1", volume "Install2" and volume "Install3" in both runs.
+
 ### <a name="dev-misc-advlite20beta5-update"></a>advlite20BETA5 · Update
 
 AutodocViewerLite/Install, InstallerLG ce697ad. Both end alike with nothing installed.
