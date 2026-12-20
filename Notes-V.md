@@ -120,6 +120,10 @@ Install_Vertex, InstallerLG ce697ad. The only differences are icons for a (copyf
 
 Install_Vertex_Demo, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Vertex/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Vertex/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="gfx-3d-vertex2-0_demo-expert"></a>Vertex2.0_Demo · Expert
+
+Install_Vertex_Demo, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Vertex/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Vertex/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="video-toaster-v4-04-novice"></a>Video Toaster v4.04 · Novice
 
 Install_VT_4.04, InstallerLG 75ed5d2. Both end alike and leave the same results.
