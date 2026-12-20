@@ -8118,6 +8118,10 @@ amr_dt/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 amrss/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-www-amrss68k-pretend"></a>amrss68K · Pretend
+
+amrss/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-www-amrsslight68k-update"></a>amrssLight68K · Update
 
 amrss/Install, InstallerLG ce697ad. Both end alike with nothing installed.
