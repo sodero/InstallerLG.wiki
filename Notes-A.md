@@ -8500,6 +8500,10 @@ AutoRun3/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Autostart/Install_Autostart, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="disk-misc-autostart-pretend"></a>autostart · Pretend
+
+Autostart/Install_Autostart, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-arc-avalanche_de-update"></a>avalanche_de · Update
 
 Avalanche_DE/Installation_AOS3, InstallerLG ce697ad. Both end alike with nothing installed.
