@@ -6634,6 +6634,10 @@ animated/AnimatED.install, InstallerLG ce697ad. Both end alike with nothing inst
 
 antiword032b2/Antiword_Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="text-misc-antiword032b2-pretend"></a>Antiword032b2 · Pretend
+
+antiword032b2/Antiword_Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-blitz-antydresiarz0s-novice"></a>AntyDresiarz0s · Novice
 
 AntyDresiarz0/AD0/Instalacja, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AntyDresiarz0:MUZYKA" in line 27.".
