@@ -1704,6 +1704,10 @@ MsqlLib/install_script, InstallerLG d20775f. Both end alike and leave the same r
 
 MsqlLib/install_script, InstallerLG ddd9643. Both end alike and leave the same results. The rig cancelled the request for volume "include" in both runs.
 
+### <a name="util-sys-mu680x0libs-explorative"></a>Mu680x0Libs · Explorative
+
+Mu680x0Libs/Install/Install, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-misc-mumu10-novice"></a>MuMu10 · Novice
 
 MuMu/Install MuMu, InstallerLG d4ad6bc. Both end alike with nothing installed.
