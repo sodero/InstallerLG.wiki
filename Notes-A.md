@@ -8094,6 +8094,10 @@ AMIPopUp/INSTALL, InstallerLG d20775f. Both end alike and leave the same results
 
 AMIPopUp/INSTALL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PrepMail" in line 256.". The rig cancelled the request for volume "AmiTCP" in both runs.
 
+### <a name="comm-misc-ampop140-pretend"></a>ampop140 · Pretend
+
+AMIPopUp/INSTALL, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "AmiTCP" in both runs.
+
 ### <a name="util-dtype-amr_dt-os3-update"></a>amr_dt-os3 · Update
 
 amr_dt-os3/Install, InstallerLG ce697ad. Both end alike with nothing installed.
