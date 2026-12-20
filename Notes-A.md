@@ -3430,6 +3430,10 @@ OverCD_1200.install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 OverCD_1200.install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="art-department-professional-v2-0-5-update"></a>Art Department Professional v2.0.5 · Update
+
+Install-ADpro, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="art-department-professional-v2-2-0-novice"></a>Art Department Professional v2.2.0 · Novice
 
 Both stop at the same point and leave the same results (the script's drawer System:ADPro made in both): the patch script loops (while (NOT validDir)) around its drawer question for the installed ADPro, and leaves only when that drawer holds Loaders2 and Savers2; otherwise it shows a (message), which Novice does not show. At Novice the drawer question gives @default-dest, which (made empty by the script) holds neither, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
