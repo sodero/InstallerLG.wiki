@@ -216,6 +216,10 @@ BMCDDAPlayer/install, InstallerLG d20775f. Both finish (rc 0) but leave differen
 
 BMCDDAPlayer/install, InstallerLG 6dcc600. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-bmcdda_player-pretend"></a>BMCDDA_Player · Pretend
+
+BMCDDAPlayer/install, InstallerLG f42facb. Both end alike with nothing installed.
+
 ### <a name="util-blank-bogl-novice"></a>BOGL · Novice
 
 BOGL/BOGL.install, InstallerLG 0092bb1. Both end alike with nothing installed.
