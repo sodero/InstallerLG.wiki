@@ -1428,6 +1428,10 @@ ClipWizard-V1.1/Install-ClipWizard, InstallerLG d20775f. Both finish (rc 0) but 
 
 ClipWizard-V1.1/Install-ClipWizard, InstallerLG ce697ad. The differences are the ones of the Expert cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in A System:Prefs/Env-Archive/Matchfile (414 bytes ----rwed); only in B System:Prefs/Matchfile (414 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed); changed Work:ClipWizard.info (content 530 -> 534 bytes); only in A ENV:Matchfile (414 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-cdity-clipwiz-v1-1-update"></a>ClipWiz-V1.1 · Update
+
+ClipWizard-V1.1/Install-ClipWizard, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="util-cdity-clipper-average"></a>Clipper · Average
 
 InstallClipper, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
