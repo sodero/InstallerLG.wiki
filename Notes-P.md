@@ -1070,6 +1070,10 @@ PureBasic_UpdateV1.40/Install, InstallerLG de3896e. Both end alike with nothing 
 
 PureBasic_UpdateV1.40/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="dev-basic-purebasicu1-40-expert"></a>PureBasicU1.40 · Expert
+
+PureBasic_UpdateV1.40/Install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
+
 ### <a name="dev-basic-purebasicu1-43-novice"></a>PureBasicU1.43 · Novice
 
 PureBasic_Update1.43/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
