@@ -3922,6 +3922,10 @@ AbiWord-2.8.6r4/Install, InstallerLG c4cd559. Both end alike with nothing instal
 
 AbiWord-2.8.6r4/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="abiword-pretend"></a>abiword · Pretend
+
+AbiWord-2.8.6r4/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="ace_ftp-novice"></a>ace_ftp · Novice
 
 This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): ACE_FTP/prgs/astro/satpos/Install-SATPOS, ACE_FTP/prgs/misc/Cypher/Install-Cypher. The cell is PASS only when every one is PASS.
