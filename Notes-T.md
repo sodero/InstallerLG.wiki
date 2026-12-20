@@ -818,6 +818,10 @@ Tangram/Install, InstallerLG 0092bb1. Both end alike and leave the same results.
 
 Tangram/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TANGRAM:" in line 76.".
 
+### <a name="game-patch-tangramhd-expert"></a>tangramhd · Expert
+
+Tangram/Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TANGRAM:" in line 76.". The rig cancelled the request for volume "TANGRAM" in both runs.
+
 ### <a name="util-wb-taskba62-average"></a>taskba62 · Average
 
 TaskBar/install_TaskBar6, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info; System:WBStartup/.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed); only in A System:WBStartup/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
