@@ -1818,6 +1818,10 @@ ProPoint/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Co
 
 ProPoint/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.".
 
+### <a name="comm-bbs-ppoint29-expert"></a>ppoint29 · Expert
+
+ProPoint/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.". The rig cancelled the request for volume "Prometheus" in both runs.
+
 ### <a name="driver-net-prism2v2-novice"></a>prism2v2 · Novice
 
 prism2v2/Install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
