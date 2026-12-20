@@ -858,6 +858,10 @@ TeaMail/tea_install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 TeaMail/tea_install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="comm-bbs-teamail12pr-expert"></a>teamail12pr · Expert
+
+TeaMail/tea_install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "BBS" in both runs.
+
 ### <a name="comm-tcp-telser140-novice"></a>telser140 · Novice
 
 telser/telser_install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:bin" in line 151.".
