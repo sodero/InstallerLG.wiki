@@ -1812,6 +1812,10 @@ Install ASM-One V1.25, InstallerLG ddd9643. Both end alike with nothing installe
 
 Install ASM-One V1.25, InstallerLG 7128ffa. Both end alike with nothing installed.
 
+### <a name="asm-one-v1-25-pretend"></a>ASM-One v1.25 · Pretend
+
+Install ASM-One V1.25, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="asm-one-v1-29-novice"></a>ASM-One v1.29 · Novice
 
 Install ASM-One V1.29, InstallerLG de3896e. Both end alike with nothing installed.
