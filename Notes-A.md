@@ -3458,6 +3458,10 @@ Installation/AnCoS_Install, InstallerLG 236e30a. Both end alike with nothing ins
 
 Installation/AnCoS_Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="ancos-v1-0-pretend"></a>AnCoS v1.0 · Pretend
+
+Installation/AnCoS_Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="anim-workshop-v2-01-update"></a>Anim Workshop v2.01 · Update
 
 InstallAW, InstallerLG ce697ad. Both end alike with nothing installed.
