@@ -2502,6 +2502,10 @@ AmiCloud/Install-AmiCloud, InstallerLG 320b3f2. Both end alike with nothing inst
 
 AmiDevIDE/Install-AmiDevIDE, InstallerLG 1477f4b. Both end alike with nothing installed.
 
+### <a name="dev-misc-amidevide-pretend"></a>AmiDevIDE · Pretend
+
+AmiDevIDE/Install-AmiDevIDE, InstallerLG 320b3f2. Both end alike with nothing installed.
+
 ### <a name="amidevide-os3-0-5-update"></a>AmiDevIDE.OS3.0.5 · Update
 
 AmiDevIDE/Install-AmiDevIDE, InstallerLG 1477f4b. Both end alike with nothing installed.
