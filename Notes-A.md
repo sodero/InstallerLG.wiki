@@ -2510,6 +2510,10 @@ AmiDevIDE/Install-AmiDevIDE, InstallerLG 320b3f2. Both end alike with nothing in
 
 AmiDevIDE/Install-AmiDevIDE, InstallerLG 1477f4b. Both end alike with nothing installed.
 
+### <a name="amidevide-os3-0-5-pretend"></a>AmiDevIDE.OS3.0.5 · Pretend
+
+AmiDevIDE/Install-AmiDevIDE, InstallerLG 320b3f2. Both end alike with nothing installed.
+
 ### <a name="comm-net-amidrop-update"></a>AmiDrop · Update
 
 AmiDrop/Install-AmiDrop, InstallerLG 1477f4b. Both end alike with nothing installed.
