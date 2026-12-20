@@ -2326,6 +2326,10 @@ Install Ami-Back, InstallerLG 1477f4b. Commodore's Installer ran the script with
 
 AmiAirPrint/Install-AmiAirPrint, InstallerLG c4cd559. Both end alike with nothing installed.
 
+### <a name="driver-print-amiairprint-pretend"></a>AmiAirPrint · Pretend
+
+AmiAirPrint/Install-AmiAirPrint, InstallerLG 1477f4b. Both end alike with nothing installed.
+
 ### <a name="driver-print-amiairprintitacat-update"></a>AmiAirPrintItaCat · Update
 
 AmiAirPrintItaCat/Install_AmiAirPrintItaCat, InstallerLG c4cd559. Both end alike with nothing installed.
