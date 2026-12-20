@@ -2698,6 +2698,10 @@ AmiOwnCloud/Install-AmiOwnCloud, InstallerLG d20775f. Both Installers stop at th
 
 AmiOwnCloud/Install-AmiOwnCloud, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="comm-net-amiowncloud-pretend"></a>AmiOwnCloud · Pretend
+
+AmiOwnCloud/Install-AmiOwnCloud, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amiowncloud-os3-0-10-novice"></a>AmiOwnCloud.OS3.0.10 · Novice
 
 AmiOwnCloud/Install-AmiOwnCloud, InstallerLG 7373e1d. Both stop at the same point: the script starts the package's settings program, whose window waits for its user, and both time out there with the same files on disk (6 changes, no difference). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
