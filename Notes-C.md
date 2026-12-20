@@ -372,6 +372,10 @@ CDproV3.5/Install_English, InstallerLG 1cb8f13. Both end alike with nothing inst
 
 CDproV3.5/Install_English, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="text-edit-ced_html-pretend"></a>CED_HTML · Pretend
+
+CED_HTML/install.script, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="game-data-cfnc-novice"></a>CFNC · Novice
 
 CFNC/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
