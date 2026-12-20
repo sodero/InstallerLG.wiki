@@ -1216,6 +1216,10 @@ HDInstall, InstallerLG d20775f. Both finish (rc 0) but leave different results (
 
 HDInstall, InstallerLG ddd9643. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in A System:C/.info (2811 bytes ----rwed); only in B Work:Megalosound/Bonus/.info (35 bytes ----rwed); only in B Work:Megalosound/Extras/.info (30 bytes ----rwed); only in B Work:Megalosound/Samples/.info (26 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="megalosound-v1-39-explorative"></a>MegaloSound v1.39 · Explorative
+
+HDInstall, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:.info (2811 bytes ----rwed); only in B Work:Explore Dir.info (2811 bytes ----rwed); changed Work:Explore Dir/.info (content 2811 -> 26 bytes).
+
 ### <a name="util-arc-menu-lzx_lha-average"></a>Menu-Lzx_Lha · Average
 
 Menu-LZX&LHA/Install_Menu-LZX&LHA, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
