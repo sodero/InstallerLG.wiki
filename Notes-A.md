@@ -2438,6 +2438,10 @@ HDInstall, InstallerLG d052ecd. Commodore's Installer ran the script with line 1
 
 Install-AmiBlocks-Free, InstallerLG 1477f4b. Both end alike with nothing installed.
 
+### <a name="dev-c-amiblocks-amicc23-free-pretend"></a>AmiBlocks-AmiCC23-free · Pretend
+
+Install-AmiBlocks-Free, InstallerLG d052ecd. Both end alike with nothing installed.
+
 ### <a name="driver-print-amicanprint-novice"></a>AmiCanPrint · Novice
 
 AmiCanPrint/Install-AmiCanPrint, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
