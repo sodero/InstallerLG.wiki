@@ -144,6 +144,10 @@ BBase13a_060pch/Update_eng, InstallerLG 1ba562e. Both end alike with nothing ins
 
 BExchange12/Install_English, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-cdity-bexchange12-pretend"></a>BExchange12 · Pretend
+
+BExchange12/Install_English, InstallerLG bef8358. Both end alike with nothing installed.
+
 ### <a name="util-misc-bflocalizer-novice"></a>BFLocalizer · Novice
 
 BFLocalizer/Examples/Bridgeboard/Suomi/PCPrefs_patch, InstallerLG 75ed5d2. Both end alike with nothing installed.
