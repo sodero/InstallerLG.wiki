@@ -484,6 +484,10 @@ vbcc_target_ppc-amigaos/Install, InstallerLG 43e727d. Both end alike with nothin
 
 vbcc_target_ppc-amigaos/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="vbcc_libs-expert"></a>vbcc_libs · Expert
+
+vbcc_target_ppc-amigaos/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-c-vbcc_target_m68k-amiga-novice"></a>vbcc_target_m68k-amiga · Novice
 
 vbcc_target_m68k-amigaos/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
