@@ -36,6 +36,10 @@ VoiceShell/Final/Install, InstallerLG 0092bb1. Both end alike and leave the same
 
 Boards/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Boards.doc" in line 59.".
 
+### <a name="comm-cnet-tboards20-expert"></a>TBoards20 · Expert
+
+Boards/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Boards.doc" in line 59.". The rig cancelled the request for volume "PFiles" in both runs.
+
 ### <a name="comm-cnet-tboards20f-novice"></a>TBoards20f · Novice
 
 Boards/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Boards.doc" in line 59.".
