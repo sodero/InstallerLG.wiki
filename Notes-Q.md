@@ -60,6 +60,10 @@ Quake_FIN/Asenna, InstallerLG d20775f. Both end alike with nothing installed. Co
 
 Hard Drive Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="quarterback-v5-04-expert"></a>Quarterback v5.04 · Expert
+
+Hard Drive Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="quarterback-v6-0-average"></a>Quarterback v6.0 · Average
 
 Hard Drive Install, InstallerLG d20775f. Both end alike with nothing installed.
