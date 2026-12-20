@@ -5274,6 +5274,10 @@ AR.Install, InstallerLG d20775f. Both Installers stop at the same point and leav
 
 AfA_OS/Install_AfA_OS, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="misc-os-afaos4-8-pretend"></a>AfAOS4.8 · Pretend
+
+AfA_OS/Install_AfA_OS, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="text-misc-afrikaans-novice"></a>Afrikaans · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
