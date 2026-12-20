@@ -1624,6 +1624,10 @@ Install-FMQWK, InstallerLG c1dbe55. Both end alike with nothing installed.
 
 Install-FMQWK, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "bbs:extras/fmqwk" in line 18.".
 
+### <a name="comm-bbs-fmqwk20-explorative"></a>fmqwk20 · Explorative
+
+Install-FMQWK, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:Explore Dir/fmqwk.ansi (484 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "fmqwk" in line 70.".
+
 ### <a name="comm-bbs-fmt12-novice"></a>fmt12 · Novice
 
 mULTI-tOP/mULTI-tOP.install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 18: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
