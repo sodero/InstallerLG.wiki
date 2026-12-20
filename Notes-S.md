@@ -1628,6 +1628,10 @@ superplay-lib/Install_Libs.script, InstallerLG 0092bb1. Both end alike with noth
 
 superplay-lib/Install_Libs.script, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
 
+### <a name="mus-play-superplaylib31-expert"></a>SuperPlayLib31 · Expert
+
+superplay-lib/Install_Libs.script, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
+
 ### <a name="surf-squirrel-interface-2-01-novice"></a>Surf Squirrel Interface 2.01 · Novice
 
 Surf-Install, InstallerLG 75ed5d2. Both stop at the same point and leave the same results (the same 152 files and drawers, alike in both): after its copies the script starts the package's CD device preferences program, whose window waits for Save or Cancel, which the rig leaves alone, until the rig's timeout (200 s). Counted as PASS: both stop at the same point (the user, 2026-12-10).
