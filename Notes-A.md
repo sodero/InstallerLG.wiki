@@ -7530,6 +7530,10 @@ advlite20b117/Install, InstallerLG ce697ad. Both end alike with nothing installe
 
 advlite20beta7/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-misc-advlite20b8-update"></a>advlite20b8 · Update
+
+advlite20beta8/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="driver-audio-ahiusr_4-18-average"></a>ahiusr_4.18 · Average
 
 AHI/Install AHI, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
