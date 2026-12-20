@@ -7118,6 +7118,10 @@ AssignZItaCat/Install_AssignZItaCat, InstallerLG ce697ad. Both end alike with no
 
 AssignZItaCat/Install_AssignZItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-cdity-assignz-pretend"></a>AssignZ · Pretend
+
+AssignZ/Install-AssignZ, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-misc-assignerpro05-explorative"></a>AssignerPro05 · Explorative
 
 AssignerPro/Instalar, InstallerLG 320b3f2. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
