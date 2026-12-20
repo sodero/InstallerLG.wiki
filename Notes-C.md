@@ -496,6 +496,10 @@ CManager/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
 CManager/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CManager" in line 117.".
 
+### <a name="comm-misc-cmanager_old-update"></a>CManager_OLD · Update
+
+CManager/Install, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CManager" in line 117.".
+
 ### <a name="dev-c-cprfix-novice"></a>CPRFiX · Novice
 
 CPRFiX/Install_CPRFiX, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
