@@ -5780,6 +5780,10 @@ AmiPhone/Install_AmiPhone, InstallerLG ce697ad. Both end alike with nothing inst
 
 AmiPodder/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-misc-amipodder-pretend"></a>AmiPodder · Pretend
+
+AmiPodder/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-misc-amireadmegen-update"></a>AmiReadMeGen · Update
 
 InstallProgram, InstallerLG ce697ad. Both end alike with nothing installed.
