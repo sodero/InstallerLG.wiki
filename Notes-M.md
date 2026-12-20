@@ -1520,6 +1520,10 @@ ModePro/InstallModePro, InstallerLG 4655a72. The only differences are icons for 
 
 MM Hard Disk Install. Nothing to compare at Novice. Commodore's Installer 43.3 rejects the script as it reads it (a (prompt) given to (working): "parameter outside of statement"), so it installs nothing at any level. InstallerLG accepts it, but at Novice the script can't finish: it loops until the install drawer is confirmed, and its confirming questions have no 'yes' default and aren't shown at Novice, so they always answer no (the test machine, 2026-12-12). N/A at Novice (the user's decision, 2026-12-12); at Average and Expert the questions are shown.
 
+### <a name="biz-misc-money101b-explorative"></a>Money101b · Explorative
+
+money97-101/install.script, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-wb-monitorkiller-expert"></a>Monitorkiller · Expert
 
 MonitorKiller/MonitorKiller-Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
