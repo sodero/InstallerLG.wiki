@@ -1456,6 +1456,10 @@ DisplayBeep/Install/Install_DisplayBeep, InstallerLG ce697ad. The script copies 
 
 Install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: it sets @default-dest to "" and repeats (askdir (default @default-dest)) while the answer is "", so every Proceed gives "" and the question comes back (seven times on each side). Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
 
+### <a name="distant-suns-v4-2-explorative"></a>Distant Suns v4.2 · Explorative
+
+Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="distant-suns-v5-0-average"></a>Distant Suns v5.0 · Average
 
 Install DS 5.0, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
