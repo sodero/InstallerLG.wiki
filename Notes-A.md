@@ -6244,6 +6244,10 @@ AmigaTrainer_v23/Installer-Skript, InstallerLG 1477f4b. Both end alike with noth
 
 AmigaTrainer_v23/Installer-Skript, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="misc-edu-amigatrainer23-pretend"></a>AmigaTrainer23 · Pretend
+
+AmigaTrainer_v23/Installer-Skript, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="misc-edu-amigaworld520-update"></a>AmigaWorld520 · Update
 
 AmigaWorld/InstallHD, InstallerLG ce697ad. Both end alike with nothing installed.
