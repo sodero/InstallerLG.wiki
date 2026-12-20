@@ -4242,6 +4242,10 @@ AOS-NetSurf-Icon/Install-Theme, InstallerLG ce697ad. Both end alike with nothing
 
 Apartee/Install, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-irc-apartee-0-8-1-update"></a>apartee-0.8.1 · Update
+
+Apartee/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-dir-arbor-novice"></a>arbor · Novice
 
 arbor/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
