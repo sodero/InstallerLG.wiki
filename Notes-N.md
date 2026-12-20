@@ -328,6 +328,10 @@ NetSurf/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 NetSurf/Install, InstallerLG 236e30a. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="netsurf_38-explorative"></a>netsurf_38 · Explorative
+
+NetSurf/Install, InstallerLG 91b22c0. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-www-netsurf_os3-novice"></a>netsurf_os3 · Novice
 
 NetSurf/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
