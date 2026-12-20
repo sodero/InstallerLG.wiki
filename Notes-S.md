@@ -804,6 +804,10 @@ scriptfile301/Install.english, InstallerLG d20775f. The only differences are ico
 
 scriptfile301/Install.english, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:Prefs/Env-Archive/.info; ENV:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in B System:Prefs/Env-Archive.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed); only in A ENV:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-misc-scriptmaker20-expert"></a>ScriptMaker20 · Expert
+
+ScriptMaker/InstallScriptMaker, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="morphos-storage-net-id-1715242-average"></a>SDL 2 · Average
 
 Fixed failure (getversion).
