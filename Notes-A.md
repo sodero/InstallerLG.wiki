@@ -4962,6 +4962,10 @@ AWEBmailtoYAM/Install, InstallerLG ce697ad. Both end alike with nothing installe
 
 AWNP/Install-AWNPipe, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-misc-awnp_2-54-pretend"></a>AWNP_2-54 · Pretend
+
+AWNP/Install-AWNPipe, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-www-aweb2miami-novice"></a>AWeb2Miami · Novice
 
 Install-Aweb2Miami, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
