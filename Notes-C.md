@@ -68,6 +68,10 @@ Installeer-Nederlands, InstallerLG 3705439. Both end alike with nothing installe
 
 Installeer-Nederlands, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 121.".
 
+### <a name="util-wb-ca_nederlands-explorative"></a>CA_Nederlands · Explorative
+
+Installeer-Nederlands, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 121.".
+
 ### <a name="biz-dbase-cbadress200e-novice"></a>CBAdress200E · Novice
 
 CBAdressEinstall/InstallCBAdress, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 3: (set @user-level 0) -> (user 0); line 9: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "CBSoft:" in line 38.".
