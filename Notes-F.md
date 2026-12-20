@@ -1626,7 +1626,7 @@ Install-FMQWK, InstallerLG d20775f. Both end alike with nothing installed. Commo
 
 ### <a name="comm-bbs-fmqwk20-explorative"></a>fmqwk20 · Explorative
 
-Install-FMQWK, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:Explore Dir/fmqwk.ansi (484 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "fmqwk" in line 70.".
+Install-FMQWK, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:Explore Dir/fmqwk.ansi (484 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "fmqwk" in line 70.". Cause: the seed gave the doors and text drawers as Work:Explore Dir, so line 70's (copyfiles (source "text") (all)) copies the text files fmqwk and fmqwk.ansi into the drawer that already holds the drawer fmqwk (made at line 18). The file fmqwk cannot be written over that drawer: Commodore's Installer 44.10 stops with "Couldn't copy file", InstallerLG stops at the same (copyfiles) with "Could not write to file" (its screen); neither installs the rest. Commodore's copied fmqwk.ansi before reaching fmqwk, InstallerLG reached fmqwk first: which files are copied first depends on the order the drawer is read in. Counted as PASS: both stop at the same point (the user, 2026-12-13) (issue #119).
 
 ### <a name="comm-bbs-fmt12-novice"></a>fmt12 · Novice
 
