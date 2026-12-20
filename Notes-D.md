@@ -1276,6 +1276,10 @@ Installation, InstallerLG 3705439. Both end alike with nothing installed.
 
 Installation, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DigitalImage_Demo:bin" in line 68.".
 
+### <a name="gfx-edit-digitalimaged-explorative"></a>DigitalImageD · Explorative
+
+Installation, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DigitalImage_Demo:bin" in line 68.". The rig cancelled the request for volume "DigitalImage_Demo" in both runs.
+
 ### <a name="util-dir-dir2html1-1pl-novice"></a>Dir2HTML1.1PL · Novice
 
 dir2html1.1pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "dir2html.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/dir2html.catalog (2422 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
