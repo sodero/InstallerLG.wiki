@@ -2090,6 +2090,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 AWeb_APL_MOS/Install, InstallerLG c4cd559. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): System:Fonts/courier.font (content 1824 -> 1824 bytes; known: the same font sizes in another order); System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); System:Fonts/times.font (content 1824 -> 1824 bytes; known: the same font sizes in another order).
 
+### <a name="comm-www-aweb_apl34_full_mos-pretend"></a>AWeb_APL34_full_MOS · Pretend
+
+AWeb_APL_MOS/Install, InstallerLG 1477f4b. Both end alike with nothing installed.
+
 ### <a name="game-board-abacus_fr-update"></a>Abacus_FR · Update
 
 Abacus_FR/Install_Catalog, InstallerLG c4cd559. Both end alike with nothing installed.
