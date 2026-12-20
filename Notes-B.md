@@ -1228,6 +1228,10 @@ install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 BootScreen/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-boot-bootscreen22-pretend"></a>BootScreen22 · Pretend
+
+BootScreen/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="bootute-v2-4-update"></a>BootUte v2.4 · Update
 
 Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
