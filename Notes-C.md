@@ -764,6 +764,10 @@ CallMan/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 CallMan/Install, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "CallMan" in line 260.".
 
+### <a name="comm-misc-callman13_loc-pretend"></a>CallMan13_Loc · Pretend
+
+CallMan/Install, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "CallMan" in line 260.".
+
 ### <a name="camouflage-v1-03-basic-update"></a>Camouflage v1.03 Basic · Update
 
 installdemo, InstallerLG 4655a72. Both end alike with nothing installed.
