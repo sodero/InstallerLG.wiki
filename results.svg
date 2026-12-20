@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-20 10:53</title>
-<desc id="d">Novice: 4,788 PASS, 0 FAIL, 17 N/A, 262 Unknown. Average: 4,524 PASS, 0 FAIL, 15 N/A, 528 Unknown. Expert: 3,527 PASS, 6 FAIL, 15 N/A, 1,519 Unknown. Explorative: 1,248 PASS, 8 FAIL, 0 N/A, 3,811 Unknown. Update: 397 PASS, 2 FAIL, 0 N/A, 4,668 Unknown. Pretend: 415 PASS, 5 FAIL, 0 N/A, 4,647 Unknown. 336 tests/h (up from 276), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-20 10:52.</desc>
+<desc id="d">Novice: 4,788 PASS, 0 FAIL, 17 N/A, 262 Unknown. Average: 4,524 PASS, 0 FAIL, 15 N/A, 528 Unknown. Expert: 3,527 PASS, 6 FAIL, 15 N/A, 1,519 Unknown. Explorative: 1,249 PASS, 8 FAIL, 0 N/A, 3,810 Unknown. Update: 397 PASS, 2 FAIL, 0 N/A, 4,668 Unknown. Pretend: 415 PASS, 5 FAIL, 0 N/A, 4,647 Unknown. 336 tests/h (up from 275), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-20 10:52.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -76,10 +76,10 @@
 <rect x="197.1" y="252" width="2.0" height="28" rx="1.0" class="FAIL"/>
 <rect x="201.1" y="252" width="239.9" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="209.1" y="270.5" font-size="12" font-weight="600" class="num on-UNKNOWN">75%</text>
-<text x="520" y="270.5" font-size="13" text-anchor="end" class="num ink">1,248</text>
+<text x="520" y="270.5" font-size="13" text-anchor="end" class="num ink">1,249</text>
 <text x="593" y="270.5" font-size="13" text-anchor="end" class="num ink">8</text>
 <text x="663" y="270.5" font-size="13" text-anchor="end" class="num ink2">0</text>
-<text x="760" y="270.5" font-size="13" text-anchor="end" class="num ink">3,811</text>
+<text x="760" y="270.5" font-size="13" text-anchor="end" class="num ink">3,810</text>
 <text x="20" y="314.5" font-size="13" class="ink">Update</text>
 <rect x="116.0" y="296" width="25.2" height="28" rx="4.0" class="PASS"/>
 <rect x="143.2" y="296" width="2.0" height="28" rx="1.0" class="FAIL"/>
