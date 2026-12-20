@@ -5660,6 +5660,10 @@ AmiExec/Install, InstallerLG ce697ad. The only differences are icons for a (copy
 
 AmiFTPItaCat/Install_AmiFTPItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-tcp-amiftpitacat-pretend"></a>AmiFTPItaCat · Pretend
+
+AmiFTPItaCat/Install_AmiFTPItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-amiftp-novice"></a>AmiFTP · Novice
 
 AmiFTP/Install_AmiFTP, InstallerLG 5f12afb. Both end alike and leave the same results.
