@@ -1756,6 +1756,10 @@ BibCard/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 bin2tap/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="misc-emu-bin2tap-i386-aros-pretend"></a>bin2tap.i386-aros · Pretend
+
+bin2tap/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="misc-emu-bin2tap_os4-update"></a>bin2tap_OS4 · Update
 
 bin2tap/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
