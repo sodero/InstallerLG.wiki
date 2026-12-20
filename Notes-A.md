@@ -2122,6 +2122,10 @@ Install AlphaSound, InstallerLG d20775f. Both end alike with nothing installed. 
 
 The run's script, InstallerLG ddd9643, with the seed's answers. Commodore's Installer 44.10 stops early, at the script's (set) of an @ variable without a value, which it refuses ("Can't change type of an '@' symbol"), before anything is installed. InstallerLG has no such check and goes on: only in B is the program's drawers in Work:, 3 entries. The same cause as the Novice cell. PASS under the rule for a script that changes the type of an @ variable, which Commodore's Installer refuses (the user, 2026-12-12; for Explorative rows, 2026-12-19, issue #134).
 
+### <a name="alpha-sound-v1-1-update"></a>Alpha Sound v1.1 · Update
+
+Install AlphaSound, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 29.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="ami-back-plus-tools-average"></a>Ami-Back Plus Tools · Average
 
 Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
