@@ -8640,6 +8640,10 @@ awebjfif68030/Install, InstallerLG d20775f. Both end alike with nothing installe
 
 awebjfif68030/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "AWeb3" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-www-awebjfif68030-update"></a>awebjfif68030 · Update
+
+awebjfif68030/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "AWeb3" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-www-awebjfif68040-novice"></a>awebjfif68040 · Novice
 
 awebjfif68040/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
