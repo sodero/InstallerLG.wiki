@@ -944,6 +944,10 @@ BlueInstall/Install, InstallerLG 3705439. Both finish (rc 0) but leave different
 
 BlueInstall/Install, InstallerLG d20775f. The script copies into System:Locale/Catalogs/ÃeÓtina, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "BlueInstall.catalog" in line 64.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/ÃeÓtina (dir ----rwed); only in B System:Locale/Catalogs/ÃeÓtina/BlueInstall.catalog (1286 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-wb-binstall-explorative"></a>binstall · Explorative
+
+BlueInstall/Install, InstallerLG ce697ad. The script copies into System:Locale/Catalogs/çeský, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "BlueInstall.catalog" in line 66.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/çeský (dir ----rwed); only in B System:Locale/Catalogs/çeský/BlueInstall.catalog (1284 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="comm-tcp-bitskim-novice"></a>bitskim · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Prefs/Env-Archive/BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:BitSkim/BitSkim.prefs.info (content 1557 -> 1553 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
