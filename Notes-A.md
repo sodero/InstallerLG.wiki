@@ -2334,6 +2334,10 @@ AmiAirPrint/Install-AmiAirPrint, InstallerLG 1477f4b. Both end alike with nothin
 
 AmiAirPrintItaCat/Install_AmiAirPrintItaCat, InstallerLG c4cd559. Both end alike with nothing installed.
 
+### <a name="driver-print-amiairprintitacat-pretend"></a>AmiAirPrintItaCat · Pretend
+
+AmiAirPrintItaCat/Install_AmiAirPrintItaCat, InstallerLG 1477f4b. Both end alike with nothing installed.
+
 ### <a name="amiatlas-pro-germany-special-novice"></a>AmiAtlas Pro - Germany Special · Novice
 
 HDInstall, InstallerLG de3896e. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
