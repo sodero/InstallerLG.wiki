@@ -8074,6 +8074,10 @@ AMIS_HTML/Install, InstallerLG ce697ad. Both end alike with nothing installed. C
 
 AmiSoundED/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="mus-edit-amisounded-pretend"></a>amisounded · Pretend
+
+AmiSoundED/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-misc-ampop140-novice"></a>ampop140 · Novice
 
 AMIPopUp/INSTALL, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PrepMail" in line 256.".
