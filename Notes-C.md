@@ -1732,6 +1732,10 @@ cgxv3_install, InstallerLG 3705439. Commodore's Installer ran the script with li
 
 cgxv3_install, InstallerLG d20775f. Commodore's Installer ran the script with line 30: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="driver-video-cybervisionppc_install-explorative"></a>CyberVisionPPC_install · Explorative
+
+cgxv3_install, InstallerLG ce697ad. Commodore's Installer ran the script with line 30: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="driver-video-cybergraphx_4-3r3_grex-novice"></a>CybergraphX_4.3r3_GRex · Novice
 
 Both stop at the same point with nothing installed. The update asks for the CyberGraphX V4 CD with (askdisk), which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press (Skip would go past a request 43.3 has no way past). Both wait there until the run times out (100 s).
