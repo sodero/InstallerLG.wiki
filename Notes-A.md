@@ -8282,6 +8282,10 @@ APlayer/HDInstall, InstallerLG ce697ad. Both end alike with nothing installed.
 
 APurify/APurify-Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-debug-apurify_v1-5-pretend"></a>apurify_v1.5 · Pretend
+
+APurify/APurify-Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="game-wb-arcanoid26-27-novice"></a>arcanoid26-27 · Novice
 
 MAPatch26-%3e27/Patch.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
