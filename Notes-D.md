@@ -1604,6 +1604,10 @@ Install_DosControl, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:DosControl.info (content 661 -> 661 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="doscontrol-v6-0m-explorative"></a>DosControl v6.0m · Explorative
+
+Install_DosControl, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-dir-doscontrol60-novice"></a>DosControl60 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:DosControl.info (content 661 -> 661 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
