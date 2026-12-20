@@ -3366,6 +3366,10 @@ HDInstall, InstallerLG 236e30a. Commodore's Installer ran the script with line 1
 
 HDInstall, InstallerLG ce697ad. Commodore's Installer ran the script with line 15: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="amigakonto-2-2-pretend"></a>AmigaKonto 2.2 · Pretend
+
+HDInstall, InstallerLG ce697ad. Commodore's Installer ran the script with line 15: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="gfx-edit-amigapetmate0-8-3-update"></a>AmigaPetMate0.8.3 · Update
 
 PetMate/Install, InstallerLG ce697ad. Both end alike with nothing installed.
