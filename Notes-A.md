@@ -5386,6 +5386,10 @@ Install_AmFinger, InstallerLG d20775f. Both end alike with nothing installed. Co
 
 Install_AmFinger, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 178.".
 
+### <a name="mus-misc-amtaged-update"></a>AmTagEd · Update
+
+AmTagEd/Install_AmTagEd, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-term-amterm11-novice"></a>AmTerm11 · Novice
 
 AmTerm/Install_AmTerm, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 210.".
