@@ -5708,6 +5708,10 @@ AmiMUD/Install_AmiMUD, InstallerLG ce697ad. Both end alike with nothing installe
 
 AmiPCBItaCat/Install_AmiPCBItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="misc-sci-amipcbitacat-pretend"></a>AmiPCBItaCat · Pretend
+
+AmiPCBItaCat/Install_AmiPCBItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="disk-bakup-amipc_1_26-novice"></a>AmiPC_1_26 · Novice
 
 AmiPC_BiBack_v1.26_DEMO/Version 68020+/Install_68020+, InstallerLG 75ed5d2. Both end alike with nothing installed.
