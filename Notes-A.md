@@ -4776,6 +4776,10 @@ ArtStudioPatch/Install_ArtStudio, InstallerLG d20775f. Both end alike with nothi
 
 ArtStudioPatch/Install_ArtStudio, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:ArtStudio" in line 68.".
 
+### <a name="gfx-misc-artstudioupd-explorative"></a>ArtStudioUpd · Explorative
+
+ArtStudioPatch/Install_ArtStudio, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:ArtStudio" in line 68.". The rig cancelled the request for volume "ArtStudioCD" in Commodore's run; for volume "ArtStudioCD" and volume "ArtStudio" in InstallerLG's run.
+
 ### <a name="util-wb-assignlist-novice"></a>AssignList · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:WBStartup/AssignList.info (content 1759 -> 1759 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
