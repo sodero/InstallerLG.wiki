@@ -304,6 +304,10 @@ BootX5.23b/Installer.script, InstallerLG d20775f. The only differences are icons
 
 BootX5.23b/Installer.script, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BootX" in line 93.".
 
+### <a name="util-virus-bx5-23b-update"></a>BX5.23b · Update
+
+BootX5.23b/Installer.script, InstallerLG 1ba562e. The script copies into Work:Utilities, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "BootX" in line 93.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Utilities (dir ----rwed); only in B Work:Utilities.info (2811 bytes ----rwed); only in B Work:Utilities/BootX (79912 bytes ----rwed); only in B Work:Utilities/BootX.Alarm (6450 bytes ----rwed); only in B Work:Utilities/BootX.Alarm.info (372 bytes ----rwed); only in B Work:Utilities/BootX.BBLib (3188 bytes ----rwed); only in B Work:Utilities/BootX.BBLib.info (712 bytes ----rwed); only in B Work:Utilities/BootX.Brain (32868 bytes ----rwed); only in B Work:Utilities/BootX.Brain.info (712 bytes ----rwed); only in B Work:Utilities/BootX.doc (92806 bytes ----rwed); and 6 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="dev-misc-backbone2_main-explorative"></a>Backbone2_main · Explorative
 
 Backbone_Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Backbone" in line 34.".
