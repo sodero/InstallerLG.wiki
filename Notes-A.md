@@ -7574,6 +7574,10 @@ advlite20b117/Install, InstallerLG ce697ad. Both end alike with nothing installe
 
 advlite20beta7/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-misc-advlite20b7-pretend"></a>advlite20b7 · Pretend
+
+advlite20beta7/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-misc-advlite20b8-update"></a>advlite20b8 · Update
 
 advlite20beta8/Install, InstallerLG ce697ad. Both end alike with nothing installed.
