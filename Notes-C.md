@@ -60,6 +60,10 @@ ClassAction/CA_3.5_(MUI)/Installa-Italiano, InstallerLG d20775f. Both end alike 
 
 ClassAction/CA_3.5_(MUI)/Installa-Italiano, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 124.".
 
+### <a name="util-wb-ca_italian-update"></a>CA_Italian · Update
+
+ClassAction/CA_3.5_(MUI)/Installa-Italiano, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 124.".
+
 ### <a name="util-wb-ca_nederlands-novice"></a>CA_Nederlands · Novice
 
 Installeer-Nederlands, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 121.".
