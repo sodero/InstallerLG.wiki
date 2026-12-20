@@ -752,6 +752,10 @@ pch565/Opus_Patch562-565, InstallerLG 3705439. Both end alike with nothing insta
 
 pch565/Opus_Patch562-565, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 136.".
 
+### <a name="util-dopus-dopuspatch6265-explorative"></a>DOpusPatch6265 · Explorative
+
+pch565/Opus_Patch562-565, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 136.". The rig cancelled the request for volume "DOpus5" in both runs.
+
 ### <a name="util-dopus-dopuspatch6566-novice"></a>DOpusPatch6566 · Novice
 
 PCH566/Opus_Patch565-566, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 145.".
