@@ -808,6 +808,10 @@ Istar/Install_Istar, InstallerLG 75ed5d2. Both finish (rc 0) but leave different
 
 Istar/Install_Istar, InstallerLG d108431. Commodore's Installer 44.10 stops at line 52, "CONFIRM: Integer or string argument expected": the first (copyfiles), of the program, ends with (confirm expert), and the script never sets a variable named expert (it means the user level). InstallerLG goes on, so only in B are Libs:iff.library, the assigns in S:user-startup and the rest of Work:Istar (86 lines in all, the same list, sizes included, as in the Novice run 20261214-120636/-120731). The same differences as at Novice, which the user counted as PASS (an unset variable where Commodore's Installer wants a value, 2026-12-14). PASS under the rule that carries such a result to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="dev-misc-istar-explorative"></a>Istar · Explorative
+
+Istar/Install_Istar, InstallerLG 1cb8f13. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 52.": line 52 has (confirm expert), and expert is a variable the script never sets. Commodore's Installer 44.10 stops there; InstallerLG takes it as empty and installs (only in B System:Explore/Istar/_svl.html (194 bytes ----rwed); only in B System:Explore/Istar/Docs (dir ----rwed); only in B System:Explore/Istar/Docs.info (2811 bytes ----rwed); only in B System:Explore/Istar/Docs/bugs.html (27571 bytes ----rwed); only in B System:Explore/Istar/Docs/driving.html (31052 bytes ----rwed); only in B System:Explore/Istar/Docs/dyndocs.html (7180 bytes ----rwed); only in B System:Explore/Istar/Docs/history.html (48927 bytes ----rwed); only in B System:Explore/Istar/Docs/index.html (5519 bytes ----rwed); only in B System:Explore/Istar/Docs/inference.html (32442 bytes ----rwed); only in B System:Explore/Istar/Docs/kbs.html (8665 bytes ----rwed); and 76 more). PASS under the unset-variable rule (the user, 2026-12-08, 12 and 13; issue #111).
+
 ### <a name="driver-other-i2chost-novice"></a>i2cHost · Novice
 
 i2cHost/Install, InstallerLG de3896e. Both end alike with nothing installed.
