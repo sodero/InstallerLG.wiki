@@ -5908,6 +5908,10 @@ AmiSuperLotto/Install, InstallerLG d20775f. Both end alike with nothing installe
 
 AmiSuperLotto/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmiSuperLotto" in line 91.".
 
+### <a name="misc-misc-amisuperlotto-pretend"></a>AmiSuperLotto · Pretend
+
+AmiSuperLotto/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-amitalk155-novice"></a>AmiTALK155 · Novice
 
 AmiTALK/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "talk" in line 29.".
