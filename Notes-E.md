@@ -1168,6 +1168,10 @@ elCID/Install_elCID, InstallerLG d108431. The one difference: only in B Work:elC
 
 elCID/Install_elCID, InstallerLG d20775f. The one difference: only in B Work:elCID/Libs/elcid.library (15948 bytes). (copylib) at line 901 copies elcid.library, which has no version string, only a RomTag (version 2) at byte 14444; whether Commodore's Installer 44.10 copies it depends on where the library lands in memory, the cause of the Novice PASS (the user's decision, 2026-12-09). After its last Proceed the Amiga resets (at Average FS-UAE quits with "Caught illegal access" there), a quirk of Commodore's Installer, not looked into; its disk was read after the reset. PASS under the rule that carries such a result to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="comm-misc-elcid22-explorative"></a>elCID22 · Explorative
+
+elCID/Install_elCID, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="emplant_macsw_55-novice"></a>emplant_macsw_55 · Novice
 
 InstallerScript, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:MAC_EMU/c/" in line 131.".
