@@ -3510,6 +3510,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Hard-Install, InstallerLG c1dbe55. Both end alike and leave the same results.
 
+### <a name="art-expression-v1-04-update"></a>Art Expression v1.04 · Update
+
+Hard-Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="arteffect-v2-0-effect-addon-novice"></a>ArtEffect v2.0 Effect Addon · Novice
 
 Install2-Script, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CaricaturePPC.pss" in line 9.".
