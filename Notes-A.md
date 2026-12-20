@@ -6610,6 +6610,10 @@ AnimGIF_Update/Install, InstallerLG 320b3f2. Both end alike with nothing install
 
 AnimGIF_Update/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="gfx-ppaint-animgif_update-pretend"></a>AnimGIF_Update · Pretend
+
+AnimGIF_Update/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-animated1_50-update"></a>AnimatED1_50 · Update
 
 animated/AnimatED.install, InstallerLG ce697ad. Both end alike with nothing installed.
