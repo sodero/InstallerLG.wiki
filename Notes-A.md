@@ -2694,6 +2694,10 @@ AmiRocket/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 AmiRocket/Install, InstallerLG ddd9643. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-net-amirocket-update"></a>AmiRocket · Update
+
+AmiRocket/Install, InstallerLG 320b3f2. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="amirocket-os3-0-1-novice"></a>AmiRocket.OS3.0.1 · Novice
 
 AmiRocket/Install, InstallerLG 9493985. Both end alike with nothing installed.
