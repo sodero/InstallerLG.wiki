@@ -304,6 +304,10 @@ Debug_Update/InstallPatch, InstallerLG 4655a72. Both end alike with nothing inst
 
 CDP/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-cdp_0_771-pretend"></a>CDP_0_771 · Pretend
+
+CDP/Install, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-cdvdfs-novice"></a>CDVDFS · Novice
 
 Commodore's Installer stops at line 511, the (copyfiles) of the character set tables to "SYS:Libs/Charsets/", with "Couldn't create directory" and "Error not Trapped!!!", so it installs nothing after it (C/cdrom, cdcontrol, checkcd, L/cdrom-handler, Devs/DOSDrivers/CD0, the guide). InstallerLG creates the drawer and finishes. The user (2026-12-07): InstallerLG creating a destination drawer Commodore's Installer fails on is PASS with a note.
