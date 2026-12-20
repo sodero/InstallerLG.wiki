@@ -948,6 +948,10 @@ Cocolino-Install, InstallerLG 3705439. The only differences are icons for a (cop
 
 Cocolino-Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="cocolino-ps-2-mouse-interface-v1-3c-explorative"></a>Cocolino PS-2 Mouse Interface v1.3c · Explorative
+
+Cocolino-Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="codecraft-v1-15-novice"></a>Codecraft v1.15 · Novice
 
 Install, InstallerLG e0927c1. Both end alike with nothing installed.
