@@ -3646,6 +3646,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 Both Installers stop at the same point and leave the same disk: the package's own tool for finding the CD-ROM drive, which the script starts, waits in front of both for a drive to be chosen, which the rig does not do. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="asimcdfs-v2-0-1993-12-02-asimware-innovations-pretend"></a>AsimCDFS v2.0 (1993-12-02)(Asimware Innovations) · Pretend
+
+Install-AsimCDFS, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "AsimTunes" in both runs.
+
 ### <a name="asimcdfs-v2-0-1994-03-11-asimware-innovations-novice"></a>AsimCDFS v2.0 (1994-03-11)(Asimware Innovations) · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script runs SCSIInquire, AsimCDFS's own program, which waits in its window for a SCSI or ATAPI device to be picked (the rig has no CD drive); the script's question behind it waits for it, until the rig's timeout.
