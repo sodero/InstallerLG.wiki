@@ -7854,6 +7854,10 @@ akTIFF-Datatype/akDT_Install, InstallerLG ce697ad. Commodore's Installer ran the
 
 ALS_lib/Install als.library, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Can't open file "ENVARC:ALS/libextra.prefs" in line 183.".
 
+### <a name="util-libs-als_lib-pretend"></a>als_lib · Pretend
+
+ALS_lib/Install als.library, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="misc-sci-ami2d_2_0-average"></a>ami2d_2_0 · Average
 
 ami2d_dist/Install_Ami2D, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Ami2D/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Ami2D/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
