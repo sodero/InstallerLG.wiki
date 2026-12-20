@@ -1756,6 +1756,10 @@ CompactPlayer/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave differe
 
 CompactPlayer/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Gadgets/string.gadget (content 4056 -> 20052 bytes); only in A Work:.info (2811 bytes ----rwed). Cause, as at Novice: Commodore's Installer 44.10 puts the package's string.gadget 40.19 over the rig's newer 45.7 (its version in the RomTag's ID string, no $VER); InstallerLG keeps the newer. Counted as PASS: 44.10's version bug (the user, 2026-12-14); A's Work:.info is the .info rule's case (2026-12-14) (issue #120).
 
+### <a name="disk-cdrom-compactplayer-update"></a>CompactPlayer · Update
+
+CompactPlayer/Install, InstallerLG 91b22c0. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Classes/Gadgets/string.gadget (content 4056 -> 20052 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-cli-comparedirsitacat-update"></a>CompareDirsItaCat · Update
 
 CompareDirsItaCat/Install_CompareDirsItaCat, InstallerLG 145bf72. Both end alike with nothing installed.
