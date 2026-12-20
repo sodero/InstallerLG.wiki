@@ -546,6 +546,10 @@ PetitChimiste_V2.1/Install-PetitChimiste, InstallerLG ce697ad. Both end alike wi
 
 PhoneList/install-pl, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="biz-dbase-phonelist-expert"></a>PhoneList · Expert
+
+PhoneList/install-pl, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "phonelist" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff862-phonelist-novice"></a>PhoneList-ff862 · Novice
 
 PhoneList/install-pl, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
