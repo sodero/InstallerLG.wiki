@@ -6196,6 +6196,10 @@ SMail/install-smail, InstallerLG ce697ad. Both end alike and leave the same resu
 
 SMail/install-smail, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "smail" in line 394.". The rig cancelled the request for volume "UUCP" in both runs.
 
+### <a name="comm-mail-amigasmail3-29-pretend"></a>AmigaSmail3-29 · Pretend
+
+SMail/install-smail, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-misc-amigatnc-explorative"></a>AmigaTNC · Explorative
 
 AmigaTNC_V1.3/Install_HD, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
