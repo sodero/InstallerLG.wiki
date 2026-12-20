@@ -3242,6 +3242,10 @@ AmigaGPT/Install-AmigaGPT, InstallerLG ce697ad. Both end alike with nothing inst
 
 AmigaGPT/Install-AmigaGPT, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:AmigaGPT/config.json (964 bytes ----rwed). Cause: the rig, not the Installers. At Update the base install's startup lines start the program's background part at boot, and it opens a warning requester before the Installer starts, on both sides (the first screens). On InstallerLG's side the driver answered that requester, the program went on and wrote its configuration file at that second; on Commodore's side the driver answered the Installer first and the requester stayed open, so the program wrote nothing. Both Installers installed the same files. Left FAIL until the user decides (IRC, 2026-12-20).
 
+### <a name="amigagpt_2-16-0-pretend"></a>AmigaGPT_2.16.0 · Pretend
+
+AmigaGPT/Install-AmigaGPT, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amigagpt_2-3-0-update"></a>AmigaGPT_2.3.0 · Update
 
 AmigaGPT/Install-AmigaGPT, InstallerLG ce697ad. Both end alike with nothing installed.
