@@ -786,6 +786,10 @@ Update-term4.7, InstallerLG 7c4dce4. Both end alike with nothing installed. Comm
 
 Update-term4.7, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-term-term_47c_pch-expert"></a>term_47c_pch · Expert
+
+Update-term4.7, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "TERM" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="texlive2025-novice"></a>texlive2025 · Novice
 
 TeX/Install-Packages, InstallerLG 43e727d. Both end alike with nothing installed.
