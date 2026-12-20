@@ -2494,6 +2494,10 @@ AmiCloud/Install-AmiCloud, InstallerLG d20775f. Both Installers stop at the same
 
 AmiCloud/Install-AmiCloud, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="amicloud-os3-0-10-pretend"></a>AmiCloud.OS3.0.10 · Pretend
+
+AmiCloud/Install-AmiCloud, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ENVARC:amicloud.cfg" in line 246.".
+
 ### <a name="dev-misc-amidevide-update"></a>AmiDevIDE · Update
 
 AmiDevIDE/Install-AmiDevIDE, InstallerLG 1477f4b. Both end alike with nothing installed.
