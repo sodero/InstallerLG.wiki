@@ -8480,6 +8480,10 @@ AtlantisFix/Install_Atlantis, InstallerLG 7c4dce4. Both Installers stop at the s
 
 AutoRun3/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AutoRun.guide" in line 44.".
 
+### <a name="disk-misc-autostart-update"></a>autostart · Update
+
+Autostart/Install_Autostart, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-www-aweb-3-5-08-plugins-novice"></a>aweb-3.5.08-plugins · Novice
 
 aweb-3.5.08-plugins-src-bin/plugins/gif/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
