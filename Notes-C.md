@@ -2076,6 +2076,10 @@ cdxSizer/Install_cdxSizer, InstallerLG 3705439. Commodore's Installer ran the sc
 
 cdxSizer/Install_cdxSizer, InstallerLG d20775f. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-cdity-cdxsizer-explorative"></a>cdxsizer · Explorative
+
+cdxSizer/Install_cdxSizer, InstallerLG ce697ad. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="ced_pro-novice"></a>ced_pro · Novice
 
 CygnusEd_Pro_5-Update2/Update_CygnusEd, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing changed): at Novice the script's (askdir) for the drawer of the already installed program takes its default, finds no program there and asks again in an endless (while) loop, its (message) saying so not being shown at Novice; Commodore's shows "Working on installation...", InstallerLG's welcome page stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
