@@ -4074,6 +4074,10 @@ Amaya11.3.1/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 ami2ha/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-tcp-ami2ha-0-3-1-pretend"></a>ami2ha-0.3.1 · Pretend
+
+ami2ha/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-ami2ha-0-4-update"></a>ami2ha-0.4 · Update
 
 ami2ha/Install, InstallerLG ce697ad. Both end alike with nothing installed.
