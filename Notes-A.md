@@ -2510,6 +2510,10 @@ AmiHASS/Install, InstallerLG e0927c1. Both finish (rc 0) but leave different res
 
 AmiHASS/Install, InstallerLG 1477f4b. Both end alike with nothing installed.
 
+### <a name="comm-mail-amimail-update"></a>AmiMAIL · Update
+
+AmiMAIL Free/Install-AmiMAIL, InstallerLG 1477f4b. Both end alike with nothing installed.
+
 ### <a name="comm-net-amimatters-novice"></a>AmiMatters · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:AmiMatters/Rexx.info (content 880 -> 876 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
