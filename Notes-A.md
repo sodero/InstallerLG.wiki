@@ -7274,6 +7274,10 @@ AutodocViewer/Install, InstallerLG ce697ad. Both end alike with nothing installe
 
 Ax/Install_Ax, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="biz-dbase-ax-pretend"></a>Ax · Pretend
+
+Ax/Install_Ax, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-wb-aavd15-update"></a>aavd15 · Update
 
 aavd/install, InstallerLG ce697ad. Both end alike with nothing installed.
