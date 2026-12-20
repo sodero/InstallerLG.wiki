@@ -2518,6 +2518,10 @@ AmiDevIDE/Install-AmiDevIDE, InstallerLG 320b3f2. Both end alike with nothing in
 
 AmiDrop/Install-AmiDrop, InstallerLG 1477f4b. Both end alike with nothing installed.
 
+### <a name="comm-net-amidrop-pretend"></a>AmiDrop · Pretend
+
+AmiDrop/Install-AmiDrop, InstallerLG 320b3f2. Both end alike with nothing installed.
+
 ### <a name="comm-net-amidrop_mui-update"></a>AmiDrop_MUI · Update
 
 AmiDrop_MUI/Install-AmiDrop, InstallerLG 1477f4b. Both end alike with nothing installed.
