@@ -4230,6 +4230,10 @@ AOS-NetSurf-Icon/Install-Theme, InstallerLG d20775f. Both end alike with nothing
 
 AOS-NetSurf-Icon/Install-Theme, InstallerLG c4cd559. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "splash.png" in line 121.". The rig cancelled the request for volume "NetSurf" in both runs.
 
+### <a name="aos-netsurf-icon-update"></a>aos-netsurf-icon · Update
+
+AOS-NetSurf-Icon/Install-Theme, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NetSurf.info" in line 69.". The rig cancelled the request for volume "NetSurf" in both runs.
+
 ### <a name="comm-irc-apartee-0-8-1-explorative"></a>apartee-0.8.1 · Explorative
 
 Apartee/Install, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
