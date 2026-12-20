@@ -6982,6 +6982,10 @@ ArtStudioDemo/Install_ArtStudio, InstallerLG 320b3f2. Both end alike with nothin
 
 ArtStudioDemo/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "ArtStudio:ArtStudio" in line 176.". The rig cancelled the request for volume "ArtStudio" in both runs.
 
+### <a name="gfx-misc-artstudiodemo1-pretend"></a>ArtStudioDemo1 · Pretend
+
+ArtStudioDemo/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BaseDatei/" in line 421.".
+
 ### <a name="gfx-misc-artstudiodemo-novice"></a>ArtStudioDemo · Novice
 
 ArtStudioDemo/Install_ArtStudio, InstallerLG 0092bb1. Both end alike with nothing installed.
