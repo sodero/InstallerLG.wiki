@@ -5222,6 +5222,10 @@ activity/install-activity, InstallerLG d20775f. The only differences are icons f
 
 activity/install-activity, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-cdity-activity-pretend"></a>Activity · Pretend
+
+activity/install-activity, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-blank-acuario-update"></a>Acuario · Update
 
 Acuario/Instalador, InstallerLG ce697ad. Both end alike with nothing installed.
