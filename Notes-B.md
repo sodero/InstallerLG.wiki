@@ -1948,6 +1948,10 @@ BluePolygon/Install, InstallerLG 1cb8f13. The script copies into System:Locale/C
 
 Bomb/Instalar_Bomb, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the disk Bomb, which the rig does not have; the prompt is empty in both, as the script sets its texts only for Spanish. Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="comm-mail-bomb20-update"></a>bomb20 · Update
+
+Bomb!2.0_install/Bomb!_Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="game-patch-boulderkithd-novice"></a>boulderkithd · Novice
 
 BoulderDash/Install_BoulderDash, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Boulder Dash disk in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-030651-pkg-commodore and 20261210-030833-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
