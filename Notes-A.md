@@ -2202,6 +2202,10 @@ Install ABTools, InstallerLG 43e727d. Both finish (rc 0) but leave different res
 
 Install ABTools, InstallerLG d20775f. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:C/Assign (content 6272 -> 6272 bytes); changed System:C/Copy (content 8632 -> 8632 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="ami-back-tools-v1-05-update"></a>Ami-Back Tools v1.05 · Update
+
+Install ABTools, InstallerLG c4cd559. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:C/AddDataTypes (content 8708 -> 8708 bytes); changed System:C/ConClip (content 7240 -> 7240 bytes); changed System:C/Execute (content 8108 -> 8108 bytes); changed System:C/Installer (content 157856 -> 154804 bytes; comment "%97" -> ""); changed System:C/IPrefs (content 43760 -> 43760 bytes); changed System:C/Mount (content 9736 -> 9736 bytes); changed System:C/Version (content 7552 -> 7552 bytes); changed System:Fonts/DinaB/13b (content 8184 -> 8184 bytes); changed System:Fonts/DinaB/16b (content 9368 -> 9368 bytes); changed Work:Tools/ABTools (content 257304 -> 257304 bytes).
+
 ### <a name="ami-back-v2-0f-1-novice"></a>Ami-Back v2.0f.1 · Novice
 
 Install Ami-Back, InstallerLG de3896e. Commodore's Installer ran the script with line 107: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
