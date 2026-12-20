@@ -1376,6 +1376,10 @@ Install_English, InstallerLG ce697ad. Both end alike and leave the same results.
 
 Install_English, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for volume "BREATHLESS" in Commodore's run.
 
+### <a name="game-patch-breathless1_1-pretend"></a>Breathless1_1 · Pretend
+
+Install_English, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for volume "BREATHLESS" in Commodore's run.
+
 ### <a name="brief-deluxe-ii-v1-12-novice"></a>Brief Deluxe II v1.12 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Utilities/BriefDeluxe2/BriefDeluxe2.info (content 3302 -> 3298 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
