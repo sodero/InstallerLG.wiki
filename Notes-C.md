@@ -208,6 +208,10 @@ cdcat3.0pl/Instalacja, InstallerLG ce697ad. The script copies into System:Locale
 
 cdcat3.0pl/Instalacja, InstallerLG 1cb8f13. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "cdcat.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/cdcat.catalog (12656 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-misc-cddbitacat-update"></a>CDDBItaCat · Update
+
+CDDBItaCat/Install_CDDBItaCat, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-cdg001-novice"></a>CDG001 · Novice
 
 Debug_Update/InstallPatch, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
