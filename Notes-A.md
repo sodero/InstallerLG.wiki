@@ -5740,6 +5740,10 @@ AmiPhone/Install_AmiPhone, InstallerLG 43e727d. The only differences are icons f
 
 AmiPhone/Install_AmiPhone, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-misc-amipodder-update"></a>AmiPodder · Update
+
+AmiPodder/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-amislate1-4-novice"></a>AmiSlate1.4 · Novice
 
 AmiSlate/Install_AmiSlate, InstallerLG 7c4dce4. Commodore's Installer 43.3 does not finish: at NOVICE the script makes the drawer AmiSlate in its own drawer ((askdir) defaults to DefDir "", (tackon SlateDir "AmiSlate")), then copies that drawer's contents into it ((copyfiles (source "") ... (dest NewDir))). Commodore's copies the new drawer into itself again and again (pkg:AmiSlate/AmiSlate/AmiSlate/..., over 2000 characters deep) until the machine stops answering (run 20261210-062513-pkg-commodore). InstallerLG copies once: Doc, ExampleRexx, SlateRexx, SlateScripts, README, EditTextFile.rexx and AmiSlate_AmiTCP with their icons into AmiSlate/AmiSlate, leaving out Install* and AmiSlate_AS225 as the pattern asks, plus one empty AmiSlate drawer (the new drawer as it was when the copy began); it adds the SlateRexx: and SlateScripts: assigns to S:User-Startup (run 20261210-062715-pkg-installerlg). Counted as PASS: the result is plausible (the user's decision, 2026-12-10: when Commodore's Installer hangs, judge InstallerLG's run on its own).
