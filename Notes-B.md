@@ -728,6 +728,10 @@ Install_English, InstallerLG 3705439. The only differences are icons for a (copy
 
 Install_English, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="game-patch-breathless1_1-explorative"></a>Breathless1_1 · Explorative
+
+Install_English, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "BREATHLESS" in Commodore's run.
+
 ### <a name="brief-deluxe-ii-v1-12-novice"></a>Brief Deluxe II v1.12 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Utilities/BriefDeluxe2/BriefDeluxe2.info (content 3302 -> 3298 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
