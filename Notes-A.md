@@ -7150,6 +7150,10 @@ install, InstallerLG d20775f. The only differences are icons for a (copyfiles) d
 
 install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-time-assistant-100-pretend"></a>Assistant-100 · Pretend
+
+install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="game-shoot-asteroidstr-novice"></a>AsteroidsTR · Novice
 
 AsteroidsTR_Install/AsteroidsTR.Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the Setups/Audioconverter program the script runs to convert its music fails with a Software Failure (error #8000000B) under both, and the system's requester waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
