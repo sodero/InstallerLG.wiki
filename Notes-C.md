@@ -720,6 +720,10 @@ CadaverInstall/Install, InstallerLG ce697ad. Both end alike with nothing install
 
 CadaverInstall/Install, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="whdload-de-games-cadaver-pretend"></a>Cadaver · Pretend
+
+CadaverInstall/Install, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="biz-dbase-calepin-update"></a>Calepin · Update
 
 calepin/install, InstallerLG 4655a72. Both end alike with nothing installed.
