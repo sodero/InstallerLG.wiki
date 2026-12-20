@@ -1516,6 +1516,10 @@ Install_BurnIt, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 BurnIt_Demo/Install_BurnIt_V2, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-burnit_demo-pretend"></a>BurnIt_Demo · Pretend
+
+BurnIt_Demo/Install_BurnIt_V2, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:BurnIt_Drivers" in line 293.".
+
 ### <a name="util-cli-bush-update"></a>Bush · Update
 
 Bush/Install_Bush, InstallerLG 1cb8f13. Both end alike with nothing installed.
