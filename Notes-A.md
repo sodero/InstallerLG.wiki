@@ -6882,6 +6882,10 @@ Install_Newsed&Arfir, InstallerLG 320b3f2. The only differences are icons for a 
 
 Install_Newsed&Arfir, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "amitcp:bin" in line 16.". The rig cancelled the request for volume "amitcp" in both runs.
 
+### <a name="comm-tcp-arfnewsbp1-pretend"></a>ArfNewsBP1 · Pretend
+
+Install_Newsed&Arfir, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-sys-argue-update"></a>Argue · Update
 
 Argue14/Install, InstallerLG ce697ad. Both end alike with nothing installed.
