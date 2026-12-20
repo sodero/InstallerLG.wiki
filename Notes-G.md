@@ -1120,6 +1120,10 @@ gs2000AGAfix/Install Patch, InstallerLG c7cbab5. Both end alike with nothing ins
 
 gs2000AGAfix/Install Patch, InstallerLG d130bf7. Both end alike with nothing installed.
 
+### <a name="dev-gui-guicreator20-explorative"></a>guicreator20 · Explorative
+
+GUICreator2.0/Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "MCPP:" in line 116.". The rig cancelled the request for volume "MCPP" in both runs.
+
 ### <a name="text-edit-guideformat-novice"></a>guideformat · Novice
 
 GuideFormat/Install/GuideFormat.install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GoldED:tools/GuideFormat" in line 448.".
