@@ -1352,6 +1352,10 @@ Install_English, InstallerLG ce697ad. The script copies into Work:Explore New, a
 
 Install_English, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for volume "BREATHLESS" in Commodore's run.
 
+### <a name="game-patch-breathless1_1f-pretend"></a>Breathless1_1F · Pretend
+
+Install_English, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for volume "BREATHLESS" in Commodore's run.
+
 ### <a name="game-patch-breathless1_1-novice"></a>Breathless1_1 · Novice
 
 Install_English, InstallerLG 0092bb1. Both end alike and leave the same results.
