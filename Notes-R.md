@@ -50,6 +50,10 @@ Install-RFH, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodo
 
 FMS-Install, InstallerLG 75ed5d2. Both end alike and leave the same results.
 
+### <a name="comm-ambos-rkarclist-expert"></a>RKArcList · Expert
+
+FMS-Install, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "FMS" in Commodore's run.
+
 ### <a name="comm-bbs-rpgbbsd1-novice"></a>RPGBBSD1 · Novice
 
 InstallerScript, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 40.".
