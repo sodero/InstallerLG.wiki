@@ -1844,6 +1844,10 @@ Install ASM-One V1.29, InstallerLG c4cd559. Both end alike with nothing installe
 
 ASokoban2.4/Install, InstallerLG 7128ffa. Both end alike with nothing installed.
 
+### <a name="game-think-asokoban24-pretend"></a>ASokoban24 · Pretend
+
+ASokoban2.4/Install, InstallerLG c4cd559. Both end alike with nothing installed.
+
 ### <a name="game-think-asokoban3-update"></a>ASokoban3 · Update
 
 ASokoban/Install, InstallerLG 7128ffa. Both end alike with nothing installed.
