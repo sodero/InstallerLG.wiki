@@ -3866,6 +3866,10 @@ Azerty-NF/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 A2Tools/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="misc-emu-a2tools-i386-aros-pretend"></a>a2tools.i386-aros · Pretend
+
+A2Tools/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-www-aamp-novice"></a>aamp · Novice
 
 AAMP-native/Install, InstallerLG 43e727d. Both end alike with nothing installed.
