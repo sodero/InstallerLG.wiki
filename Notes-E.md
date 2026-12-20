@@ -812,6 +812,10 @@ EdgeSnap/Install.script, InstallerLG de3896e. Both end alike with nothing instal
 
 EdgeSnap/Install.script, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-cdity-edgesnap-aarch64-aros-expert"></a>edgesnap.aarch64-aros · Expert
+
+EdgeSnap/Install.script, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="archives-arosworld-org-share-utility-workbench-edgesnap-aarch64-aros-novice"></a>edgesnap.aarch64-aros · Novice
 
 EdgeSnap/Install.script, InstallerLG 3705439. Cannot be compared on the rig: an AROS package with no 68k program. The script asks which system it runs on (line 138); the default answer is AmigaOS 4.x, for which this package has no EdgeSnap, so the script aborts (line 220). Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
