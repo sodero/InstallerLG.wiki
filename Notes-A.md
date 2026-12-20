@@ -6156,6 +6156,10 @@ Installation/Flight-Install, InstallerLG ce697ad. Both end alike with nothing in
 
 AGPrefs/Install_AGPrefs, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="text-hyper-amigaguidepref-pretend"></a>AmigaGuidePref · Pretend
+
+AGPrefs/Install_AGPrefs, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-misc-amigancpbackup-update"></a>AmigaNCPBackup · Update
 
 AmigaNCP-Backup/Install, InstallerLG ce697ad. Both end alike with nothing installed.
