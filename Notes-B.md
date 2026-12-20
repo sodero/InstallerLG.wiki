@@ -800,6 +800,10 @@ BenchTrash/Install_BenchTrash, InstallerLG 1cb8f13. Both end alike with nothing 
 
 BenchTrash/Install_BenchTrash, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="gfx-fract-benoit-v2_0-pretend"></a>Benoit-V2_0 · Pretend
+
+Benoit/Install_Benoit, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="driver-other-betascan3_pl-novice"></a>BetaScan3_PL · Novice
 
 BetaScan3_PL/BetaScan_v3_AmigaPL, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
