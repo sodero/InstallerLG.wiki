@@ -968,6 +968,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.".
 
+### <a name="biz-dbase-datasatpro-explorative"></a>DataSATPro · Explorative
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.". The rig cancelled the request for a volume in both runs.
+
 ### <a name="util-libs-datelib-expert"></a>DateLib · Expert
 
 DateLib/Lib-Install, InstallerLG d20775f. Both end alike and leave the same results.
