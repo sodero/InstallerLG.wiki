@@ -536,6 +536,10 @@ CPRFiX/Install_CPRFiX, InstallerLG c4cd559. Both end alike with nothing installe
 
 CPRFiX/Install_CPRFiX, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "SC" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="dev-c-cprfix-update"></a>CPRFiX · Update
+
+CPRFiX/Install_CPRFiX, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-media-cs-scsi-tools-31-novice"></a>CS-SCSI-Tools-31 · Novice
 
 Install_SCSI, InstallerLG 75ed5d2. Both end alike with nothing installed.
