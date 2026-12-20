@@ -1124,6 +1124,10 @@ Charon/Install_Charon, InstallerLG 320b3f2. Both end alike with nothing installe
 
 Charon/Install_Charon, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-net-charon-update"></a>Charon · Update
+
+Charon/Install_Charon, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-bbs-chatwizard20-novice"></a>ChatWizard20 · Novice
 
 CHATWizard/CHATWizard-Install, InstallerLG 33c19ec. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Extras/CHATWizard" in line 408.".
