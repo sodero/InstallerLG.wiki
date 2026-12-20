@@ -1792,6 +1792,10 @@ Convert35Icon/Install, InstallerLG d6bb9f9. Both finish (rc 0) but leave differe
 
 Convert35Icon/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-sys-convert35icon-update"></a>Convert35Icon · Update
+
+Convert35Icon/Install, InstallerLG 91b22c0. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:C/Convert35Icon (content 6104 -> 5640 bytes); changed System:C/Convert35Icon.info (content 1565 -> 1551 bytes); only in B RAM:T/Convert35Icon (5640 bytes ----rwed); only in B RAM:T/Convert35Icon.info (1551 bytes ----rwed); changed pkg:Convert35Icon/Convert35Icon.info (content 1565 -> 1528 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="comm-fido-crashmail130-expert"></a>CrashMail130 · Expert
 
 CrashMail/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
