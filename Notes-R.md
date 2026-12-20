@@ -110,6 +110,10 @@ ReKeyIt/Install_ReKeyIt, InstallerLG 0092bb1. Commodore's Installer ran the scri
 
 ReKeyIt/Install_ReKeyIt, InstallerLG d20775f. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-wb-rekeyit2_4a-expert"></a>ReKeyIt2_4a · Expert
+
+ReKeyIt/Install_ReKeyIt, InstallerLG ce697ad. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="real-3d-v2-47-novice"></a>Real 3D v2.47 · Novice
 
 install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing from its first two disks, the script asks with (askdisk) for its third disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
