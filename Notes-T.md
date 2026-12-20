@@ -1082,6 +1082,10 @@ ttviewer/Viewer.install, InstallerLG ce697ad. Commodore's Installer ran the scri
 
 Install TurboText 2.0, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TurboText:Support" in line 1020.".
 
+### <a name="text-edit-ttxdemo-expert"></a>ttxdemo · Expert
+
+Install TurboText 2.0, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TurboText:Support" in line 1020.". The rig cancelled the request for volume "TurboText" in both runs.
+
 ### <a name="mus-play-tunenet_xmp-novice"></a>tunenet_xmp · Novice
 
 xmp-tnplug/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
