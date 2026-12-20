@@ -6754,6 +6754,10 @@ Apache-1.3.34_php5/Install_Apache, InstallerLG 1477f4b. Both end alike with noth
 
 Apache-1.3.34_php5/Install_Apache, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-tcp-apache_1-3-34_os4-pretend"></a>Apache_1.3.34_OS4 · Pretend
+
+Apache-1.3.34_php5/Install_Apache, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-show-apdf_common-novice"></a>Apdf_common · Novice
 
 Apdf/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
