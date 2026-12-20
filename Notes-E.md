@@ -192,6 +192,10 @@ Russian/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Com
 
 Russian/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="mus-play-ep_russian-explorative"></a>EP_Russian · Explorative
+
+Russian/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-play-ep_serbian-novice"></a>EP_Serbian · Novice
 
 Srpski/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
