@@ -564,6 +564,10 @@ CManager/Install, InstallerLG d20775f. Both end alike with nothing installed. Co
 
 CManager/Install, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CManager" in line 132.".
 
+### <a name="comm-misc-cmanager-pretend"></a>CManager · Pretend
+
+CManager/Install, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 189.".
+
 ### <a name="comm-misc-cmanager_old-novice"></a>CManager_OLD · Novice
 
 CManager/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CManager" in line 117.".
