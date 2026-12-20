@@ -1152,6 +1152,10 @@ Catapults/Install, InstallerLG 145bf72. Both end alike with nothing installed.
 
 CatchDisk/english/Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="util-cdity-catchdisk1-20-pretend"></a>CatchDisk1.20 · Pretend
+
+CatchDisk/english/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="util-misc-cd2guide-update"></a>Cd2guide · Update
 
 cd2guide/Install, InstallerLG 4655a72. Both end alike with nothing installed.
