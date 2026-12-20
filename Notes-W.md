@@ -520,6 +520,10 @@ Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 
 Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="mus-play-wsr_tnplug-expert"></a>wsr_tnplug · Expert
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-wu-ftpd-37-21-novice"></a>wu-ftpd-37.21 · Novice
 
 wu-ftpd/Install_FTPD, InstallerLG 7c4dce4. Both end alike with nothing installed.
