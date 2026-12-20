@@ -2506,6 +2506,10 @@ AmiHASS/Install-AmiHASS, InstallerLG 1477f4b. Both end alike with nothing instal
 
 AmiHASS/Install, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/AmiHASS-Service.log (content 84 -> 84 bytes). Cause: RAM:T/AmiHASS-Service.log is written by the package's service program, which the script runs; each line starts with the time, which differs. Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="amihass-os3-0-3-update"></a>AmiHASS.OS3.0.3 · Update
+
+AmiHASS/Install, InstallerLG 1477f4b. Both end alike with nothing installed.
+
 ### <a name="comm-net-amimatters-novice"></a>AmiMatters · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:AmiMatters/Rexx.info (content 880 -> 876 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
