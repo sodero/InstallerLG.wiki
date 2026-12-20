@@ -1596,6 +1596,10 @@ BackdropIcons/Install, InstallerLG 1cb8f13. The differences are the ones of the 
 
 barney/install/install_2.1+/Install Barney, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-fido-barney14a-update"></a>barney14a · Update
+
+barney/install/install_2.1+/Install Barney, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="battlepong-novice"></a>battlepong · Novice
 
 BattlePong/Install_BattlePong, InstallerLG 43e727d. Both end alike with nothing installed.
