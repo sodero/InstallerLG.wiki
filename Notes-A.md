@@ -2590,6 +2590,10 @@ AmiHASS/Install, InstallerLG 320b3f2. Both end alike with nothing installed. Com
 
 AmiHASS/Install-AmiHASS, InstallerLG 1477f4b. Both end alike with nothing installed.
 
+### <a name="amihass-os3-0-1-pretend"></a>AmiHASS.OS3.0.1 · Pretend
+
+AmiHASS/Install-AmiHASS, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="amihass-os3-0-3-novice"></a>AmiHASS.OS3.0.3 · Novice
 
 AmiHASS/Install, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/AmiHASS-Service.log (content 84 -> 84 bytes). Cause: RAM:T/AmiHASS-Service.log is written by the package's service program, which the script runs; each line starts with the time, which differs. Counted as PASS (the user's decision, 2026-12-12).
