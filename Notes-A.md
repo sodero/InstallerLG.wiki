@@ -3410,6 +3410,10 @@ HD_Install, InstallerLG 236e30a. The only differences are icons for a (copyfiles
 
 HD_Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="amilopedia-v1-0-pretend"></a>Amilopedia v1.0 · Pretend
+
+HD_Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-misc-aminet-uploaderitacat-update"></a>Aminet-UploaderItaCat · Update
 
 Aminet-UploaderItaCat/Install_Aminet-UploaderItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
