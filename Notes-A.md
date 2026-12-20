@@ -7598,6 +7598,10 @@ AFile/InstallAFile, InstallerLG ce697ad. Both end alike with nothing installed.
 
 AFind/Install/AFind.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "//AFind.info" in line 843.".
 
+### <a name="util-misc-afind-pretend"></a>afind · Pretend
+
+AFind/Install/AFind.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "//AFind.info" in line 843.".
+
 ### <a name="util-cli-ahelp-update"></a>ahelp · Update
 
 ahelp/Install, InstallerLG ce697ad. Both end alike with nothing installed.
