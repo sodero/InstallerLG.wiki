@@ -2136,6 +2136,10 @@ StarDict-3.0.0r3/Install, InstallerLG 43e727d. Both end alike with nothing insta
 
 StarDict-3.0.0r3/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="stardict-expert"></a>stardict · Expert
+
+StarDict-3.0.0r3/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="stardockbig-novice"></a>stardockbig · Novice
 
 Theme Installer, InstallerLG 43e727d. Both end alike with nothing installed.
