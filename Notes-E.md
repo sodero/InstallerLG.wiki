@@ -1284,6 +1284,10 @@ envsof21/install, InstallerLG 3705439. Both end alike with nothing installed.
 
 envsof21/install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="text-edit-envsof21-explorative"></a>envSOF21 · Explorative
+
+envsof21/install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="text-edit-envwrd44_itali-novice"></a>envWRD44_itali · Novice
 
 envWRD44/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
