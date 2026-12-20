@@ -5398,6 +5398,10 @@ allocator/English, InstallerLG ce697ad. Both end alike with nothing installed. C
 
 AmBoS-Install/AmBoS-Demo, InstallerLG 3e30aac. Both end alike and leave the same results.
 
+### <a name="comm-ambos-ambos-demo-pretend"></a>AmBoS-Demo · Pretend
+
+AmBoS-Install/AmBoS-Demo, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-ambos-ambos-update-novice"></a>AmBoS-Update · Novice
 
 AmBoS-Install/AmBoS-Update, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Backup:2.98k" in line 783.".
