@@ -130,7 +130,7 @@ DOSBox/AHI/Install AHI, InstallerLG d20775f. The only differences are icons for 
 
 ### <a name="dosbox_aga_074012-explorative"></a>DOSBox_AGA_074012 · Explorative
 
-DOSBox/AHI/Install AHI, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore/AudioModes/FILESAVE (812 bytes ----rwed); only in B System:Explore/AudioModes/PAULA (2136 bytes ----rwed); only in B Work:Catalogs (dir ----rwed); only in B Work:Catalogs/Svenska (dir ----rwed); only in B Work:Catalogs/Svenska/ahi.catalog (732 bytes ----rwed); only in B Work:Catalogs/Svenska/ahiprefs.catalog (1490 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "filesave.audio" in line 1390.".
+DOSBox/AHI/Install AHI, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore/AudioModes/FILESAVE (812 bytes ----rwed); only in B System:Explore/AudioModes/PAULA (2136 bytes ----rwed); only in B Work:Catalogs (dir ----rwed); only in B Work:Catalogs/Svenska (dir ----rwed); only in B Work:Catalogs/Svenska/ahi.catalog (732 bytes ----rwed); only in B Work:Catalogs/Svenska/ahiprefs.catalog (1490 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "filesave.audio" in line 1390.". Cause: issue #165, as ahiusr_4.18 at this level (the same AHI installer). The seed answers put the prefs program, a file named AHI, where the drivers' drawer AHI/ goes; the driver's (copylib) into it stops Commodore's Installer, while InstallerLG copies nothing, says nothing and goes on. FAIL until #165 is fixed.
 
 ### <a name="dosbox_aga_074013-average"></a>DOSBox_AGA_074013 · Average
 
