@@ -1300,6 +1300,10 @@ Cheat/Install/English, InstallerLG ce697ad. The script copies into Work:Explore 
 
 Cheat/Install/English, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="game-hint-cheat-pretend"></a>Cheat · Pretend
+
+Cheat/Install/English, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="game-hint-cheatscodes-novice"></a>CheatsCodes · Novice
 
 CheatCodes/.Install/Cruise/Install-English, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Cruise1:" in line 41.".
