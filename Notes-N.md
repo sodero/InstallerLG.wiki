@@ -168,6 +168,10 @@ Commodore's Installer 44.10 refuses the script (line 17) and installs nothing. I
 
 NewTool/Install NewTool, InstallerLG 43e727d. Both end alike and leave the same results.
 
+### <a name="comm-news-newsrogdemo-explorative"></a>NewsRogDemo · Explorative
+
+NewsRog/Install/Install-NewsRog, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-misc-norwegian-novice"></a>Norwegian · Novice
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed.
