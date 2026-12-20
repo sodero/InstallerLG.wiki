@@ -1150,7 +1150,7 @@ GuideFormat/Install/GuideFormat.install, InstallerLG d130bf7. Both end alike wit
 
 ### <a name="text-edit-guideformat-explorative"></a>guideformat · Explorative
 
-GuideFormat/Install/GuideFormat.install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Explore/GuideFormat/Docs/deutsch (dir ----rwed); only in A System:Explore/GuideFormat/Docs/deutsch.info (2811 bytes ----rwed); only in A System:Explore/GuideFormat/Docs/deutsch/GuideFormat.guide (12453 bytes ----rwed); only in A System:Explore/GuideFormat/Docs/deutsch/GuideFormat.guide.info (1275 bytes ----rwed).
+GuideFormat/Install/GuideFormat.install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Explore/GuideFormat/Docs/deutsch (dir ----rwed); only in A System:Explore/GuideFormat/Docs/deutsch.info (2811 bytes ----rwed); only in A System:Explore/GuideFormat/Docs/deutsch/GuideFormat.guide (12453 bytes ----rwed); only in A System:Explore/GuideFormat/Docs/deutsch/GuideFormat.guide.info (1275 bytes ----rwed). Cause: issue #181. The docs page is an (askoptions) in a procedure (P_AskDocs) whose parameter #Documents is passed the global #Documents, -1; (default #Documents) checks "deutsch" on Commodore's Installer 44.10 and nothing on InstallerLG, which then installs no German docs. The other levels stopped before this page.
 
 ### <a name="dev-gui-guifront10-novice"></a>guifront10 · Novice
 
