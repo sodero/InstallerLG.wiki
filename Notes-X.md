@@ -232,6 +232,10 @@ XAreaFix/install-XAreaFix, InstallerLG ce697ad. Both end alike with nothing inst
 
 xdm/Install_xDM, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-arc-xdm20-expert"></a>XDM20 · Expert
+
+xdm/Install_xDM, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="xchm-novice"></a>xchm · Novice
 
 xCHM-1.23/Install, InstallerLG 43e727d. Both end alike with nothing installed.
