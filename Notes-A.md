@@ -6858,6 +6858,10 @@ ArcExtract/Install, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 Install_ARENA, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="game-2play-arena-pretend"></a>Arena · Pretend
+
+Install_ARENA, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-arfnewsbp1-novice"></a>ArfNewsBP1 · Novice
 
 Install_Newsed&Arfir, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "amitcp:bin" in line 16.".
