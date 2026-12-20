@@ -1664,6 +1664,10 @@ CompactPlayer/Install, InstallerLG d20775f. Both finish (rc 0) but leave differe
 
 CompareDirsItaCat/Install_CompareDirsItaCat, InstallerLG 145bf72. Both end alike with nothing installed.
 
+### <a name="composite-studio-v1-0-update"></a>Composite Studio v1.0 · Update
+
+Install-CSTUDIO, InstallerLG 145bf72. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-config_cp4-x-average"></a>Config_CP4.x · Average
 
 Config_CP4.x, InstallerLG d20775f. Both end alike and leave the same results.
