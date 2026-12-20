@@ -20,6 +20,10 @@ INSTALL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's
 
 DAMAP-DT/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Classes/DataTypes/damap.datatype (4192 bytes ----rwed). Cause: 44.10's (copylib) skips damap.datatype 43.1, its RomTag at 3956 and $VER at 4000 of 4192 bytes, after the code; InstallerLG installs it. Counted as PASS (issue #83: "PASS with a note."; issue #121).
 
+### <a name="misc-sci-dalmanac_exe-explorative"></a>DAlmanac_Exe · Explorative
+
+Install_DigitalAlmanac/Installation/Install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:Install_DigitalAlmanac/Installation/Hale-Bopp-Fix (1832 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/Hale-Bopp-Fix.info (3678 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/Hale-Bopp-Flight (1832 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/Hale-Bopp-Flight.info (3678 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/LunarEclipse1997 (1824 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/LunarEclipse1997.info (3678 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/ngcnames.data (965 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/orbit.data (519 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/place.data (6631 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/SolarEclipse1999 (1824 bytes ----rwed); and 3 more. Commodore's log ends with "DEST: String argument expected in line 360.".
+
 ### <a name="driver-input-dcekeyfix-average"></a>DCEKeyFix · Average
 
 README isn't shown. Only images are supported by (showmedia)
