@@ -728,6 +728,10 @@ GolDICE/Install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
 GolDICE/Install, InstallerLG 470259d. Both end alike with nothing installed.
 
+### <a name="dev-c-goldice-explorative"></a>GolDICE · Explorative
+
+GolDICE/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="text-edit-golddock-novice"></a>GoldDock · Novice
 
 GoldDock/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
