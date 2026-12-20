@@ -264,6 +264,10 @@ cdcat3.0pl/Instalacja, InstallerLG 1cb8f13. The script copies into System:Locale
 
 cdcat3.0pl/Instalacja, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-cdcat30-pretend"></a>CDCat30 · Pretend
+
+CDCat30/Install/Installer_script, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="comm-misc-cddbitacat-update"></a>CDDBItaCat · Update
 
 CDDBItaCat/Install_CDDBItaCat, InstallerLG 1cb8f13. Both end alike with nothing installed.
