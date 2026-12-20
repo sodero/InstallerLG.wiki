@@ -7658,6 +7658,10 @@ AISS4.6/Install, InstallerLG d20775f. The only differences are icons for a (copy
 
 AISS4.6/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-misc-aiss46-pretend"></a>aiss46 · Pretend
+
+AISS4.6/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-dtype-akfaxx-dt-novice"></a>akFAXX-dt · Novice
 
 akFAXX-Datatype/akDT_Install, InstallerLG e0927c1. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
