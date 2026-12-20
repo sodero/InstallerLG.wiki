@@ -702,6 +702,10 @@ INSTALL INTERTALK, InstallerLG c7cbab5. Both end alike with nothing installed. C
 
 INSTALL INTERTALK, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 28.".
 
+### <a name="intertalk-v1-04-explorative"></a>InterTalk v1.04 · Explorative
+
+INSTALL INTERTALK, InstallerLG 1cb8f13. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Explore Dir.info (2811 bytes ----rwed); only in B Work:Explore Dir/InterTalk (dir ----rwed); only in B Work:Explore Dir/InterTalk.info (2811 bytes ----rwed). Commodore's log ends with "SET: Can't change type of an '@' symbol in line 28.". The rig cancelled the request for volume "InterTalk" in InstallerLG's run.
+
 ### <a name="dev-obero-interfaces3_6-novice"></a>Interfaces3_6 · Novice
 
 compile_all, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "OBERON:sym" in line 289.".
