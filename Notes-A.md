@@ -2602,6 +2602,10 @@ AmiHASS/Install, InstallerLG e0927c1. Both finish (rc 0) but leave different res
 
 AmiHASS/Install, InstallerLG 1477f4b. Both end alike with nothing installed.
 
+### <a name="amihass-os3-0-3-pretend"></a>AmiHASS.OS3.0.3 · Pretend
+
+AmiHASS/Install, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="comm-mail-amimail-update"></a>AmiMAIL · Update
 
 AmiMAIL Free/Install-AmiMAIL, InstallerLG 1477f4b. Both end alike with nothing installed.
