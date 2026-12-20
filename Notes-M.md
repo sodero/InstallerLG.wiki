@@ -1900,6 +1900,10 @@ msql-2.0.10.1/msql_update, InstallerLG d20775f. Both end alike with nothing inst
 
 msql-2.0.10.1/msql_update, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="biz-dbase-msql-20101-upd-explorative"></a>mSQL-20101-upd · Explorative
+
+msql-2.0.10.1/msql_update, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-amiex-multi-check-expert"></a>mULTI-cHECK · Expert
 
 MCHECK/Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
