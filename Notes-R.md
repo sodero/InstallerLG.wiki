@@ -198,6 +198,10 @@ Ref3install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results
 
 Ref3install, InstallerLG ddd9643. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "CONFIRM: Integer or string argument expected in line 284." there too, and that cell is PASS by the user's decision (see its note): changed System:S/user-startup (content 896 -> 979 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="reflections-v3-05-expert"></a>Reflections v3.05 · Expert
+
+Ref3install, InstallerLG ce697ad. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 284.": line 284 has (confirm average), and average is a variable the script never sets. Commodore's Installer 44.10 stops there; InstallerLG takes it as empty and installs (changed System:S/user-startup (content 896 -> 979 bytes)). PASS under the unset-variable rule (the user, 2026-12-08, 12 and 13; issue #111).
+
 ### <a name="reflections-v3-06-novice"></a>Reflections v3.06 · Novice
 
 Ref3install, InstallerLG 3de4d57. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 987 bytes). Commodore's log ends with "CONFIRM: Integer or string argument expected in line 224.". Cause: the script's last step, a (textfile) that appends the REF3: assign to S:user-startup, has (confirm) with a variable the script never sets; Commodore's Installer stops there before writing, InstallerLG takes the unset value, appends the assign and finishes. Everything else is the same. An unset variable where Commodore's Installer wants a value: PASS by design (the user's decisions, 2026-12-08, 2026-12-12 and 2026-12-13).
