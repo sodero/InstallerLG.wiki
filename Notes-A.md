@@ -6008,6 +6008,10 @@ AmiTEL.install, InstallerLG d20775f. Both end alike with nothing installed. Comm
 
 AmiTEL.install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:AmiTEL/AmiTEL.English.guide (76765 bytes ----rwed); only in A Work:AmiTEL/AmiTEL.English.guide.info (518 bytes ----rwed); only in B Work:AmiTEL/AmiTEL.guide (76765 bytes ----rwed); only in B Work:AmiTEL/AmiTEL.guide.info (518 bytes ----rwed). Cause: lines 302-311, (copyfiles ... (choices default-guide) (newname "AmiTEL.guide") (confirm)): at Expert, where (confirm) shows the file list, Commodore's Installer 44.10 drops (newname) and copies AmiTEL.English.guide under its own name; InstallerLG copies it as AmiTEL.guide, as both do at Average and as the program looks for. Counted as PASS: a 44.10 quirk, not copied (the user on issue #115, 2026-12-19).
 
+### <a name="comm-term-amitel310-update"></a>AmiTEL310 · Update
+
+AmiTEL.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-tcp-amitradecenter-novice"></a>AmiTradeCenter · Novice
 
 AmiTradeCenter/Install, InstallerLG d20775f (uae_test_rig runs 20261219-014618 and 20261219-014945). Both make the same 31 changes on disk. At the end Commodore's Installer 44.10 shows the .guide with (showmedia ... 'wordwrap' 'panel') in a window that covers its last page, so its run times out there; InstallerLG shows only pictures with (showmedia), skips the guide and finishes. Counted as PASS (the user's decision on issue #129, 2026-12-19; showing other media is a feature request).
