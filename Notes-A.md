@@ -7986,6 +7986,10 @@ AmIRC_35/Install_AmIRC, InstallerLG d20775f. Both end alike with nothing install
 
 AmIRC_35/Install_AmIRC, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 346.".
 
+### <a name="comm-irc-amirc-pretend"></a>amirc · Pretend
+
+AmIRC_35/Install_AmIRC, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AmIRC3.5" in line 233.".
+
 ### <a name="comm-tcp-amirc_real-update"></a>amirc_real · Update
 
 AmIRC_20/Install_AmIRC, InstallerLG ce697ad. Both end alike with nothing installed.
