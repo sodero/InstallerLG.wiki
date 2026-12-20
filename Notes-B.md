@@ -600,6 +600,10 @@ bookcon1.4b/Language_install, InstallerLG 75ed5d2. Both end alike with nothing i
 
 bookcon1.4b/Language_install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="comm-www-bookcon-explorative"></a>BookCon · Explorative
+
+bookcon1.4b/Language_install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-boot-bootcontroller-novice"></a>BootController · Novice
 
 the guide's askdir default is Guides:, which the rig does not have; the rig answers the "Please insert volume Guides" requester with Cancel. Both Installers install C:BootController (68020 version) and then stop with an error on the guide's copyfiles; same results. Not counted: Commodore's Installer 43.3 says "COPYFILES: Couldn't copy file BootController.guide in line 40" (where the call starts), InstallerLG "Line 43: Could not create directory 'Guides:'" (where it ends), and InstallerLG raised the volume requester 6 times to Commodore's 2.
