@@ -992,6 +992,10 @@ Blitz-0.8/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
 Blitz-0.8/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "SDK:Local/clib2/include/" in line 62.".
 
+### <a name="dev-lib-blitz-explorative"></a>blitz · Explorative
+
+Blitz-0.8/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "SDK:Local/newlib/include/" in line 81.". The rig cancelled the request for volume "SDK" in both runs.
+
 ### <a name="driver-other-blizzard2060systemdisk-average"></a>blizzard2060systemdisk · Average
 
 Install English, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:68060-Tools/Docs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:68060-Tools/Docs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
