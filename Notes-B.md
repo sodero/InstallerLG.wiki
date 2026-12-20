@@ -704,6 +704,10 @@ bcm5780_eth/Install, InstallerLG de3896e. Both end alike and leave the same resu
 
 bcm5780_eth/Install, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="driver-net-bcm5780_eth-expert"></a>bcm5780_eth · Expert
+
+bcm5780_eth/Install, InstallerLG 1477f4b. Both end alike and leave the same results. The rig cancelled the request for volume "MOSSYS" in Commodore's run.
+
 ### <a name="text-tex-bibcard_13-average"></a>bibcard_13 · Average
 
 BibCard/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
