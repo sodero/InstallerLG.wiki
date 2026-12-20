@@ -5310,6 +5310,10 @@ Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) d
 
 Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="game-2play-albatrosantics-pretend"></a>AlbatrosAntics · Pretend
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-boot-alertpatch30-explorative"></a>AlertPatch30 · Explorative
 
 AlertPatch/Install, InstallerLG c4cd559. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore/AlertPatch (15756 bytes ----rwed); only in B System:Explore/AlertPatch.info (1567 bytes ----rwed); only in B System:Libs/matrix.library (43384 bytes ----rwed); only in B System:System/MUI/Locale/Catalogs/français/matrix (dir ----rwed); only in B System:System/MUI/Locale/Catalogs/français/matrix/alertpatch.catalog (1332 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't create directory "LOCALE:catalogs/français/matrix/" in line 74.". Cause: the (copyfiles) at line 74 names its destination drawer with a trailing slash, under the LOCALE: assign (here System:System/MUI/Locale/...). Commodore's Installer 44.10 cannot create it and stops; InstallerLG creates the drawer, copies the catalog and goes on with the rest of the script (AlertPatch and matrix.library). PASS under the rule for a destination drawer Commodore's Installer cannot create (the user, 2026-12-07, and for 44.10 2026-12-13, FS_25thyear).
