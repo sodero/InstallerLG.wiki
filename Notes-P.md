@@ -1046,6 +1046,10 @@ Install-Protracker/ProtrackerEngl-Install, InstallerLG 0092bb1. Commodore's Inst
 
 Install-Protracker/ProtrackerEngl-Install, InstallerLG d20775f. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="mus-edit-protracker3-61-expert"></a>Protracker3.61 · Expert
+
+Install-Protracker/ProtrackerEngl-Install, InstallerLG ce697ad. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="dev-basic-purebas_up2-00-novice"></a>PureBas_Up2.00 · Novice
 
 PureBasic_Update_2.00/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
