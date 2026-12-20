@@ -446,6 +446,10 @@ Tottogol/Install, InstallerLG de3896e. Both end alike with nothing installed. Co
 
 Tottogol/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ConvertPrintSettings.rexx" in line 91.".
 
+### <a name="misc-misc-tottogolppc-expert"></a>TottogolPPC · Expert
+
+Tottogol/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ConvertPrintSettings.rexx" in line 91.".
+
 ### <a name="misc-misc-tottogol-novice"></a>Tottogol · Novice
 
 Tottogol/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ConvertPrintSettings.rexx" in line 91.".
