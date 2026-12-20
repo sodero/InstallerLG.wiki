@@ -4778,6 +4778,10 @@ aspell-sv-0.51-0/Install, InstallerLG ce697ad. Both end alike with nothing insta
 
 Asplit/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-cli-asplit-i386-aros-pretend"></a>asplit.i386-aros · Pretend
+
+Asplit/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-moni-atop-update"></a>atop · Update
 
 atop/Install, InstallerLG ce697ad. Both end alike with nothing installed.
