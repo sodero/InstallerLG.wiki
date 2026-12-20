@@ -344,6 +344,10 @@ UMS/Install/Install_UMS-RFC, InstallerLG 7c4dce4. Both end alike with nothing in
 
 UMS/Install/Install_UMS-RFC, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="comm-ums-umsrfc1_0-expert"></a>umsrfc1_0 · Expert
+
+UMS/Install/Install_UMS-RFC, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-ums-umsrfc-novice"></a>umsrfc · Novice
 
 UMS/Install/Install_UMS-RFC, InstallerLG 7c4dce4. Both end alike with nothing installed.
