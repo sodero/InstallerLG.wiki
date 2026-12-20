@@ -1420,6 +1420,10 @@ Install_Opus_Magellan, InstallerLG 3705439. Both end alike with nothing installe
 
 Install_Opus_Magellan, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="directory-opus-v5-61-magellan-update-explorative"></a>Directory Opus v5.61 Magellan Update · Explorative
+
+Install_Opus_Magellan, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-debug-disectv20b-average"></a>Disectv20b · Average
 
 Disect.Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Disect/.info; System:Disect/Document/.info; System:Disect/Prefs/.info; System:Disect/SysSymbol/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Disect/.info (2811 bytes ----rwed); only in A System:Disect/Document/.info (2811 bytes ----rwed); only in A System:Disect/Prefs/.info (2811 bytes ----rwed); only in A System:Disect/SysSymbol/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
