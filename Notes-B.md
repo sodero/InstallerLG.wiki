@@ -1328,6 +1328,10 @@ Install_English, InstallerLG ce697ad. Both end alike and leave the same results.
 
 Install_English, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for volume "BREATHLESS" in Commodore's run.
 
+### <a name="game-patch-breathless060-pretend"></a>Breathless060 · Pretend
+
+Install_English, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for volume "BREATHLESS" in Commodore's run.
+
 ### <a name="game-patch-breathless1_1f-novice"></a>Breathless1_1F · Novice
 
 Install_English, InstallerLG 7c4dce4. Both end alike and leave the same results.
