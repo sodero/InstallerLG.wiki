@@ -3870,6 +3870,14 @@ Part 1 of 2, ACE_FTP/prgs/astro/satpos/Install-SATPOS: PASS. Both end alike and 
 
 Part 2 of 2, ACE_FTP/prgs/misc/Cypher/Install-Cypher: PASS. Both end alike and leave the same results.
 
+### <a name="ace_ftp-update"></a>ace_ftp · Update
+
+This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): ACE_FTP/prgs/astro/satpos/Install-SATPOS, ACE_FTP/prgs/misc/Cypher/Install-Cypher. The cell is PASS only when every one is PASS.
+
+Part 1 of 2, ACE_FTP/prgs/astro/satpos/Install-SATPOS: PASS. ACE_FTP/prgs/astro/satpos/Install-SATPOS, InstallerLG ce697ad. Both end alike with nothing installed.
+
+Part 2 of 2, ACE_FTP/prgs/misc/Cypher/Install-Cypher: PASS. ACE_FTP/prgs/misc/Cypher/Install-Cypher, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-misc-ahidev_4-16-novice"></a>ahidev_4.16 · Novice
 
 AHI/Install AHI, InstallerLG 9493985. Commodore's log ends with "COPYFILES: Couldn't create directory "Work:AHI/include/fd/" in line 2449."; InstallerLG creates the drawers and goes on, so everything only in B (Work:AHI/Copyright, drivers, include, support and the rest) is from line 2449 on. Cause: at line 2449 the script copies the FD files with (copyfiles (all)) into #fdpath, Work:AHI/include/fd/ at Novice, and Work:AHI/include does not exist either. Commodore's Installer 43.3 creates a missing dest drawer only when its parent exists, so it fails there and stops; InstallerLG creates the missing drawers and installs. Counted as PASS: the same script as ahidev_4.18, and InstallerLG does the right thing here, as for XiPaint4-ITA and mexch127 (the user's decision, 2026-12-09).
