@@ -7226,6 +7226,10 @@ AutoPEG2.0/AutoPEG.Install, InstallerLG ce697ad. The only differences are icons 
 
 AutoPEG2.0/AutoPEG.Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="gfx-conv-autopeg20-pretend"></a>AutoPEG20 · Pretend
+
+AutoPEG2.0/AutoPEG.Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-autosend-novice"></a>AutoSend · Novice
 
 AutoSend/Installation, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.".
