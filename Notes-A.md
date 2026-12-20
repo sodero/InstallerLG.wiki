@@ -6682,6 +6682,10 @@ AntyDresiarz1/FULL_SOURCE_CODE/AntyDresiarz1-1/Instalacja, InstallerLG 320b3f2. 
 
 AntyDresiarz1/FULL_SOURCE_CODE/AntyDresiarz1-1/Instalacja, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AntyDresiarz1-1:MUZYKA" in line 38.". The rig cancelled the request for volume "AntyDresiarz1-1" in both runs.
 
+### <a name="dev-blitz-antydresiarz1s-pretend"></a>AntyDresiarz1s · Pretend
+
+AntyDresiarz1/FULL_SOURCE_CODE/AntyDresiarz1-1/Instalacja, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AntyDresiarz1-1:MUZYKA" in line 38.". The rig cancelled the request for volume "AntyDresiarz1-1" in both runs.
+
 ### <a name="dev-blitz-antydresiarz2s-average"></a>AntyDresiarz2s · Average
 
 AntyDresiarz2/AntyDresiarz/Instalacja, InstallerLG 3705439. Both end alike and leave the same results.
