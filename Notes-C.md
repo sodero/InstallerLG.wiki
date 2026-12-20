@@ -1080,6 +1080,10 @@ Conundrum/Install, InstallerLG ce697ad. The script copies into System:Locale/Cat
 
 Convert35Icon/Install, InstallerLG d6bb9f9. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:C/Convert35Icon (content 6104 -> 5640 bytes); changed System:C/Convert35Icon.info (content 1565 -> 1551 bytes); only in B RAM:T/Convert35Icon (5640 bytes ----rwed); only in B RAM:T/Convert35Icon.info (1551 bytes ----rw-d); changed pkg:Convert35Icon/Convert35Icon.info (content 1565 -> 1528 bytes; protection ----rw-d -> ----rwed). Cause: The script asks (askbool (prompt "Do You want OS3.1 version installed?") ... (default 2)) and tests (= #os31 1). At NOVICE Commodore's Installer 43.3 returns the default as given, 2, so it takes the OS3.5 branch and copies the archive's Convert35Icon (6104 bytes); InstallerLG returns 1 for any default that is not 0, so it takes the OS3.1 branch, patches the program into T: with GPatch (5640 bytes, the copies left in RAM:T are from that branch) and copies that. A probe on the rig: Commodore's askbool returns 2 for (default 2) and -1 for (default -1), InstallerLG 1 for both. Counted as PASS (the user's decision, 2026-12-08).
 
+### <a name="util-sys-convert35icon-explorative"></a>Convert35Icon · Explorative
+
+Convert35Icon/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-fido-crashmail130-expert"></a>CrashMail130 · Expert
 
 CrashMail/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
