@@ -6144,6 +6144,10 @@ AmigaCheat-Box1.3/SearchGuide/Install/Install_SearchGuide, InstallerLG d20775f. 
 
 AmigaCheat-Box1.3/SearchGuide/Install/Install_SearchGuide, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="game-hint-amigacheatbox-pretend"></a>AmigaCheatBox · Pretend
+
+AmigaCheat-Box1.3/SearchGuide/Install/Install_SearchGuide, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-asm-amigaflight-update"></a>AmigaFlight · Update
 
 Installation/Flight-Install, InstallerLG ce697ad. Both end alike with nothing installed.
