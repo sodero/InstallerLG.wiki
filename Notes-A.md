@@ -6272,6 +6272,10 @@ Aminet.awnp/Install-Aminet.awnp, InstallerLG 1477f4b. The only differences are i
 
 Aminet.awnp/Install-Aminet.awnp, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-www-aminet-awnp-pretend"></a>Aminet.awnp · Pretend
+
+Aminet.awnp/Install-Aminet.awnp, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-aminetftp-novice"></a>AminetFTP · Novice
 
 AminetFTP/AminetFTPInstall, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AminetFTP.yam" in line 79.".
