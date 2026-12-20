@@ -7682,6 +7682,10 @@ akJFIF-Datatype/akDT_Install, InstallerLG 3705439. Commodore's Installer ran the
 
 akJFIF-Datatype/akDT_Install, InstallerLG d20775f. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-dtype-akjfif-dt-update"></a>akJFIF-dt · Update
+
+akJFIF-Datatype/akDT_Install, InstallerLG ce697ad. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="util-dtype-akljpg-dt-novice"></a>akLJPG-dt · Novice
 
 akLJPG-Datatype/akDT_Install, InstallerLG 43e727d. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
