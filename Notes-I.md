@@ -618,6 +618,10 @@ Install InterBase, InstallerLG c7cbab5. Both end alike with nothing installed. C
 
 Install InterBase, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="interbase-pro-explorative"></a>InterBase Pro · Explorative
+
+Install InterBase, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="interbase-v1-02-novice"></a>InterBase v1.02 · Novice
 
 Install InterBase, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
