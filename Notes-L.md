@@ -192,6 +192,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Install, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="text-misc-latin-explorative"></a>Latin · Explorative
+
+Install, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
+
 ### <a name="game-role-legendelvesupd-novice"></a>LegendElvesUpd · Novice
 
 EricUpdate1.5/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
