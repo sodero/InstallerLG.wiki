@@ -666,6 +666,10 @@ Both stop at the same point with nothing installed. The update needs the origina
 
 Install TurboText 2.0, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TurboText:Support" in line 1235.".
 
+### <a name="turbotext-v2-0-expert"></a>TurboText v2.0 · Expert
+
+Install TurboText 2.0, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TurboText:Support" in line 1235.". The rig cancelled the request for volume "TurboText" in both runs.
+
 ### <a name="comm-bbs-turbotop11-novice"></a>TurboTop11 · Novice
 
 TurboTop/TurboTop_Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TurboTop" in line 57.".
