@@ -1344,6 +1344,10 @@ ClassAct/Install_Classes, InstallerLG 3705439. Both finish (rc 0). Commodore's I
 
 ClassAct/Install_Classes, InstallerLG d20775f. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Classes/Gadgets/string.gadget (content 4220 -> 20052 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="dev-gui-classact2demo-update"></a>ClassAct2Demo · Update
+
+ClassAct/Install_Classes, InstallerLG 4655a72. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Classes/Gadgets/string.gadget (content 4220 -> 20052 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-wb-classact4-1pl-novice"></a>ClassAct4.1PL · Novice
 
 classaction4.1pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "ClassAction.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/ClassAction.catalog (3072 bytes ----rwed); only in B System:Locale/Catalogs/Polski/ClassActionPrefs.catalog (3162 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
