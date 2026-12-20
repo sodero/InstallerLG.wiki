@@ -1452,6 +1452,10 @@ burngui/BurnGUI_Install, InstallerLG 1cb8f13. Both end alike with nothing instal
 
 Both stop at the same point and leave the same results (the same 2 files and drawers, alike in both): the script runs BurnIt, whose registration window waits for a name and address, until the rig's timeout.
 
+### <a name="burnit-v1-00-pretend"></a>BurnIt v1.00 · Pretend
+
+Install_BurnIt, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:BurnIt" in line 202.".
+
 ### <a name="burnit-v1-07-novice"></a>BurnIt v1.07 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:BurnIt/BurnIt.info (content 4218 -> 4214 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
