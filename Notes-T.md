@@ -208,6 +208,10 @@ the guide's askdir default is AmigaGuide:, which the rig does not have; the "Ple
 
 Tag/Tag-Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Tag.guide" in line 42.".
 
+### <a name="comm-bbs-tag11-expert"></a>Tag11 · Expert
+
+Tag/Tag-Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Tag.guide" in line 42.". The rig cancelled the request for volume "AmigaGuide" in both runs.
+
 ### <a name="comm-misc-tagomiga-novice"></a>TagoMiga · Novice
 
 Tag-o-Miga/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "MAIL:Tag-o-Miga" in line 36.".
