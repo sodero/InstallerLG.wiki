@@ -5246,6 +5246,10 @@ AlgoMusic/Install, InstallerLG d20775f. Commodore's Installer ran the script wit
 
 AlgoMusic/Install, InstallerLG c4cd559. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="mus-misc-algomusic2_4-update"></a>AlgoMusic2_4 · Update
+
+AlgoMusic/Install, InstallerLG ce697ad. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="mus-misc-algomusic2_4u-novice"></a>AlgoMusic2_4u · Novice
 
 AlgoMusic/Install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
