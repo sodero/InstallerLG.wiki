@@ -1200,6 +1200,10 @@ install, InstallerLG d20775f. The only differences are icons for a (copyfiles) d
 
 install, InstallerLG ce697ad. The Explorative seed answered a drawer that does not exist, Work:Explore New/Sub (Rig:explore.txt). Commodore's Installer 44.10 cannot make it or copy into it and stops (line 20: "COPYFILES: Couldn't copy file "BMPrefs" in line 20."). InstallerLG makes it, installs into it and goes on with the script: only in B System:Explore.info (2811 bytes ----rwed); only in B System:Explore/BootManager.guide (5085 bytes ----rwed); only in B System:Explore/BootManager.guide.info (1226 bytes ----rwed); changed System:S/Startup-Sequence (content 1362 -> 1473 bytes); only in B System:S/startup-sequence.bak (1362 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/BMPrefs (11 bytes ----rwed); only in B Work:Explore New/Sub/BMPrefs.info (1506 bytes ----rwed). PASS under the rule for a destination drawer that Commodore's Installer cannot make or copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13).
 
+### <a name="util-boot-bootscreen22-update"></a>BootScreen22 · Update
+
+BootScreen/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-601-700-ff641-bootx-novice"></a>BootX-ff641 · Novice
 
 BootX/Install BootX, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 20.".
