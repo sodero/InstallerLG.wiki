@@ -6866,6 +6866,10 @@ ArtStudioProDisk/Install_ArtStudio, InstallerLG d20775f. Both end alike and leav
 
 ArtStudioProDisk/Install_ArtStudio, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "ArtStudioProCD:libs/asyncio.library" in line 659.". The rig cancelled the request for volume "ArtStudioProCD" in both runs.
 
+### <a name="gfx-misc-artproup32-update"></a>ArtProUp32 · Update
+
+ArtStudioProDisk/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "ArtStudioProDisk" and volume "ArtStudioProCD" in both runs.
+
 ### <a name="gfx-misc-artstudiodemo1-novice"></a>ArtStudioDemo1 · Novice
 
 ArtStudioDemo/Install_ArtStudio, InstallerLG 0092bb1. Both end alike with nothing installed.
