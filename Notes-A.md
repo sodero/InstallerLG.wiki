@@ -2870,6 +2870,10 @@ Install_AmiTCP, InstallerLG d20775f. Both end alike and leave the same results.
 
 Install_AmiTCP, InstallerLG ddd9643. Both end alike and leave the same results. The rig cancelled the request for volume "AmiTCP-41_Install#2" in Commodore's run.
 
+### <a name="amitcp-v4-22-1994-nsdi-cr-netgods-disk-1-of-2-hd-update"></a>AmiTCP v4.22 1994 NSDi cr NetGods Disk 1 of 2 HD · Update
+
+Install_AmiTCP, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="amitcp-ip-pro-v4-3-novice"></a>AmiTCP-IP Pro v4.3 · Novice
 
 Install_AmiTCP, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
