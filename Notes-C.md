@@ -56,6 +56,10 @@ ca_3.6/Install-Deutsch, InstallerLG ce697ad. Both end alike with nothing install
 
 ca_3.6/Install-Deutsch, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 144.".
 
+### <a name="util-wb-ca_deutsch-pretend"></a>CA_Deutsch · Pretend
+
+ca_3.6/Install-Deutsch, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 144.". The rig cancelled the request for volume "CAHOME" in Commodore's run.
+
 ### <a name="util-wb-ca_italian-novice"></a>CA_Italian · Novice
 
 ClassAction/CA_3.5_(MUI)/Installa-Italiano, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ClassAction" in line 124.".
