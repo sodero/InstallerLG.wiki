@@ -2214,6 +2214,10 @@ Extras/xfd_User/Install, InstallerLG 1477f4b. Both end alike with nothing instal
 
 Extras/xfd_User/Install, InstallerLG c4cd559. Both end alike with nothing installed.
 
+### <a name="ambiancemc-os3-0-9-2-pretend"></a>AmbianceMC.OS3.0.9.2 · Pretend
+
+Extras/xfd_User/Install, InstallerLG 1477f4b. Both end alike with nothing installed.
+
 ### <a name="ambiancemc-os3-0-9-4-update"></a>AmbianceMC.OS3.0.9.4 · Update
 
 Extras/xfd_User/Install, InstallerLG c4cd559. Both end alike with nothing installed.
