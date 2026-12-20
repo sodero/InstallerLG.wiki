@@ -820,6 +820,10 @@ BattlePong/Install_BattlePong, InstallerLG d20775f. Both end alike with nothing 
 
 BattlePong/Install_BattlePong, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="battlepong-explorative"></a>battlepong · Explorative
+
+BattlePong/Install_BattlePong, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-patch-bbagafix-novice"></a>bbagafix · Novice
 
 BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
