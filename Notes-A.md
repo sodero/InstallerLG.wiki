@@ -6586,6 +6586,10 @@ amygate1.1pl/Install, InstallerLG ce697ad. Both end alike with nothing installed
 
 animconvert/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="gfx-conv-animconvert-pretend"></a>AnimConvert · Pretend
+
+animconvert/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="gfx-ppaint-animgif_update-novice"></a>AnimGIF_Update · Novice
 
 AnimGIF_Update/Install, InstallerLG 570290d. Both end alike with nothing installed.
