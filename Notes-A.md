@@ -4826,6 +4826,10 @@ AudioEvolution4/InstallAudioEvolution, InstallerLG ce697ad. Both end alike with 
 
 Avalanche/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-arc-avalanche-pretend"></a>avalanche · Pretend
+
+Avalanche/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="misc-sci-avl-update"></a>AVL · Update
 
 AVL/Install AVL, InstallerLG ce697ad. Both end alike with nothing installed.
