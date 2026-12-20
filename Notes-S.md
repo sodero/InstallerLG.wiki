@@ -948,6 +948,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 ShowConfigEnh-Install/ShowConfigEnh-Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-sys-showconfigenh-expert"></a>ShowConfigEnh · Expert
+
+ShowConfigEnh-Install/ShowConfigEnh-Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-tex-showdvi1-novice"></a>ShowDVI1 · Novice
 
 TT/ShowDVI1/ShowDVI1.install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
