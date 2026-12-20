@@ -1994,6 +1994,10 @@ dcn!nuke/Install, InstallerLG ce697ad. Both end alike with nothing installed. Co
 
 Both stop at the same point with the same files (apart from the case of some icon names, which the rig does not count: Dev.Guide.info and Dev.GUIDE.info). During the copy a program the script runs asks "Enter your alias/handle" in a string requester, which the rig does not answer, in both Installers alike, until the run times out (100 s).
 
+### <a name="comm-bbs-dcsxm100-explorative"></a>dcsxm100 · Explorative
+
+SX/SX_Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/.info; System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-bbs-ddbbs130b4-novice"></a>ddbbs130b4 · Novice
 
 The script ends by starting the BBS: (run "DayDream:DayDream n1 lc") (line 136) opens the node's own screen and waits for a caller ("Display Mode [1]-4 or H)elp:"), and the Amiga then stops answering the rig. Both Installers stop at that point with the same changes (L/fifo-handler, Libs/DreamDoor.library, Libs/fifo.library, S/user-startup); only DayDream/Logfiles/DayDream1.Log, written by the BBS, differs. Both stop at the same point: PASS (the user, 2026-12-10).
