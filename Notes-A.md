@@ -3286,6 +3286,10 @@ HD_Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles
 
 HD_Install, InstallerLG 236e30a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="amilopedia-v1-0-update"></a>Amilopedia v1.0 · Update
+
+HD_Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-amiex-amix561-explorative"></a>Amix561 · Explorative
 
 Install Ami-Express, InstallerLG 236e30a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
