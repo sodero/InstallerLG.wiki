@@ -4026,6 +4026,10 @@ AHI/Install AHI, InstallerLG 1477f4b. Commodore's log ends with "CONFIRM: Intege
 
 AHI/Install AHI, InstallerLG ce697ad. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 2434.": line 2434 has (confirm average), and average is a variable the script never sets. Commodore's Installer 44.10 stops there; InstallerLG takes it as empty and installs (only in B Work:AHI/Copyright (364 bytes ----rwed); only in B Work:AHI/Copyright.info (468 bytes ----rwed); only in B Work:AHI/docs.info (2811 bytes ----rwed); only in B Work:AHI/docs/ahi.doc (65297 bytes ----rwed); only in B Work:AHI/docs/ahi.guide (75989 bytes ----rwed); only in B Work:AHI/docs/ahi.html (79854 bytes ----rwed); only in B Work:AHI/docs/ahi_sub.doc (23055 bytes ----rwed); only in B Work:AHI/docs/ahi_sub.guide (26982 bytes ----rwed); only in B Work:AHI/docs/ahi_sub.html (27939 bytes ----rwed); only in B Work:AHI/docs/devguide.guide (51689 bytes ----rwed); and 181 more). PASS under the unset-variable rule (the user, 2026-12-08, 12 and 13; issue #111).
 
+### <a name="dev-misc-ahidev_4-18-pretend"></a>ahidev_4.18 · Pretend
+
+AHI/Install AHI, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 2434.".
+
 ### <a name="airprint-novice"></a>airprint · Novice
 
 Airprint_V0.36/Install_AirPrint, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the program drawer, its device and its printer driver, the script shows its closing message and then runs the system's printer preferences so that the user can pick the new driver, and that program's window waits for its user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
