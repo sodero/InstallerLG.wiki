@@ -1236,6 +1236,10 @@ BootScreen/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. 
 
 Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="bootute-v2-4-pretend"></a>BootUte v2.4 · Pretend
+
+Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-601-700-ff641-bootx-novice"></a>BootX-ff641 · Novice
 
 BootX/Install BootX, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 20.".
