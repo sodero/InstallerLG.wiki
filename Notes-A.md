@@ -7698,6 +7698,10 @@ akGIF-Datatype/akDT_Install, InstallerLG d20775f. Commodore's Installer ran the 
 
 akGIF-Datatype/akDT_Install, InstallerLG ce697ad. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-dtype-akgif-dt-pretend"></a>akGIF-dt · Pretend
+
+akGIF-Datatype/akDT_Install, InstallerLG ce697ad. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "classes/datatypes/akGIF.datatype.030" in line 643.".
+
 ### <a name="util-dtype-akjfif-dt-novice"></a>akJFIF-dt · Novice
 
 akJFIF-Datatype/akDT_Install, InstallerLG e0927c1. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
