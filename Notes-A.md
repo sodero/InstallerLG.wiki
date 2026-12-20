@@ -7266,6 +7266,10 @@ AutodocViewer/Install, InstallerLG 3705439. Both end alike and leave the same re
 
 AutodocViewer/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-misc-autodocv132-pretend"></a>AutodocV132 · Pretend
+
+AutodocViewer/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-ax-update"></a>Ax · Update
 
 Ax/Install_Ax, InstallerLG ce697ad. Both end alike with nothing installed.
