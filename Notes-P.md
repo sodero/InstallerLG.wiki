@@ -1242,6 +1242,10 @@ camd-dist/Install, InstallerLG d20775f. Both end alike with nothing installed. C
 
 camd-dist/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "SDK" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-crypt-pgpgoesmui-expert"></a>pgpgoesmui · Expert
+
+PGPgoesMUI1_8/Install/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="gfx-edit-pgs12-12a-novice"></a>pgs12-12a · Novice
 
 Patch/Update-Photogenics-1.2, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for Photogenics release 1.2 disk 1, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
