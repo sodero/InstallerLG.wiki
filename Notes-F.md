@@ -912,6 +912,10 @@ FastATA-Install, InstallerLG 3705439. The only differences are icons for a (copy
 
 FastATA-Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/DOSDrivers/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/DOSDrivers/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="fastata-4000-and-fastata-ziv-controllers-v3-1-explorative"></a>FastATA 4000 and FastATA ZIV Controllers v3.1 · Explorative
+
+FastATA-Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/DOSDrivers/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/DOSDrivers/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-bbs-fastcalldemo-average"></a>FastCallDemo · Average
 
 Install_FastCall, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
