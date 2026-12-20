@@ -5856,6 +5856,10 @@ AmiSlate-Source/Install/Install_AmiSlate, InstallerLG d20775f. Both end alike wi
 
 AmiSlate-Source/Install/Install_AmiSlate, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:AmiSlate" in line 31.". The rig cancelled the request for volume "AmiTCP" in both runs.
 
+### <a name="dev-misc-amislatesource-pretend"></a>AmiSlateSource · Pretend
+
+AmiSlate-Source/Install/Install_AmiSlate, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-wb-amistart-novice"></a>AmiStart · Novice
 
 AmiStart.install, InstallerLG 43e727d. Both end alike with nothing installed.
