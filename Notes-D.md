@@ -2086,6 +2086,10 @@ DungeonMasterHD/Install_Game, InstallerLG 3705439. Both end alike with nothing i
 
 DungeonMasterHD/Install_Game, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-dmhd-explorative"></a>dmhd · Explorative
+
+DungeonMasterHD/Install_Game, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="disk-misc-dopus-1541-expert"></a>dopus-1541 · Expert
 
 DOpus-1541/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
