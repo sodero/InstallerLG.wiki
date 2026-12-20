@@ -400,6 +400,10 @@ ShadowOfTheBeast3Install/Install, InstallerLG d20775f. Both end alike with nothi
 
 ShadowOfTheBeast3Install/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="whdload-de-games-beast3-explorative"></a>Beast3 · Explorative
+
+ShadowOfTheBeast3Install/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="beebase-1-0-novice"></a>BeeBase-1.0 · Novice
 
 BeeBase/Install-BeeBase, InstallerLG e0927c1. Both end alike with nothing installed.
