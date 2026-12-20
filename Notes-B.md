@@ -1976,6 +1976,10 @@ BluePolygon/Install, InstallerLG ce697ad. The script copies into System:Locale/C
 
 BluePolygon/Install, InstallerLG 1cb8f13. The script copies into System:Locale/Catalogs/ÃeÓtina, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "BluePolygon.catalog" in line 74.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/ÃeÓtina (dir ----rwed); only in B System:Locale/Catalogs/ÃeÓtina/BluePolygon.catalog (550 bytes ----rwed); only in B Work:BluePolygon/Algo (dir ----rwed); only in B Work:BluePolygon/Algo.info (2811 bytes ----rwed); only in B Work:BluePolygon/Algo/PolEval.i (5477 bytes ----rwed); only in B Work:BluePolygon/Samples (dir ----rwed); only in B Work:BluePolygon/Samples.info (2811 bytes ----rwed); only in B Work:BluePolygon/Samples/Czech Republic (1104 bytes ----rwed); only in B Work:BluePolygon/Samples/Sample 1 (32 bytes ----rwed); only in B Work:BluePolygon/Samples/Sample 2 (40 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="misc-math-bluepol-pretend"></a>bluepol · Pretend
+
+BluePolygon/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="game-2play-bomb1-0b-novice"></a>bomb1.0b · Novice
 
 Bomb/Instalar_Bomb, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the disk Bomb, which the rig does not have; the prompt is empty in both, as the script sets its texts only for Spanish. Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
