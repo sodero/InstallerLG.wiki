@@ -164,6 +164,10 @@ CD-SERVER/Install_CD, InstallerLG ce697ad. Both end alike and leave the same res
 
 CD-SERVER/Install_CD, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CD-SERVER" in line 221.". The rig cancelled the request for volume "DOORS" in both runs.
 
+### <a name="comm-amiex-cd-server103-pretend"></a>CD-Server103 · Pretend
+
+CD-SERVER/Install_CD, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="cd-write-v1-2-novice"></a>CD-Write v1.2 · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (until ok) around an (askdir) for the CD-ROM drive's DOS device name, its default the usual name of a first CD drive, and leaves only when (getdevice) finds that device; otherwise it shows a (message) that no such device is mounted and raises the user level from Novice so the askdir is shown next time. The rig has no CD-ROM drive: each Proceed brings the system's request for that volume (cancelled by the rig), the message, and the askdir again, under both Installers alike (about 20 rounds each), until the rig's timeout. Both behave as the script says.
