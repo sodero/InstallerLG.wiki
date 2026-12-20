@@ -2678,6 +2678,10 @@ AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 320b3f2. Both end alike with nothing 
 
 AmiNotis/Install, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="util-wb-aminotis-pretend"></a>AmiNotis · Pretend
+
+AmiNotis/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="aminotis-os3-0-1-average"></a>AmiNotis.OS3.0.1 · Average
 
 AmiNotis/Install, InstallerLG 3705439. Both end alike and leave the same results.
