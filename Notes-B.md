@@ -1420,6 +1420,10 @@ BrowserII_v3_09/Install-BrowserII, InstallerLG 0092bb1. Both finish (rc 0) but l
 
 BrowserII_v3_09/Install-BrowserII, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="util-dir-browserii-pretend"></a>BrowserII · Pretend
+
+BrowserII_v3_09/Install-BrowserII, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="dev-misc-bump-update"></a>Bump · Update
 
 Bump/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
