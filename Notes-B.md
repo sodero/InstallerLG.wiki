@@ -1868,6 +1868,10 @@ BitSkim/Install, InstallerLG 3705439. Both end alike and leave the same results.
 
 BitSkim/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="bitskim-os3-0-2-pretend"></a>bitskim.OS3.0.2 · Pretend
+
+BitSkim/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ENVARC:BitSkim/BitSkim.prefs" in line 271.".
+
 ### <a name="dev-lib-blitz-novice"></a>blitz · Novice
 
 Blitz-0.8/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "SDK:Local/clib2/include/" in line 62.".
