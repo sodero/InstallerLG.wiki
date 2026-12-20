@@ -1472,6 +1472,10 @@ Clipper_AWNP/Install-Clipper, InstallerLG ce697ad. The only differences are icon
 
 Clipper_AWNP/Install-Clipper, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="util-cli-cmpdirs-update"></a>CmpDirs · Update
+
+CmpDirs/Install_CmpDirs, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="comm-cnet-cnet305c_d1-novice"></a>Cnet305c_D1 · Novice
 
 InstallCNet, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Disk 1 of CNet Amiga.", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-061057-pkg-commodore and 20261210-061259-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
