@@ -912,6 +912,10 @@ Install_CandyFactoryPro, InstallerLG ce697ad. Both end alike and leave the same 
 
 Install_CandyFactoryPro, InstallerLG 4655a72. Both end alike with nothing installed. The rig cancelled the request for volume "CandyFactoryProCD" in both runs.
 
+### <a name="gfx-edit-candypro103b-pretend"></a>CandyPro103b · Pretend
+
+Install_CandyFactoryPro, InstallerLG 4655a72. Both end alike with nothing installed. The rig cancelled the request for volume "CandyFactoryProCD" in both runs.
+
 ### <a name="gfx-edit-candyprodemo-novice"></a>CandyProDemo · Novice
 
 Doesn't work with the CBM installer (44.10) either. Missing (copyfiles) options.
