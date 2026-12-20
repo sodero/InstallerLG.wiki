@@ -4346,6 +4346,10 @@ aspell6-hu-0.99.4.2-0/Install, InstallerLG d20775f. Both end alike with nothing 
 
 aspell6-hu-0.99.4.2-0/Install, InstallerLG 7128ffa. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="aspell-dict-hu-update"></a>aspell-dict-hu · Update
+
+aspell6-hu-0.99.4.2-0/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="aspell-dict-nl-novice"></a>aspell-dict-nl · Novice
 
 aspell-nl-0.50-2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
