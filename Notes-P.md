@@ -1590,6 +1590,10 @@ PIL/Install_PIL, InstallerLG 43e727d. Both end alike with nothing installed. Com
 
 PIL/Install_PIL, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="pil-expert"></a>pil · Expert
+
+PIL/Install_PIL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dtype-pinfo_hdtc-novice"></a>pinfo_hdtc · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
