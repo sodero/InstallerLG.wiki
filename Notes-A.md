@@ -3394,6 +3394,10 @@ Both stop at the same point and leave the same results (the same 14 files and dr
 
 Install_AVPlayer, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="amigavision-professional-v2-04-1992-imsatt-corp-disk-5-of-5-hd-pretend"></a>AmigaVision Professional v2.04 1992 IMSATT Corp Disk 5 of 5 HD · Pretend
+
+Install_AVPlayer, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amilopedia-v1-0-average"></a>Amilopedia v1.0 · Average
 
 HD_Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
