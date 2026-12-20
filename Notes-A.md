@@ -7586,6 +7586,10 @@ AHI/Install AHI, InstallerLG ce697ad. Both finish (rc 0) but leave different res
 
 AHI/Install AHI, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="mus-play-ahxplay-update"></a>ahxplay · Update
+
+ahxplay/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-misc-aiss46-average"></a>aiss46 · Average
 
 AISS4.6/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
