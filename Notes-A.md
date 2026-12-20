@@ -4220,6 +4220,10 @@ AmiTALK/Install, InstallerLG 43e727d. Both end alike with nothing installed.
 
 AmiTALK/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "talk" in line 29.".
 
+### <a name="comm-tcp-amitalk155-explorative"></a>AmiTALK155 · Explorative
+
+AmiTALK/Install, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "talk" in line 29.". The rig cancelled the request for volume "amitcp" in both runs.
+
 ### <a name="comm-tcp-amitcp-bin-22-novice"></a>AmiTCP-bin-22 · Novice
 
 AmiTCP-2.2/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
