@@ -396,6 +396,10 @@ VisualPrefs/Install, InstallerLG ce697ad. The only differences are icons for a (
 
 Install, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 93.".
 
+### <a name="util-misc-voiceshell-expert"></a>VoiceShell · Expert
+
+Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 93.". The rig cancelled the request for volume "Guide" in both runs.
+
 ### <a name="text-hyper-voimariini-novice"></a>Voimariini · Novice
 
 Voimariini/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Voimariini" in line 34.".
