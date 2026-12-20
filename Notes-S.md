@@ -2000,6 +2000,10 @@ SOCKS Proxy/Install SOCKS Proxy, InstallerLG d4ad6bc. Both end alike with nothin
 
 SOCKS Proxy/Install SOCKS Proxy, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-tcp-socksproxy-expert"></a>socksproxy · Expert
+
+SOCKS Proxy/Install SOCKS Proxy, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "socks" in line 15.". The rig cancelled the request for volume "AmiTCP" in both runs.
+
 ### <a name="sodipodi-novice"></a>sodipodi · Novice
 
 sodipodi-0.34r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
