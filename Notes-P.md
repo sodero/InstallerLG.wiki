@@ -448,6 +448,10 @@ Hard_Drive_Installation, InstallerLG d20775f. Both Installers stop at the same p
 
 PaperBox Setup/Setup, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="gfx-3d-paperbox-expert"></a>PaperBox · Expert
+
+PaperBox Setup/Setup, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="parbench-parnet-installation-scripts-disk-v3-1-average"></a>ParBENCH - ParNET Installation Scripts Disk v3.1 · Average
 
 Parnet.Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:ParNET/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:ParNET/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
