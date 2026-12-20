@@ -1730,6 +1730,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 PopupMenuDeveloper/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "INCLUDE:" in line 115.".
 
+### <a name="dev-gui-pmdev-expert"></a>pmdev · Expert
+
+PopupMenuDeveloper/Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "INCLUDE:" in line 115.". The rig cancelled the request for volume "INCLUDE" in both runs.
+
 ### <a name="util-dtype-pnm_dt-novice"></a>pnm_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/PNM ASCII.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/PNM Binary.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
