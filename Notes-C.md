@@ -632,6 +632,10 @@ CPRFiX/Install_CPRFiX, InstallerLG ce697ad. Both end alike with nothing installe
 
 CPRFiX/Install_CPRFiX, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="dev-c-cprfix-pretend"></a>CPRFiX · Pretend
+
+CPRFiX/Install_CPRFiX, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "SC" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-kids-cp-update"></a>CP · Update
 
 CP/Install_CP, InstallerLG 4655a72. Both end alike and leave the same results. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
