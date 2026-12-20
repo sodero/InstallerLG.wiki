@@ -336,6 +336,10 @@ Backbone_Install, InstallerLG bef8358. Both end alike with nothing installed.
 
 Backbone/Backbone_Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Backbone" in line 44.".
 
+### <a name="dev-misc-backbone_full-update"></a>Backbone_Full · Update
+
+Backbone/Backbone_Install, InstallerLG f42facb. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/Bone.Library (46948 bytes ----rwed).
+
 ### <a name="dev-misc-backbone_main-explorative"></a>Backbone_main · Explorative
 
 Backbone_Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Backbone" in line 44.".
