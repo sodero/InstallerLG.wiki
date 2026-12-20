@@ -554,6 +554,10 @@ PhotoCraft-1.0-RC2/Install-PhotoCraft, InstallerLG 7c4dce4. Both end alike with 
 
 PhotoCraft-1.0-RC2/Install-PhotoCraft, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="gfx-edit-photocraft_m68k_1-0_rc2-expert"></a>Photocraft_m68k_1.0_RC2 · Expert
+
+PhotoCraft-1.0-RC2/Install-PhotoCraft, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="photogenics-v1-1-rev-1-177-update-novice"></a>Photogenics v1.1 rev 1.177 Update · Novice
 
 InstallPhotogenics, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing from its first disk, the script asks with (askdisk) for its third disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
