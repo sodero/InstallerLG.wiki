@@ -6578,6 +6578,10 @@ animated/AnimatED.install, InstallerLG ce697ad. Both end alike with nothing inst
 
 animated/AnimatED.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AED_OrderForm" in line 43.".
 
+### <a name="text-misc-antiword032b2-update"></a>Antiword032b2 · Update
+
+antiword032b2/Antiword_Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-blitz-antydresiarz0s-novice"></a>AntyDresiarz0s · Novice
 
 AntyDresiarz0/AD0/Instalacja, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AntyDresiarz0:MUZYKA" in line 27.".
