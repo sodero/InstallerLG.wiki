@@ -99,3 +99,7 @@ Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
 ### <a name="mus-play-zxssk_tnplug-average"></a>zxssk_tnplug · Average
 
 Install, InstallerLG d20775f. Both end alike with nothing installed.
+
+### <a name="mus-play-zxssk_tnplug-expert"></a>zxssk_tnplug · Expert
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed.
