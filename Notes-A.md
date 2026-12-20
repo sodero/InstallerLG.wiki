@@ -7206,6 +7206,10 @@ Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodo
 
 Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Aurora_Install:Libs" in line 75.". The rig cancelled the request for volume "Aurora_Install" in both runs.
 
+### <a name="util-blank-auror15a-pretend"></a>Auror15a · Pretend
+
+Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Aurora_Install:Libs" in line 75.". The rig cancelled the request for volume "Aurora_Install" in Commodore's run; for volume "Aurora_Install" and volume "Aurora" in InstallerLG's run.
+
 ### <a name="gfx-conv-autopeg1-55-update"></a>AutoPEG1.55 · Update
 
 AutoPEG/AutoPEG.Install, InstallerLG ce697ad. Both end alike with nothing installed.
