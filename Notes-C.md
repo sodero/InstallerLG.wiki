@@ -680,6 +680,10 @@ CharMap/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 CharMap/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="text-font-charmap-explorative"></a>CharMap · Explorative
+
+CharMap/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-net-charon-novice"></a>Charon · Novice
 
 Charon/Install_Charon, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
