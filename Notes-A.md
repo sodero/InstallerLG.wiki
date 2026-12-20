@@ -5508,6 +5508,10 @@ ami2d_dist/Install_Ami2D, InstallerLG 3705439. The only differences are icons fo
 
 ami2d_dist/Install_Ami2D, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Ami2D/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Ami2D/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="misc-sci-ami2d_2_0-explorative"></a>ami2d_2_0 · Explorative
+
+ami2d_dist/Install_Ami2D, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Explore/Ami2D/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Explore/Ami2D/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="disk-cdrom-amibonlex-expert"></a>amibonlex · Expert
 
 AmiBonlex/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/DataTypes/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/DataTypes/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
