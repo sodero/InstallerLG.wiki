@@ -3358,6 +3358,10 @@ HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 1
 
 HDInstall, InstallerLG 43e727d. Commodore's Installer ran the script with line 15: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="amigakonto-2-2-expert"></a>AmigaKonto 2.2 · Expert
+
+HDInstall, InstallerLG ce697ad. Commodore's Installer ran the script with line 15: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="amigakonto-2-2-explorative"></a>AmigaKonto 2.2 · Explorative
 
 HDInstall, InstallerLG 236e30a. Commodore's Installer ran the script with line 15: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
