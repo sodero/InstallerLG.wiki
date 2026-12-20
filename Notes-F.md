@@ -1624,6 +1624,10 @@ FontForge-20120731-b/Install, InstallerLG d20775f. Both end alike with nothing i
 
 FontForge-20120731-b/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="fontforge-explorative"></a>fontforge · Explorative
+
+FontForge-20120731-b/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="foundation_patch-novice"></a>foundation_patch · Novice
 
 foundation_patch/Foundation AmigaOS4 Patch Installer, InstallerLG 43e727d. Both end alike with nothing installed.
