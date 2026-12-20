@@ -5106,6 +5106,10 @@ activity/install-activity, InstallerLG 43e727d. The only differences are icons f
 
 activity/install-activity, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-cdity-activity-update"></a>Activity · Update
+
+activity/install-activity, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="game-race-aerialracersa-novice"></a>AerialRacersA · Novice
 
 AR.Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the blank disk AerialRacers1 in DF0:, which it means to install the game onto and the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
