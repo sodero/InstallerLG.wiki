@@ -3346,6 +3346,10 @@ Installation/AnCoS_Install, InstallerLG ce697ad. Both end alike with nothing ins
 
 InstallAW, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="text-hyper-apassist-adf-update"></a>ApAssist.adf · Update
+
+install-aa, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="archos-overdrive-cd-overcd-v9-novice"></a>Archos Overdrive-CD OverCD v9 · Novice
 
 OverCD_1200.install, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "OverCD:Libs/nonvolatile.library" in line 17.".
