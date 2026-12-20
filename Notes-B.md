@@ -1296,6 +1296,10 @@ Install_English, InstallerLG d20775f. The only differences are icons for a (copy
 
 Install_English, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "BREATHLESS" in Commodore's run.
 
+### <a name="game-patch-breathless060-update"></a>Breathless060 · Update
+
+Install_English, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for volume "BREATHLESS" in Commodore's run.
+
 ### <a name="game-patch-breathless1_1f-novice"></a>Breathless1_1F · Novice
 
 Install_English, InstallerLG 7c4dce4. Both end alike and leave the same results.
