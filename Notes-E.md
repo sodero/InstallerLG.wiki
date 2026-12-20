@@ -344,6 +344,10 @@ EasyPLUGINs/Install_English, InstallerLG 3705439. Both end alike with nothing in
 
 EasyPLUGINs/Install_English, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "bar.m" in line 32.".
 
+### <a name="dev-e-easyplugins-explorative"></a>EasyPLUGINs · Explorative
+
+EasyPLUGINs/Install_English, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "bar.m" in line 32.". The rig cancelled the request for volume "EModules" in both runs.
+
 ### <a name="gfx-misc-easyprint_pch-novice"></a>EasyPrint_Pch · Novice
 
 Both stop at the same point and change nothing (44.10 and InstallerLG e467770, 200 s each). The patch loops until it finds an installed EasyPrint: at Novice askdir takes its default SYS:Tools, EasyPrint is not there, and the loop's warning is a message, which Novice does not show, so both loop for ever. Commodore's window reads Working on installation; InstallerLG leaves its welcome page drawn and does not answer Proceed while it loops.
