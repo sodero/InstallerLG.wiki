@@ -7978,6 +7978,10 @@ AmIRC_35/Install_AmIRC, InstallerLG d20775f. Both end alike with nothing install
 
 AmIRC_35/Install_AmIRC, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 346.".
 
+### <a name="comm-tcp-amirc_real-update"></a>amirc_real · Update
+
+AmIRC_20/Install_AmIRC, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-irc-amirsay-novice"></a>amirsay · Novice
 
 AmIRSay/Install_AmIRSay, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
