@@ -2198,6 +2198,10 @@ Install AlphaSound, InstallerLG 1477f4b. Both end alike with nothing installed. 
 
 AmIRC_FR/Install_Catalog, InstallerLG c4cd559. Both end alike with nothing installed.
 
+### <a name="comm-irc-amirc_fr-pretend"></a>AmIRC_FR · Pretend
+
+AmIRC_FR/Install_Catalog, InstallerLG 1477f4b. Both end alike with nothing installed.
+
 ### <a name="mus-play-ambiancemc-update"></a>AmbianceMC · Update
 
 Extras/xfd_User/Install, InstallerLG c4cd559. Both end alike with nothing installed.
