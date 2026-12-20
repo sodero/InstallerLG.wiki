@@ -72,6 +72,10 @@ NetCall20c/Install_NetCall, InstallerLG 75ed5d2. Both end alike with nothing ins
 
 NetCall20c/Install_NetCall, InstallerLG fcdba66. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 104.". The rig cancelled the request for volume "Mail" in both runs.
 
+### <a name="comm-fido-netcall20c-explorative"></a>NetCall20c · Explorative
+
+NetCall20c/Install_NetCall, InstallerLG 4655a72. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-net-netgat13-novice"></a>NetGat13 · Novice
 
 NetGate/Install/Workbench2.1+/Install.installer, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NetGate" in line 182.".
