@@ -3974,6 +3974,10 @@ ami2ha/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 ami2ha/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-tcp-ami2ha-0-5-update"></a>ami2ha-0.5 · Update
+
+ami2ha/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="misc-x11-amicygnix-base-novice"></a>amicygnix-base · Novice
 
 AmiCygnix-Base/Install, InstallerLG de3896e. Both end alike with nothing installed.
