@@ -72,6 +72,10 @@ lharchie/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different re
 
 LJ4Boost/LJ4Boost-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Copy the printer driver to DEVS:Printers?", whose button Copy the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-115801-pkg-commodore and 20261210-115944-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="text-print-lj4boost121-explorative"></a>LJ4Boost121 · Explorative
+
+LJ4Boost/LJ4Boost-Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-lw4up060-novice"></a>LW4UP060 · Novice
 
 LW4UP060 Install/Install-LW4UP060, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
