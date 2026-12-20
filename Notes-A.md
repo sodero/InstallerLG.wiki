@@ -2354,6 +2354,10 @@ Install-AmiBlocks-Free, InstallerLG 1477f4b. Both end alike with nothing install
 
 AmiCanPrint/Install-AmiCanPrint, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-print-amicanprint-update"></a>AmiCanPrint · Update
+
+AmiCanPrint/Install-AmiCanPrint, InstallerLG 1477f4b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-misc-amicanscan-novice"></a>AmiCanScan · Novice
 
 AmiCanScan/Install-AmiCanScan, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
