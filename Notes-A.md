@@ -2910,6 +2910,10 @@ Install_AmiTCP, InstallerLG ce697ad. Both end alike and leave the same results. 
 
 AmiTimeKeeper_1.14/Install, InstallerLG ddd9643. The seed answers No to the daylight saving question (line 228), and the script sets #tz-dst-opt only for Yes (line 264). Commodore's Installer 44.10 then stops at line 289, "SELECT: Integer argument expected", on (select #tz-dst-opt ...). InstallerLG goes on, so only in B are Work:Explore Dir/AmiTimeKeeper with its icon (14 entries) and AmiTimeKeeper's lines in System:S/user-startup (896 -> 988 bytes). PASS under the rule for an unset variable where Commodore's Installer wants a value (the user, 2026-12-08 and 2026-12-12; for Explorative rows, 2026-12-19, issue #134).
 
+### <a name="util-cdity-amitimekeeper-update"></a>AmiTimeKeeper · Update
+
+AmiTimeKeeper_1.14/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amiga-client-software-for-novell-netware-v1-4-expert"></a>Amiga Client Software for Novell NetWare v1.4 · Expert
 
 Install_ACS, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Network/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Network/.info (129 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
