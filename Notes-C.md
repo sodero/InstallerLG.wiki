@@ -1160,6 +1160,10 @@ CatchDisk/english/Install, InstallerLG 91b22c0. Both end alike with nothing inst
 
 cd2guide/Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="util-misc-cd2guide-pretend"></a>Cd2guide · Pretend
+
+cd2guide/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="game-board-chaos5_5bin-update"></a>Chaos5_5bin · Update
 
 chaos/Install, InstallerLG 4655a72. Both end alike with nothing installed.
