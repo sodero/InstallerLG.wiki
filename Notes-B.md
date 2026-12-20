@@ -448,6 +448,10 @@ BallMasterUpdate/Update, InstallerLG ce697ad. Both end alike with nothing instal
 
 BallMasterUpdate/Update, InstallerLG f42facb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-think-ballmasterupd-pretend"></a>BallMasterUpd · Pretend
+
+BallMasterUpdate/Update, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="biz-misc-bancabase13-update"></a>BancaBase13 · Update
 
 BancaBase_13/Install_eng, InstallerLG f42facb. Both end alike with nothing installed.
