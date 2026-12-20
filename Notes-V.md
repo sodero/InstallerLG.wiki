@@ -408,6 +408,10 @@ Voimariini/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. 
 
 Voimariini/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Voimariini" in line 34.".
 
+### <a name="text-hyper-voimariini-expert"></a>Voimariini · Expert
+
+Voimariini/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Voimariini" in line 34.".
+
 ### <a name="dev-misc-vahunz-novice"></a>vahunz · Novice
 
 vahunz/Vahunz-Tschak, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at its end the script opens the names file it made in the editor (Ed, as EDITOR is not set), which waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
