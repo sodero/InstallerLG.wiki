@@ -6986,6 +6986,10 @@ ArtStudioV1/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothing 
 
 AslPrefs/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="mus-edit-assampler-update"></a>Assampler · Update
+
+Assampler/Install Assampler, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "catalogs/english" in line 109.".
+
 ### <a name="util-wb-assignlist-novice"></a>AssignList · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:WBStartup/AssignList.info (content 1759 -> 1759 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
