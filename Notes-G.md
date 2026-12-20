@@ -240,6 +240,10 @@ GeNe1.1-Install/Install, InstallerLG c1dbe55. The script installs from ":", the 
 
 GeNe1.1-Install/Install, InstallerLG 5e77b27. The script installs from ":", the root of the volume it is started from, meant to be the GeNe disk; on the test machine that is the rig's own volume, Rig:. Commodore's Installer 44.10 stops at line 264, "COPYFILES: Problem with source file/drawer output.log" (the rig's log, open while the test runs); InstallerLG copies the rig's files into Rig:GeNe and adds the GeNe: assign to S:User-Startup, the same differences as at Novice and Average, which the user counted as PASS (an artifact of the test machine, 2026-12-16). PASS under the rule that carries such a result to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="biz-misc-gene1_1demo-explorative"></a>GeNe1_1Demo · Explorative
+
+GeNe1.1-Install/Install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 932 bytes); only in B Work:Explore DirGeNe/bin (dir ----rwed); only in B Work:Explore DirGeNe/bin/Installer (235728 bytes ----rwed); only in B Work:Explore DirGeNe/bin/InstallerLG (235728 bytes ----rwed); only in B Work:Explore DirGeNe/explore.txt (116 bytes ----rwed); only in B Work:Explore DirGeNe/install.log (432 bytes ----rwed); only in B Work:Explore DirGeNe/pkg (dir ----rwed); only in B Work:Explore DirGeNe/pkg/GeNe1.1-Install (dir ----rwed); only in B Work:Explore DirGeNe/pkg/GeNe1.1-Install.info (628 bytes ----rwed); only in B Work:Explore DirGeNe/pkg/GeNe1.1-Install/Catalogs (dir ----rwed); and 51 more. Commodore's log ends with "COPYFILES: Problem with source file/drawer "output.log" in line 264.".
+
 ### <a name="text-edit-gedeiffel-novice"></a>GedEiffel · Novice
 
 gedeiffel/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
