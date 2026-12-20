@@ -724,6 +724,10 @@ UpdateBeatBox2/Update.BeatBox2, InstallerLG ce697ad. The script copies into Work
 
 UpdateBeatBox2/Update.BeatBox2, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="mus-edit-beatboxupd-pretend"></a>BeatBoxUPD · Pretend
+
+UpdateBeatBox2/Update.BeatBox2, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="util-time-beatit2-update"></a>BeatIt2 · Update
 
 BeatIt2/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
