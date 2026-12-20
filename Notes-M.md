@@ -374,7 +374,7 @@ Install-MPImage, InstallerLG ddd9643. The differences are the ones of the Novice
 
 ### <a name="gfx-conv-mpimage82-explorative"></a>MPImage82 · Explorative
 
-Install-MPImage, InstallerLG 1cb8f13. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:MPImage.library (94076 bytes ----rwed).
+Install-MPImage, InstallerLG 1cb8f13. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:MPImage.library (94076 bytes ----rwed). InstallerLG 1cb8f13. Only in B pkg:MPImage.library (94076 bytes): line 225's (copylib) of libs/MPImage.library.020 under its new name into the seeded library drawer, which has none. Its version string sits at byte 93180, past the first 64 KB (MPGui.library's, at byte 35092, is found, and both Installers copy that one); Commodore's Installer 44.10 finds no version and skips the copy without a log line, InstallerLG installs it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
 ### <a name="gfx-conv-mpimage82s-novice"></a>MPImage82s · Novice
 
