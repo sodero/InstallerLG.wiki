@@ -1784,6 +1784,10 @@ Cycas1.78_EN_Install/Install, InstallerLG 3705439. The only differences are icon
 
 Cycas1.78_EN_Install/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="gfx-3d-cycas178_en-explorative"></a>Cycas178_EN · Explorative
+
+Cycas1.78_EN_Install/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="dev-m2-cyclonebinv094-novice"></a>CycloneBinV094 · Novice
 
 cyclonepack/Install_Cyclone, InstallerLG 0092bb1. Both end alike and leave the same results.
