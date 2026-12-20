@@ -2406,6 +2406,10 @@ AmiCloud/Install-AmiCloud, InstallerLG d20775f. Both Installers stop at the same
 
 AmiCloud/Install-AmiCloud, InstallerLG ddd9643. Both end alike with nothing installed.
 
+### <a name="dev-misc-amidevide-update"></a>AmiDevIDE · Update
+
+AmiDevIDE/Install-AmiDevIDE, InstallerLG 1477f4b. Both end alike with nothing installed.
+
 ### <a name="comm-net-amigemini-average"></a>AmiGemini · Average
 
 AmiGemini/AmiGemini-Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
