@@ -7918,6 +7918,10 @@ amiCheck/Install Libs/Workbench2.1+/Install.Installer, InstallerLG d20775f. The 
 
 amiCheck/Install Libs/Workbench2.1+/Install.Installer, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="biz-misc-amicheck1_86-pretend"></a>amicheck1_86 · Pretend
+
+amiCheck/Install Libs/Workbench2.1+/Install.Installer, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-amiconnect-novice"></a>amiconnect · Novice
 
 Amiconnect/Install_Amiconnect2, InstallerLG 0092bb1. Both end alike with nothing installed.
