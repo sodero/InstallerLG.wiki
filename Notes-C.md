@@ -2160,6 +2160,10 @@ clidt/Install, InstallerLG 3705439. Both finish (rc 0); only InstallerLG install
 
 clidt/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Classes/DataTypes/cli.datatype (2648 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "cli.datatype.rev" in line 142.". Cause, as at Average: 44.10's (copylib) skips cli.datatype, which has no $VER and its RomTag at 2544 of 2648 bytes; InstallerLG installs it. Counted as PASS (issue #83: "PASS with a note."; issue #121).
 
+### <a name="util-dtype-clidt_39-4-explorative"></a>clidt_39.4 · Explorative
+
+clidt/Install, InstallerLG ce697ad. The script copies into Work:Datatypes, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "cli.datatype.rev" in line 142.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Datatypes (dir ----rwed); only in B Work:Datatypes/cli.datatype (2648 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="util-dopus-clipboard-novice"></a>clipboard · Novice
 
 Clipboard/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "clipboard.module" in line 149.".
