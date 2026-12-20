@@ -1480,6 +1480,10 @@ MinBar121/install, InstallerLG ddd9643. The only differences are icons for a (co
 
 minerva-update/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: a full-screen picture of the program the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-130103-pkg-commodore and 20261210-130245-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="miser-print-v1-14-explorative"></a>Miser Print v1.14 · Explorative
+
+Install, InstallerLG 4655a72. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff978-miserprint-novice"></a>MiserPrint-ff978 · Novice
 
 MiserPrint/Install, InstallerLG 43e727d. Both end alike and leave the same results.
