@@ -4458,6 +4458,10 @@ aspell-el-0.50-3/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 aspell-el-0.50-3/Install, InstallerLG 7128ffa. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="aspell-dict_ell-update"></a>aspell-dict_ell · Update
+
+aspell-el-0.50-3/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="aspell-dict_fin-novice"></a>aspell-dict_fin · Novice
 
 aspell6-fi-0.7-0/Install, InstallerLG 43e727d. Both end alike with nothing installed.
