@@ -6698,6 +6698,10 @@ AntyDresiarz2/AntyDresiarz/Instalacja, InstallerLG ce697ad. Both end alike with 
 
 AntyDresiarz3/AntyDresiarz/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AntydResiarz2.info" in line 149.".
 
+### <a name="dev-blitz-antydresiarz4s-pretend"></a>AntyDresiarz4s · Pretend
+
+AntyDresiarz4/AD4/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AntydResiarz4.info" in line 99.".
+
 ### <a name="comm-bbs-anubispub0551-update"></a>AnubisPub0551 · Update
 
 AnubisPub0551/ANUBIS-Install, InstallerLG ce697ad. Both end alike with nothing installed.
