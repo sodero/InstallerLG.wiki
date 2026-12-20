@@ -1272,6 +1272,10 @@ ChemicalDB.install, InstallerLG d20775f. The only differences are icons for a (c
 
 ChemicalDB.install, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="util-misc-chooser-update"></a>Chooser · Update
+
+Chooser/Install, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="cinemorph-v1-0-novice"></a>Cinemorph v1.0 · Novice
 
 Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Cinemorph/Cinemorph.guide" in line 41.".
