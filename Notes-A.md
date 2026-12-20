@@ -6212,6 +6212,10 @@ AmigaTNC_V1.3/Install_HD, InstallerLG ce697ad. Both end alike and leave the same
 
 AmigaTNC_V1.3/Install_HD, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-misc-amigatnc-pretend"></a>AmigaTNC · Pretend
+
+AmigaTNC_V1.3/Install_HD, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-misc-amigatncdevel-explorative"></a>AmigaTNCdevel · Explorative
 
 AmigaTNC/Install_HD, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
