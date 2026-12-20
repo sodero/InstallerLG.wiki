@@ -872,6 +872,10 @@ blackirc1.1pl/Install, InstallerLG 1cb8f13. Both end alike with nothing installe
 
 Install Black Book, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="biz-dbase-black_book-pretend"></a>Black_Book · Pretend
+
+Install Black Book, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="blacks-editor-v1-01-novice"></a>Blacks Editor v1.01 · Novice
 
 BED/LocalizationKit/Install, InstallerLG e0927c1. Both end alike with nothing installed.
