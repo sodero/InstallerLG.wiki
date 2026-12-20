@@ -8508,6 +8508,10 @@ Autostart/Install_Autostart, InstallerLG ce697ad. Both end alike with nothing in
 
 Avalanche_DE/Installation_AOS3, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-arc-avalanche_de-pretend"></a>avalanche_de · Pretend
+
+Avalanche_DE/Installation_AOS3, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="avibe_coder-update"></a>avibe_coder · Update
 
 Avibe_Coder_1.1/Install, InstallerLG ce697ad. Both end alike with nothing installed.
