@@ -334,6 +334,10 @@ rndpic/Module-Install, InstallerLG 0812e2e. Both end alike with nothing installe
 
 rndpic/Module-Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:Help/" in line 70.".
 
+### <a name="util-dopus-rndpic1-3-expert"></a>RndPic1.3 · Expert
+
+rndpic/Module-Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:Help/" in line 70.". The rig cancelled the request for volume "DOpus5" in both runs.
+
 ### <a name="dev-c-roboticsdp-novice"></a>RoboticsDP · Novice
 
 RoboticsDP/Install, InstallerLG 43e727d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "clib.info" in line 224.".
