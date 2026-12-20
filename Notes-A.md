@@ -3026,6 +3026,10 @@ AOS-IconsUpdate5/Icons/AOS-NetSurf-Icon/Install-Theme, InstallerLG d20775f. Both
 
 AOS-IconsUpdate5/Icons/AOS-NetSurf-Icon/Install-Theme, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NetSurf.info" in line 69.".
 
+### <a name="aos-iconsupdate5-explorative"></a>aos-iconsupdate5 · Explorative
+
+AOS-IconsUpdate5/Icons/AOS-NetSurf-Icon/Install-Theme, InstallerLG c4cd559. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "splash.png" in line 121.". The rig cancelled the request for volume "NetSurf" in both runs.
+
 ### <a name="aos-netsurf-icon-novice"></a>aos-netsurf-icon · Novice
 
 AOS-NetSurf-Icon/Install-Theme, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NetSurf.info" in line 69.".
