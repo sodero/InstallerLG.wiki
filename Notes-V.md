@@ -516,6 +516,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Viewfonts2/Install_VF2, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Viewfonts2" in line 82.".
 
+### <a name="text-font-viewfont-expert"></a>viewfont · Expert
+
+Viewfonts2/Install_VF2, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Viewfonts2" in line 82.". The rig cancelled the request for volume "Workbench" in both runs.
+
 ### <a name="text-edit-vim-bin-novice"></a>vim-bin · Novice
 
 Vim7-AmigaOS4/Install, InstallerLG de3896e. Both end alike with nothing installed.
