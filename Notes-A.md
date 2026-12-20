@@ -2358,6 +2358,10 @@ HDInstall, InstallerLG ddd9643. Commodore's Installer ran the script with line 1
 
 HDInstall, InstallerLG c4cd559. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. The rig cancelled the request for volume "AmiAtlas" in Commodore's run.
 
+### <a name="amiatlas-pro-germany-special-pretend"></a>AmiAtlas Pro - Germany Special · Pretend
+
+HDInstall, InstallerLG 9910756. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. The rig cancelled the request for volume "AmiAtlas" in Commodore's run.
+
 ### <a name="amiatlas-pro-switzerland-novice"></a>AmiAtlas Pro - Switzerland · Novice
 
 HDInstall, InstallerLG de3896e. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
