@@ -84,6 +84,10 @@ QuadraComposer/QCInstall2.0, InstallerLG ce697ad. The only differences are icons
 
 qtdtimage/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "libqdt.so" in line 19.".
 
+### <a name="gfx-misc-qdt-expert"></a>qdt · Expert
+
+qtdtimage/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "libqdt.so" in line 19.". The rig cancelled the request for volume "Qt" in both runs.
+
 ### <a name="dev-lib-qscintilla2-novice"></a>qscintilla2 · Novice
 
 QScintilla-gpl-2.6/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Qt:lib/so-installer" in line 14.".
