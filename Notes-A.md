@@ -7890,6 +7890,10 @@ agdemo_1.3/HD_Install, InstallerLG ce697ad. Both end alike with nothing installe
 
 agdemo/HD_Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "More" in line 78.".
 
+### <a name="misc-kids-amiag1dm-pretend"></a>amiag1dm · Pretend
+
+agdemo/HD_Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "More" in line 78.".
+
 ### <a name="disk-cdrom-amibonlex-expert"></a>amibonlex · Expert
 
 AmiBonlex/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/DataTypes/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/DataTypes/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
