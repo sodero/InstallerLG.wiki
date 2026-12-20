@@ -3122,6 +3122,10 @@ AmigaGPT/Install-AmigaGPT, InstallerLG d20775f. Both end alike and leave the sam
 
 AmigaGPT/Install-AmigaGPT, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="amigagpt_2-16-0-update"></a>AmigaGPT_2.16.0 · Update
+
+AmigaGPT/Install-AmigaGPT, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:AmigaGPT/config.json (964 bytes ----rwed).
+
 ### <a name="amigagpt_2-3-1-explorative"></a>AmigaGPT_2.3.1 · Explorative
 
 AmigaGPT/Install-AmigaGPT, InstallerLG 236e30a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
