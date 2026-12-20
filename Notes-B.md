@@ -2047,3 +2047,7 @@ Install Bud, InstallerLG 1cb8f13. Both end alike with nothing installed.
 ### <a name="game-misc-bulder-update"></a>bulder · Update
 
 InstallBulder, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
+### <a name="game-misc-bulder-pretend"></a>bulder · Pretend
+
+InstallBulder, InstallerLG 1cb8f13. Both end alike with nothing installed.
