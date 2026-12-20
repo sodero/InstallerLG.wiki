@@ -1456,6 +1456,10 @@ Install-Extras, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 Install-Extras, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="stormdj-os3-1-0-expert"></a>StormDJ.OS3.1.0 · Expert
+
+Install-Extras, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="stormdj-os3-1-1-novice"></a>StormDJ.OS3.1.1 · Novice
 
 Install-Extras, InstallerLG 75ed5d2. Both end alike with nothing installed.
