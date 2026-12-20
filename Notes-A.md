@@ -3850,6 +3850,10 @@ Trader-install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Avalanche_FR/Install_Catalog, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-arc-avalanche_fr-pretend"></a>Avalanche_FR · Pretend
+
+Avalanche_FR/Install_Catalog, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="driver-input-azerty-nf-novice"></a>Azerty-NF · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/Keymaps/f-nf.info (content 2330 -> 2326 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
