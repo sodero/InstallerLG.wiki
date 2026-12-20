@@ -8310,6 +8310,10 @@ MAPatch26-%3e27/Patch.install, InstallerLG ce697ad. Both end alike with nothing 
 
 MAPatch26-%3e27/Patch.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-wb-arcanoid26-27-pretend"></a>arcanoid26-27 · Pretend
+
+MAPatch26-%3e27/Patch.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "MA" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-wb-arcanoid27-28-novice"></a>arcanoid27-28 · Novice
 
 MAPatch27-%3e28/Patch.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
