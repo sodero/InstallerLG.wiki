@@ -68,6 +68,10 @@ IBrowse2.3-Documentation/Install-IBrowse-Docs, InstallerLG c7cbab5. Both end ali
 
 IBrowse2.3-Documentation/Install-IBrowse-Docs, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="ibrowse2-3-documentation-explorative"></a>IBrowse2.3-Documentation · Explorative
+
+IBrowse2.3-Documentation/Install-IBrowse-Docs, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-patch-icfdesert_greek-novice"></a>ICFDesert_Greek · Novice
 
 ICFDesert_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with nothing installed.
