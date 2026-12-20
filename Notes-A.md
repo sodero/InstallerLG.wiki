@@ -2470,6 +2470,10 @@ AmiCanScan/Install-AmiCanScan, InstallerLG d20775f. Both end alike with nothing 
 
 AmiCanScan/Install-AmiCanScan, InstallerLG 1477f4b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gfx-misc-amicanscan-pretend"></a>AmiCanScan · Pretend
+
+AmiCanScan/Install-AmiCanScan, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-net-amicloud-novice"></a>AmiCloud · Novice
 
 AmiCloud/Install-AmiCloud, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: near its end the script runs SYS:Prefs/AmiCloudPrefs, the settings program it has installed, which opens its window and waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
