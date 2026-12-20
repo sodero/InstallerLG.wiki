@@ -5800,6 +5800,10 @@ AmiSPICEed/Install_AmiSPICEed, InstallerLG ce697ad. Both end alike with nothing 
 
 AmiSearch11/Installation-English, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-misc-amisearch11-pretend"></a>AmiSearch11 · Pretend
+
+AmiSearch11/Installation-English, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-misc-amisearchii-1-update"></a>AmiSearchII.1 · Update
 
 AmiSearchII/Installation-English, InstallerLG ce697ad. Both end alike with nothing installed.
