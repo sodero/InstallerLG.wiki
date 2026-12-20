@@ -4266,6 +4266,10 @@ AmosKittens/Install, InstallerLG d20775f. The only differences are icons for a (
 
 AmosKittens/Install, InstallerLG ce697ad. The script copies into Work:progs, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "amoskittens" in line 178.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:progs (dir ----rwed); only in B Work:progs/amoskittens (dir ----rwed); only in B Work:progs/amoskittens.info (2811 bytes ----rwed); only in B Work:progs/amoskittens/amoskittens (4421773 bytes ----rwed); only in B Work:progs/amoskittens/amoskittens.info (17420 bytes ----rw-d); only in B Work:progs/amoskittens/docs (dir ----rwed); only in B Work:progs/amoskittens/docs.info (2811 bytes ----rwed); only in B Work:progs/amoskittens/docs/commands.txt (7445 bytes ----rwed); only in B Work:progs/amoskittens/docs/commands.txt.info (11712 bytes ----rw-d); only in B Work:progs/amoskittens/docs/commandsAmal.txt (1499 bytes ----rwed); and 20 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="amoskittens-pretend"></a>amoskittens · Pretend
+
+AmosKittens/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="anc_update-novice"></a>anc_update · Novice
 
 AmigaNetCenter_install, InstallerLG 43e727d. Both end alike with nothing installed.
