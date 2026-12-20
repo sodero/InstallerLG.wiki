@@ -1528,6 +1528,10 @@ money97-101/install.script, InstallerLG 4655a72. Both end alike with nothing ins
 
 money97-101/install.script, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-moni-monitorii-explorative"></a>MonitorII · Explorative
+
+MonitorII/Install, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/gtlayout.library (105964 bytes ----rwed); only in B System:Libs/screennotify.library (2608 bytes ----rwed); only in B System:Locale/Catalogs/magyar (dir ----rwed); only in B System:Locale/Catalogs/magyar/monitorii.catalog (1372 bytes ----rwed); only in B Work:Explore Dir/MonitorII_Blank.cd (6874 bytes ----rwed).
+
 ### <a name="util-wb-monitorkiller-expert"></a>Monitorkiller · Expert
 
 MonitorKiller/MonitorKiller-Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
