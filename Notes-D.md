@@ -284,6 +284,10 @@ Install-Patch.dt line 228: a backslash stands alone outside a string, which the 
 
 Both stop at the same point and leave the same results (nothing installed): the script asks with (askdisk) for the original program's first install disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
+### <a name="deluxe-paint-iv-v4-61-update-explorative"></a>Deluxe Paint IV v4.61 Update · Explorative
+
+Install-Patch.eng, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="deluxe-paint-v-v5-0-novice"></a>Deluxe Paint V v5.0 · Novice
 
 Install-DeluxePaintV, InstallerLG 7373e1d. Both end alike and leave the same results.
