@@ -8166,6 +8166,10 @@ AmTalk-23/Install_AmTalk-2, InstallerLG d20775f. Both end alike with nothing ins
 
 AmTalk-23/Install_AmTalk-2, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "AmiTCP" in Commodore's run.
 
+### <a name="comm-tcp-amtalk-update"></a>amtalk · Update
+
+AmTalk-23/Install_AmTalk-2, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:AmTalk-2" in line 249.". The rig cancelled the request for volume "AmiTCP" in both runs.
+
 ### <a name="comm-tcp-amtelnet-novice"></a>amtelnet · Novice
 
 AmTelnet-II-24/Install_AmTelnet, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 316.".
