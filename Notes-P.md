@@ -492,6 +492,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
 
+### <a name="personal-paint-v6-3-1994-cloanto-expert"></a>Personal Paint v6.3 (1994)(Cloanto) · Expert
+
+Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
+
 ### <a name="personal-paint-v6-3-1994-cloanto-it-novice"></a>Personal Paint v6.3 (1994)(Cloanto)(IT) · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
