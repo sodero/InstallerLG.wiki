@@ -1692,6 +1692,10 @@ ColorFontMaster/install-cfm, InstallerLG d20775f. The only differences are icons
 
 Install/Color-Riddle.install, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rig:pkg/Install///Color-Riddle.info" in line 58.".
 
+### <a name="gfx-misc-colourcycle-update"></a>ColourCycle · Update
+
+colourcycle/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="util-wb-coloursetter-novice"></a>ColourSetter · Novice
 
 ColourSetter/Install_ColourSetter, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "ColourSetter" in line 36.".
