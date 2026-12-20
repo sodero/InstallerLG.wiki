@@ -1092,6 +1092,10 @@ GiambyNetGrabber/Install/Install/Install, InstallerLG c7cbab5. The only differen
 
 GiambyNetGrabber/Install/Install/Install, InstallerLG d130bf7. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info; Work:GiambyNetGrabber/.info; Work:GiambyNetGrabber/Catalogs/.info; Work:GiambyNetGrabber/Docs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed); only in A Work:GiambyNetGrabber/.info (2811 bytes ----rwed); only in A Work:GiambyNetGrabber/Catalogs/.info (2811 bytes ----rwed); only in A Work:GiambyNetGrabber/Docs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-www-gng-explorative"></a>gng · Explorative
+
+GiambyNetGrabber/Install/Install/Install, InstallerLG f42facb. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Explore/.info; System:Explore/GiambyNetGrabber/.info; System:Explore/GiambyNetGrabber/Catalogs/.info; System:Explore/GiambyNetGrabber/Docs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Explore/.info (2811 bytes ----rwed); only in A System:Explore/GiambyNetGrabber/.info (2811 bytes ----rwed); only in A System:Explore/GiambyNetGrabber/Catalogs/.info (2811 bytes ----rwed); only in A System:Explore/GiambyNetGrabber/Docs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="biz-misc-golembetademo-average"></a>golembetademo · Average
 
 Was FAIL (2020-07-30): InstallerLG then refused a (choices) embedded in (prompt). Fixed in InstallerLG 28d9774 (2026-12-06): an option nested in another applies to the command around it, as in Commodore's Installer. The archive is gone from Aminet, so it can't be rerun. Unknown (the user's decision, 2026-12-13).
