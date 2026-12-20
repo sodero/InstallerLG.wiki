@@ -5822,6 +5822,16 @@ Part 2 of 3, aweb-3.5.08-plugins-src-bin/plugins/jfif/Install: PASS. aweb-3.5.08
 
 Part 3 of 3, aweb-3.5.08-plugins-src-bin/plugins/png/Install: PASS. aweb-3.5.08-plugins-src-bin/plugins/png/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-www-aweb-3-5-08-plugins-explorative"></a>aweb-3.5.08-plugins · Explorative
+
+This package has several install scripts and none is the main one: each of its 3 scripts runs on its own (the user, 2026-12-12): aweb-3.5.08-plugins-src-bin/plugins/gif/Install, aweb-3.5.08-plugins-src-bin/plugins/jfif/Install, aweb-3.5.08-plugins-src-bin/plugins/png/Install. The cell is PASS only when every one is PASS.
+
+Part 1 of 3, aweb-3.5.08-plugins-src-bin/plugins/gif/Install: PASS. aweb-3.5.08-plugins-src-bin/plugins/gif/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "AWeb3" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
+Part 2 of 3, aweb-3.5.08-plugins-src-bin/plugins/jfif/Install: PASS. aweb-3.5.08-plugins-src-bin/plugins/jfif/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "AWeb3" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
+Part 3 of 3, aweb-3.5.08-plugins-src-bin/plugins/png/Install: PASS. aweb-3.5.08-plugins-src-bin/plugins/png/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "AWeb3" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-www-aweb3-5-09_68k_20070721-novice"></a>aweb3.5.09_68k_20070721 · Novice
 
 AWeb_APL/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "iso-8859-1.charset" in line 276.".
