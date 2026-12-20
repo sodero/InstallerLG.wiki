@@ -4298,6 +4298,10 @@ AmigaNetCenter_install, InstallerLG ce697ad. Both end alike with nothing install
 
 ANoticev2_Lite/ANotice_v2/ANotice Installation, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="anotice_lite-pretend"></a>anotice_lite · Pretend
+
+ANoticev2_Lite/ANotice_v2/ANotice Installation, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="aos-iconsupdate5-novice"></a>aos-iconsupdate5 · Novice
 
 AOS-IconsUpdate5/Icons/AOS-NetSurf-Icon/Install-Theme, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NetSurf.info" in line 69.".
