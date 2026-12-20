@@ -763,3 +763,7 @@ LTris-1.0.9+/Install_LTris+, InstallerLG 75ed5d2. Both end alike with nothing in
 ### <a name="game-think-ltris-expert"></a>ltris · Expert
 
 LTris-1.0.9+/Install_LTris+, InstallerLG ddd9643. Both end alike with nothing installed.
+
+### <a name="game-think-ltris-explorative"></a>ltris · Explorative
+
+LTris-1.0.9+/Install_LTris+, InstallerLG 1cb8f13. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
