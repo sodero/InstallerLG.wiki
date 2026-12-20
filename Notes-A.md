@@ -8524,6 +8524,10 @@ AView/Install/AView.install, InstallerLG ce697ad. Both end alike with nothing in
 
 AView/Install/AView.install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-misc-avmnfax2-14-pretend"></a>avmNfax2.14 · Pretend
+
+avminstall/avm-install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "avm" in Commodore's run.
+
 ### <a name="comm-www-aweb-3-5-08-plugins-novice"></a>aweb-3.5.08-plugins · Novice
 
 aweb-3.5.08-plugins-src-bin/plugins/gif/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
