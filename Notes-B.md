@@ -496,6 +496,10 @@ Install, InstallerLG 3705439. Both end alike and leave the same results.
 
 Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "Blitz2:SupportSuite" in line 834.".
 
+### <a name="blitz-support-suite-v2-5-explorative"></a>Blitz Support Suite v2.5 · Explorative
+
+Install, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "blitz2" in both runs.
+
 ### <a name="biz-misc-blitzbank230-expert"></a>BlitzBank230 · Expert
 
 blitzbank/Install/install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
