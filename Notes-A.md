@@ -6926,6 +6926,10 @@ artconvert1.6pl/Install, InstallerLG ce697ad. The script copies into System:Loca
 
 artconvert1.6pl/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="gfx-arteff-arteffect26-pretend"></a>ArtEffect26 · Pretend
+
+ArtEffect26.Demo/ArtEffect Install-Script, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 971 -> 896 bytes); only in A assign ARTEFFECT: Rig:pkg/ArtEffect26.Demo.
+
 ### <a name="gfx-conv-artpro1-20-update"></a>ArtPRO1.20 · Update
 
 ArtPRO_Install/Install, InstallerLG ce697ad. Both end alike with nothing installed.
