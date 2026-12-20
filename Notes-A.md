@@ -7282,6 +7282,10 @@ Ax/Install_Ax, InstallerLG ce697ad. Both end alike with nothing installed.
 
 aavd/install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-wb-aavd15-pretend"></a>aavd15 · Pretend
+
+aavd/install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="disk-bakup-abackup-update"></a>abackup · Update
 
 Installation/Install_ABackup, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/ABackup/Catalogs/english/abackup.catalog" in line 288.".
