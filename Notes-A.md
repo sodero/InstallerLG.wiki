@@ -7930,6 +7930,10 @@ Amiconnect/Install_Amiconnect2, InstallerLG 0092bb1. Both end alike with nothing
 
 AmigaNCP-22/Install-AmigaNCP, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-misc-amigancp-pretend"></a>amigancp · Pretend
+
+AmigaNCP-22/Install-AmigaNCP, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-amimdc800-update"></a>amimdc800 · Update
 
 Install, InstallerLG ce697ad. Both end alike with nothing installed.
