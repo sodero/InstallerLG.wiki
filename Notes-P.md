@@ -1086,6 +1086,10 @@ PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 7c4dce4. Both end alike wi
 
 PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="game-demo-puzzlebobs_dem-expert"></a>PuzzleBOBS_Dem · Expert
+
+PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="dev-lang-python152-average"></a>Python152 · Average
 
 Python-1.5/Install_Python, InstallerLG d20775f. Both end alike with nothing installed.
