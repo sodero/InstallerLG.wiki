@@ -6312,6 +6312,10 @@ AminetHDFind-Install/AminetHDFind-Install, InstallerLG d20775f. Both end alike a
 
 AminetHDFind-Install/AminetHDFind-Install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "AMINET_0794" in both runs.
 
+### <a name="util-misc-aminethdfind-pretend"></a>AminetHDFind · Pretend
+
+AminetHDFind-Install/AminetHDFind-Install, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "AMINET_0794" in both runs.
+
 ### <a name="comm-mail-aminetrct-novice"></a>AminetRct · Novice
 
 AminetRctInstall, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AminetRct.yam" in line 60.".
