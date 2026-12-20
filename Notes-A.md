@@ -3510,6 +3510,10 @@ OverCD_1200.install, InstallerLG ceb2c29. Both end alike with nothing installed.
 
 OverCD_1200.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "OverCD:Libs/nonvolatile.library" in line 17.". The rig cancelled the request for volume "OverCD" in both runs.
 
+### <a name="archos-overdrive-cd-overcd-v9-pretend"></a>Archos Overdrive-CD OverCD v9 · Pretend
+
+OverCD_1200.install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "OverCD:Libs/nonvolatile.library" in line 17.". The rig cancelled the request for volume "OverCD" in both runs.
+
 ### <a name="archos-overdrive-cd-overcd-v9-0-update"></a>Archos Overdrive-CD OverCD v9.0 · Update
 
 OverCD_1200.install, InstallerLG ce697ad. Both end alike with nothing installed.
