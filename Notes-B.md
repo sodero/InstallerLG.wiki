@@ -1732,6 +1732,10 @@ BibCard/Install, InstallerLG 1cb8f13. The only differences are icons for a (copy
 
 bin2tap/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="misc-emu-bin2tap_os4-update"></a>bin2tap_OS4 · Update
+
+bin2tap/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="util-dtype-binarydt_39-11-novice"></a>binarydt_39.11 · Novice
 
 binarydt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "include:" in line 94.".
