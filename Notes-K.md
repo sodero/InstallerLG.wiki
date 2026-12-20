@@ -68,6 +68,10 @@ KRSNAke/Install KRSNAke, InstallerLG 1cb8f13. Both end alike and leave the same 
 
 Kens-Labyrinth/Install, InstallerLG 570290d. Both end alike and leave the same results.
 
+### <a name="text-edit-kickdown-explorative"></a>Kickdown · Explorative
+
+Kickdown/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-kingfisher226-novice"></a>KingFisher226 · Novice
 
 KingFisher-Distribution/Install-KingFisher, InstallerLG 570290d. Both end alike and leave the same results.
