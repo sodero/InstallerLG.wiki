@@ -6112,6 +6112,10 @@ Install_AmiWinSASC, InstallerLG 320b3f2. Both end alike with nothing installed. 
 
 Install_AmiWinSASC, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "X11" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-x11-amiwinsasc216-pretend"></a>AmiWinSASC216 · Pretend
+
+Install_AmiWinSASC, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "X11" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-x11-amicygnix_fr-update"></a>Amicygnix_FR · Update
 
 Amicygnix_FR/Install_dans_Amicygnix, InstallerLG ce697ad. Both end alike with nothing installed.
