@@ -798,6 +798,10 @@ PowerPlayer/Install-PowerPlayer, InstallerLG ce697ad. The only differences are i
 
 Install-PowerTab, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="powertablet-driver-for-genius-newsketch-v1-1-expert"></a>PowerTablet Driver for Genius Newsketch v1.1 · Expert
+
+Install-PowerTab, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-701-800-ff734-powervisor-novice"></a>PowerVisor-ff734 · Novice
 
 Commodore's Installer 44.10 refuses the script, "parameter outside of statement" (line 430), and installs nothing. InstallerLG runs it and loops in the script's own loop (line 387) that asks for a docs drawer the archive doesn't have: at Novice (askdir) gives its default every time, so the script can't end unattended. Nothing to compare: N/A (the user's decision, 2026-12-17).
