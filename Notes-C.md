@@ -888,6 +888,10 @@ Canal/HD_Install, InstallerLG d20775f. The only differences are icons for a (cop
 
 Canal/HD_Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="misc-misc-canal_calc-pretend"></a>Canal_Calc · Pretend
+
+Canal/HD_Install, InstallerLG 4655a72. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-candypro103b-novice"></a>CandyPro103b · Novice
 
 Install_CandyFactoryPro, InstallerLG 0092bb1. Both end alike and leave the same results.
