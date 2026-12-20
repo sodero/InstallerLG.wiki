@@ -7446,6 +7446,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 ACUSeeMe Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-tcp-acuseeme2_02-pretend"></a>acuseeme2_02 · Pretend
+
+ACUSeeMe Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-wb-addinfo14-explorative"></a>addinfo14 · Explorative
 
 AddInfo/Install AddInfo, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
