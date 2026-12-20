@@ -5254,6 +5254,10 @@ Adom/Adom_Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Adom/Adom_Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="game-role-adom_040-pretend"></a>Adom_040 · Pretend
+
+Adom/Adom_Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="game-role-adom_ppc-update"></a>Adom_PPC · Update
 
 Adom/Adom_Install, InstallerLG ce697ad. Both end alike with nothing installed.
