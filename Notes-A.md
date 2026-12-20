@@ -6336,6 +6336,10 @@ AminetRctInstall, InstallerLG 1477f4b. Both end alike with nothing installed. Co
 
 AminetRctInstall, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AminetRct.yam" in line 60.". The rig cancelled the request for volume "YAM" in both runs.
 
+### <a name="comm-mail-aminetrct-pretend"></a>AminetRct · Pretend
+
+AminetRctInstall, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AminetRct.yam" in line 60.".
+
 ### <a name="text-edit-amised-update"></a>AmisED · Update
 
 AmisED/Install, InstallerLG ce697ad. Both end alike with nothing installed.
