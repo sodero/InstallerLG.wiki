@@ -3718,6 +3718,10 @@ AmigaWriter_PL/AmigaWriter_PL, InstallerLG 75ed5d2. Both end alike with nothing 
 
 AmigaWriter_PL/AmigaWriter_PL, InstallerLG 43e727d. Both end alike with nothing installed.
 
+### <a name="text-dtp-aw22-polski-expert"></a>AW22-polski · Expert
+
+AmigaWriter_PL/AmigaWriter_PL, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "AmigaWriter" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-dtp-aw22-polski-explorative"></a>AW22-polski · Explorative
 
 AmigaWriter_PL/AmigaWriter_PL, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "AmigaWriter" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
