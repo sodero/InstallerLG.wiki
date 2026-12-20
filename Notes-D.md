@@ -796,6 +796,10 @@ Install-DirWork, InstallerLG 3705439. Both end alike and leave the same results.
 
 Install-DirWork, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.".
 
+### <a name="util-dir-dw2releaseupd1-explorative"></a>DW2ReleaseUpd1 · Explorative
+
+Install-DirWork, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.". The rig cancelled the request for volume "DirWork_2" in both runs.
+
 ### <a name="util-arc-dauudir111-average"></a>DaUUDir111 · Average
 
 Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
