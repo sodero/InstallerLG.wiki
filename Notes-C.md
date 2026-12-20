@@ -644,6 +644,10 @@ CanonStudio_Update_V2.21c/Install-CanonStudio, InstallerLG 3705439. Both end ali
 
 CanonStudio_Update_V2.21c/Install-CanonStudio, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="driver-print-canonst221up-explorative"></a>CanonSt221Up · Explorative
+
+CanonStudio_Update_V2.21c/Install-CanonStudio, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-misc-catedit1_2b-expert"></a>CatEdit1_2b · Expert
 
 CatEdit/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Libs/reqtools.library (content 43628 -> 46148 bytes). Cause: Commodore's Installer 44.10 puts the package's older reqtools.library (38.1266) over the rig's newer one (38.1436), neither with a $VER; InstallerLG keeps the newer. Counted as PASS: 44.10's version bug, as CompactPlayer (2026-12-14) (issue #120).
