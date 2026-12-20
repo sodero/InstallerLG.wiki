@@ -160,6 +160,10 @@ VikingChildHD/Install, InstallerLG 3705439. Cannot be compared on the rig: a WHD
 
 VikingChildHD/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="whdload-de-games-vikingchild-expert"></a>VikingChild · Expert
+
+VikingChildHD/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="vim_8-0-i386-aros_801427-novice"></a>Vim_8.0-i386-aros_801427 · Novice
 
 Vim/Vim installer, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "uninstal.txt" in line 31.".
