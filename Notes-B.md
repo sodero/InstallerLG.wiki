@@ -846,7 +846,7 @@ Blanker/Install, InstallerLG ce697ad. The only differences are icons for a (copy
 
 ### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff875-blanker-update"></a>Blanker-ff875 · Update
 
-Blanker/Install, InstallerLG 1cb8f13. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Prefs/Env-Archive/Blanker.prefs (998 bytes ----rwed).
+Blanker/Install, InstallerLG 1cb8f13. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Prefs/Env-Archive/Blanker.prefs (998 bytes ----rwed). Cause, as far as the runs show: not the Installers'. The base install put Blanker in WBStartup, so the Update run's boot starts it; the script deletes ENVARC:Blanker.prefs and ENV:Blanker.prefs first (both Installers log or run the deletes) and starts nothing itself, so the prefs file in B was written by the running Blanker after the delete, in A before it. Rerun queued (2026-12-20).
 
 ### <a name="util-blank-blanker2-6-explorative"></a>Blanker2.6 · Explorative
 
