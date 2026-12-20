@@ -229,7 +229,7 @@
 | DiskSalv 3 v12.10 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
 | DiskSalv 3 v12.11 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
 | DiskSalv Four v13.6f | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
-| DiskSalv v2 rev11.31 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
+| DiskSalv v2 rev11.31 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-12</sub> | PASS<br><sub>2026-12-16</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown |
 | [DiskSalv2-ff891](https://ftp.funet.fi/pub/amiga/fish/801-900/ff891/DiskSalv2.lha) | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-15</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown |
 | [DiskSalvItaCat](http://aminet.net/disk/salv/DiskSalvItaCat.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-04</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | 1.0 |
 | [DiskSalv](http://aminet.net/disk/salv/DiskSalv.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-05-04</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | 4 (13.6) |
