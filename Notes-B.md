@@ -464,6 +464,10 @@ BED/LocalizationKit/Install, InstallerLG 3705439. Both end alike with nothing in
 
 BED/LocalizationKit/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="blacks-editor-v1-01-explorative"></a>Blacks Editor v1.01 · Explorative
+
+BED/LocalizationKit/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="blitz-support-suite-v2-5-novice"></a>Blitz Support Suite v2.5 · Novice
 
 Install, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "Blitz2:SupportSuite" in line 834.".
