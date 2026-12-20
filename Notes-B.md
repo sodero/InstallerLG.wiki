@@ -424,6 +424,10 @@ Backup_Restore/Install-Backup, InstallerLG d20775f. Both finish (rc 0) but leave
 
 Backup_Restore/Install-Backup, InstallerLG f42facb. Both end alike with nothing installed.
 
+### <a name="disk-bakup-backuprestore-pretend"></a>BackupRestore · Pretend
+
+Backup_Restore/Install-Backup, InstallerLG 1cb8f13. Both end alike with nothing installed.
+
 ### <a name="game-think-ballmasterupd-novice"></a>BallMasterUpd · Novice
 
 BallMasterUpdate/Update, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
