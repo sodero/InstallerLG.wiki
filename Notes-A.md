@@ -3346,6 +3346,10 @@ AmigaGPT/Install-AmigaGPT, InstallerLG ce697ad. Both end alike with nothing inst
 
 AmigaGPT/Install-AmigaGPT, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="amigagpt_2-9-0-pretend"></a>AmigaGPT_2.9.0 · Pretend
+
+AmigaGPT/Install-AmigaGPT, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="amigakonto-2-2-novice"></a>AmigaKonto 2.2 · Novice
 
 HDInstall, InstallerLG e0927c1. Commodore's Installer ran the script with line 15: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
