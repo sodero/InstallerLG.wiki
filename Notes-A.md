@@ -4208,6 +4208,10 @@ AminetFTP/AminetFTPInstall, InstallerLG 75ed5d2. Both end alike with nothing ins
 
 AminetFTP/AminetFTPInstall, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AminetFTP.yam" in line 79.".
 
+### <a name="comm-tcp-aminetftp-explorative"></a>AminetFTP · Explorative
+
+AminetFTP/AminetFTPInstall, InstallerLG 1477f4b. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AminetFTP.yam" in line 79.". The rig cancelled the request for volume "YAM" in both runs.
+
 ### <a name="util-misc-aminethdfind-novice"></a>AminetHDFind · Novice
 
 AminetHDFind-Install/AminetHDFind-Install, InstallerLG 43e727d. Both end alike and leave the same results.
