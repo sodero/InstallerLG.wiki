@@ -56,6 +56,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:DCTV/DCTV.info (content 1158 -> 1154 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="comm-tcp-dctelnet-explorative"></a>DCTelnet · Explorative
+
+DCTelnet/Install_DCTelnet, InstallerLG ce697ad. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "DCTelnet" in line 69.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Devs/ibmcon.device (11040 bytes ----rwed); only in B System:Fonts/ANSEY (dir ----rwed); only in B System:Fonts/ANSEY.font (264 bytes ----rwed); only in B System:Fonts/ANSEY/8 (2744 bytes ----rwed); only in B System:Fonts/HyperANSI (dir ----rwed); only in B System:Fonts/HyperANSI.font (264 bytes ----rwed); only in B System:Fonts/HyperANSI/8 (3240 bytes ----rwed); only in B System:Fonts/IBM (dir ----rwed); only in B System:Fonts/IBM.font (524 bytes ----rwed); only in B System:Fonts/IBM/11 (4000 bytes ----rwed); and 49 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="game-misc-dcupdate1-2-novice"></a>DCUpdate1.2 · Novice
 
 DC-Update/Update-DC, InstallerLG 75ed5d2. Both end alike with nothing installed.
