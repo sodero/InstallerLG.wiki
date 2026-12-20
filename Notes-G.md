@@ -924,6 +924,10 @@ Gimp-2.6.11-filter-plugins-1/Install, InstallerLG d20775f. Both end alike with n
 
 Gimp-2.6.11-filter-plugins-1/Install, InstallerLG d130bf7. Both end alike with nothing installed.
 
+### <a name="gimp-filters-1-explorative"></a>gimp-filters-1 · Explorative
+
+Gimp-2.6.11-filter-plugins-1/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gimp-filters-2-novice"></a>gimp-filters-2 · Novice
 
 Gimp-2.6.11-filter-plugins-2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
