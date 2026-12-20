@@ -2098,6 +2098,10 @@ Install Accounts, InstallerLG d20775f. The differences are the ones of the Novic
 
 The run's script, InstallerLG ddd9643, with the seed's answers. Commodore's Installer 44.10 stops early, at the script's (set) of an @ variable without a value, which it refuses ("Can't change type of an '@' symbol"), before anything is installed. InstallerLG has no such check and goes on: only in B is the program and its demo data, 7 entries in all, under the drawer the seed picked (System:Explore). The same cause as the Novice cell. PASS under the rule for a script that changes the type of an @ variable, which Commodore's Installer refuses (the user, 2026-12-12; for Explorative rows, 2026-12-19, issue #134).
 
+### <a name="alpha-accounts-v1-1-update"></a>Alpha Accounts v1.1 · Update
+
+Install Accounts, InstallerLG c4cd559. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "SET: Can't change type of an '@' symbol in line 28." there too, and that cell is PASS by the user's decision (see its note): only in B pkg:Alpha Accounts (dir ----rwed); only in B pkg:Alpha Accounts.info (2811 bytes ----rwed); only in B pkg:Alpha Accounts/Accounts (41508 bytes ----rwed); only in B pkg:Alpha Accounts/Accounts.info (450 bytes ----rw-d); only in B pkg:Alpha Accounts/Budget_Data (dir ----rwed); only in B pkg:Alpha Accounts/Budget_Data/Demo-Budget (9479 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="alpha-sound-v1-1-novice"></a>Alpha Sound v1.1 · Novice
 
 Install AlphaSound, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 29.".
