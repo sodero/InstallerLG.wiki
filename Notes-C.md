@@ -1020,6 +1020,10 @@ Install-driver, InstallerLG 4655a72. Both end alike with nothing installed. Comm
 
 CanonDisk_V301/Install-Driver, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="canondisk-v3-01-pretend"></a>CanonDisk v3.01 · Pretend
+
+CanonDisk_V301/Install-Driver, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "CanonDisk_Install:bin/check" in line 1083.". The rig cancelled the request for volume "CanonDisk_Install" in both runs.
+
 ### <a name="canondisk-v3-10-explorative"></a>CanonDisk v3.10 · Explorative
 
 CanonDisk_CaPSL_V310/Install-Driver, InstallerLG ce697ad. Both end alike with nothing installed.
