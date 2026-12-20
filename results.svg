@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-20 09:49</title>
-<desc id="d">Novice: 4,788 PASS, 0 FAIL, 17 N/A, 262 Unknown. Average: 4,524 PASS, 0 FAIL, 15 N/A, 528 Unknown. Expert: 3,364 PASS, 2 FAIL, 15 N/A, 1,686 Unknown. Explorative: 1,125 PASS, 5 FAIL, 0 N/A, 3,937 Unknown. Update: 371 PASS, 2 FAIL, 0 N/A, 4,694 Unknown. Pretend: 375 PASS, 5 FAIL, 0 N/A, 4,687 Unknown. 268 tests/h (down from 276), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-20 09:48.</desc>
+<desc id="d">Novice: 4,788 PASS, 0 FAIL, 17 N/A, 262 Unknown. Average: 4,524 PASS, 0 FAIL, 15 N/A, 528 Unknown. Expert: 3,364 PASS, 2 FAIL, 15 N/A, 1,686 Unknown. Explorative: 1,125 PASS, 5 FAIL, 0 N/A, 3,937 Unknown. Update: 371 PASS, 2 FAIL, 0 N/A, 4,694 Unknown. Pretend: 376 PASS, 5 FAIL, 0 N/A, 4,686 Unknown. 268 tests/h (down from 276), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-20 09:48.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -93,9 +93,9 @@
 <rect x="116.0" y="340" width="23.8" height="28" rx="4.0" class="PASS"/>
 <rect x="141.8" y="340" width="2.0" height="28" rx="1.0" class="FAIL"/>
 <rect x="145.8" y="340" width="295.2" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="153.8" y="358.5" font-size="12" font-weight="600" class="num on-UNKNOWN">93%</text>
-<text x="520" y="358.5" font-size="13" text-anchor="end" class="num ink">375</text>
+<text x="153.8" y="358.5" font-size="12" font-weight="600" class="num on-UNKNOWN">92%</text>
+<text x="520" y="358.5" font-size="13" text-anchor="end" class="num ink">376</text>
 <text x="593" y="358.5" font-size="13" text-anchor="end" class="num ink">5</text>
 <text x="663" y="358.5" font-size="13" text-anchor="end" class="num ink2">0</text>
-<text x="760" y="358.5" font-size="13" text-anchor="end" class="num ink">4,687</text>
+<text x="760" y="358.5" font-size="13" text-anchor="end" class="num ink">4,686</text>
 </svg>
