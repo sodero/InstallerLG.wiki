@@ -6910,6 +6910,10 @@ ArtStudioDemo/Install_ArtStudio, InstallerLG d20775f. Both end alike with nothin
 
 ArtStudioDemo/Install_ArtStudio, InstallerLG 320b3f2. Both end alike with nothing installed.
 
+### <a name="gfx-misc-artstudiodemo-update"></a>ArtStudioDemo · Update
+
+ArtStudioDemo/Install_ArtStudio, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "ArtStudio:ArtStudio" in line 176.". The rig cancelled the request for volume "ArtStudio" in both runs.
+
 ### <a name="gfx-misc-artstudioproup-novice"></a>ArtStudioProUp · Novice
 
 ArtStudioProDisk/Install_ArtStudio, InstallerLG de3896e. Both end alike and leave the same results.
