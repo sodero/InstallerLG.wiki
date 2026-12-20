@@ -1800,6 +1800,10 @@ cyclonepack/Install_Cyclone, InstallerLG 3705439. Both end alike and leave the s
 
 cyclonepack/Install_Cyclone, InstallerLG d20775f. Both end alike and leave the same results.
 
+### <a name="dev-m2-cyclonebinv094-explorative"></a>CycloneBinV094 · Explorative
+
+cyclonepack/Install_Cyclone, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "am2" in Commodore's run.
+
 ### <a name="cygnused-professional-3-5-novice"></a>CygnusED Professional 3.5 · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (while (<> continueOn 1)) around its drawer question and an (askbool) asking whether the drawer it shows is the right one with no default. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
