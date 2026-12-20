@@ -6850,6 +6850,10 @@ ArcDir/Install ArcDir, InstallerLG ce697ad. Both end alike with nothing installe
 
 ArcExtract/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-arc-arcextract1_6-pretend"></a>ArcExtract1_6 · Pretend
+
+ArcExtract/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "SYS:ArcExtract/libs/Reqtools.library" in line 54.".
+
 ### <a name="game-2play-arena-update"></a>Arena · Update
 
 Install_ARENA, InstallerLG ce697ad. Both end alike with nothing installed.
