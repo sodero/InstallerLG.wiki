@@ -6762,6 +6762,10 @@ ArcDir/Install ArcDir, InstallerLG d20775f. Both end alike with nothing installe
 
 ArcDir/Install ArcDir, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-arcdir-update"></a>ArcDir · Update
+
+ArcDir/Install ArcDir, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-tcp-arfnewsbp1-novice"></a>ArfNewsBP1 · Novice
 
 Install_Newsed&Arfir, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "amitcp:bin" in line 16.".
