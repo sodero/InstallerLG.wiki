@@ -6108,6 +6108,10 @@ AmigaCheat-Box1.3/SearchGuide/Install/Install_SearchGuide, InstallerLG ce697ad. 
 
 Installation/Flight-Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="text-hyper-amigaguidepref-update"></a>AmigaGuidePref · Update
+
+AGPrefs/Install_AGPrefs, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-mail-amigasmail3-29-novice"></a>AmigaSmail3-29 · Novice
 
 SMail/install-smail, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "smail" in line 394.".
