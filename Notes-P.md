@@ -1118,6 +1118,10 @@ Python-2.0/Install_Python, InstallerLG ce697ad. Both end alike with nothing inst
 
 Python1.4/install_python, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="dev-lang-python_14-expert"></a>Python_14 · Expert
+
+Python1.4/install_python, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-p_hc19f-novice"></a>p_hc19f · Novice
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 72.".
