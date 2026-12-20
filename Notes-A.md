@@ -4694,6 +4694,10 @@ Audacious-3.2/Install, InstallerLG c4cd559. Both end alike with nothing installe
 
 Audacious-3.2/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="audioevolution4-update"></a>audioevolution4 · Update
+
+AudioEvolution4/InstallAudioEvolution, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="text-dtp-aw-filter11-novice"></a>AW-Filter11 · Novice
 
 AmigaWriter-Filter/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
