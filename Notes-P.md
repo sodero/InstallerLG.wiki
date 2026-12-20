@@ -758,6 +758,10 @@ PointerEyesV4.4&3.12/PointerEyes4.4/Install, InstallerLG ce697ad. Both end alike
 
 Poseidon/Poseidon-Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="driver-other-poseidonmain-expert"></a>PoseidonMain · Expert
+
+Poseidon/Poseidon-Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="biz-misc-poswiz_demo-novice"></a>Poswiz_Demo · Novice
 
 Install-Demo, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Poswiz:" in line 24.".
