@@ -60,6 +60,10 @@ gdmail/Install, InstallerLG c1dbe55. Both end alike and leave the same results.
 
 gdmail/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "UULib:Icons" in line 231.".
 
+### <a name="comm-mail-gdmail_1-4-explorative"></a>GDMail_1.4 · Explorative
+
+gdmail/Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "UULib:Icons" in line 231.". The rig cancelled the request for volume "UULib" in both runs.
+
 ### <a name="game-patch-gdtrainer-novice"></a>GDTrainer · Novice
 
 GDTrainer/GDTrainer/Install_GDTrainer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
