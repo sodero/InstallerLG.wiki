@@ -6300,6 +6300,10 @@ AmithlonUpdate/AmithlonUpdate.install, InstallerLG d20775f. Both end alike with 
 
 AmithlonUpdate/AmithlonUpdate.install, InstallerLG 1477f4b. Both end alike with nothing installed.
 
+### <a name="misc-emu-amithlonupdate-update"></a>AmithlonUpdate · Update
+
+AmithlonUpdate/AmithlonUpdate.install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="comm-net-amitory10-novice"></a>Amitory10 · Novice
 
 This package has several install scripts and none is the main one: each of its 5 scripts runs on its own (the user, 2026-12-12): Files_for_install/MUIRexx3.0/MUIRexx_Install, Files_for_install/ReqTools/RexxReqTools/Install, Files_for_install/RexxTricks/install_rexxtricks, Files_for_install/rmh/install, Files_for_install/rxsocket/install. The cell is PASS only when every one is PASS.
