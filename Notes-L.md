@@ -80,6 +80,10 @@ LJ4Boost/LJ4Boost-Install, InstallerLG 7c4dce4. Both Installers stop at the same
 
 LJ4Boost/LJ4Boost-Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="comm-tcp-lmchat-explorative"></a>LMChat · Explorative
+
+LMChat/Install-LMChat, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-3d-lw4up060-novice"></a>LW4UP060 · Novice
 
 LW4UP060 Install/Install-LW4UP060, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
