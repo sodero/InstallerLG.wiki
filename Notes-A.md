@@ -6164,6 +6164,10 @@ AGPrefs/Install_AGPrefs, InstallerLG ce697ad. Both end alike with nothing instal
 
 AmigaNCP-Backup/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-misc-amigancpbackup-pretend"></a>AmigaNCPBackup · Pretend
+
+AmigaNCP-Backup/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="util-misc-amigaohmitacat-update"></a>AmigaOhmItaCat · Update
 
 AmigaOhmItaCat/Install_AmigaOhmItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
