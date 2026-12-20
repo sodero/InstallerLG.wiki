@@ -4532,6 +4532,10 @@ Amster_Install/Install_Amster, InstallerLG 320b3f2. Both end alike with nothing 
 
 AmyBoard-3.3.pl0/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at NOVICE the script's (askbool) whether GNU Chess is installed takes its default, yes, and its (while) loop asking with (askfile) for the gnuchessx binary does not end, as the default path does not exist on the rig; both keep their last copy page drawn while they loop. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="game-board-amyboardbin-explorative"></a>AmyBoardBin · Explorative
+
+AmyBoard-3.3.pl0/Install, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmyBoard" in line 139.".
+
 ### <a name="comm-net-amygate1-1pl-novice"></a>Amygate1.1PL · Novice
 
 amygate1.1pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "amygate.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/amygate.catalog (6644 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
