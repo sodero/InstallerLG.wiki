@@ -1952,6 +1952,10 @@ SN_NUTrack/Install_NUserTrack, InstallerLG ce697ad. Both end alike with nothing 
 
 SN_QWiK/Install_QWiK, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_QWiK" in line 24.".
 
+### <a name="comm-cnet-sn_qwk10-expert"></a>sn_qwk10 · Expert
+
+SN_QWiK/Install_QWiK, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_QWiK" in line 24.". The rig cancelled the request for volume "PFiles" in both runs.
+
 ### <a name="comm-cnet-sn_xft12-novice"></a>sn_xft12 · Novice
 
 SN_XFerTracker/Install_XFT, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_XFerTracker" in line 33.".
