@@ -488,6 +488,10 @@ DM_MinMax/Install, InstallerLG 3705439. Both end alike with nothing installed.
 
 DM_MinMax/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="util-cdity-dm_minmax-explorative"></a>DM_MinMax · Explorative
+
+DM_MinMax/Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
 ### <a name="game-patch-dna2hd-novice"></a>DNA2HD · Novice
 
 DNA_Installer/DNA.Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert DNA disk 1", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-093444-pkg-commodore and 20261210-093647-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
