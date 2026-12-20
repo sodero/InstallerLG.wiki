@@ -1820,6 +1820,10 @@ Convert107/Install Convert, InstallerLG 91b22c0. Both end alike with nothing ins
 
 CookieControl/Install-CookieControl, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="misc-emu-coolness-update"></a>CoolNESs · Update
+
+CoolNESs/Install, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CoolNESs" in line 265.".
+
 ### <a name="comm-fido-crashmail130-expert"></a>CrashMail130 · Expert
 
 CrashMail/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
