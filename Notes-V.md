@@ -52,6 +52,10 @@ VMM/InstallVMM/Install, InstallerLG ce697ad. The only differences are icons for 
 
 Install, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 70.".
 
+### <a name="util-misc-vs122-expert"></a>VS122 · Expert
+
+Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 70.". The rig cancelled the request for volume "Guide" in both runs.
+
 ### <a name="misc-math-valcalc-novice"></a>ValCalc · Novice
 
 ValCalc/InstallValCalc, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ValCalc" in line 52.".
