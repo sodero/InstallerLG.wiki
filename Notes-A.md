@@ -8400,6 +8400,10 @@ asl_v42.0/Install/Install, InstallerLG d20775f. Both finish (rc 0) but leave dif
 
 asl_v42.0/Install/Install, InstallerLG ce697ad. The differences are the ones of the Expert cell, the same files the same way, with Commodore's log ending "Script aborted in line 0." there too, and that cell is PASS by the user's decision (see its note): only in A System:Prefs/.info (2811 bytes ----rwed); only in B RAM:T/LTZ5AI.0000 (0 bytes ----rw-d); only in A RAM:T/LZY1AI.0000 (0 bytes ----rw-d). The temporary files in RAM:T have another random name each run. PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-libs-asl_v42-0-update"></a>asl_v42.0 · Update
+
+asl_v42.0/Install/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-wb-assmas-expert"></a>assmas · Expert
 
 AssignMaster/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
