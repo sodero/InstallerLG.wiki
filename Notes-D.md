@@ -1870,6 +1870,10 @@ dRE!NEW_PUB/Install/who.install, InstallerLG 3705439. Both end alike with nothin
 
 dRE!NEW_PUB/Install/who.install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!WhO" in line 105.".
 
+### <a name="comm-bbs-d_who120-explorative"></a>d_who120 · Explorative
+
+dRE!NEW_PUB/Install/who.install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/DRE.library (5624 bytes ----rwed); only in B System:Libs/FAME.library (8096 bytes ----rwed); only in B Work:Explore Dir/dRE!WhO/dRE!WhO (12572 bytes ----rwed); only in B Work:Explore Dir/dRE!WhO/dRE!WHO-CONfiG (10264 bytes ----rwed); only in B Work:Explore Dir/dRE!WhO/Guides/dRE!WhO_Eng.guide (14702 bytes ----rwed); only in B Work:Explore Dir/dRE!WhO/Guides/dRE!WhO_Eng.guide.info (1908 bytes ----rwed). Commodore's log ends with "COPYFILES: No help text specified in line 109.". The rig cancelled the request for volume "FAME" in InstallerLG's run.
+
 ### <a name="game-patch-darkseedhd-novice"></a>darkseedhd · Novice
 
 DarkSeedHD/Install_DarkSeed, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert DarkSeed disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-051507-pkg-commodore and 20261210-051649-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
