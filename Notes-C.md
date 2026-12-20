@@ -520,6 +520,10 @@ cannon2cheater/cannonfodder2-installer/Install_Cannon2, InstallerLG 3705439. Bot
 
 cannon2cheater/cannonfodder2-installer/Install_Cannon2, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer " :" in line 49.".
 
+### <a name="game-patch-cannon2cheater-explorative"></a>Cannon2Cheater · Explorative
+
+cannon2cheater/cannonfodder2-installer/Install_Cannon2, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer " :" in line 49.". The rig cancelled the request for a volume in both runs.
+
 ### <a name="driver-print-canon31-novice"></a>Canon31 · Novice
 
 Install-driver, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Driver:CanonBJC-600.000" in line 19.".
