@@ -404,6 +404,10 @@ Srpski/Install, InstallerLG 94b9733. Both end alike with nothing installed. Comm
 
 Install ES3000, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="es3000-amiga-image-receiver-utility-v1-0-pretend"></a>ES3000 AMIGA Image Receiver Utility v1.0 · Pretend
+
+Install ES3000, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="game-patch-etw-20-201p-novice"></a>ETW-20-201p · Novice
 
 Update-ETW, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at NOVICE the patch script's (askdir) for the drawer of an installed ETW 2.0 takes its default, finds no game there and asks again in an endless (while) loop, its (message) saying so not being shown at NOVICE; Commodore's shows "Working on installation...", InstallerLG's welcome page stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
