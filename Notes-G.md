@@ -2248,6 +2248,10 @@ gs2000AGAfix/Install Patch, InstallerLG d130bf7. Both end alike with nothing ins
 
 gs2000AGAfix/Install Patch, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-patch-gs2000agafix-pretend"></a>gs2000AGAfix · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="dev-misc-gtbtranslatorppc-update"></a>gtbtranslatorppc · Update
 
 GTBTranslator.install, InstallerLG dfc324e. Both end alike with nothing installed.
