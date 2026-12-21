@@ -1854,6 +1854,10 @@ StarAm Plan/Installieren, InstallerLG ce697ad. Both end alike with nothing insta
 
 StarAm Plan/Installieren, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="ultragelb-com-releases-starfield-expert"></a>Starfield Blanker · Expert
+
+Starfield/Install, InstallerLG dfc324e. The script copies into System:Classes/Blankers, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Starfield.btd" in line 14.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Classes/Blankers (dir ----rwed); only in B System:Classes/Blankers/Starfield.btd (35716 bytes ----rwed); only in B System:Locale/Catalogs/deutsch (dir ----rwed); only in B System:Locale/Catalogs/deutsch/Starfield_btd.catalog (710 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="comm-mail-stargate2_2-explorative"></a>StarGate2_2 · Explorative
 
 StarGate/install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/base64.elf (37786 bytes ----rwed). Cause: the script copies each file of its C drawer to C: with (copylib) (a (foreach) at line 292); base64.elf is an ELF program with no version string, and C: has none of that name yet. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
