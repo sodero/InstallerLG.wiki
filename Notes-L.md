@@ -492,6 +492,10 @@ LumiPass/Install, InstallerLG 7c4dce4. Both end alike and leave the same results
 
 LumiSVG/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="util-dtype-lumitga-update"></a>LumiTGA · Update
+
+LumiTGA/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="comm-misc-lumiweather-novice"></a>LumiWeather · Novice
 
 LumiWeather/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
