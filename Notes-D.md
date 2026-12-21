@@ -3702,6 +3702,10 @@ device-handler/Install, InstallerLG ce697ad. Both end alike with nothing install
 
 device-handler/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disk-misc-dev_hdl-update"></a>dev_hdl · Update
+
+device-handler/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="gfx-show-devedie-novice"></a>devedie · Novice
 
 devedie/devedie.install, InstallerLG 7373e1d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "mossys:prefs/muigfx/" in line 93.".
