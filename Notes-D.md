@@ -2052,6 +2052,18 @@ Part 3 of 4, Prefs1.1/InstallPrefs: PASS. Prefs1.1/InstallPrefs, InstallerLG ce6
 
 Part 4 of 4, Sfx1.0/InstallSfx: PASS. Sfx1.0/InstallSfx, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="game-misc-diamondtools17-update"></a>DiamondTools17 · Update
+
+This package has several install scripts and none is the main one: each of its 4 scripts runs on its own (the user, 2026-12-12): Editor1.1/InstallEditor, Gfx1.0/InstallGfx, Prefs1.1/InstallPrefs, Sfx1.0/InstallSfx. The cell is PASS only when every one is PASS.
+
+Part 1 of 4, Editor1.1/InstallEditor: PASS. Editor1.1/InstallEditor, InstallerLG 94b9733. Both end alike with nothing installed.
+
+Part 2 of 4, Gfx1.0/InstallGfx: PASS. Gfx1.0/InstallGfx, InstallerLG 94b9733. Both end alike with nothing installed.
+
+Part 3 of 4, Prefs1.1/InstallPrefs: PASS. Prefs1.1/InstallPrefs, InstallerLG 94b9733. Both end alike with nothing installed.
+
+Part 4 of 4, Sfx1.0/InstallSfx: PASS. Sfx1.0/InstallSfx, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="digilab-v3-0-explorative"></a>DigiLab v3.0 · Explorative
 
 HDinstall, InstallerLG ce697ad. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "DigiLab3" in line 27.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Fonts/DigiLab (dir ----rwed); only in B System:Fonts/DigiLab.font (524 bytes ----rw-d); only in B System:Fonts/DigiLab/5 (640 bytes h-p-rwed); only in B System:Fonts/DigiLab/8 (1432 bytes ----rwed); only in B System:Fonts/DigiPL (dir ----rwed); only in B System:Fonts/DigiPL.font (264 bytes ----rwed); only in B System:Fonts/DigiPL/8 (2616 bytes ----rwed); only in B System:Libs/rep.library (18324 bytes ----rwed); only in B System:Libs/req.library (18324 bytes ----rwed); only in B Work:Explore New (dir ----rwed); and 5 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
