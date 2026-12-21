@@ -2012,6 +2012,10 @@ Convert107/Install Convert, InstallerLG 91b22c0. Both end alike with nothing ins
 
 CookieControl/Install-CookieControl, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="comm-www-cookiecontrol-pretend"></a>CookieControl · Pretend
+
+CookieControl/Install-CookieControl, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "CookieControl.new" in line 85.".
+
 ### <a name="misc-emu-coolness-update"></a>CoolNESs · Update
 
 CoolNESs/Install, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CoolNESs" in line 265.".
