@@ -72,6 +72,10 @@ IBrowse2.3-Documentation/Install-IBrowse-Docs, InstallerLG d108431. Both end ali
 
 IBrowse2.3-Documentation/Install-IBrowse-Docs, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="ibrowse-dev-net-resources-ibrowse2-4-020-explorative"></a>IBrowse2.4-020+ · Explorative
+
+IBrowse2.4-020+/Install-IBrowse, InstallerLG dfc324e. The script copies into Work:libs, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Newstring.mcc" in line 1532.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:System/MUI/Libs/mui/NFloattext.mcc (3732 bytes ----rwed); only in B System:System/MUI/Libs/mui/NList.mcc (152564 bytes ----rwed); only in B System:System/MUI/Libs/mui/NListtree.mcc (59288 bytes ----rwed); only in B System:System/MUI/Libs/mui/NListtree.mcp (21908 bytes ----rwed); only in B System:System/MUI/Libs/mui/NListview.mcc (6596 bytes ----rwed); only in B System:System/MUI/Libs/mui/NListviews.mcp (29628 bytes ----rwed); only in B System:System/MUI/Libs/mui/StringHistory.mcc (7880 bytes ----rwed); only in B System:System/MUI/Libs/mui/TextHistory.mcc (9232 bytes ----rwed); only in B Work:Explore Dir/IBrowse/IBrowse.prefs (6172 bytes ----rwed); only in B Work:libs (dir ----rwed); and 3 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="game-patch-icfdesert_greek-novice"></a>ICFDesert_Greek · Novice
 
 ICFDesert_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with nothing installed.
