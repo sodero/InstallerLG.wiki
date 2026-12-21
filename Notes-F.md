@@ -2548,6 +2548,10 @@ FlashbackHD/Install-Flashback, InstallerLG 7c4dce4. Both Installers stop at the 
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/FLIC.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-dtype-flic_dt-update"></a>flic_dt · Update
+
+flic_dt/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-fmqwk20-novice"></a>fmqwk20 · Novice
 
 Install-FMQWK, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "bbs:extras/fmqwk" in line 18.".
