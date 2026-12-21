@@ -164,6 +164,10 @@ ICS/Install-ICS, InstallerLG 4f89436. Both end alike with nothing installed. Com
 
 ICSItaCat/Install_ICSItaCat, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="driver-other-icsitacat-pretend"></a>ICSItaCat · Pretend
+
+ICSItaCat/Install_ICSItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="driver-other-ics-novice"></a>ICS · Novice
 
 ICS/Install-ICS, InstallerLG 45635d4. Both end alike and leave the same results.
