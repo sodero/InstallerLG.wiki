@@ -4038,6 +4038,10 @@ DiskDataBase.install, InstallerLG 94b9733. Both end alike with nothing installed
 
 diskimage_device/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disk-misc-diskimage_device-pretend"></a>diskimage_device · Pretend
+
+diskimage_device/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="disk-misc-diskimage_fdi-update"></a>diskimage_fdi · Update
 
 fdi_plugin/Install, InstallerLG 94b9733. Both end alike with nothing installed.
