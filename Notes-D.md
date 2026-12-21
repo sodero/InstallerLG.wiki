@@ -2892,6 +2892,10 @@ DiskLibrarian.install, InstallerLG 94b9733. Both end alike with nothing installe
 
 Install-DiskMAGICHD, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="diskmagic-v1-0-pretend"></a>DiskMAGIC v1.0 · Pretend
+
+Install-DiskMAGICHD, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="diskmagic-v2-96-update"></a>DiskMAGIC v2.96 · Update
 
 INSTALL-DiskMAGIC2_HD, InstallerLG 94b9733. Both end alike with nothing installed.
