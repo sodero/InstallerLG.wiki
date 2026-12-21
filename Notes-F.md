@@ -2040,6 +2040,10 @@ FullPalette/Install, InstallerLG d20775f. The only differences are icons for a (
 
 FullPalette/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Explore/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Explore.info (2811 bytes ----rwed); only in A System:Explore/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-wb-fullpalette22-update"></a>FullPalette22 · Update
+
+FullPalette/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="util-wb-fullpalettehu-novice"></a>FullPaletteHU · Novice
 
 FullPalette/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FPPrefs" in line 241.".
