@@ -1768,6 +1768,10 @@ Install-Collector, InstallerLG 91b22c0. Both end alike with nothing installed. T
 
 Install-Collector, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="gfx-misc-collector-pretend"></a>Collector · Pretend
+
+Install-Collector, InstallerLG 91b22c0. Both end alike with nothing installed. The rig cancelled the request for volume "Collector" in Commodore's run.
+
 ### <a name="game-patch-colonizationpl-novice"></a>ColonizationPL · Novice
 
 ColonizationPL/Instaluj Colonization PL, InstallerLG 75ed5d2. Both end alike with nothing installed.
