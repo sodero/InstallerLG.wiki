@@ -452,7 +452,7 @@ Part 4 of 4, Install/RTGmaster/Install_Rtgmaster: PASS. Both end alike and leave
 
 This package has several install scripts and none is the main one: each of its 4 scripts runs on its own (the user, 2026-12-12): Install/AHI/Install AHI, Install/MUI/Install-MUI, Install/Picasso96/InstallPicasso96, Install/RTGmaster/Install_Rtgmaster. The cell is PASS only when every one is PASS.
 
-Part 1 of 4, Install/AHI/Install AHI: PASS. Install/AHI/Install AHI, InstallerLG dfc324e. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+Part 1 of 4, Install/AHI/Install AHI: PASS. Install/AHI/Install AHI, InstallerLG 4f89436. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 Part 2 of 4, Install/MUI/Install-MUI: PASS. Both end alike and leave the same results.
 
