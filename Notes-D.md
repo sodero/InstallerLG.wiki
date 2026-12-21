@@ -3646,6 +3646,10 @@ SX/SX_Install, InstallerLG ce697ad. The only differences are icons for a (copyfi
 
 The script ends by starting the BBS: (run "DayDream:DayDream n1 lc") (line 136) opens the node's own screen and waits for a caller ("Display Mode [1]-4 or H)elp:"), and the Amiga then stops answering the rig. Both Installers stop at that point with the same changes (L/fifo-handler, Libs/DreamDoor.library, Libs/fifo.library, S/user-startup); only DayDream/Logfiles/DayDream1.Log, written by the BBS, differs. Both stop at the same point: PASS (the user, 2026-12-10).
 
+### <a name="util-dtype-deepdt-update"></a>deepdt · Update
+
+deepdt/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="game-shoot-deu-novice"></a>deu · Novice
 
 DEU/Install_DEU, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
