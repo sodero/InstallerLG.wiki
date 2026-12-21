@@ -1632,6 +1632,10 @@ Fiasco_2.22/Install/Install, InstallerLG ce697ad. Both end alike and leave the s
 
 FileConv/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "FileConv" in line 44.".
 
+### <a name="util-conv-fileconv-pretend"></a>FileConv · Pretend
+
+FileConv/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-app-filegizmo-update"></a>FileGizmo · Update
 
 FileGizmo/Install_FileGizmo, InstallerLG 63f3e10. Both end alike with nothing installed.
