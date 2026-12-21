@@ -2064,6 +2064,10 @@ markdown_dt/Install-markdown_dt, InstallerLG 63f3e10. Both end alike with nothin
 
 markdown_dt/Install-markdown_dt, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dtype-markdown_dt_os4-average"></a>markdown_dt_os4 · Average
+
+markdown_dt/Install-markdown_dt, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dtype-markdown_dt_os4-explorative"></a>markdown_dt_os4 · Explorative
 
 markdown_dt/Install-markdown_dt, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
