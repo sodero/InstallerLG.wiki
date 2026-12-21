@@ -352,6 +352,10 @@ OggVorbis_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing insta
 
 PCX_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_pdf-update"></a>HWP_PDF · Update
+
+PDF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_tiff-update"></a>HWP_TIFF · Update
 
 TIFF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
