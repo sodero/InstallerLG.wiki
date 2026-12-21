@@ -540,6 +540,10 @@ wfmhcybergfx_r3d/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 wfmhcybergfx_r3d/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "wfmhcybergfx_r3d.library" in line 184.". The rig cancelled the request for volume "R3D3" in both runs.
 
+### <a name="gfx-3d-wfmhcybergfx-explorative"></a>wfmhcybergfx · Explorative
+
+wfmhcybergfx_r3d/Install, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "wfmhcybergfx_r3d.guide" in line 209.". The rig cancelled the request for volume "R3D3" in both runs.
+
 ### <a name="dev-cross-wildsmeg-novice"></a>wildsmeg · Novice
 
 WildSMEG12/First_Time_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 66.".
