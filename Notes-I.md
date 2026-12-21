@@ -1306,6 +1306,10 @@ IntuitiveDMSItaCat/Install_IntuitiveDMSItaCat, InstallerLG 4f89436. Both end ali
 
 IntuitiveDMS/Install, InstallerLG 1cb8f13. The script copies into System:Locale/Catalogs/magyar, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "intuitivedms.catalog" in line 387.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/gtlayout.library (105964 bytes ----rwed); only in B System:Libs/screennotify.library (2608 bytes ----rwed); only in B System:Locale/Catalogs/magyar (dir ----rwed); only in B System:Locale/Catalogs/magyar/intuitivedms.catalog (5442 bytes ----rwed); only in B Work:Explore Dir/IntuitiveDMS_Blank.cd (14029 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-pack-intuitivedms-update"></a>IntuitiveDMS · Update
+
+IntuitiveDMS/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-irritator-expert"></a>Irritator · Expert
 
 Irritator/Install, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
