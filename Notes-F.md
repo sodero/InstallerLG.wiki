@@ -1328,6 +1328,10 @@ WB_1.3.3_Update/WB_1.3_Update, InstallerLG d20775f. Both end alike with nothing 
 
 WB_1.3.3_Update/WB_1.3_Update, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="final-copy-ii-r1-update"></a>Final Copy II r1 · Update
+
+WB_1.3.3_Update/WB_1.3_Update, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="final-copy-ii-r1-1992-softwood-disk-2-of-3-program-novice"></a>Final Copy II r1 1992 SoftWood Disk 2 of 3 program · Novice
 
 Both stop at the same point and leave the same results (the same 21 files and drawers, alike in both): the script asks with (askdisk) for the program's system disk, which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
