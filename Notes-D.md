@@ -2992,6 +2992,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DiskSalv2/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff891-disksalv2-pretend"></a>DiskSalv2-ff891 · Pretend
+
+DiskSalv2/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:DiskSalv/locale/catalogs" in line 158.".
+
 ### <a name="disk-salv-disksalvitacat-update"></a>DiskSalvItaCat · Update
 
 DiskSalvItaCat/Install_DiskSalvItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
