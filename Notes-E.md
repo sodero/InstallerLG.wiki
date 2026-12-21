@@ -1952,6 +1952,10 @@ elCID/Install_elCID, InstallerLG d20775f. The one difference: only in B Work:elC
 
 elCID/Install_elCID, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-gui-emperor-update"></a>emperor · Update
+
+Emperor/Emperor.install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Emperor.info" in line 286.".
+
 ### <a name="emplant_macsw_55-novice"></a>emplant_macsw_55 · Novice
 
 InstallerScript, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:MAC_EMU/c/" in line 131.".
