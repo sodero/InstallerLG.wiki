@@ -1380,6 +1380,10 @@ ChemicalDB.install, InstallerLG d20775f. The only differences are icons for a (c
 
 ChemicalDB.install, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="misc-sci-chemicaldb-pretend"></a>ChemicalDB · Pretend
+
+ChemicalDB.install, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="util-misc-chooser-update"></a>Chooser · Update
 
 Chooser/Install, InstallerLG 4655a72. Both end alike with nothing installed.
