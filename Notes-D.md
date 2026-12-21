@@ -2100,6 +2100,10 @@ DelfInit/Install, InstallerLG d20775f. The script copies into System:C/Delfina, 
 
 DelfInit/Install, InstallerLG 94b9733. The script copies into System:C/Delfina, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "DelfInit" in line 212.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:C/Delfina (dir ----rwed); only in B System:C/Delfina/bin (dir ----rwed); only in B System:C/Delfina/bin/DelfInit (14260 bytes ----rwed); only in B System:C/Delfina/Docs (dir ----rwed); only in B System:C/Delfina/Docs/DelfInit.guide (17128 bytes ----rwed); only in B System:C/Delfina/Docs/DelfInit.guide.info (2933 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-misc-delfinit-pretend"></a>DelfInit · Pretend
+
+DelfInit/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dopus-deliplay1-1-novice"></a>DeliPlay1.1 · Novice
 
 deliplaymodule/Module-Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:" in line 30.".
