@@ -486,7 +486,7 @@ Install, InstallerLG e25a985. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-i386-aros-average"></a>InstallerLG.i386-aros · Average
 
-Install, InstallerLG c7cbab5. Both end alike with nothing installed.
+Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-i386-aros-expert"></a>InstallerLG.i386-aros · Expert
 
