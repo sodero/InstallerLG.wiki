@@ -3768,6 +3768,10 @@ cnetdemo/InstallCNet_Dist, InstallerLG 7c4dce4. Both end alike and leave the sam
 
 cnetdemo/InstallCNet_Dist, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for volume "CNet" in both runs.
 
+### <a name="comm-cnet-cnet5demo-pretend"></a>cnet5demo · Pretend
+
+InstallCNet_Dist, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for volume "CNet" in both runs.
+
 ### <a name="comm-cnet-cnmp_10b-novice"></a>cnmp_10b · Novice
 
 CNMP/install_cnmp, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "cnmp.o" in line 31.".
