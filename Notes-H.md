@@ -180,6 +180,10 @@ httx/Install-AWebHTTXPlugin, InstallerLG d130bf7. Both end alike with nothing in
 
 httx/Install-AWebHTTXPlugin, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="whdload-de-games-harlequin-novice"></a>Harlequin · Novice
+
+Harlequin Install/Install, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-patch-hd_lion_v_m-novice"></a>Hd_Lion_V_M · Novice
 
 LionKingAGA/Lion King Install, InstallerLG e90b872. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "hf1:" in line 63.".
