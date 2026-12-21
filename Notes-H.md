@@ -1000,6 +1000,10 @@ HitTiles2SE/HitTiles2SE_Installer, InstallerLG 9bb0b8a. Both end alike with noth
 
 HitTiles2/HitTiles2_Installer, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="game-think-hittiles2-pretend"></a>HitTiles2 · Pretend
+
+HitTiles2/HitTiles2_Installer, InstallerLG 9bb0b8a. Both end alike with nothing installed. The rig cancelled the request for volume "assigns" in Commodore's run.
+
 ### <a name="dev-hwood-hollywoodplayer-novice"></a>HollywoodPlayer · Novice
 
 Both stop at the same point and leave the same results (1 change, alike in both): at its end the script starts the Hollywood Player on its sample presentation, whose "Hollywood Startup" window (Run, Cancel) waits under both Installers, until the rig's timeout.
