@@ -3934,6 +3934,10 @@ DayDream/InstallDD, InstallerLG 94b9733. Both end alike with nothing installed. 
 
 deepdt/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-dtype-deepdt-pretend"></a>deepdt · Pretend
+
+deepdt/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="game-shoot-deu-novice"></a>deu · Novice
 
 DEU/Install_DEU, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
