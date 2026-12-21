@@ -1802,7 +1802,7 @@ bin2tap/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 ### <a name="util-dtype-binarydt_39-11-novice"></a>binarydt_39.11 · Novice
 
-binarydt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "include:" in line 94.".
+binarydt/Install, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "include:" in line 94.". The rig cancelled the request for volume "include" in both runs.
 
 ### <a name="util-dtype-binarydt_39-11-average"></a>binarydt_39.11 · Average
 
