@@ -1380,6 +1380,10 @@ Install-GigaMem, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 GitFetch/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="comm-tcp-gitfetch-pretend"></a>GitFetch · Pretend
+
+GitFetch/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-gitfetchitacat-update"></a>GitFetchItaCat · Update
 
 GitFetchItaCat/Install_GitFetchItaCat, InstallerLG dfc324e. Both end alike with nothing installed.
