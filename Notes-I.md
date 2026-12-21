@@ -528,6 +528,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Install, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="util-sys-installerlg-ppc-amigaos-pretend"></a>InstallerLG.ppc-amigaos · Pretend
+
+Install, InstallerLG b69c34a. Both end alike with nothing installed.
+
 ### <a name="util-sys-installerlg-ppc-morphos-novice"></a>InstallerLG.ppc-morphos · Novice
 
 Install, InstallerLG e25a985. Both end alike with nothing installed.
