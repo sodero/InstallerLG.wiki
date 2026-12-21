@@ -2328,6 +2328,10 @@ GUIFront/Install/Workbench2.1+/Install.Installer, InstallerLG eb6cb8d. Both end 
 
 GadUtil/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-gui-gutil_dev-pretend"></a>gutil_dev · Pretend
+
+GadUtil/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-gui-gutil_dev_up-update"></a>gutil_dev_up · Update
 
 GadUtil/Install, InstallerLG dfc324e. Both end alike with nothing installed.
