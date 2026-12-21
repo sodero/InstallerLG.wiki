@@ -2828,6 +2828,10 @@ Disect.Install, InstallerLG 94b9733. Both end alike with nothing installed. Comm
 
 InstallHD, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="diskexpander-v2-1-pretend"></a>DiskExpander v2.1 · Pretend
+
+InstallHD, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="disk-misc-diskfull_v15-expert"></a>DiskFull_v15 · Expert
 
 DiskFull/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
