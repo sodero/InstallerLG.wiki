@@ -2408,6 +2408,10 @@ fback-dist/Install_Fback, InstallerLG d20775f. Commodore's Installer ran the scr
 
 fback-dist/Install_Fback, InstallerLG ce697ad. Commodore's Installer ran the script with line 12: (set @user-level 0) -> (user 0); line 25: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="disk-bakup-fback-update"></a>fback · Update
+
+fback-dist/Install_Fback, InstallerLG dfc324e. Commodore's Installer ran the script with line 12: (set @user-level 0) -> (user 0); line 25: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="disk-cache-fda-average"></a>fda · Average
 
 FDA_Demo/Install_FDA, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info; System:System/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed); only in A System:System/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
