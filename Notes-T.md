@@ -194,7 +194,7 @@ TPP/Install/Install_TPP, InstallerLG ce697ad. Both end alike and leave the same 
 
 ### <a name="comm-bbs-trsi-dc110p-novice"></a>TRSI-DC110p · Novice
 
-DComment1.10p/DComment.Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+DComment1.10p/DComment.Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="comm-bbs-trsi-dc110p-average"></a>TRSI-DC110p · Average
 
