@@ -1644,6 +1644,10 @@ HD_Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the req
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:Graph2D/Graph2D.guide.info (content 1254 -> 1250 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:Graph2D/Graph2DHistory.guide.info (content 1254 -> 1250 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="misc-math-graph2d320-update"></a>graph2d320 · Update
+
+Graph2DV3.20/Graph2D-Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="misc-math-graphdq-novice"></a>graphdq · Novice
 
 GraphDQ/Install GraphDQ, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "APPLICATIONS:GraphDQ" in line 11.".
