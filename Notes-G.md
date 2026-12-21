@@ -1628,6 +1628,10 @@ GuideToTeX/Install/Install, InstallerLG ce697ad. The only differences are icons 
 
 GuideToTeX/Install/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Can't open file "TEX:config/GuideToDVI.config" in line 522.". The rig cancelled the request for volume "TEX" in both runs.
 
+### <a name="text-hyper-guidetotex-pretend"></a>GuideToTeX · Pretend
+
+GuideToTeX/Install/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 417.".
+
 ### <a name="driver-other-gagedrv_demo-novice"></a>gagedrv_demo · Novice
 
 Install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "gage_xxx.doc" in line 95.".
