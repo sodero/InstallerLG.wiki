@@ -2510,6 +2510,10 @@ setcmd/Install_SetCmd, InstallerLG 75ed5d2. Both end alike with nothing installe
 
 setcmd/Install_SetCmd, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-shell-setcmd-explorative"></a>setcmd · Explorative
+
+setcmd/Install_SetCmd, InstallerLG 94b9733. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-misc-sfmv-novice"></a>sfmv · Novice
 
 Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SFMV:" in line 51.".
