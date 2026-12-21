@@ -2012,6 +2012,10 @@ EdgeSnap/Install, InstallerLG d20775f. The only differences are icons for a (cop
 
 EdgeSnap/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="edgesnap-os4-0-55-pretend"></a>edgesnap.OS4.0.55 · Pretend
+
+EdgeSnap/Install, InstallerLG e25a985. Both end alike with nothing installed.
+
 ### <a name="util-cdity-edgesnap-aarch64-aros-novice"></a>edgesnap.aarch64-aros · Novice
 
 EdgeSnap/Install.script, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
