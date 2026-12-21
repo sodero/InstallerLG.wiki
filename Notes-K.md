@@ -204,6 +204,10 @@ konto/Install, InstallerLG d108431. Commodore's Installer ran the script with li
 
 konto/Install, InstallerLG 1cb8f13. Commodore's Installer ran the script with line 6: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="biz-misc-konto-update"></a>Konto · Update
+
+konto/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 6: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="comm-irc-kuangeleven3gm-novice"></a>KuangEleven3Gm · Novice
 
 Kuang Eleven 3/Install Kuang Eleven, InstallerLG 45635d4. Both end alike with nothing installed.
