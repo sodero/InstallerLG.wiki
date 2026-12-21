@@ -40,6 +40,10 @@ E2140_English_020401/Install, InstallerLG d4ad6bc. Both end alike with nothing i
 
 E2140_English_020401/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="dev-gui-eagui30-update"></a>EAGUI30 · Update
+
+EAGUI/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-edpatchdeu-novice"></a>EDPatchDeu · Novice
 
 EDPatchDiskDeu/Install_ElasticDreams, InstallerLG de3896e. Both end alike with nothing installed.
