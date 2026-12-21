@@ -1556,6 +1556,10 @@ Git_Installer/Install-Git, InstallerLG dfc324e. Both end alike with nothing inst
 
 Install-Greatkartei, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="biz-dbase-gkartei-update"></a>gkartei · Update
+
+Install-Greatkartei, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="dev-lib-glib_os4-novice"></a>glib_os4 · Novice
 
 glib-2.30.1/Install-OS4, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
