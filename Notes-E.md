@@ -1676,6 +1676,10 @@ Euterpe_Installation/Install, InstallerLG 83efb91. Both end alike with nothing i
 
 evilsdoom_demo/Install_EvilsDOOM_DEMO, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="game-demo-evilsdoom_demo-pretend"></a>EvilsDoom_demo · Pretend
+
+evilsdoom_demo/Install_EvilsDOOM_DEMO, InstallerLG 83efb91. Both end alike with nothing installed. The rig cancelled the request for volume "EVIL" in Commodore's run.
+
 ### <a name="util-cdity-exchangev200-novice"></a>ExChangeV200 · Novice
 
 Install-Exchange, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Install/ExChange" in line 72.".
