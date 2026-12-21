@@ -246,7 +246,7 @@
 | Speedup v4.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
 | Speedup v5.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
 | [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | 0.33 |
-| Spot v1.2d | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
+| Spot v1.2d | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-21</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
 | [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
 | Squirrel Jaz Tools v1.53 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#squirrel-jaz-tools-v1-53-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
 | Squirrel SCSI Installer v1.07 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#squirrel-scsi-installer-v1-07-novice)</sup><br><sub>2026-12-14</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
