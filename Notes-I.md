@@ -552,6 +552,10 @@ Install, InstallerLG d108431. Both end alike with nothing installed.
 
 Install, InstallerLG b69c34a. Both end alike with nothing installed.
 
+### <a name="installerlg-ppc-morphos_010_alpha20180928-pretend"></a>InstallerLG.ppc-morphos_010_alpha20180928 · Pretend
+
+InstallerLG installer, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="util-sys-installerlg-src-novice"></a>InstallerLG.src · Novice
 
 InstallerLG-1.0.3/dist/InstallerLG installer, InstallerLG 570290d. Both end alike with nothing installed.
