@@ -436,6 +436,10 @@ IconCopier/Install, InstallerLG 1cb8f13. The script copies into System:Locale/Ca
 
 IconCopier/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-misc-iconcopier-pretend"></a>IconCopier · Pretend
+
+IconCopier/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dtype-icondt402-update"></a>IconDT402 · Update
 
 IconDT402/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
