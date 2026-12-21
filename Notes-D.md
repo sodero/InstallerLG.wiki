@@ -1924,6 +1924,10 @@ de-archiveur13/Install.script, InstallerLG 94b9733. Both end alike with nothing 
 
 de-archiveur14/Install.script, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-arc-de-archiveur-pretend"></a>De-Archiveur · Pretend
+
+de-archiveur14/Install.script, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-pack-dearchiveur1_0-update"></a>DeArchiveur1_0 · Update
 
 De-Archiveur1.0/Install.script, InstallerLG 94b9733. Both end alike with nothing installed.
