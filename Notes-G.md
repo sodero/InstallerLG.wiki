@@ -1584,6 +1584,10 @@ GuardAmy_PL/GuardAmy_PL, InstallerLG ce697ad. Both end alike with nothing instal
 
 GuardAmy_PL/GuardAmy_PL, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="comm-www-guardamy_pl-pretend"></a>GuardAmy_PL · Pretend
+
+GuardAmy_PL/GuardAmy_PL, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="game-think-guessstress-update"></a>GuessStress · Update
 
 Guess_Stress/Install, InstallerLG dfc324e. Both end alike with nothing installed.
