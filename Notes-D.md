@@ -2904,6 +2904,10 @@ Install-DiskMAGICHD, InstallerLG 94b9733. Both end alike with nothing installed.
 
 INSTALL-DiskMAGIC2_HD, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="diskmagic-v2-96-pretend"></a>DiskMAGIC v2.96 · Pretend
+
+INSTALL-DiskMAGIC2_HD, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dir-diskmaster27itacat-update"></a>DiskMaster27ItaCat · Update
 
 DiskMaster27ItaCat/Install_DiskMaster2ItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
