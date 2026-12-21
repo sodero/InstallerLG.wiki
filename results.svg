@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-21 02:01</title>
-<desc id="d">Novice: 4,788 PASS, 0 FAIL, 17 N/A, 262 Unknown. Average: 4,525 PASS, 0 FAIL, 15 N/A, 527 Unknown. Expert: 4,392 PASS, 0 FAIL, 15 N/A, 660 Unknown. Explorative: 2,976 PASS, 3 FAIL, 0 N/A, 2,088 Unknown. Update: 897 PASS, 0 FAIL, 0 N/A, 4,170 Unknown. Pretend: 900 PASS, 0 FAIL, 0 N/A, 4,167 Unknown. 261 tests/h (up from 249), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-21 02:00.</desc>
+<desc id="d">Novice: 4,788 PASS, 0 FAIL, 17 N/A, 262 Unknown. Average: 4,525 PASS, 0 FAIL, 15 N/A, 527 Unknown. Expert: 4,392 PASS, 0 FAIL, 15 N/A, 660 Unknown. Explorative: 2,976 PASS, 3 FAIL, 0 N/A, 2,088 Unknown. Update: 898 PASS, 0 FAIL, 0 N/A, 4,169 Unknown. Pretend: 900 PASS, 0 FAIL, 0 N/A, 4,167 Unknown. 261 tests/h (up from 250), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-21 02:00.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -83,10 +83,10 @@
 <text x="124.0" y="314.5" font-size="12" font-weight="600" class="num on-PASS">18%</text>
 <rect x="175.2" y="296" width="265.8" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="183.2" y="314.5" font-size="12" font-weight="600" class="num on-UNKNOWN">82%</text>
-<text x="520" y="314.5" font-size="13" text-anchor="end" class="num ink">897</text>
+<text x="520" y="314.5" font-size="13" text-anchor="end" class="num ink">898</text>
 <text x="593" y="314.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="663" y="314.5" font-size="13" text-anchor="end" class="num ink2">0</text>
-<text x="760" y="314.5" font-size="13" text-anchor="end" class="num ink">4,170</text>
+<text x="760" y="314.5" font-size="13" text-anchor="end" class="num ink">4,169</text>
 <text x="20" y="358.5" font-size="13" class="ink">Pretend</text>
 <rect x="116.0" y="340" width="57.4" height="28" rx="4.0" class="PASS"/>
 <text x="124.0" y="358.5" font-size="12" font-weight="600" class="num on-PASS">18%</text>
