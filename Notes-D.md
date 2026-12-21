@@ -772,6 +772,10 @@ Install-DM-HD, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DevInfosNGItaCat/Install_DevInfosNGItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-misc-devinfosngitacat-pretend"></a>DevInfosNGItaCat · Pretend
+
+DevInfosNGItaCat/Install_DevInfosNGItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="device-masher-system-dms-v2-03-update"></a>Device-Masher System - DMS v2.03 · Update
 
 Install DMS, InstallerLG 94b9733. Both end alike with nothing installed.
