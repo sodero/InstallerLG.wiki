@@ -3326,6 +3326,10 @@ dRE!NEW_PUB/Install/who.install, InstallerLG d20775f. Both end alike with nothin
 
 dRE!NEW_PUB/Install/who.install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/DRE.library (5624 bytes ----rwed); only in B System:Libs/FAME.library (8096 bytes ----rwed); only in B Work:Explore Dir/dRE!WhO/dRE!WhO (12572 bytes ----rwed); only in B Work:Explore Dir/dRE!WhO/dRE!WHO-CONfiG (10264 bytes ----rwed); only in B Work:Explore Dir/dRE!WhO/Guides/dRE!WhO_Eng.guide (14702 bytes ----rwed); only in B Work:Explore Dir/dRE!WhO/Guides/dRE!WhO_Eng.guide.info (1908 bytes ----rwed). Commodore's log ends with "COPYFILES: No help text specified in line 109.". The rig cancelled the request for volume "FAME" in InstallerLG's run. Cause: issue #170 (as #128), as d_new310 and d_top10 at this level (the same author). The seed gave the doors drawer as an existing one, so the script gets past line 105, where both stop at the other levels (DOORS: does not exist), to a (copyfiles ... (confirm)) without (help) at line 109. Commodore's Installer 44.10 stops on the missing help text; InstallerLG asks and installs. Counted as PASS (the user's decision on issue #170, 2026-12-20, as #128).
 
+### <a name="comm-bbs-d_who120-update"></a>d_who120 · Update
+
+dRE!NEW_PUB/Install/who.install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!WhO" in line 105.". The rig cancelled the request for volume "DOORS" in both runs.
+
 ### <a name="game-patch-darkseedhd-novice"></a>darkseedhd · Novice
 
 DarkSeedHD/Install_DarkSeed, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert DarkSeed disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-051507-pkg-commodore and 20261210-051649-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
