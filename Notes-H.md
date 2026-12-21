@@ -780,6 +780,10 @@ Heddley/Install-Heddley, InstallerLG 9bb0b8a. Both end alike with nothing instal
 
 Henry/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="comm-irc-henry-pretend"></a>Henry · Pretend
+
+Henry/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-cdity-herald-novice"></a>Herald · Novice
 
 Herald/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/Notification.log (content 394 -> 394 bytes). Cause: the only difference is RAM:T/Notification.log, a file the script does not write (same size, other content), so not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
