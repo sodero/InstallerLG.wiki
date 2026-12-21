@@ -396,6 +396,10 @@ EZP@gerNG_CE-1.1/install-EZP@gerNG, InstallerLG 3705439. The only differences ar
 
 EZP@gerNG_CE-1.1/install-EZP@gerNG, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-misc-ezpgerng_ce-update"></a>EZPgerNG_CE · Update
+
+EZP@gerNG_CE-1.1/install-EZP@gerNG, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:EZP@gerNG/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:EZP@gerNG/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="eagleplayer-v1-50-average"></a>EaglePlayer v1.50 · Average
 
 install.script, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
