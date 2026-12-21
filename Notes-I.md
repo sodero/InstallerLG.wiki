@@ -516,6 +516,10 @@ ImEngV3.41p2/Install_Part_2, InstallerLG 1cb8f13. Both end alike with nothing in
 
 ImEngV3.41p2/Install_Part_2, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="image-studio-v2-0-0-update"></a>Image Studio v2.0.0 · Update
+
+Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="apps-amistore-net-imagefx-average"></a>ImageFX · Average
 
 https://morph.zone/modules/newbb_plus/viewtopic.php?forum=9&topic_id=13707&post_id=157922&viewmode=flat&sortorder=0&showonepost=1
