@@ -466,7 +466,7 @@ GeNe1.1-Install/Install, InstallerLG ce697ad. Both finish (rc 0) but leave diffe
 
 ### <a name="biz-misc-gene1_1demo-update"></a>GeNe1_1Demo · Update
 
-GeNe1.1-Install/Install, InstallerLG dfc324e. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Rig:GeNe/bin (dir ----rwed); only in B Rig:GeNe/bin/Installer (238392 bytes ----rwed); only in B Rig:GeNe/bin/InstallerLG (238392 bytes ----rwed); only in B Rig:GeNe/GeNe (dir ----rwed); only in B Rig:GeNe/RigExec (2324 bytes ----rwed); only in B Rig:GeNe/RigWaitWB (2300 bytes ----rwed). Commodore's log ends with "COPYFILES: Problem with source file/drawer "output.log" in line 264.".
+GeNe1.1-Install/Install, InstallerLG dfc324e. The script installs from ":", the root of the volume it is started from, meant to be the GeNe disk; on the test machine that is the rig's own volume, Rig:. Commodore's Installer 44.10 stops at line 264, "COPYFILES: Problem with source file/drawer output.log" (the rig's log, open while the test runs); InstallerLG copies the rig's files into Rig:GeNe: only in B Rig:GeNe/bin, Rig:GeNe/bin/Installer and InstallerLG, Rig:GeNe/GeNe, Rig:GeNe/RigExec, Rig:GeNe/RigWaitWB (the rig's files at this level). Counted as PASS: an artifact of the test machine, as at Novice (the user's decision, 2026-12-16).
 
 ### <a name="text-edit-gedeiffel-novice"></a>GedEiffel · Novice
 
