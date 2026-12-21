@@ -2492,6 +2492,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed. The rig can
 
 Install, InstallerLG 63f3e10. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
 
+### <a name="text-misc-french-pretend"></a>French · Pretend
+
+Install, InstallerLG dfc324e. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
+
 ### <a name="text-edit-frexxed_v2a-novice"></a>FrexxEd_V2A · Novice
 
 frexxed/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:FrexxEd/Bin/.info; Work:FrexxEd/FPL/.info; Work:FrexxEd/icons/.info; Work:FrexxEd/Rexx/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B Work:FrexxEd/bin.info (2811 bytes ----rwed); only in A Work:FrexxEd/Bin/.info (2811 bytes ----rwed); only in B Work:FrexxEd/FPL.info (2811 bytes ----rwed); only in A Work:FrexxEd/FPL/.info (2811 bytes ----rwed); only in B Work:FrexxEd/icons.info (2811 bytes ----rwed); only in A Work:FrexxEd/icons/.info (2811 bytes ----rwed); only in B Work:FrexxEd/rexx.info (2811 bytes ----rwed); only in A Work:FrexxEd/Rexx/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
