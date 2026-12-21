@@ -2718,7 +2718,7 @@ hw4cubic/Install, InstallerLG 94b9733. Both end alike with nothing installed. Th
 
 ### <a name="util-dopus-cutnpaste34-novice"></a>CutNPaste34 · Novice
 
-CutNPaste/Install Cut'n'Paste, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+CutNPaste/Install Cut'n'Paste, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="util-dopus-cutnpaste34-average"></a>CutNPaste34 · Average
 
