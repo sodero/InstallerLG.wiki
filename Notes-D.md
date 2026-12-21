@@ -3208,6 +3208,10 @@ DropIt!/Install.installer, InstallerLG d20775f. The only differences are icons f
 
 DropIt!/Install.installer, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="game-2play-duenix-update"></a>Duenix · Update
+
+Install_Duenix, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="game-patch-dune_greek-novice"></a>Dune_Greek · Novice
 
 Dune_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with nothing installed.
