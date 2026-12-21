@@ -1464,6 +1464,10 @@ Explorer/Install_Explorer, InstallerLG 94b9733. Both finish (rc 0) but leave dif
 
 Explorer/Install_Explorer, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explorer/Explorer0x.0 (363432 bytes ----rwed); only in B System:Explorer/Explorer0x.0.info (1217 bytes ----rwed); only in A System:Explorer/Explorer40x.389 (363432 bytes ----rwed); only in A System:Explorer/Explorer40x.389.info (1217 bytes ----rwed). Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:explorer/c" in line 429.". Cause, as Explorer5: the script names the backup of the installed program after its (getversion) (line 368). The program is crunched and carries no version; Commodore's Installer 44.10 returns 40.389 for it anyway, InstallerLG 0. Both then stop at the same (copyfiles) (line 429). This row waits for the user on issue #207.
 
+### <a name="util-wb-extenmana1-1-update"></a>ExtenMana1.1 · Update
+
+ExtensionsManager/Install-ExtensionsManager, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-sys-extrainfo-novice"></a>ExtraInfo · Novice
 
 ExtraInfo/ExtraInfo.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 28: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
