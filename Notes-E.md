@@ -664,6 +664,10 @@ ElasticDreamsDemoGer/Install_ElasticDreams, InstallerLG ce697ad. The script copi
 
 eldritch1.39/Install_to_HD, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="misc-emu-electrostatic-update"></a>Electrostatic · Update
+
+Electrostatic/Install Electrostatic, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-c-emperor-novice"></a>Emperor · Novice
 
 Emperor.install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
