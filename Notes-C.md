@@ -1852,6 +1852,10 @@ Compact/Install_COMPACT, InstallerLG 91b22c0. Both end alike with nothing instal
 
 CompareDirsItaCat/Install_CompareDirsItaCat, InstallerLG 145bf72. Both end alike with nothing installed.
 
+### <a name="util-cli-comparedirsitacat-pretend"></a>CompareDirsItaCat · Pretend
+
+CompareDirsItaCat/Install_CompareDirsItaCat, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="composite-studio-v1-0-update"></a>Composite Studio v1.0 · Update
 
 Install-CSTUDIO, InstallerLG 145bf72. Both end alike with nothing installed.
