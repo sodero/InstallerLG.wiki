@@ -220,6 +220,10 @@ DFA/Install-DFA, InstallerLG d20775f. The only differences are icons for a (copy
 
 DFA/Install-DFA, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff874-dfa-pretend"></a>DFA-ff874 · Pretend
+
+DFA/Install-DFA, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dfaddress-v2-104-update"></a>DFAddress v2.104 · Update
 
 Install-DFA, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "RAM:DFA" in line 421.".
