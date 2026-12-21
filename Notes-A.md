@@ -4754,7 +4754,7 @@ aspell6-ru-0.99f7-1/Install, InstallerLG ce697ad. Both end alike with nothing in
 
 ### <a name="aspell-dict_spa-novice"></a>aspell-dict_spa · Novice
 
-aspell-es-0.50-2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+aspell-es-0.50-2/Install, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="aspell-dict_spa-average"></a>aspell-dict_spa · Average
 
