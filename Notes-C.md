@@ -3358,6 +3358,10 @@ Patcher, InstallerLG ce697ad. Commodore's Installer ran the script with line 267
 
 Patcher, InstallerLG 94b9733. Commodore's Installer ran the script with line 267: (set @user-level 0) -> (user 0), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "CrossDOS_Plus:diag/LPatch" in line 293.". The rig cancelled the request for volume "CrossDOS_Plus" in both runs.
 
+### <a name="util-libs-cdplayer_lib-update"></a>cdplayer_lib · Update
+
+Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dtype-cdt_39-15-novice"></a>cdt_39.15 · Novice
 
 cdt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "c.datatype.rev" in line 146.".
