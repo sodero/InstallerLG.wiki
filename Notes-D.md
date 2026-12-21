@@ -3342,6 +3342,10 @@ dRE!NEW_PUB/Install/who.install, InstallerLG ce697ad. Both finish (rc 0) but lea
 
 dRE!NEW_PUB/Install/who.install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!WhO" in line 105.". The rig cancelled the request for volume "DOORS" in both runs.
 
+### <a name="util-app-dad_pub-update"></a>dad_pub · Update
+
+DAD_pub/Install/Skript, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="game-patch-darkseedhd-novice"></a>darkseedhd · Novice
 
 DarkSeedHD/Install_DarkSeed, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert DarkSeed disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-051507-pkg-commodore and 20261210-051649-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
