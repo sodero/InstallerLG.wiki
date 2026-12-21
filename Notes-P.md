@@ -1016,7 +1016,7 @@ Poseidon/Poseidon-Install, InstallerLG ce697ad. The only differences are icons f
 
 ### <a name="driver-other-poseidonmain-explorative"></a>PoseidonMain · Explorative
 
-Poseidon/Poseidon-Install, InstallerLG 91b22c0. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Locale/Help/.info (2811 bytes ----rwed); changed System:Prefs/Env-Archive/PsdStackloader (content 824 -> 824 bytes); changed ENV:PsdStackloader (content 824 -> 824 bytes). The rig cancelled the request for volume "MOSSYS" in both runs.
+Poseidon/Poseidon-Install, InstallerLG 91b22c0. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Locale/Help/.info (2811 bytes ----rwed); changed System:Prefs/Env-Archive/PsdStackloader (content 824 -> 824 bytes); changed ENV:PsdStackloader (content 824 -> 824 bytes). The rig cancelled the request for volume "MOSSYS" in both runs. Cause: Commodore's Installer 44.10's Locale/Help/.info is a .info named for a destination with a slash (the user's rule of 2026-12-14: "a .info is never a valid icon"); PsdStackloader is saved by Poseidon's own program (Trident NOGUI SAVE), not the Installer, and differs in 3 bytes that look uninitialised (0xAA against 0x00). Asked the user in issue #195 (2026-12-21).
 
 ### <a name="biz-misc-poswiz_demo-novice"></a>Poswiz_Demo · Novice
 
