@@ -248,9 +248,9 @@ Part 1 of 4, Install/AHI/Install AHI: PASS. Install/AHI/Install AHI, InstallerLG
 
 Part 2 of 4, Install/MUI/Install-MUI: PASS. Install/MUI/Install-MUI, InstallerLG dfc324e. Both end alike with nothing installed.
 
-Part 3 of 4, Install/Picasso96/InstallPicasso96: PASS. Both end alike and leave the same results.
+Part 3 of 4, Install/Picasso96/InstallPicasso96: PASS. Install/Picasso96/InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
 
-Part 4 of 4, Install/RTGmaster/Install_Rtgmaster: PASS. Both end alike and leave the same results.
+Part 4 of 4, Install/RTGmaster/Install_Rtgmaster: PASS. Install/RTGmaster/Install_Rtgmaster, InstallerLG dfc324e. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="game-actio-gs-fullgame01-pretend"></a>GS-FullGame01 · Pretend
 
