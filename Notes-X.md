@@ -212,6 +212,10 @@ X1kTemp/Setup, InstallerLG d20775f. Both end alike with nothing installed.
 
 X1kTemp/Setup, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="x1ktemp-explorative"></a>x1ktemp · Explorative
+
+X1kTemp/Setup, InstallerLG 83efb91. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-arc-xad_lha-novice"></a>xad_lha · Novice
 
 xad_lha/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
