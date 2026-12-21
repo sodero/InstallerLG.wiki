@@ -2279,3 +2279,7 @@ exodus_patch/Exodus_AmigaOS4_Patch_Installer, InstallerLG ce697ad. Both end alik
 ### <a name="exodus_patch-update"></a>exodus_patch · Update
 
 exodus_patch/Exodus_AmigaOS4_Patch_Installer, InstallerLG 94b9733. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
+### <a name="util-time-ezcron4-update"></a>ezcron4 · Update
+
+ezcron/ezcron4/ezcron.install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "README.FIRST" in line 145.".
