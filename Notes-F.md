@@ -20,6 +20,10 @@ INSTALL, InstallerLG d20775f. Both end alike with nothing installed. Commodore's
 
 INSTALL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "FAME_Developer" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-bbs-f123_dev-update"></a>F123_DEV · Update
+
+INSTALL, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "FAME_Developer" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-bbs-f123_ins-novice"></a>F123_INS · Novice
 
 INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results.
