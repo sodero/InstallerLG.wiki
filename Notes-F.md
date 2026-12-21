@@ -3360,6 +3360,10 @@ FreeDBApp/install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 freetype2/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-libs-freetype2_lib-pretend"></a>freetype2_lib · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="dev-e-frumsplugs11-novice"></a>frumSPlugs11 · Novice
 
 frumSPlugs/Install frumSPlugs, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "EModules:Plugins" in line 45.".
