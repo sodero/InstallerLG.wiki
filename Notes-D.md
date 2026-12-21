@@ -3838,6 +3838,10 @@ DatAGI_PD/Installazione/DagiInstall, InstallerLG ce697ad. The only differences a
 
 DatAGI_PD/Installazione/DagiInstall, InstallerLG 94b9733. The only differences are drawer icons InstallerLG gives (only in B System:Classes/Gadgets.info (2811 bytes ----rwed)). The Update base install, Commodore's first run, named each as its (copyfiles) destination was written, a file named .info (System:Classes/Gadgets/.info), which both runs keep alike; InstallerLG gives the drawer itself its icon as well. Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="biz-dbase-datagi21pd-pretend"></a>datagi21pd · Pretend
+
+DatAGI_PD/Installazione/DagiInstall, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="mus-play-dc-mp3r2-novice"></a>dc-mp3r2 · Novice
 
 dc^mp3gui/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 7: (set @user-level 0) -> (user 0); line 17: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
