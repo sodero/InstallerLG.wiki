@@ -2184,6 +2184,10 @@ F1GP-SaveEd/HD_Install, InstallerLG 63f3e10. Both end alike with nothing install
 
 f1gplib_dev/Install_Lib, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="util-libs-f1gplib_usr-update"></a>f1gplib_usr · Update
+
+f1gplib_usr/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="dev-gcc-f2c-novice"></a>f2c · Novice
 
 f2c/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "f2c" in line 65.".
