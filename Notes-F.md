@@ -2392,6 +2392,10 @@ Install_Forge, InstallerLG dfc324e. Both end alike with nothing installed.
 
 Fortune/Install_Fortune, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="misc-misc-fortune-pretend"></a>Fortune · Pretend
+
+Fortune/Install_Fortune, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:Fortune/Data" in line 242.".
+
 ### <a name="misc-sci-framsticks-novice"></a>Framsticks · Novice
 
 FramsticksInstall/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
