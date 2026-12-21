@@ -44,6 +44,10 @@ CapturedDreamsHD/Install-CapturedDreams, InstallerLG e25a985. Both end alike wit
 
 CapturedDreamsHD/Install-CapturedDreams, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="whdload-de-demos-tbl_captureddreams-update"></a>TBL_CapturedDreams · Update
+
+CapturedDreamsHD/Install-CapturedDreams, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="whdload-de-demos-tbl_captureddreams-pretend"></a>TBL_CapturedDreams · Pretend
 
 CapturedDreamsHD/Install-CapturedDreams, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
