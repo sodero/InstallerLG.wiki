@@ -2152,6 +2152,10 @@ Install-DeliSid4Amiga, InstallerLG ce697ad. The script copies into Work:Explore 
 
 Install-DeliSid4Amiga, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="mus-play-delisid4amiga-pretend"></a>DeliSid4Amiga · Pretend
+
+Install-DeliSid4Amiga, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="mus-play-delitracker232-average"></a>DeliTracker232 · Average
 
 DeliTracker_II/Install-DT_II, InstallerLG 3705439. Both end alike with nothing installed.
