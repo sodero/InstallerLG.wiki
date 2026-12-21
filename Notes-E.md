@@ -1804,6 +1804,10 @@ Explorer/Install_Explorer, InstallerLG e25a985. Both end alike with nothing inst
 
 ExtensionsManager/Install-ExtensionsManager, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-wb-extenmana1-1-pretend"></a>ExtenMana1.1 · Pretend
+
+ExtensionsManager/Install-ExtensionsManager, InstallerLG e25a985. Both end alike with nothing installed.
+
 ### <a name="util-wb-extenmgr2-0-update"></a>ExtenMgr2.0 · Update
 
 ExtensionsManager/Install-ExtensionsManager, InstallerLG 94b9733. Both end alike with nothing installed.
