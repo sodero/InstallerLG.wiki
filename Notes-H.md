@@ -1928,6 +1928,10 @@ Install, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) d
 
 Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="gfx-misc-htmlcat-pretend"></a>htmlcat · Pretend
+
+Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="comm-www-httphandler-update"></a>httphandler · Update
 
 http-handler/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
