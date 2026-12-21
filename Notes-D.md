@@ -3714,6 +3714,10 @@ dCN!mULTiTOP/Install dCN!mULTiTOP, InstallerLG ce697ad. Both end alike with noth
 
 dCN!mULTiTOP/Install dCN!mULTiTOP, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "FAME:Doors" in line 122.". The rig cancelled the request for volume "FAME" in both runs.
 
+### <a name="comm-bbs-dcn_mt20-pretend"></a>dCN_MT20 · Pretend
+
+dCN!mULTiTOP/Install dCN!mULTiTOP, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for volume "FAME" in Commodore's run.
+
 ### <a name="comm-bbs-dcn_z20-novice"></a>dCN_Z20 · Novice
 
 dCN!ZiPPY/Install dCN!ZiPPY, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "FAME:Doors" in line 102.".
