@@ -1016,6 +1016,10 @@ installer data/Maps Installer, InstallerLG d108431. Both end alike with nothing 
 
 installer data/Maps Installer, InstallerLG 06a16d5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Maps/user/config.cfg" in line 23.".
 
+### <a name="h2_extramaps-update"></a>h2_extramaps · Update
+
+installer data/Maps Installer, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="comm-maxs-h_max_222-novice"></a>h_max_222 · Novice
 
 hydra/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.".
