@@ -135,7 +135,7 @@
 | vbcc_bin_amigaos68k_09f | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
 | vbcc_bin_amigaos68k_09g | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
 | [vbcc_bin_amigaosppc](http://aminet.net/dev/c/vbcc_bin_amigaosppc.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | 0.9h patch2 |
-| vbcc_bin_amigaosppc_09f | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
+| vbcc_bin_amigaosppc_09f | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
 | vbcc_bin_amigaosppc_09g | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | [vbcc_bin_morphos](http://aminet.net/dev/c/vbcc_bin_morphos.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | 0.9h patch2 |
 | vbcc_bin_morphos_09f | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
