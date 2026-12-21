@@ -52,6 +52,10 @@ Install.scsi, InstallerLG d20775f. The only differences are icons for a (copyfil
 
 Install.scsi, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:SCSI-Tools/AmiCDFS2/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:SCSI-Tools/AmiCDFS2/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="scsi-tool-disk-v2-4-explorative"></a>SCSI Tool Disk v2.4 · Explorative
+
+Install.scsi, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="disk-misc-scsiswitch-average"></a>SCSISwitch · Average
 
 SCSISwitch/Install/Install_SCSISwitch, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
