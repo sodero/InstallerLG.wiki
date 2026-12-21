@@ -188,6 +188,10 @@ F1GP-SaveEd/HD_Install, InstallerLG d20775f. Both end alike with nothing install
 
 F1GP-SaveEd/HD_Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="game-edit-f1gp-saveed-pretend"></a>F1GP-SaveEd · Pretend
+
+F1GP-SaveEd/HD_Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="util-dtype-faxx-dt-novice"></a>FAXX-dt · Novice
 
 FAXX-Datatype/akDT_Install, InstallerLG e0927c1. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
