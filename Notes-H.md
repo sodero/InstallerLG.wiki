@@ -188,6 +188,10 @@ hp_control_italiano/INSTALLA, InstallerLG eb6cb8d. Both end alike with nothing i
 
 HQMM/Install_with_Installer, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="game-edit-hqmm-pretend"></a>HQMM · Pretend
+
+HQMM/Install_with_Installer, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff959-hqmm-update"></a>HQMM-ff959 · Update
 
 HQMM/Install_HQMM, InstallerLG dfc324e. Both end alike with nothing installed.
