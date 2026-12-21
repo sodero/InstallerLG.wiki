@@ -902,7 +902,7 @@ Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-x86_64-aros-update"></a>InstallerLG.x86_64-aros · Update
 
-Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-x86_64-aros-pretend"></a>InstallerLG.x86_64-aros · Pretend
 
