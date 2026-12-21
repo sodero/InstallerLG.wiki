@@ -384,6 +384,10 @@ GLGalore/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 HTTPStreamer/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_httpstreamer-pretend"></a>HWP_HTTPStreamer · Pretend
+
+HTTPStreamer/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_iconic-update"></a>HWP_Iconic · Update
 
 Iconic/Install, InstallerLG dfc324e. Both end alike with nothing installed.
