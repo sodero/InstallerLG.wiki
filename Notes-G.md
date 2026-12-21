@@ -1572,6 +1572,10 @@ GiambyNetGrabber/Install/Install/Install, InstallerLG f42facb. The only differen
 
 Was FAIL (2020-07-30): InstallerLG then refused a (choices) embedded in (prompt). Fixed in InstallerLG 28d9774 (2026-12-06): an option nested in another applies to the command around it, as in Commodore's Installer. The archive is gone from Aminet, so it can't be rerun. Unknown (the user's decision, 2026-12-13).
 
+### <a name="dev-misc-goosa-update"></a>goosa · Update
+
+InstallProgram, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-misc-gpatch-novice"></a>gpatch · Novice
 
 GPatch/ExampleScripts/UpdateMyProgram.installer, InstallerLG 43e727d. Both end alike with nothing installed.
