@@ -1632,6 +1632,10 @@ GuideToTeX/Install/Install, InstallerLG dfc324e. Both end alike with nothing ins
 
 GuideToTeX/Install/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 417.".
 
+### <a name="util-misc-gurustatistix-pretend"></a>GuruStatistix · Pretend
+
+gurustatistix/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "GuruStatistix(Gui)" in line 274.".
+
 ### <a name="driver-other-gagedrv_demo-novice"></a>gagedrv_demo · Novice
 
 Install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "gage_xxx.doc" in line 95.".
