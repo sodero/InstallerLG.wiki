@@ -1796,6 +1796,10 @@ DataM_II/Install/DataM_II.install, InstallerLG ce697ad. Both finish (rc 0) but l
 
 DataM_II/Install/DataM_II.install, InstallerLG 94b9733. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "COPYFILES: Couldn't copy file "DataM_II.catalog" in line 803." there too, and that cell is PASS by the user's decision (see its note): changed Work:DataM_II/ARexx.info (content 2811 -> 6761 bytes); only in B Work:DataM_II/ARexx/Bereiche.rexx (359 bytes ----rwed); only in B Work:DataM_II/ARexx/Blocktest.rexx (1950 bytes ----rwed); only in B Work:DataM_II/ARexx/Fakultät.rexx (1118 bytes ----rwed); only in B Work:DataM_II/ARexx/Function_Pattern.rexx (1213 bytes ----rwed); only in B Work:DataM_II/ARexx/Language.rexx (831 bytes ----rwed); only in B Work:DataM_II/ARexx/Streifen.rexx (2617 bytes ----rwed); only in B Work:DataM_II/ARexx/TCGrabber.rexx (1469 bytes ----rwed); only in B Work:DataM_II/ARexx/Testsuche.rexx (1902 bytes ----rwed); only in B Work:DataM_II/Beta.readme.info (2750 bytes ----rwed); and 355 more. PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="biz-spread-datam_ii-pretend"></a>DataM_II · Pretend
+
+DataM_II/Install/DataM_II.install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-datasat-e-novice"></a>DataSAT-E · Novice
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 36.".
