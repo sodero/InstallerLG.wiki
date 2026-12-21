@@ -1702,6 +1702,10 @@ Homer v1.5P/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="comm-net-hnet-pretend"></a>hnet · Pretend
+
+Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-dopus-hotlist_module-novice"></a>hotlist_module · Novice
 
 hotlist_module/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
