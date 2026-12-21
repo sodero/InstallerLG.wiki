@@ -16,6 +16,10 @@ Textra120/Textra Installer, InstallerLG d108431. The only differences are icons 
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
 
+### <a name="j4th1of3-update"></a>J4th1of3 · Update
+
+Textra120/Textra Installer, InstallerLG 4f89436. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
+
 ### <a name="util-dtype-jfifdt44-average"></a>JFIFdt44 · Average
 
 jfifdt44.19/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/DataTypes/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/DataTypes/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
