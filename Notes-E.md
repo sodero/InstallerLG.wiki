@@ -816,6 +816,10 @@ InstallerScript, InstallerLG d20775f. Both end alike and leave the same results.
 
 InstallerScript, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:EMPLANT/c/" in line 130.". The rig cancelled the request for volume "MacII" in both runs.
 
+### <a name="emplant-mac-emulation-v3-91-update"></a>Emplant MAC Emulation v3.91 · Update
+
+InstallerScript, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:EMPLANT/c/" in line 130.". The rig cancelled the request for volume "MacII" in both runs.
+
 ### <a name="emplant-mac-emulation-v4-0-novice"></a>Emplant MAC Emulation v4.0 · Novice
 
 InstallerScript, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:EMPLANT/c/" in line 130.".
