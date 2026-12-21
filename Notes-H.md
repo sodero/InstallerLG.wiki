@@ -172,6 +172,10 @@ HQMM/Install_with_Installer, InstallerLG dfc324e. Both end alike with nothing in
 
 HSMathLibs_040/HSML-Installer, InstallerLG ce697ad. Commodore's Installer 44.10 finishes (rc 0); InstallerLG ends with Amiga rc . Commodore's log ends with "GETSUM: Problem with file "S:HSMathLibs" in line 286.". Both stop at line 286, where (getsum "S:HSMathLibs") reads a file the seeded answers did not make (Commodore's Installer 44.10: "GETSUM: Problem with file "S:HSMathLibs" in line 286."; InstallerLG: "Could not read from file"), and neither changes the disk. The FAIL was the rig's: it stopped FS-UAE between the Amiga making Rig:rc and writing the code into it, and read InstallerLG's rc as empty; fixed in the rig the same day (it waits for a file that is not empty). Counted as PASS: both stop at the same point (the user, 2026-12-13).
 
+### <a name="util-libs-hsmathlibs_040-update"></a>HSMathLibs_040 · Update
+
+HSMathLibs_040/HSML-Installer, InstallerLG dfc324e. Commodore's Installer 44.10 finishes (rc 0); InstallerLG ends with Amiga rc 20.
+
 ### <a name="text-hyper-html-heaven-average"></a>HTML-Heaven · Average
 
 HTML-Heaven/Install, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
