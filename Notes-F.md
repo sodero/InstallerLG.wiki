@@ -2096,6 +2096,10 @@ FinalExecute/Installation-Script, InstallerLG ce697ad. The only differences are 
 
 FinalExecute/Installation-Script, InstallerLG b69c34a. Both end alike with nothing installed.
 
+### <a name="util-wb-finalexe-pretend"></a>FinalExe · Pretend
+
+FinalExecute/Installation-Script, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="finalfax95-finalwriter-patch-for-68030-novice"></a>FinalFax95 & FinalWriter Patch for 68030 · Novice
 
 Install FinalWriter-030, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
