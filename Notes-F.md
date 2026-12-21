@@ -2852,6 +2852,10 @@ fback-dist/Install_Fback, InstallerLG dfc324e. Commodore's Installer ran the scr
 
 FDA_update/Install_FDA-upd, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="disk-cache-fda-upd-pretend"></a>fda-upd · Pretend
+
+FDA_update/Install_FDA-upd, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="disk-cache-fda-average"></a>fda · Average
 
 FDA_Demo/Install_FDA, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info; System:System/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed); only in A System:System/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
