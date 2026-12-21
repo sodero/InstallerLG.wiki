@@ -1196,6 +1196,10 @@ FantasticDreamsDisk/Install_FantasticDreams, InstallerLG d20775f. Both end alike
 
 FantasticDreamsDisk/Install_FantasticDreams, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FantasticDreamsDisk:PatchFiles/UNIVERSAL" in line 671.". The rig cancelled the request for volume "FantasticDreamsDisk" in both runs.
 
+### <a name="gfx-edit-fantasticdream-update"></a>FantasticDream · Update
+
+FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 83efb91. Both end alike with nothing installed. The rig cancelled the request for volume "FantasticDreamsCD" in both runs.
+
 ### <a name="gfx-edit-fantasticupdat-novice"></a>FantasticUpdat · Novice
 
 FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 0092bb1. Both end alike and leave the same results.
