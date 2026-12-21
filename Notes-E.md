@@ -1232,6 +1232,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 Both stop at the same point and leave the same results (nothing installed): as in Essence Vol 1, the script loops (while (= notfound 1)) around an (askdir) for the drawer where Imagine (or Forge) is installed, and leaves when the program is there or when an (askbool) asking to confirm that drawer anyway, with no default, says yes. At Novice neither question is shown: the askdir gives its default, which holds no Imagine on the rig, and the askbool 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
+### <a name="util-misc-euraconfigupd-update"></a>EuraConfigUpd · Update
+
+EuraConfig/Update, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-misc-euratools-expert"></a>EuraTools · Expert
 
 EuraTools/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
