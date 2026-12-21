@@ -38,7 +38,7 @@ WBPInstall/Install, InstallerLG 7c4dce4. Both Installers stop at the same point:
 
 ### <a name="util-boot-wbstartupplus-novice"></a>WBStartupPlus · Novice
 
-WBStartup+V2.8/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WBStartup+.guide" in line 135.".
+WBStartup+V2.8/Install, InstallerLG 9bb0b8a. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WBStartup+.guide" in line 135.". The rig cancelled the request for volume "AmigaGuide" in both runs.
 
 ### <a name="util-boot-wbstartupplus-average"></a>WBStartupPlus · Average
 
