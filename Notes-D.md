@@ -480,6 +480,10 @@ DOSBox/AHI/Install AHI, InstallerLG ce697ad. The script copies into Work:Catalog
 
 DOSBox/AHI/Install AHI, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="dosbox_rtg_074016-pretend"></a>DOSBox_RTG_074016 · Pretend
+
+DOSBox/AHI/Install AHI, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dopus-dopus420_src-explorative"></a>DOpus420_src · Explorative
 
 DOpus420_src/src/Install, InstallerLG ce697ad. The Explorative seed answered a drawer that does not exist, Work:Explore New/Sub (Rig:explore.txt). Commodore's Installer 44.10 cannot make it or copy into it and stops (line 965: "COPYFILES: Couldn't copy file "README.txt" in line 965."). InstallerLG makes it, installs into it and goes on with the script: changed System:S/user-startup (content 896 -> 967 bytes); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New.info (2811 bytes ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/DirOpus4 (dir ----rwed); only in B Work:Explore New/Sub/DirOpus4.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/DirOpus4/Docs (dir ----rwed); only in B Work:Explore New/Sub/DirOpus4/Docs.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/DirOpus4/Docs/DirectoryOpus.guide (405633 bytes ----rwed); and 12 more. PASS under the rule for a destination drawer that Commodore's Installer cannot make or copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13).
