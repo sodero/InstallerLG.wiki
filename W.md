@@ -59,7 +59,7 @@
 | [WhizzHD](http://aminet.net/game/patch/WhizzHD.lha) | PASS<br><sub>2026-12-06</sub> | PASS<sup>[*](Notes-W#game-patch-whizzhd-novice)</sup><br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | 1.2 |
 | Wicher Accelerators Software v2.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
 | Wicher Software v1.3 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
-| Wicher Software v2.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
+| Wicher Software v2.5 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
 | Wicher Software v2.7 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | Wicher Software v2.8b3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | [Wicher_Installer](http://aminet.net/driver/other/Wicher_Installer.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-11</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | 3.0 |
