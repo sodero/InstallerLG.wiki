@@ -2244,6 +2244,10 @@ EdgeSnap/Install.script, InstallerLG 94b9733. Both end alike with nothing instal
 
 EdgeSnap/Install.script, InstallerLG 83efb91. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-cdity-edgesnap-x86_64-aros-v1-explorative"></a>edgesnap.x86_64-aros-v1 · Explorative
+
+EdgeSnap/Install.script, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-edit-edwardprofull-update"></a>edwardprofull · Update
 
 EdwordPro6/EdSpellV1.0/EdSpell/Install/EdSpell_Install, InstallerLG 94b9733. Both end alike with nothing installed.
