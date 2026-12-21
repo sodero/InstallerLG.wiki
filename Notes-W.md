@@ -140,6 +140,10 @@ Warhammer/HD_Instalacja, InstallerLG 94b9733. Both end alike with nothing instal
 
 Warp3D/Install_Warp3D, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="driver-video-warp3d-4-2a-explorative"></a>Warp3D-4.2a · Explorative
+
+Warp3D/Install_Warp3D, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-libs-warposemu-novice"></a>WarpOSEmu · Novice
 
 WarpOS/Install, InstallerLG 65fa058. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/powerpc.library (153248 bytes ----rwed); only in B System:Libs/Warp3DPPC.library (11380 bytes ----rwed); only in A System:Locale/Help/.info (2811 bytes ----rwed). Cause: the script is two (copylib)s to LIBS:, of powerpc.library and Warp3DPPC.library, both ELF files (MorphOS) without a "$VER:". InstallerLG reads 16.41 and 4.3 from their RomTags and installs them; Commodore's Installer 44.10 reads a version it can't find as 0, the same as a missing destination, and skips equal versions without a message, so A has neither. System:Locale/Help/.info only in A is the guide's (dest "HELP:") (infos): a .info is never a valid icon (the user's decision, 2026-12-14). Counted as PASS: a version bug of Commodore's Installer 44.10; InstallerLG reads the version and installs the library, which is what (copylib) is for (as MPImage82; set by the user 2026-12-14).
