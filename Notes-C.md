@@ -3476,6 +3476,10 @@ Patcher, InstallerLG 94b9733. Commodore's Installer ran the script with line 267
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-libs-cdplayer_lib-pretend"></a>cdplayer_lib · Pretend
+
+Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-libs-cdplayer_lib_ahi-update"></a>cdplayer_lib_ahi · Update
 
 cdplayer_lib/Install, InstallerLG 94b9733. Both end alike with nothing installed.
