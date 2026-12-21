@@ -1636,6 +1636,10 @@ InstallDdiz, InstallerLG 94b9733. Both end alike with nothing installed. Commodo
 
 de-archiveur13/Install.script, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-arc-de-archiveur-update"></a>De-Archiveur · Update
+
+de-archiveur14/Install.script, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-debug-debuglib-1-0-novice"></a>DebugLib-1.0 · Novice
 
 Install DebugLib, InstallerLG d4ad6bc. Both end alike and leave the same results.
