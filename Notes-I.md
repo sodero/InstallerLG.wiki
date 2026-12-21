@@ -576,6 +576,10 @@ idb/Install-IdB, InstallerLG 1cb8f13. Both end alike with nothing installed. Com
 
 idb/Install-IdB, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "lockcolors.guide" in line 164.". The rig cancelled the request for volume "DOCS" in both runs.
 
+### <a name="gfx-misc-idb-pretend"></a>IdB · Pretend
+
+idb/Install-IdB, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-libs-identifydev-novice"></a>IdentifyDev · Novice
 
 Identify/examples/InstallIfy, InstallerLG 0812e2e. Both end alike with nothing installed.
