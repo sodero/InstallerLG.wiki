@@ -2848,6 +2848,10 @@ DiskFull/Install, InstallerLG ce697ad. The only differences are icons for a (cop
 
 DiskFull/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disk-misc-diskfull_v15-pretend"></a>DiskFull_v15 · Pretend
+
+DiskFull/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="text-print-disklabelv1-8-update"></a>DiskLabelV1.8 · Update
 
 DiskLabel/Installieren, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":DiskLabel/DiskLabel" in line 44.".
