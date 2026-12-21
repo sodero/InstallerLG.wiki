@@ -880,6 +880,10 @@ GeoWorld_V1.08/Install_English, InstallerLG ce697ad. Both end alike with nothing
 
 GeoWorld_V1.08/Install_English, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-edu-geoworld-upd05-pretend"></a>GeoWorld-Upd05 · Pretend
+
+GeoWorld_V1.08/Install_English, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-edu-geoworld-upd06-novice"></a>GeoWorld-Upd06 · Novice
 
 GeoWorld_Update6/Install_English, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
