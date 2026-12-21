@@ -2304,6 +2304,10 @@ EdgeSnap/Install.script, InstallerLG e25a985. Both end alike with nothing instal
 
 EdwordPro6/EdSpellV1.0/EdSpell/Install/EdSpell_Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="text-edit-edwardprofull-pretend"></a>edwardprofull · Pretend
+
+EdwordPro6/EdSpellV1.0/EdSpell/Install/EdSpell_Install, InstallerLG b69c34a. Both end alike with nothing installed.
+
 ### <a name="gfx-ifx-efxp161-novice"></a>efxp161 · Novice
 
 EFX_Patch/Install-Patch, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
