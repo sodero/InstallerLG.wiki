@@ -4222,6 +4222,10 @@ DragonWars/Install, InstallerLG 94b9733. Both end alike with nothing installed. 
 
 DrawingDT53_10/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-dtype-drawing_dt-pretend"></a>drawing_dt · Pretend
+
+DrawingDT53_10/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dtype-drawingdt-novice"></a>drawingdt · Novice
 
 DrawingDT/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
