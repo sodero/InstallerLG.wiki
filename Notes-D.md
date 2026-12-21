@@ -4329,3 +4329,7 @@ DW_Install, InstallerLG d20775f. Both end alike and leave the same results. Comm
 ### <a name="util-dir-dw21pch-explorative"></a>dw21pch · Explorative
 
 DW_Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.". The rig cancelled the request for volume "DirWork_2" in both runs.
+
+### <a name="util-dir-dw21pch-update"></a>dw21pch · Update
+
+DW_Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.". The rig cancelled the request for volume "DirWork_2" in both runs.
