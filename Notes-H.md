@@ -388,6 +388,10 @@ RebelSDL/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 SID/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_sqlite3-update"></a>HWP_SQLite3 · Update
+
+SQLite3_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_tiff-update"></a>HWP_TIFF · Update
 
 TIFF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
