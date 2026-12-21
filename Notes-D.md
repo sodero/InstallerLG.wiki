@@ -60,6 +60,10 @@ Install_DigitalAlmanac/Installation/Install, InstallerLG ce697ad. Both finish (r
 
 Install_DigitalAlmanac/Installation/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="misc-sci-dalmanac_exe-pretend"></a>DAlmanac_Exe · Pretend
+
+Install_DigitalAlmanac/Installation/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-darc16-update"></a>DArc16 · Update
 
 DArc_v16/Installer-Skript, InstallerLG 94b9733. Both end alike with nothing installed.
