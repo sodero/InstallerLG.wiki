@@ -2012,6 +2012,10 @@ Decode_Intui/InstallerScript, InstallerLG 94b9733. Both end alike with nothing i
 
 Deep/Install-Deep, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-dtype-deep43-1-pretend"></a>Deep43.1 · Pretend
+
+Deep/Install-Deep, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-pack-deepx13-update"></a>DeepX13 · Update
 
 DeepXInstall, InstallerLG 94b9733. Both end alike with nothing installed.
