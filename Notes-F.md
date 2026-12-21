@@ -220,6 +220,10 @@ firdesigner/FIRDesigner.install, InstallerLG 3705439. The only differences are i
 
 firdesigner/FIRDesigner.install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="misc-sci-firdesign2-update"></a>FIRDesign2 · Update
+
+firdesigner/FIRDesigner.install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="biz-misc-fkm302_demo-explorative"></a>FKM302_Demo · Explorative
 
 Install-FKM, InstallerLG ce697ad. Both end alike with nothing installed.
