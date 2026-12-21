@@ -2420,6 +2420,10 @@ elCID/Install_elCID, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 Emperor/Emperor.install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Emperor.info" in line 286.".
 
+### <a name="dev-gui-emperor-pretend"></a>emperor · Pretend
+
+Emperor/Emperor.install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Emperor.info" in line 286.".
+
 ### <a name="emplant_macsw_55-novice"></a>emplant_macsw_55 · Novice
 
 InstallerScript, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:MAC_EMU/c/" in line 131.".
