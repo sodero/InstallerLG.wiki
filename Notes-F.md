@@ -2968,6 +2968,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 flic_dt/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-dtype-flic_dt-pretend"></a>flic_dt · Pretend
+
+flic_dt/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="mus-misc-flite_device-update"></a>flite_device · Update
 
 Install, InstallerLG dfc324e. Both end alike with nothing installed.
