@@ -1424,6 +1424,10 @@ ExgExe/Install ExgExe, InstallerLG ce697ad. Both end alike with nothing installe
 
 ExgExe/Install ExgExe, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-wb-explorer5-update"></a>Explorer5 · Update
+
+Explorer/Install_Explorer, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explorer/Explorer0x.0 (362924 bytes ----rwed); only in B System:Explorer/Explorer0x.0.info (1217 bytes ----rwed); only in A System:Explorer/Explorer40x.389 (362924 bytes ----rwed); only in A System:Explorer/Explorer40x.389.info (1217 bytes ----rwed). Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:explorer/c" in line 429.".
+
 ### <a name="util-sys-extrainfo-novice"></a>ExtraInfo · Novice
 
 ExtraInfo/ExtraInfo.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 28: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
