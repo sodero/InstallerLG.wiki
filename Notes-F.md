@@ -2812,6 +2812,10 @@ FPC-3.2.2/fpc_install, InstallerLG ce697ad. The only differences are icons for a
 
 FPC-3.2.2/fpc_install, InstallerLG dfc324e. The script copies into System:Development, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Sys:Development/FPC" in line 99.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Development (dir ----rwed); only in B System:Development.info (2811 bytes ----rwed); only in B System:Development/FPC (dir ----rwed); only in B System:Development/FPC.info (3001 bytes ----rwed); only in B System:Development/FPC/bin (dir ----rwed); only in B System:Development/FPC/bin/i386-aros (dir ----rwed); only in B System:Development/FPC/bin/i386-aros/fp (6690664 bytes ----rwed); only in B System:Development/FPC/bin/i386-aros/fp.ans (4515 bytes ----rwed); only in B System:Development/FPC/bin/i386-aros/fp.cfg (801 bytes ----rwed); only in B System:Development/FPC/bin/i386-aros/fp.ini (778 bytes ----rwed); and 1669 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="dev-lang-fpc-3-2-2-m68k-amiga-update"></a>fpc-3.2.2-m68k-amiga · Update
+
+FPC-3.2.2/fpc_install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="dev-lang-fpc-3-2-2-ppc-morphos-average"></a>fpc-3.2.2-ppc-morphos · Average
 
 FPC-3.2.2/fpc_install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
