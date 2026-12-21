@@ -1368,6 +1368,10 @@ Install-GigaMem, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 Install-GigaMem, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="gigamem-v3-12-pretend"></a>GigaMem v3.12 · Pretend
+
+Install-GigaMem, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-gitfetch-update"></a>GitFetch · Update
 
 GitFetch/Install, InstallerLG dfc324e. Both end alike with nothing installed.
