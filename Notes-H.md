@@ -400,6 +400,10 @@ HTTPStreamer/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed
 
 Iconic/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_iconic-pretend"></a>HWP_Iconic · Pretend
+
+Iconic/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_jpeg2000-update"></a>HWP_JPEG2000 · Update
 
 JPEG2000_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
