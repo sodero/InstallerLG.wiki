@@ -2192,6 +2192,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Graph2DV3.20/Graph2D-Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="misc-math-graph2d320-pretend"></a>graph2d320 · Pretend
+
+Graph2DV3.20/Graph2D-Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="misc-math-graphdq-novice"></a>graphdq · Novice
 
 GraphDQ/Install GraphDQ, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "APPLICATIONS:GraphDQ" in line 11.".
