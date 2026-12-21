@@ -482,7 +482,7 @@ Installer_Guide/Install/Install.script, InstallerLG d108431. The only difference
 
 ### <a name="util-sys-installerlg-i386-aros-novice"></a>InstallerLG.i386-aros · Novice
 
-Install, InstallerLG 7373e1d. Both end alike with nothing installed.
+Install, InstallerLG e25a985. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-i386-aros-average"></a>InstallerLG.i386-aros · Average
 
