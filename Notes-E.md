@@ -2588,6 +2588,10 @@ envWRD44/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 envWRD44/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="text-edit-envwrd_ital-pretend"></a>envWRD_ital · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="comm-net-epistula_install-novice"></a>epistula_install · Novice
 
 Epistula Install/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Internet:Epistula" in line 24.".
