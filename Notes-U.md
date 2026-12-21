@@ -508,6 +508,10 @@ UMS/Install/Install_UMS-RFC, InstallerLG 94b9733. Both end alike with nothing in
 
 UMS/Install/Install_UMSZCo, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-ums-umszco-explorative"></a>umszco · Explorative
+
+UMS/Install/Install_UMSZCo, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="driver-input-unipad-novice"></a>unipad · Novice
 
 unipad/Install, InstallerLG de3896e. Both end alike with nothing installed.
