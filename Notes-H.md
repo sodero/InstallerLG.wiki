@@ -48,6 +48,10 @@ HDEnv/Install-HDEnv, InstallerLG d130bf7. Both finish (rc 0). The one difference
 
 HDEnv/Install-HDEnv, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-boot-hdenv14-pretend"></a>HDEnv14 · Pretend
+
+HDEnv/Install-HDEnv, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 135.".
+
 ### <a name="mus-misc-hdfreq38_092-update"></a>HDFreQ38_092 · Update
 
 HD_Freq/English, InstallerLG dfc324e. Both end alike with nothing installed.
