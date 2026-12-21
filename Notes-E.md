@@ -184,6 +184,10 @@ Both stop at the same point with nothing installed. The script asks with (askdis
 
 Both stop at the same point and leave the same results (nothing installed): the script runs Diskcopy, which waits in its Shell for Return to copy from DF0:, until the rig's timeout.
 
+### <a name="biz-misc-eo230-pretend"></a>EO230 · Pretend
+
+eo_2.30/install/Install_EO, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-wb-epagrwb-novice"></a>EPAGrWb · Novice
 
 EPAGrWb/Install, InstallerLG 9493985. Both end alike and leave the same results.
