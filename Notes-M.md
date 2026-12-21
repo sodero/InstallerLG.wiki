@@ -2474,6 +2474,10 @@ muchmore46/Install_MuchMore, InstallerLG ddd9643. The only differences are icons
 
 MUI/MUI-Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-mui-mui20usr-pretend"></a>mui20usr · Pretend
+
+MUI/MUI-Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mui36loc-novice"></a>mui36loc · Novice
 
 mui36loc/Install, InstallerLG dfc324e. Both end alike with nothing installed.
