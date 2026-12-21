@@ -432,6 +432,10 @@ Install Datastore, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-www-defbrowser-update"></a>DefBrowser · Update
+
+DefBrowser/Install-DefBrowser, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="deluxe-music-ii-v2-0-average"></a>Deluxe Music II v2.0 · Average
 
 Install-DeluxeMusic, InstallerLG 3705439. Both end alike with nothing installed.
