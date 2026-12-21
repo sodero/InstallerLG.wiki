@@ -1532,6 +1532,10 @@ FantasticDreamsDisk/Install_FantasticDreams, InstallerLG dfc324e. Both end alike
 
 Install DXSF, InstallerLG e25a985. Both end alike with nothing installed.
 
+### <a name="fast-deluxe-stripper-v1-06d-pretend"></a>Fast Deluxe Stripper v1.06d · Pretend
+
+Install DXSF, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="fast-deluxe-stripper-v4-0-update"></a>Fast Deluxe Stripper v4.0 · Update
 
 Install DXSF, InstallerLG e25a985. Both end alike with nothing installed.
