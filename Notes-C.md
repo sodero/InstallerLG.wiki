@@ -3596,6 +3596,10 @@ CygnusEd_Pro_5-Update2/Update_CygnusEd, InstallerLG d20775f. Both Installers sto
 
 cfd/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="cfd-v20261115-os3-20261115-pretend"></a>cfd.v20261115.OS3.20261115 · Pretend
+
+cfd/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="driver-media-cfd-v20261127-update"></a>cfd.v20261127 · Update
 
 cfd/Install, InstallerLG 94b9733. Both end alike with nothing installed.
