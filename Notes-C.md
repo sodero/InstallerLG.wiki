@@ -3748,6 +3748,10 @@ Clipper/Install-Clipper, InstallerLG ce697ad. The only differences are icons for
 
 Clipper/Install-Clipper, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-wb-clipper-pretend"></a>clipper · Pretend
+
+Clipper/Install-Clipper, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-cdity-cmdlst11-update"></a>cmdlst11 · Update
 
 CommandList/Install, InstallerLG 94b9733. Both end alike with nothing installed.
