@@ -1940,6 +1940,10 @@ Prefs1.3/InstallPrefs, InstallerLG d20775f. Both end alike with nothing installe
 
 Prefs1.3/InstallPrefs, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="game-misc-diamondpref1-3-update"></a>DiamondPref1.3 · Update
+
+Prefs1.3/InstallPrefs, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="game-misc-diamondsfx1_2-novice"></a>DiamondSfx1_2 · Novice
 
 Sfx1.2/InstallSfx, InstallerLG d4ad6bc. Both end alike with nothing installed.
