@@ -368,6 +368,10 @@ VectorGfx_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing insta
 
 Vectorgraphics_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_xad-update"></a>HWP_XAD · Update
+
+XAD_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="whdload-de-games-harlequin-novice"></a>Harlequin · Novice
 
 Harlequin Install/Install, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
