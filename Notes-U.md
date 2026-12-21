@@ -472,6 +472,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed. The rig can
 
 Asenna, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Ufortune" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/catalogs (dir ----rwed); only in B Work:Explore New/Sub/catalogs/finnish (dir ----rwed); only in B Work:Explore New/Sub/catalogs/finnish/ularn.catalog (39932 bytes ----rwed); only in B Work:Explore New/Sub/lib (dir ----rwed); only in B Work:Explore New/Sub/lib/Ufortune (1444 bytes ----rwed); only in B Work:Explore New/Sub/lib/Uhelp (11382 bytes ----rwed); only in B Work:Explore New/Sub/makelocale (dir ----rwed); only in B Work:Explore New/Sub/makelocale/ularn_locale.cd (54701 bytes ----rwed); and 1 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="os4depot-net-share-game-fighting-ultracombo-novice"></a>ultracombo · Novice
+
+UltraCombo/Install-clib4, InstallerLG b69c34a. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/clib4.library (1462432 bytes ----rwed).
+
 ### <a name="comm-ums-umsrfc1_0-novice"></a>umsrfc1_0 · Novice
 
 UMS/Install/Install_UMS-RFC, InstallerLG 7c4dce4. Both end alike with nothing installed.
