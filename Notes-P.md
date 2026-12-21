@@ -104,6 +104,10 @@ InstallerScript, InstallerLG 7128ffa. Both end alike and leave the same results.
 
 InstallerScript, InstallerLG 63f3e10. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.". The rig cancelled the request for volume "OurPC" in both runs.
 
+### <a name="pcx-the-professional-x86-emulator-v1-0-pretend"></a>PCx - The Professional x86 Emulator v1.0 · Pretend
+
+InstallerScript, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.". The rig cancelled the request for volume "OurPC" in both runs.
+
 ### <a name="biz-dbase-pdbase12b-average"></a>PDBase12b · Average
 
 PDBase/Install/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/Env-Archive/.info; ENV:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed); only in A ENV:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
