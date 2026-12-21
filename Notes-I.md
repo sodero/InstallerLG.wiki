@@ -228,6 +228,10 @@ IntuiCookie for Reqtools/Install, InstallerLG d108431. The only differences are 
 
 IntuiCookie for Reqtools/Install, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-misc-icookie_rt-pretend"></a>ICookie_RT · Pretend
+
+IntuiCookie for Reqtools/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="idefix-v104-2-novice"></a>IDEfix v104.2 · Novice
 
 Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after its messages the script starts the package's CD-ROM finder for the user to pick the drive's device and unit, and that program waits for its user in both runs until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
