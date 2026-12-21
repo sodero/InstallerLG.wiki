@@ -1536,6 +1536,10 @@ InstallClipper, InstallerLG d20775f. The only differences are icons for a (copyf
 
 InstallClipper, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="util-cdity-clipper-pretend"></a>Clipper · Pretend
+
+InstallClipper, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="util-wb-clipper_awnp-novice"></a>Clipper_AWNP · Novice
 
 Clipper_AWNP/Install-Clipper, InstallerLG 7c4dce4. Both end alike and leave the same results.
