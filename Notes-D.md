@@ -4298,6 +4298,10 @@ DrawingDT53_10/Install, InstallerLG 94b9733. Both end alike with nothing install
 
 DrawingDT53_10/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-dtype-drawing_svg_dt-explorative"></a>drawing_svg_dt · Explorative
+
+SVG53_8/Install, InstallerLG e25a985. Both end alike with nothing installed.
+
 ### <a name="util-dtype-drawingdt-novice"></a>drawingdt · Novice
 
 DrawingDT/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
