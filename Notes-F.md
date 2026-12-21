@@ -1648,6 +1648,10 @@ flexy_1.4/Flexy.install, InstallerLG d20775f. Commodore's Installer ran the scri
 
 flexy_1.4/Flexy.install, InstallerLG ce697ad. Commodore's Installer ran the script with line 13: (SET @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="whdload-de-games-flink-novice"></a>Flink · Novice
+
+Flink Install/Install, InstallerLG 83efb91. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-patch-flyinhighpatch-novice"></a>FlyinHighPatch · Novice
 
 Flyin'High-Patch/Install Patch, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's message "No installation of Flyin'High was found in the selected directory.", shown again after each Proceed. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-103207-pkg-commodore and 20261210-103350-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
