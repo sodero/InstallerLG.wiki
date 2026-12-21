@@ -1354,6 +1354,10 @@ SkyLogOffKom1_2/Installation, InstallerLG d20775f. Both end alike with nothing i
 
 SkyLogOffKom1_2/Installation, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools" in line 18.". The rig cancelled the request for volume "Prometheus" in both runs.
 
+### <a name="comm-bbs-skylogoffkom-explorative"></a>SkyLogOffKom · Explorative
+
+SkyLogOffKom1_2/Installation, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools" in line 18.". The rig cancelled the request for volume "Prometheus" in both runs.
+
 ### <a name="comm-bbs-skymlgate-novice"></a>SkyMLGate · Novice
 
 MLGate/Installation, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.".
