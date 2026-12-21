@@ -304,6 +304,10 @@ ITA1004Daemon-Install/Install, InstallerLG d108431. Both end alike with nothing 
 
 ITA1004Daemon-Install/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-ita1004daemon-update"></a>ITA1004Daemon · Update
+
+ITA1004Daemon-Install/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-misc-icelandic-novice"></a>Icelandic · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
