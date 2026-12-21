@@ -1802,6 +1802,10 @@ StarAm Plan/Installieren, InstallerLG ce697ad. Both end alike with nothing insta
 
 StarAm Plan/Installieren, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-mail-stargate2_2-explorative"></a>StarGate2_2 · Explorative
+
+StarGate/install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/base64.elf (37786 bytes ----rwed).
+
 ### <a name="util-wb-startmenu-novice"></a>StartMenu · Novice
 
 Startmenu/Startmenu.install, InstallerLG 7c4dce4. Both Installers stop at the same point: the Software Failure of sys:prefs/startmenuprefs (error 80000006), a program the script runs, which crashes in both runs. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-145709-pkg-commodore and 20261210-150053-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
