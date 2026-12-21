@@ -2452,6 +2452,10 @@ fsinst, InstallerLG dfc324e. Both end alike with nothing installed.
 
 Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="comm-net-freedomc1-14-pretend"></a>FreedomC1.14 · Pretend
+
+Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-libs-freedom-expert"></a>Freedom · Expert
 
 Freedom/Install Freedom Library, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/freedom.library (80752 bytes ----rwed). The library has no $VER and its RomTag is at offset 50598 of 80752; Commodore's log shows no (copylib) of it at all: 44.10's (copylib) skips, at random, a file whose version it has to find far in. PASS under the rule for that quirk of Commodore's Installer (the user, 2026-12-16, issue #83).
