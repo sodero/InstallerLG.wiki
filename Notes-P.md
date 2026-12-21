@@ -1496,7 +1496,7 @@ Install-Protracker/ProtrackerEngl-Install, InstallerLG 94b9733. Commodore's Inst
 
 ### <a name="dev-basic-purebas_up2-00-novice"></a>PureBas_Up2.00 · Novice
 
-PureBasic_Update_2.00/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+PureBasic_Update_2.00/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
 
 ### <a name="dev-basic-purebas_up2-00-average"></a>PureBas_Up2.00 · Average
 
