@@ -524,6 +524,10 @@ Install_Ghost/Install_GS510, InstallerLG eb6cb8d. Both end alike with nothing in
 
 GSGuiItaCat/Install_GSGuiItaCat, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="text-dtp-gsguiitacat-pretend"></a>GSGuiItaCat · Pretend
+
+GSGuiItaCat/Install_GSGuiItaCat, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-gui-guitoolsv38_1-update"></a>GUIToolsV38_1 · Update
 
 GUIToolsV38_1/GUITools-Install, InstallerLG dfc324e. Both end alike with nothing installed.
