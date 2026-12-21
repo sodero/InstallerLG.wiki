@@ -1440,6 +1440,10 @@ httpproxy/Install, InstallerLG d108431. Both end alike with nothing installed.
 
 httpproxy/Install, InstallerLG 1cb8f13. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:lynx.cfg (137 bytes ----rwed); only in A System:S/lynx.cfg (137 bytes ----rwed). InstallerLG 1cb8f13. Only in A System:S/lynx.cfg, only in B System:lynx.cfg (137 bytes each, the same text). Line 1221 asks for the Lynx configuration file with (askfile (default "s:/lynx.cfg")): Commodore's Installer 44.10 splits the default at its last "/" and answers "s:lynx.cfg"; InstallerLG answers the default as given, and "s:/" is the drawer above S:, so the file goes to System:. Issue #118's difference. PASS under the rule of issue #118 (the user, 2026-12-19: "PASS. This 44.10 quirk is so quirky i'd consider it a bug.").
 
+### <a name="comm-tcp-httpproxy-0_14-update"></a>httpproxy-0_14 · Update
+
+httpproxy/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-cross-hypass10-novice"></a>hypass10 · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
