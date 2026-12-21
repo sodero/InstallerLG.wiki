@@ -132,6 +132,10 @@ HP-Cheat, InstallerLG d130bf7. Both end alike with nothing installed. Commodore'
 
 HP-Cheat, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SD" in line 54.". The rig cancelled the request for volume "Holly_A" in both runs.
 
+### <a name="text-print-hp_control_ita-update"></a>HP_Control_ita · Update
+
+hp_control_italiano/INSTALLA, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff999-hqmm-novice"></a>HQMM-ff999 · Novice
 
 HQMM/Install_with_Installer, InstallerLG 43e727d. Both end alike and leave the same results.
