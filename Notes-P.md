@@ -1142,6 +1142,10 @@ Install-PowerTab, InstallerLG 91b22c0. The script copies into Work:Explore New, 
 
 Commodore's Installer 44.10 refuses the script, "parameter outside of statement" (line 430), and installs nothing. InstallerLG runs it and loops in the script's own loop (line 387) that asks for a docs drawer the archive doesn't have: at Novice (askdir) gives its default every time, so the script can't end unattended. Nothing to compare: N/A (the user's decision, 2026-12-17).
 
+### <a name="util-wb-powerwb-explorative"></a>PowerWB · Explorative
+
+PowerWB/PowerWB/install, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-powerweb-novice"></a>PowerWEB · Novice
 
 PowerWEB/Install_PowerWEB, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PowerWEB" in line 87.".
