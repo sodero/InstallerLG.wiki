@@ -28,6 +28,10 @@ installer_data/Data_Installer, InstallerLG 9bb0b8a. Both end alike with nothing 
 
 HArbiter/Install_HArbiter, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="game-misc-harbiter1-12-pretend"></a>HArbiter1.12 · Pretend
+
+HArbiter/Install_HArbiter, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-boot-hdenv14-novice"></a>HDEnv14 · Novice
 
 HDEnv/Install-HDEnv, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Env/mui/UNNAMED.1.prefs (90 bytes ----rw-d). Commodore's log ends with "Interpreter: Executing non-function in line 135.". Cause: both stop at line 135, where (newnam "Startup-sequence.bak") is a typo for (newname ...): Commodore's Installer 43.3 with "Executing non-function", InstallerLG with "Undefined function 'newnam'". The one difference is MUI's prefs file UNNAMED.1.prefs, which InstallerLG, a MUI program, writes to ENV:mui, where the test machine knows it and doesn't count it. Here the script has just moved ENV: to System:Env (lines 84-110, (makeassign "ENV" env)), so the file shows up there. Counted as PASS (the user's decision, 2026-12-09).
