@@ -484,6 +484,10 @@ MovieSetter_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing ins
 
 OggTheora_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_oggtheora-pretend"></a>HWP_OggTheora · Pretend
+
+OggTheora_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_oggvorbis-update"></a>HWP_OggVorbis · Update
 
 OggVorbis_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
