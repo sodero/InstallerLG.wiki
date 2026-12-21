@@ -3220,6 +3220,10 @@ CannonFodder_NM/InstallScript, InstallerLG ce697ad. The only differences are ico
 
 CannonFodder_NM/InstallScript, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="game-data-cannonfodder_nm-pretend"></a>cannonfodder_nm · Pretend
+
+CannonFodder_NM/InstallScript, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-cdity-capshift_1-00-update"></a>capshift_1.00 · Update
 
 CapShift/Install/English, InstallerLG 91b22c0. Both end alike with nothing installed.
