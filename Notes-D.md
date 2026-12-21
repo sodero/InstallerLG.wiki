@@ -4426,6 +4426,10 @@ DS1.1Update/Install-Datastore1.1, InstallerLG ce697ad. Both end alike with nothi
 
 DS1.1Update/Install-Datastore1.1, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="biz-dbase-ds11-pretend"></a>ds11 · Pretend
+
+DS1.1Update/Install-Datastore1.1, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="biz-dbase-ds1r2-novice"></a>ds1r2 · Novice
 
 1.0r2Update/Install-Datastore1.0r2, InstallerLG b1d5aa3. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
