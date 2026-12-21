@@ -94,7 +94,7 @@ InstallerScript, InstallerLG 63f3e10. Both end alike and leave the same results.
 
 ### <a name="pcx-the-professional-x86-emulator-v1-0-average"></a>PCx - The Professional x86 Emulator v1.0 · Average
 
-InstallerScript, InstallerLG d20775f. Both end alike and leave the same results.
+InstallerScript, InstallerLG 63f3e10. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.". The rig cancelled the request for volume "OurPC" in both runs.
 
 ### <a name="pcx-the-professional-x86-emulator-v1-0-expert"></a>PCx - The Professional x86 Emulator v1.0 · Expert
 
