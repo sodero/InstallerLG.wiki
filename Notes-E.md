@@ -60,6 +60,10 @@ EDPatchDiskDeu/Install_ElasticDreams, InstallerLG d20775f. Both end alike with n
 
 EDPatchDiskDeu/Install_ElasticDreams, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:ElasticDreams" in line 63.". The rig cancelled the request for volume "ElasticDreamsCD" in Commodore's run; for volume "ElasticDreamsCD" and volume "ElasticDreams" in InstallerLG's run.
 
+### <a name="gfx-edit-edpatchdeu-update"></a>EDPatchDeu · Update
+
+EDPatchDiskDeu/Install_ElasticDreams, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:ElasticDreams" in line 63.". The rig cancelled the request for volume "ElasticDreamsCD" in Commodore's run; for volume "ElasticDreamsCD" and volume "ElasticDreams" in InstallerLG's run.
+
 ### <a name="gfx-edit-edpatcheng-novice"></a>EDPatchEng · Novice
 
 EDPatchDiskEng/Install_ElasticDreams, InstallerLG de3896e. Both end alike with nothing installed.
