@@ -3586,6 +3586,10 @@ Clipper/Install-Clipper, InstallerLG ce697ad. The only differences are icons for
 
 Clipper/Install-Clipper, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-cdity-cmdlst11-update"></a>cmdlst11 · Update
+
+CommandList/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-cnet-cnet4demo-novice"></a>cnet4demo · Novice
 
 cnetdemo/InstallCNet_Dist, InstallerLG 7c4dce4. Both end alike and leave the same results.
