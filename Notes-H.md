@@ -160,6 +160,10 @@ HQMM/Install_HQMM, InstallerLG dfc324e. Both end alike with nothing installed.
 
 HQMM/Install_with_Installer, InstallerLG 43e727d. Both end alike and leave the same results.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff999-hqmm-update"></a>HQMM-ff999 · Update
+
+HQMM/Install_with_Installer, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-libs-hsmathlibs_040-explorative"></a>HSMathLibs_040 · Explorative
 
 HSMathLibs_040/HSML-Installer, InstallerLG ce697ad. Commodore's Installer 44.10 finishes (rc 0); InstallerLG ends with Amiga rc . Commodore's log ends with "GETSUM: Problem with file "S:HSMathLibs" in line 286.". Both stop at line 286, where (getsum "S:HSMathLibs") reads a file the seeded answers did not make (Commodore's Installer 44.10: "GETSUM: Problem with file "S:HSMathLibs" in line 286."; InstallerLG: "Could not read from file"), and neither changes the disk. The FAIL was the rig's: it stopped FS-UAE between the Amiga making Rig:rc and writing the code into it, and read InstallerLG's rc as empty; fixed in the rig the same day (it waits for a file that is not empty). Counted as PASS: both stop at the same point (the user, 2026-12-13).
