@@ -3328,6 +3328,10 @@ Install_DosControl, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Install_DosControl, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="doscontrol-v6-0m-pretend"></a>DosControl v6.0m · Pretend
+
+Install_DosControl, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "t:DC_DIR_6.0" in line 4.".
+
 ### <a name="util-dir-doscontrol60-novice"></a>DosControl60 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:DosControl.info (content 661 -> 661 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
