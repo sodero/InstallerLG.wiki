@@ -2732,6 +2732,10 @@ exec-handler/Install, InstallerLG ce697ad. Both end alike with nothing installed
 
 exec-handler/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disk-misc-exec-hdl37-1-pretend"></a>exec-hdl37.1 · Pretend
+
+exec-handler/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="misc-emu-execute64-update"></a>execute64 · Update
 
 Execute64/Install/Execute64.install, InstallerLG 94b9733. Both end alike with nothing installed.
