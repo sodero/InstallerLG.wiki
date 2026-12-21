@@ -164,6 +164,10 @@ DC-Update/Update-DC, InstallerLG 94b9733. Both end alike with nothing installed.
 
 InstallDD, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-bbs-dd100b3-pretend"></a>DD100B3 · Pretend
+
+InstallDD, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for volume "DayDream" in both runs.
+
 ### <a name="comm-misc-ddaemonkey-novice"></a>DDaemonKey · Novice
 
 DDaemon_Reg241/Install_Keyfile, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
