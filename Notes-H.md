@@ -832,6 +832,10 @@ Install-HCPPD, InstallerLG ce697ad. The only differences are icons for a (copyfi
 
 Install-HCPPD, InstallerLG eb6cb8d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="hisoft-c-v4-0-pretend"></a>HiSoft C++ v4.0 · Pretend
+
+Install-HCPPD, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="high-speed-pascal-2-v1-20-novice"></a>High Speed Pascal 2 v1.20 · Novice
 
 Install_HighSpeed_Pascal, InstallerLG 7373e1d. The script sets variables of its own whose names start with @. Commodore's Installer 44.10 (43.3 the same) stops at one of them with "SET: Can't change a reserved name" (line 27) and installs nothing; InstallerLG accepts such names and installs everything. Counted as PASS: InstallerLG is less strict here on purpose (the user's decision, 2026-12-13).
