@@ -660,6 +660,10 @@ ElasticDreamsDemoEng/Install_ElasticDreams, InstallerLG ce697ad. The script copi
 
 ElasticDreamsDemoGer/Install_ElasticDreams, InstallerLG ce697ad. The script copies into System:Explore/ElasticDreams, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Affe" in line 696.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Explore/ElasticDreams (dir ----rwed); only in B System:Explore/ElasticDreams/Images (dir ----rwed); only in B System:Explore/ElasticDreams/Images/Affe (297436 bytes ----rwed); only in B System:Explore/ElasticDreams/Images/Image1 (54801 bytes ----rwed); only in B System:Explore/ElasticDreams/Images/Image2 (243536 bytes ----rwed); only in B System:Libs/graffiti.library (3064 bytes ----rwed); only in B assign ElasticDreams: System:Explore/ElasticDreams). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="game-role-eldritch-update"></a>Eldritch · Update
+
+eldritch1.39/Install_to_HD, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-c-emperor-novice"></a>Emperor · Novice
 
 Emperor.install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
