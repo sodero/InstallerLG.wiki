@@ -3470,6 +3470,10 @@ CEd35_I/Installa, InstallerLG 94b9733. Both end alike with nothing installed.
 
 CygnusEd_Pro_5-Update2/Update_CygnusEd, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing changed): at Novice the script's (askdir) for the drawer of the already installed program takes its default, finds no program there and asks again in an endless (while) loop, its (message) saying so not being shown at Novice; Commodore's shows "Working on installation...", InstallerLG's welcome page stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="cfd-v20261115-os3-20261115-update"></a>cfd.v20261115.OS3.20261115 · Update
+
+cfd/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="driver-video-cgxmode-frcat-update"></a>cgxmode-frcat · Update
 
 Installation, InstallerLG 94b9733. Both end alike with nothing installed.
