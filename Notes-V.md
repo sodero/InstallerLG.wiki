@@ -484,6 +484,10 @@ virus_checkeriipl/Install, InstallerLG d20775f. The script copies into System:Lo
 
 virus_checkeriipl/Install, InstallerLG ce697ad. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Virus_CheckerII.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Virus_CheckerII.catalog (10708 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-virus-virus_chkii_pl-explorative"></a>Virus_ChkII_PL · Explorative
+
+virus_checkeriipl/Install, InstallerLG 94b9733. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Virus_CheckerII.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Virus_CheckerII.catalog (10708 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="gfx-ifx-visionfx-novice"></a>VisionFX · Novice
 
 VisionFX/VisionFX_Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "JPEG.PPC" in line 63.".
