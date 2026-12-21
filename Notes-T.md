@@ -1122,6 +1122,10 @@ Update-term4.7, InstallerLG d20775f. Both end alike with nothing installed. Comm
 
 Update-term4.7, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "TERM" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-term-term_47b_pch-explorative"></a>term_47b_pch · Explorative
+
+Update-term4.7, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "TERM" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-term-term_47c_pch-novice"></a>term_47c_pch · Novice
 
 Update-term4.7, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
