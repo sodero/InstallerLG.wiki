@@ -496,6 +496,10 @@ Install, InstallerLG d20775f. Commodore's Installer 44.10 stops with "SET: Can't
 
 Install, InstallerLG ce697ad. Commodore's Installer 44.10 stops with "SET: Can't change a reserved name in line 175.": the script sets a variable named like one of its own procedures, which it counts as a reserved name, and stops there. InstallerLG accepts it and goes on (only in B System:S/VistaPro.prefs (551 bytes ----rwed)). Counted as PASS, as for names starting with @ (the user's decision, 2026-12-14).
 
+### <a name="vista-pro-v3-05-explorative"></a>Vista Pro v3.05 · Explorative
+
+Install, InstallerLG 94b9733. Commodore's Installer 44.10 stops with "SET: Can't change a reserved name in line 175.": the script sets a variable named like one of its own procedures, which it counts as a reserved name, and stops there. InstallerLG accepts it and goes on (only in B System:Libs/dctv.library (10224 bytes ----rwed); only in B System:Libs/hame.library (57600 bytes ----rwed); only in B System:Libs/renderhame.library (21064 bytes ----rwed); only in B System:S/VistaPro.prefs (551 bytes ----rwed)). Counted as PASS, as for names starting with @ (the user's decision, 2026-12-14).
+
 ### <a name="util-wb-visualprefs-average"></a>VisualPrefs · Average
 
 VisualPrefs/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
