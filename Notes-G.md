@@ -1132,6 +1132,10 @@ GoldDock/Install, InstallerLG 470259d. Both end alike with nothing installed.
 
 GoldDock/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="text-edit-golddock-update"></a>GoldDock · Update
+
+GoldDock/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff908-golded1-novice"></a>GoldED1-ff908 · Novice
 
 PASS set by the user 2026-12-15. A (Commodore's Installer 44.10) stops at line 213, (set reboot 1): reboot is a V44 Installer function, and 44.10 refuses it as a variable name, installing nothing. B (InstallerLG) takes reboot as a variable and installs the editor (144 files), then waits at lines 864-885 for part II (GoldED2, on Fish disk 909) in DF0:, until the timeout. With GoldED2 unpacked beside it, B ends in 84 s and also installs System:Tools/GoldED/GoldED.guide.
