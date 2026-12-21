@@ -384,6 +384,10 @@ APNG_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 AVCodec/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_avcodec-pretend"></a>HWP_AVCodec · Pretend
+
+AVCodec/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="hwp_avcodec_1-5-update"></a>HWP_AVCodec_1.5 · Update
 
 AVCodec_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
