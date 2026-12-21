@@ -1124,6 +1124,10 @@ InstallerScript, InstallerLG ce697ad. Both end alike and leave the same results.
 
 InstallerScript, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 132.". The rig cancelled the request for volume "OurPC" in both runs.
 
+### <a name="emplant-e586dx-v1-0-pretend"></a>Emplant e586DX v1.0 · Pretend
+
+InstallerScript, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 132.". The rig cancelled the request for volume "OurPC" in both runs.
+
 ### <a name="emplant-e586dx-v1-1-novice"></a>Emplant e586DX v1.1 · Novice
 
 InstallerScript, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 132.".
