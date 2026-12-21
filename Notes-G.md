@@ -528,6 +528,10 @@ GUIToolsV38_1/GUITools-Install, InstallerLG dfc324e. Both end alike with nothing
 
 Install-SCSI-RAM, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="gvp-a1200-scsi-ram-install-disk-pretend"></a>GVP A1200 SCSI-RAM Install Disk · Pretend
+
+Install-SCSI-RAM, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="gvp-a1230-turbo-performance-series-ii-install-disk-v1-00-1993-09-great-valley-products-explorative"></a>GVP A1230 Turbo+ Performance Series II Install Disk v1.00 (1993-09)(Great Valley Products) · Explorative
 
 Install-A1230Turbo+, InstallerLG ce697ad. The script copies into Work:Utilities, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "ReadMe" in line 41.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Utilities (dir ----rwed); only in B Work:Utilities/GVP (dir ----rwed); only in B Work:Utilities/GVP.info (2811 bytes ----rwed); only in B Work:Utilities/GVP/68030 (dir ----rwed); only in B Work:Utilities/GVP/68030.info (628 bytes ----rw-d); only in B Work:Utilities/GVP/68030/GvpCpuCtrl (9812 bytes ----rwed); only in B Work:Utilities/GVP/68030/GvpCpuCtrl.info (510 bytes ----rw-d); only in B Work:Utilities/GVP/68030/GVPCpuCtrl_Project.info (565 bytes ----rw-d); only in B Work:Utilities/GVP/Memory (dir ----rwed); only in B Work:Utilities/GVP/Memory.info (628 bytes ----rw-d); and 14 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
