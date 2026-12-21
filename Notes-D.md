@@ -1844,6 +1844,10 @@ DataSAT-Pro-1.1/Install, InstallerLG ce697ad. Both end alike with nothing instal
 
 DataSAT-Pro-1.1/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.". The rig cancelled the request for a volume in Commodore's run; for a volume and volume "utils" in InstallerLG's run.
 
+### <a name="biz-dbase-datasatpro-r-pretend"></a>DataSATPro-r · Pretend
+
+DataSAT-Pro-1.1/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.". The rig cancelled the request for a volume in both runs.
+
 ### <a name="biz-dbase-datasatpro13-novice"></a>DataSATPro13 · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.".
