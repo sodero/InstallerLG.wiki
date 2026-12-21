@@ -1312,6 +1312,10 @@ FiloFax_Pro_v15/HD_Install, InstallerLG 3705439. The only differences are icons 
 
 FiloFax_Pro_v15/HD_Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-time-filofaxpro_v15-update"></a>FiloFaxPro_v15 · Update
+
+FiloFax_Pro_v15/HD_Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="comm-mail-filter-novice"></a>Filter · Novice
 
 Filter1.5/Install Filter, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:Filter" in line 15.".
