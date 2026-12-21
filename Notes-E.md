@@ -1920,6 +1920,10 @@ EGS-System/Install_EGS7.1, InstallerLG d20775f. Both end alike with nothing inst
 
 EGS-System/Install_EGS7.1, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="driver-video-egs71-disk1-update"></a>egs71-disk1 · Update
+
+EGS-System/Install_EGS7.1, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "EGS-System:" in line 33.". The rig cancelled the request for volume "EGS-System" in both runs.
+
 ### <a name="comm-misc-elcid22-novice"></a>elCID22 · Novice
 
 elCID/Install_elCID, InstallerLG 570290d. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B Work:elCID/Libs/elcid.library (15948 bytes ----rwed). Cause: (copylib) at line 901 copies elcid.library, which has no version string, only a RomTag (version 2) in its second hunk, a 644-byte data hunk. Commodore's Installer 43.3 looks for a RomTag by scanning forward from the first hunk in memory, so it finds this one only when the second hunk happens to lie right after the first; on this run it found none, and it skips a library without a version where none is installed yet, without a word. InstallerLG reads the RomTag and copies the library. The same as superplay.library in Headquarters, which Commodore's Installer copied on a rerun. Counted as PASS: what Commodore's Installer 43.3 does here depends on where the library lands in memory; InstallerLG does the right thing (the user's decision, 2026-12-09).
