@@ -970,6 +970,10 @@ Poseidon/Poseidon-Install, InstallerLG d20775f. The only differences are icons f
 
 Poseidon/Poseidon-Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="driver-other-poseidonmain-explorative"></a>PoseidonMain · Explorative
+
+Poseidon/Poseidon-Install, InstallerLG 91b22c0. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Locale/Help/.info (2811 bytes ----rwed); changed System:Prefs/Env-Archive/PsdStackloader (content 824 -> 824 bytes); changed ENV:PsdStackloader (content 824 -> 824 bytes). The rig cancelled the request for volume "MOSSYS" in both runs.
+
 ### <a name="biz-misc-poswiz_demo-novice"></a>Poswiz_Demo · Novice
 
 Install-Demo, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Poswiz:" in line 24.".
