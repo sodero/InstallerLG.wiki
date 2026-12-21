@@ -272,6 +272,10 @@ httx/Install-AWebHTTXPlugin, InstallerLG d130bf7. Both end alike with nothing in
 
 httx/Install-AWebHTTXPlugin, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-www-httx-update"></a>HTTX · Update
+
+httx/Install-AWebHTTXPlugin, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-hwood-hwp_flicanim-update"></a>HWP_FLICAnim · Update
 
 FLICAnim_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
