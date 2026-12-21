@@ -1996,6 +1996,10 @@ Git_Installer/Install-Git, InstallerLG eb6cb8d. Both end alike with nothing inst
 
 Install-Greatkartei, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="biz-dbase-gkartei6-1-3-pretend"></a>gkartei6.1.3 · Pretend
+
+Install-Greatkartei, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-gkartei-update"></a>gkartei · Update
 
 Install-Greatkartei, InstallerLG dfc324e. Both end alike with nothing installed.
