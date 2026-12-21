@@ -1912,6 +1912,10 @@ InstallDdiz, InstallerLG 94b9733. Both end alike with nothing installed. Commodo
 
 de-archiveur13/Install.script, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-arc-de-archiveur13-pretend"></a>De-Archiveur13 · Pretend
+
+de-archiveur13/Install.script, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-arc-de-archiveur-update"></a>De-Archiveur · Update
 
 de-archiveur14/Install.script, InstallerLG 94b9733. Both end alike with nothing installed.
