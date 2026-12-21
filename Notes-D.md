@@ -1936,6 +1936,10 @@ de-archiveur14/Install.script, InstallerLG 94b9733. Both end alike with nothing 
 
 De-Archiveur1.0/Install.script, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-pack-dearchiveur1_0-pretend"></a>DeArchiveur1_0 · Pretend
+
+De-Archiveur1.0/Install.script, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dtype-debox_dt40-2-update"></a>DeBox_DT40.2 · Update
 
 DeBox_DT/Install, InstallerLG 94b9733. Both end alike with nothing installed.
