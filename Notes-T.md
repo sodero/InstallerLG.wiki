@@ -1246,6 +1246,10 @@ demoinstall, InstallerLG d20775f. Both end alike with nothing installed.
 
 demoinstall, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "HD0", volume "DISK2" and volume "DISK3" in both runs.
 
+### <a name="demo-tp95-tp5-emb1-dms-explorative"></a>tp5-emb1.dms · Explorative
+
+demoinstall, InstallerLG 94b9733. Both end alike and leave the same results. The rig cancelled the request for volume "DISK2" and volume "DISK3" in both runs.
+
 ### <a name="comm-bbs-trsi-dd1-novice"></a>trsi-dd1 · Novice
 
 DD/INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
