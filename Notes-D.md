@@ -500,6 +500,10 @@ DOpus420_src/src/Install, InstallerLG 94b9733. Both end alike with nothing insta
 
 DOpus4NG_src/src/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-dopus-dopus4ng_src-pretend"></a>DOpus4NG_src · Pretend
+
+DOpus4NG_src/src/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dopus-dopus4vamp-update"></a>DOpus4Vamp · Update
 
 DOpus4Vamp/Install, InstallerLG 94b9733. Both end alike with nothing installed.
