@@ -1524,6 +1524,10 @@ FantasticDreamsDisk/Install_FantasticDreams, InstallerLG ce697ad. The script cop
 
 FantasticDreamsDisk/Install_FantasticDreams, InstallerLG e25a985. Both end alike with nothing installed. The rig cancelled the request for volume "FantasticDreamsCD" in both runs.
 
+### <a name="gfx-edit-fantasticupdat-pretend"></a>FantasticUpdat · Pretend
+
+FantasticDreamsDisk/Install_FantasticDreams, InstallerLG dfc324e. Both end alike with nothing installed. The rig cancelled the request for volume "FantasticDreamsCD" in both runs.
+
 ### <a name="fast-deluxe-stripper-v1-06d-update"></a>Fast Deluxe Stripper v1.06d · Update
 
 Install DXSF, InstallerLG e25a985. Both end alike with nothing installed.
