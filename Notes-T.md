@@ -206,7 +206,7 @@ TritonRexx-Tools/Install, InstallerLG 94b9733. The differences are the ones of t
 
 ### <a name="gfx-edit-tsmorph32-explorative"></a>TSMorph32 · Explorative
 
-Install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:TSMorph/View_HTML (content 56 -> 62 bytes).
+Install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:TSMorph/View_HTML (content 56 -> 62 bytes). Cause: issue #118. With the .html files chosen (line 300), the script asks where Mosaic is with (askfile) and the default "work:Mosaic", then writes the answer into View_HTML (line 336). No such file exists: Commodore's Installer 44.10 returns "work:", InstallerLG the default as given, so the file is 6 bytes longer. PASS under the rule of issue #118: 44.10's (askfile) splitting a default (the user, 2026-12-19: "PASS. This 44.10 quirk is so quirky i'd consider it a bug.").
 
 ### <a name="turboprint-professional-v4-0-novice"></a>TURBOPrint Professional v4.0 · Novice
 
