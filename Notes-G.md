@@ -126,7 +126,7 @@ GLQuakeR200/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 ### <a name="game-shoot-glquaker200-explorative"></a>GLQuakeR200 · Explorative
 
-GLQuakeR200/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+GLQuakeR200/Install, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="game-actio-gltron-novice"></a>GLTron · Novice
 
