@@ -2528,6 +2528,10 @@ Installation, InstallerLG d20775f. The only differences are icons for a (copyfil
 
 Installation, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="digital-image-pretend"></a>Digital Image · Pretend
+
+Installation, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="digital-sound-studio-v2-03-update"></a>Digital Sound Studio v2.03 · Update
 
 Install_DSS8+, InstallerLG 94b9733. Both end alike with nothing installed.
