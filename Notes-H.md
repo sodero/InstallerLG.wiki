@@ -16,6 +16,10 @@ installer_data/Data_Installer, InstallerLG d130bf7. Both end alike with nothing 
 
 installer_data/Data_Installer, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Data/user/config.cfg" in line 23.".
 
+### <a name="game-shoot-h2_big_data-update"></a>H2_Big_Data · Update
+
+installer_data/Data_Installer, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-boot-hdenv14-novice"></a>HDEnv14 · Novice
 
 HDEnv/Install-HDEnv, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Env/mui/UNNAMED.1.prefs (90 bytes ----rw-d). Commodore's log ends with "Interpreter: Executing non-function in line 135.". Cause: both stop at line 135, where (newnam "Startup-sequence.bak") is a typo for (newname ...): Commodore's Installer 43.3 with "Executing non-function", InstallerLG with "Undefined function 'newnam'". The one difference is MUI's prefs file UNNAMED.1.prefs, which InstallerLG, a MUI program, writes to ENV:mui, where the test machine knows it and doesn't count it. Here the script has just moved ENV: to System:Env (lines 84-110, (makeassign "ENV" env)), so the file shows up there. Counted as PASS (the user's decision, 2026-12-09).
