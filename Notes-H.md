@@ -1064,6 +1064,10 @@ ha3_update_gs01/INSTALL, InstallerLG d108431. Both end alike with nothing instal
 
 ha3_update_gs01/INSTALL, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="misc-emu-ha3upgs1-update"></a>ha3upgs1 · Update
+
+ha3_update_gs01/INSTALL, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 247.". The rig cancelled the request for volume "HA3" in both runs.
+
 ### <a name="comm-bbs-hardchecker1_8-novice"></a>hardchecker1_8 · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 107.".
