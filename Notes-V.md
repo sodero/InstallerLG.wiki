@@ -678,7 +678,7 @@ vbcc_target_ppc-amigaos/Install, InstallerLG 94b9733. Both end alike with nothin
 
 ### <a name="dev-c-vbcc_target_m68k-amiga-novice"></a>vbcc_target_m68k-amiga · Novice
 
-vbcc_target_m68k-amigaos/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+vbcc_target_m68k-amigaos/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 ### <a name="dev-c-vbcc_target_m68k-amiga-average"></a>vbcc_target_m68k-amiga · Average
 
