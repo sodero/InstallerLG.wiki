@@ -1620,6 +1620,10 @@ InstallDdiz, InstallerLG ce697ad. The only differences are icons for a (copyfile
 
 InstallDdiz, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Ddiz" in line 26.". The rig cancelled the request for volume "BBS" in both runs.
 
+### <a name="util-arc-de-archiveur13-update"></a>De-Archiveur13 · Update
+
+de-archiveur13/Install.script, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-debug-debuglib-1-0-novice"></a>DebugLib-1.0 · Novice
 
 Install DebugLib, InstallerLG d4ad6bc. Both end alike and leave the same results.
