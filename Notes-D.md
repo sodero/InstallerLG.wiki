@@ -2460,6 +2460,10 @@ Part 4 of 4, Sfx1.0/InstallSfx: PASS. Sfx1.0/InstallSfx, InstallerLG 94b9733. Bo
 
 DigitalUniverseDemo/DUDemo-Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="misc-sci-dig_universe-pretend"></a>Dig_Universe · Pretend
+
+DigitalUniverseDemo/DUDemo-Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "DU:libs/iff.library" in line 84.". The rig cancelled the request for volume "DU" in both runs.
+
 ### <a name="digilab-v2-0-update"></a>DigiLab v2.0 · Update
 
 HDinstall, InstallerLG 94b9733. Both end alike with nothing installed.
