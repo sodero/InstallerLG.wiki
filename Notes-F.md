@@ -1272,6 +1272,10 @@ FTransD_2.1a/Install-FTrans, InstallerLG ce697ad. The only differences are icons
 
 fw2mfax/Install_FW2MFAX, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="text-fwrit-fw2mfax_v02-pretend"></a>FW2MFAX_V02 · Pretend
+
+fw2mfax/Install_FW2MFAX, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="text-fwrit-fw30int3-novice"></a>FW30INT3 · Novice
 
 Install FinalWriter-030, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
