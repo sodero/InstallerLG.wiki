@@ -310,7 +310,7 @@ IMPERIUM TERRANUM/CopyLibs, InstallerLG 4f89436. Both end alike with nothing ins
 
 ### <a name="game-strat-it2000_st-novice"></a>IT2000_ST · Novice
 
-ST/Install_ST, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+ST/Install_ST, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="game-strat-it2000_st-average"></a>IT2000_ST · Average
 
