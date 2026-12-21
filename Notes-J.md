@@ -52,6 +52,10 @@ jkffdisp113/JKFFDisp-Install, InstallerLG 1cb8f13. The only differences are icon
 
 jkffdisp113/JKFFDisp-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-misc-jle-update"></a>JLE · Update
+
+JLE/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-conv-jpeg-box-update"></a>JPEG-Box · Update
 
 JPEG-BoxEL/Install_JPEG-Box, InstallerLG 4f89436. Both end alike with nothing installed.
