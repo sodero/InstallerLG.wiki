@@ -504,6 +504,10 @@ LionKingAGA/Lion King Install, InstallerLG d130bf7. Both end alike and leave the
 
 LionKingAGA/Lion King Install, InstallerLG f42facb. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "hf1:" in line 63.". The rig cancelled the request for volume "hf1" in both runs.
 
+### <a name="game-patch-hd_lion_v_m-update"></a>Hd_Lion_V_M · Update
+
+LionKingAGA/Lion King Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "hf1:" in line 63.". The rig cancelled the request for volume "hf1" in both runs.
+
 ### <a name="game-misc-headquarters-explorative"></a>Headquarters · Explorative
 
 Headquarters/Install, InstallerLG f42facb. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "AffilNames" in line 23.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Explore/gadutil.library (13420 bytes ----rwed); only in B System:Explore/powerpacker.library (5864 bytes ----rwed); only in B System:Explore/reqtools.library (45384 bytes ----rwed); only in B System:Explore/spobjects (dir ----rwed); only in B System:Explore/spobjects/8SVX.spobject (6432 bytes ----rwed); only in B System:Explore/spobjects/JAM.spobject (6840 bytes ----rwed); only in B System:Explore/spobjects/MED.spobject (3428 bytes ----rwed); only in B System:Explore/spobjects/SoundDT.spobject (4752 bytes ----rwed); only in B System:Explore/spobjects/SPO.spobject (5840 bytes ----rwed); only in B System:Explore/spobjects/ST.spobject (9568 bytes ----rwed); and 1152 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
