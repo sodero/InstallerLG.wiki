@@ -136,6 +136,10 @@ GBlanker/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 GCBAdresse/Install_GCBAdresse, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="biz-dbase-gcbadresse3_08-pretend"></a>GCBAdresse3_08 · Pretend
+
+GCBAdresse/Install_GCBAdresse, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="text-print-gcbdruckv1-00-update"></a>GCBDruckV1.00 · Update
 
 GCBDruck/Install_GCBDruck, InstallerLG dfc324e. Both end alike with nothing installed.
