@@ -408,6 +408,10 @@ Install-GPFax, InstallerLG d20775f. Both Installers stop at the same point and l
 
 Install-GPFax, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "DEFAULT: String argument expected in line 260.".
 
+### <a name="gpfax-v2-3-pretend"></a>GPFax v2.3 · Pretend
+
+Install-GPFax, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "GPFax_Disk:Updates" in line 171.".
+
 ### <a name="game-actio-gs-fullgame01-novice"></a>GS-FullGame01 · Novice
 
 This package has several install scripts and none is the main one: each of its 4 scripts runs on its own (the user, 2026-12-12): Install/AHI/Install AHI, Install/MUI/Install-MUI, Install/Picasso96/InstallPicasso96, Install/RTGmaster/Install_Rtgmaster. The cell is PASS only when every one is PASS.
