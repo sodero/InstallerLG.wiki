@@ -3384,6 +3384,10 @@ cdda_mpeg_op5/Install, InstallerLG ce697ad. Both end alike with nothing installe
 
 cdda_mpeg_op5/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-cdda_mpeg_op5-pretend"></a>cdda_mpeg_op5 · Pretend
+
+cdda_mpeg_op5/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="disk-cdrom-cdda_wbi-average"></a>cdda_wbi · Average
 
 CDDA_Install/Install CDDA WBI, InstallerLG 3705439. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
