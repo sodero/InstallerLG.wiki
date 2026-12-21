@@ -292,6 +292,10 @@ SN_LogFig/Install_LogFig, InstallerLG 75ed5d2. Both end alike and leave the same
 
 SN_LogFig/Install_LogFig, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "LOGIN" in line 52.". The rig cancelled the request for volume "SysText" in both runs.
 
+### <a name="comm-cnet-sn_lfg33-explorative"></a>SN_LFg33 · Explorative
+
+SN_LogFig/Install_LogFig, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "LOGIN" in line 52.". The rig cancelled the request for volume "SysText" in both runs.
+
 ### <a name="comm-cnet-sn_mma11-novice"></a>SN_MMa11 · Novice
 
 SN_MegaMail/Install_MegaMail, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_MegaMail" in line 24.".
