@@ -3014,7 +3014,7 @@ Install-FMQWK, InstallerLG dfc324e. Both end alike with nothing installed. Commo
 
 ### <a name="comm-bbs-fmt12-novice"></a>fmt12 · Novice
 
-mULTI-tOP/mULTI-tOP.install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 18: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+mULTI-tOP/mULTI-tOP.install, InstallerLG 9bb0b8a. Commodore's Installer ran the script with line 18: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "multi-top.040" in line 124.". The rig cancelled the request for volume "FAME" in both runs.
 
 ### <a name="comm-bbs-fmt12-average"></a>fmt12 · Average
 
