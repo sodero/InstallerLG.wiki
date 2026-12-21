@@ -212,6 +212,10 @@ FAXX-Datatype/akDT_Install, InstallerLG d20775f. Commodore's Installer ran the s
 
 FAXX-Datatype/akDT_Install, InstallerLG 94b9733. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-dtype-faxx-dt-pretend"></a>FAXX-dt · Pretend
+
+FAXX-Datatype/akDT_Install, InstallerLG 63f3e10. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-dtype-faxx43x-novice"></a>FAXX43x · Novice
 
 faxx-Datatype/akDT_Install, InstallerLG e0927c1. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Classes/DataTypes/faxx.datatype (14096 bytes ----rwed). Cause: Commodore's Installer 43.3 does not repeat its own result here. In 10 runs on the test machine with the same script, screens and clicks it installed faxx.datatype in 7 and left it out in 3; then its (copylib) did nothing, without an error or a log line, even with (optional "fail"). Why is not known. InstallerLG installed the datatype (the 68030 build the script picks for the machine) in every run. Counted as PASS (the user's decision, 2026-12-12).
