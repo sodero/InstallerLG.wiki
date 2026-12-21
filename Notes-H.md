@@ -1908,6 +1908,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 html_hdtc/DT-Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="util-dtype-html_hdtc-pretend"></a>html_hdtc · Pretend
+
+html_hdtc/DT-Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "classes/datatypes/html.datatype.030" in line 2153.".
+
 ### <a name="gfx-misc-htmlcat-average"></a>htmlcat · Average
 
 Install, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
