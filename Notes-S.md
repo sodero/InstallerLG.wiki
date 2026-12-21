@@ -2074,6 +2074,10 @@ Stroke/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Comm
 
 Install-Studio, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing the program and its printer driver, the script starts the system's printer preferences, which wait for their user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="studio-printer-utility-v1-0-explorative"></a>Studio Printer Utility v1.0 · Explorative
+
+Install-Studio, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="studio-professional-v2-00-novice"></a>Studio Professional v2.00 · Novice
 
 Install-Studio, InstallerLG d20775f. Both Installers stop at the same point (22% done) and leave the disk as it was: a program the script starts asks for a serial number and waits for its user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
