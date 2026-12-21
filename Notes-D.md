@@ -2924,6 +2924,10 @@ DiskMaster27ItaCat/Install_DiskMaster2ItaCat, InstallerLG 94b9733. Both end alik
 
 DiskMaster27ItaCat/Install_DiskMaster2ItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disk-misc-diskmimic-pretend"></a>DiskMimic · Pretend
+
+DiskMimic/Install-DiskMimic, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-crypt-diskprot12-average"></a>DiskProt12 · Average
 
 DiskProtection/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
