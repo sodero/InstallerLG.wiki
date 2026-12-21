@@ -2462,6 +2462,10 @@ Install_6.55_Patch, InstallerLG 94b9733. Both end alike with nothing installed. 
 
 Install-6.3-Patch, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please Insert Disk 1 of the SAS/C Development System", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-150838-pkg-commodore and 20261210-151020-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="dev-c-sc6_3-explorative"></a>sc6_3 · Explorative
+
+Install-6.3-Patch, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SASC_6.0_Disk_1:more" in line 1297.". The rig cancelled the request for volume "SASC_6.0_Disk_1" in both runs.
+
 ### <a name="sdl_mixer-so-novice"></a>sdl_mixer.so · Novice
 
 SDL_mixer/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 29.".
