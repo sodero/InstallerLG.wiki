@@ -2104,6 +2104,10 @@ Crazy.Upd8/Update.Crazy8's, InstallerLG ce697ad. The only differences are icons 
 
 Crazy.Upd8/Update.Crazy8's, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="game-think-crazyupd-pretend"></a>CrazyUPD · Pretend
+
+Crazy.Upd8/Update.Crazy8's, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="game-2play-crazy_speedway-novice"></a>Crazy_Speedway · Novice
 
 C_Speedway_Install/C_Speed_Install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
