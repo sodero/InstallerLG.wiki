@@ -104,6 +104,10 @@ GBlanker/Install, InstallerLG dfc324e. Both end alike with nothing installed. Co
 
 GBlanker/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="biz-dbase-gcbadresse3_08-update"></a>GCBAdresse3_08 · Update
+
+GCBAdresse/Install_GCBAdresse, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-gcbnotizv4-00-update"></a>GCBNotizV4.00 · Update
 
 GCBNotiz/Install_GCBNotiz, InstallerLG dfc324e. Both end alike with nothing installed.
