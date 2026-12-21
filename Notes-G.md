@@ -1783,3 +1783,7 @@ GadUtil/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 ### <a name="dev-gui-gutil_dev_up-update"></a>gutil_dev_up · Update
 
 GadUtil/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
+### <a name="util-libs-gutil_usr-update"></a>gutil_usr · Update
+
+GadUtil/Install_User, InstallerLG dfc324e. Both end alike with nothing installed.
