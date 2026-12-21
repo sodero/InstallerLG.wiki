@@ -1188,6 +1188,10 @@ i2cHost/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 i2cHost/Install, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="driver-other-i2chost-update"></a>i2cHost · Update
+
+i2cHost/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-misc-igame-pretend"></a>iGame · Pretend
 
 iGame-v2.6.1/Install-iGame, InstallerLG b69c34a. Both end alike with nothing installed.
