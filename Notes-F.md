@@ -2180,6 +2180,10 @@ Instalacja na dysk twardy/HD_Install, InstallerLG dfc324e. Both end alike with n
 
 Fitz/Install Fitz, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="comm-tcp-fitz-pretend"></a>Fitz · Pretend
+
+Fitz/Install Fitz, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="game-role-flare_os4-novice"></a>Flare_OS4 · Novice
 
 flare-0.15/Install, InstallerLG de3896e. Both end alike with nothing installed.
