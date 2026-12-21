@@ -460,6 +460,10 @@ EVButtons/InstallButtons, InstallerLG 94b9733. Both end alike with nothing insta
 
 EVGoya/Instalador, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="gfx-show-evgoya-pretend"></a>EVGoya · Pretend
+
+EVGoya/Instalador, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="gfx-show-evskullsigns-update"></a>EVSkullSigns · Update
 
 EVSkullSigns/InstallEVSigns, InstallerLG 94b9733. Both end alike with nothing installed.
