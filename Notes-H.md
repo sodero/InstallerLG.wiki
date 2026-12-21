@@ -360,6 +360,10 @@ PDF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 Pangomonium/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_plananarama-update"></a>HWP_Plananarama · Update
+
+Plananarama/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_tiff-update"></a>HWP_TIFF · Update
 
 TIFF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
