@@ -1916,6 +1916,10 @@ flexy_1.4/Flexy.install, InstallerLG d20775f. Commodore's Installer ran the scri
 
 flexy_1.4/Flexy.install, InstallerLG ce697ad. Commodore's Installer ran the script with line 13: (SET @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="dev-misc-flexy-update"></a>Flexy · Update
+
+flexy_1.4/Flexy.install, InstallerLG 63f3e10. Commodore's Installer ran the script with line 13: (SET @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="whdload-de-games-flink-novice"></a>Flink · Novice
 
 Flink Install/Install, InstallerLG 83efb91. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
