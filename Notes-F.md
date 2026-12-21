@@ -960,6 +960,10 @@ Babylon5_Mod/Mod.install, InstallerLG ce697ad. The script copies into System:Exp
 
 Babylon5_Mod/Mod.install, InstallerLG 94b9733. The script copies into Work:Data/players/images, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/players/images" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/players (dir ----rwed); only in B Work:Data/players/images (dir ----rwed); only in B Work:Data/players/images/biggs.pcx (21833 bytes ----rwed); only in B Work:Data/players/images/delenn.pcx (19193 bytes ----rwed); only in B Work:Data/players/images/garibaldi.pcx (20629 bytes ----rwed); only in B Work:Data/players/images/GKar.pcx (14933 bytes ----rwed); only in B Work:Data/players/images/ivanova.pcx (20096 bytes ----rwed); only in B Work:Data/players/images/keffer.pcx (20431 bytes ----rwed); only in B Work:Data/players/images/kosh.pcx (20290 bytes ----rwed); and 9 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="game-data-fs_babylon5mod-pretend"></a>FS_babylon5mod · Pretend
+
+Babylon5_Mod/Mod.install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="game-data-fs_cap-node-novice"></a>FS_cap-node · Novice
 
 capture-node/Mod.install, InstallerLG 7373e1d. The script copies into Work:Data, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/capture-node.fsm (32233 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/capture-node.guide (1631 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
