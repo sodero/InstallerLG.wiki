@@ -1388,6 +1388,10 @@ Gimp-2.6.11-color-plugins/Install, InstallerLG d130bf7. Both end alike with noth
 
 Gimp-2.6.11-color-plugins/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gimp-color-plugins-update"></a>gimp-color-plugins · Update
+
+Gimp-2.6.11-color-plugins/Install, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gimp-filters-1-novice"></a>gimp-filters-1 · Novice
 
 Gimp-2.6.11-filter-plugins-1/Install, InstallerLG 43e727d. Both end alike with nothing installed.
