@@ -384,6 +384,10 @@ RapaGUI/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 RebelSDL/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_sid-update"></a>HWP_SID · Update
+
+SID/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_tiff-update"></a>HWP_TIFF · Update
 
 TIFF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
