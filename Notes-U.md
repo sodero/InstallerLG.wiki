@@ -282,7 +282,7 @@ UmutTarlalari Install/Install, InstallerLG b69c34a. Both end alike with nothing 
 
 ### <a name="game-patch-umuttarlalari-average"></a>UmutTarlalari · Average
 
-UmutTarlalari Install/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+UmutTarlalari Install/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="game-patch-umuttarlalari-expert"></a>UmutTarlalari · Expert
 
