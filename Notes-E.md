@@ -2648,6 +2648,10 @@ etherbridge-installation/Install, InstallerLG ce697ad. Both end alike with nothi
 
 etherbridge-installation/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="driver-net-etherbridge-pretend"></a>etherbridge · Pretend
+
+etherbridge-installation/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-play-euph0ria-1-2-novice"></a>euph0ria-1.2 · Novice
 
 Euph0ria-1.2/Install-Euph0ria, InstallerLG 75ed5d2. Both end alike with nothing installed.
