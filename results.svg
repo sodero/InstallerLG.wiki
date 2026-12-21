@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-21 23:04</title>
-<desc id="d">Novice: 4,824 PASS, 0 FAIL, 17 N/A, 265 Unknown. Average: 4,562 PASS, 0 FAIL, 15 N/A, 529 Unknown. Expert: 4,429 PASS, 0 FAIL, 15 N/A, 662 Unknown. Explorative: 4,445 PASS, 0 FAIL, 0 N/A, 661 Unknown. Update: 2,088 PASS, 0 FAIL, 0 N/A, 3,018 Unknown. Pretend: 2,009 PASS, 0 FAIL, 41 N/A, 3,056 Unknown. 195 tests/h (up from 115), success rate 100% (unchanged), 1 hour to 2026-12-21 23:03.</desc>
+<desc id="d">Novice: 4,824 PASS, 0 FAIL, 17 N/A, 265 Unknown. Average: 4,562 PASS, 0 FAIL, 15 N/A, 529 Unknown. Expert: 4,429 PASS, 0 FAIL, 15 N/A, 662 Unknown. Explorative: 4,445 PASS, 0 FAIL, 0 N/A, 661 Unknown. Update: 2,088 PASS, 0 FAIL, 0 N/A, 3,018 Unknown. Pretend: 2,009 PASS, 0 FAIL, 41 N/A, 3,056 Unknown. 195 tests/h (up from 116), success rate 100% (unchanged), 1 hour to 2026-12-21 23:03.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
