@@ -1128,6 +1128,10 @@ Hurl!/Install, InstallerLG d108431. Both end alike with nothing installed. Commo
 
 Hurl!/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "YAM:Rexx/" in line 53.". The rig cancelled the request for volume "YAM" in both runs.
 
+### <a name="comm-mail-hurl-pretend"></a>Hurl · Pretend
+
+Hurl!/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "YAM" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-bbs-hydrabbs-novice"></a>HydraBBS · Novice
 
 HBBS_Install/Installer_Script, InstallerLG 43e727d. Commodore's Installer ran the script with line 1: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:HBBS/Screens/Bulletins/.info; System:HBBS/Screens/Special/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:HBBS/Screens/Bulletins/.info (2811 bytes ----rwed); only in A System:HBBS/Screens/Special/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
