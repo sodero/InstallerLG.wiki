@@ -776,6 +776,10 @@ InstallerGen/Install_InstallerGen, InstallerLG 9bb0b8a. Both end alike with noth
 
 Installer_Guide/Install/Install.script, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-misc-installerguide-update"></a>InstallerGuide · Update
+
+Installer_Guide/Install/Install.script, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-sys-installerlg-i386-aros-novice"></a>InstallerLG.i386-aros · Novice
 
 Install, InstallerLG e25a985. Both end alike with nothing installed.
