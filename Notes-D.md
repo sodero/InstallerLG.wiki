@@ -2856,6 +2856,10 @@ DiskFull/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DiskLabel/Installieren, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":DiskLabel/DiskLabel" in line 44.".
 
+### <a name="text-print-disklabelv1-8-pretend"></a>DiskLabelV1.8 · Pretend
+
+DiskLabel/Installieren, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":DiskLabel/DiskLabel" in line 44.".
+
 ### <a name="text-print-disklabelv1-9-update"></a>DiskLabelV1.9 · Update
 
 DiskLabel/Installieren, InstallerLG 94b9733. Both end alike with nothing installed.
