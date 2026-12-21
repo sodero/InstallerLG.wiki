@@ -1,5 +1,9 @@
 Notes for the [F](F) table.
 
+### <a name="biz-dbase-f-basev2_40-update"></a>F-BaseV2_40 · Update
+
+F-Base_2.40/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-wb-f-benchv2_00-update"></a>F-BenchV2_00 · Update
 
 F-Bench/Install, InstallerLG 94b9733. Both end alike with nothing installed.
