@@ -4202,6 +4202,10 @@ DS1.1Update/Install-Datastore1.1, InstallerLG ce697ad. Both end alike with nothi
 
 ds.library/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="driver-other-dsp3210-update"></a>dsp3210 · Update
+
+DSP3210/Install-DSP3210, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-dtr-d05-novice"></a>dtr-d05 · Novice
 
 Dtr!Drop/Install_Dtr!Drop, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Doors:Desaster/Dtr!Drop" in line 44.".
