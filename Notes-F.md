@@ -2044,6 +2044,10 @@ HDInstallering, InstallerLG ce697ad. Commodore's Installer ran the script with l
 
 HDInstallering, InstallerLG b69c34a. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="final-writer-v2-1-pretend"></a>Final Writer v2.1 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="final-writer-v2-1-sample-fonts-novice"></a>Final Writer v2.1 Sample Fonts · Novice
 
 Install_Fonts_to_HD, InstallerLG 7373e1d. Commodore's Installer 44.10 (AmigaOS 3.9) refuses the script before it runs ("Unterminated string or comment on line 10": a string that runs over a line end; 43.3 the same) and installs nothing. InstallerLG accepts such a string on purpose (the user, 2026-12-13) and installs the Type1 fonts into Work:Type1. PASS by the user's decision (2026-12-13).
