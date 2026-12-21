@@ -480,6 +480,10 @@ LumiPCX/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 LumiPNG/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="util-dtype-lumipsd-update"></a>LumiPSD · Update
+
+LumiPSD/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="util-crypt-lumipass-novice"></a>LumiPass · Novice
 
 LumiPass/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
