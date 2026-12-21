@@ -1988,6 +1988,10 @@ Git_Installer/Install-Git, InstallerLG 1ba562e. Both end alike with nothing inst
 
 Git_Installer/Install-Git, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="git_installer-pretend"></a>git_installer · Pretend
+
+Git_Installer/Install-Git, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="biz-dbase-gkartei6-1-3-update"></a>gkartei6.1.3 · Update
 
 Install-Greatkartei, InstallerLG dfc324e. Both end alike with nothing installed.
