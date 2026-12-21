@@ -156,6 +156,10 @@ envHEX15/install, InstallerLG d20775f. Both end alike with nothing installed.
 
 envHEX15/install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="text-edit-ged_hexedit-update"></a>GED_Hexedit · Update
+
+envHEX15/install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-moni-glbench-update"></a>GLBench · Update
 
 Install-GLBench, InstallerLG 63f3e10. Both end alike with nothing installed.
