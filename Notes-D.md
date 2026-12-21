@@ -768,6 +768,10 @@ DevInfosNGItaCat/Install_DevInfosNGItaCat, InstallerLG 94b9733. Both end alike w
 
 Install DMS, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="device-masher-system-dms-v2-03-pretend"></a>Device-Masher System - DMS v2.03 · Pretend
+
+Install DMS, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="device-masher-system-dms-v2-04-novice"></a>Device-Masher System - DMS v2.04 · Novice
 
 Both stop at the same point and leave the same results (the same 16 files and drawers, alike in both): the script runs DMS TRANSLATE, which waits in its window for Return, until the rig's timeout.
