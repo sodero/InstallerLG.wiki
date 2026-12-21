@@ -884,6 +884,10 @@ ElasticDreamsDemoGer/Install_ElasticDreams, InstallerLG ce697ad. The script copi
 
 eldritch1.39/Install_to_HD, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="game-role-eldritch-pretend"></a>Eldritch · Pretend
+
+eldritch1.39/Install_to_HD, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="misc-emu-electrostatic-update"></a>Electrostatic · Update
 
 Electrostatic/Install Electrostatic, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
