@@ -198,7 +198,7 @@ YamExpansion/InstallEng, InstallerLG ce697ad. Both end alike and leave the same 
 
 ### <a name="comm-yam-yamexpansion-explorative"></a>yamexpansion · Explorative
 
-YamExpansion/InstallEng, InstallerLG b69c34a. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "yam:rexx/" in line 101.". The rig cancelled the request for volume "yam" in both runs.
+YamExpansion/InstallEng, InstallerLG 9bb0b8a. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "yam:rexx/" in line 101.". The rig cancelled the request for volume "yam" in both runs.
 
 ### <a name="comm-mail-yuadmin-novice"></a>yuadmin · Novice
 
