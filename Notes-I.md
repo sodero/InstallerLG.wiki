@@ -540,6 +540,10 @@ iconian/install, InstallerLG 1cb8f13. The only differences are icons for a (copy
 
 iconian/install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="gfx-edit-iconian2_98u-pretend"></a>Iconian2_98u · Pretend
+
+iconian/install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-edit-id3taglibguiitacat-update"></a>Id3tagLibGUIItaCat · Update
 
 Id3tagLibGUIItaCat/Install_Id3tagLibGUIItaCat, InstallerLG 9bb0b8a. Both end alike with nothing installed.
