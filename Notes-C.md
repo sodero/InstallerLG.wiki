@@ -3016,6 +3016,10 @@ Cycas1.78_EN_Install/Install, InstallerLG ce697ad. The only differences are icon
 
 CycasDemo1.78_Install/Install_English, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="gfx-misc-cycasdemo__fpu-update"></a>CycasDemo__FPU · Update
+
+CycasDemo1.78_Install/Install_English, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-m2-cyclonebinv094-novice"></a>CycloneBinV094 · Novice
 
 cyclonepack/Install_Cyclone, InstallerLG 0092bb1. Both end alike and leave the same results.
