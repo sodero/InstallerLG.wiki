@@ -540,6 +540,10 @@ easyrcs_1.3/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 easyrcs_1.3/Install, InstallerLG ce697ad. The script copies into System:Explore/Catalogs, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "EasyRCS.catalog" in line 92.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Explore/Catalogs (dir ----rwed); only in B System:Explore/Catalogs/Français (dir ----rwed); only in B System:Explore/Catalogs/Français/EasyRCS.catalog (1716 bytes ----rwed); only in B System:Explore/CleanFiles.ercs (934 bytes ----rwed); only in B System:Explore/EasyRCS.guide (24198 bytes ----rwed); only in B System:Explore/EasyRCS.guide.info (1576 bytes ----rwed); only in B System:Explore/GlobalSymbol.ercs (1478 bytes ----rwed); only in B System:Explore/RemoveGlobalSymbol.ercs (462 bytes ----rwed); only in B System:Explore/ScanFiles.ercs (285 bytes ----rwed); only in B System:Libs/easyrexx.library (7972 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="dev-misc-easyrcs13-update"></a>EasyRCS13 · Update
+
+easyrcs_1.3/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "EasyRCS" in line 24.". The rig cancelled the request for volume "RCS" in both runs.
+
 ### <a name="dev-misc-easyrexxv30-novice"></a>EasyRexxV30 · Novice
 
 EasyRexx/Install/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Not counted, known differences (the user, 2026-12-08): Work:EasyRexx/AREXX.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); Work:EasyRexx/Projects.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
