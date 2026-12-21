@@ -484,6 +484,10 @@ MUI/Install-MUI, InstallerLG dfc324e. Both finish (rc 0) but leave different res
 
 MUI/Install-MUI, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="muidev-de-download-mui-205-0-20-20release-mui-5-0-2018r1-os3-pretend"></a>MUI-5.0-2018R1-os3 · Pretend
+
+MUI/Install-MUI, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-wb-mui-icontrol-expert"></a>MUI-IControl · Expert
 
 mui-icontrol/Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
