@@ -156,6 +156,10 @@ ICS/Install-ICS, InstallerLG 45635d4. Both end alike and leave the same results.
 
 ICS/Install-ICS, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="driver-other-ics101-pretend"></a>ICS101 · Pretend
+
+ICS/Install-ICS, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-other-icsitacat-update"></a>ICSItaCat · Update
 
 ICSItaCat/Install_ICSItaCat, InstallerLG 9bb0b8a. Both end alike with nothing installed.
