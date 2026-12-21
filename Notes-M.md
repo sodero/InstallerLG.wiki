@@ -2402,6 +2402,10 @@ MspDT/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commo
 
 MspDT/Install, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dtype-mspdt-pretend"></a>mspdt · Pretend
+
+MspDT/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dir-mtool22-explorative"></a>mtool22 · Explorative
 
 MTool/Install, InstallerLG 4655a72. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "MTool" in line 756.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Prefs/Env-Archive/MTool (dir ----rwed); only in B System:Prefs/Env-Archive/MTool/MTool.Prefs (3180 bytes ----rwed); only in B System:Prefs/MTool (40068 bytes ----rwed); only in B System:Prefs/MTool.info (533 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/MTool (97108 bytes ----rwed); only in B Work:Explore New/Sub/MTool.info (450 bytes ----rwed); only in B ENV:MTool (dir ----rwed); and 1 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
