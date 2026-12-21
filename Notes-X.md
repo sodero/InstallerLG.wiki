@@ -236,6 +236,10 @@ xad_libarchive/Install, InstallerLG d20775f. Both end alike with nothing install
 
 xad_libarchive/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-arc-xad_libarchive-explorative"></a>xad_libarchive · Explorative
+
+xad_libarchive/Install, InstallerLG 83efb91. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-arc-xad_xfd-novice"></a>xad_xfd · Novice
 
 xad_xfd/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
