@@ -36,6 +36,10 @@ Install.scsi, InstallerLG ce697ad. The only differences are icons for a (copyfil
 
 Install.scsi, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="scsi-tool-disk-v2-2b-1997-01-10-phase-5-de-de-en-update"></a>SCSI Tool Disk v2.2b (1997-01-10)(Phase 5)(DE)(de-en) · Update
+
+Install.scsi, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="scsi-tool-disk-v2-2b-1997-01-10-phase-5-de-de-en-pretend"></a>SCSI Tool Disk v2.2b (1997-01-10)(Phase 5)(DE)(de-en) · Pretend
 
 Install.scsi, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:amicdfs2" in line 410.".
