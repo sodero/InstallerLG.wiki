@@ -2568,6 +2568,10 @@ FrodoItaCat/Install_FrodoItaCat, InstallerLG dfc324e. Both end alike with nothin
 
 Frogger-GUIItaCat/Install_Frogger-GUIItaCat, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="util-misc-frogger-guiitacat-pretend"></a>Frogger-GUIItaCat · Pretend
+
+Frogger-GUIItaCat/Install_Frogger-GUIItaCat, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-wb-frontend1_3-average"></a>FrontEnd1_3 · Average
 
 FrontEnd1.3/Install/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Fonts/.info; System:Locale/Catalogs/.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed); only in B System:Locale/catalogs.info (2811 bytes ----rwed); only in A System:Locale/Catalogs/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
