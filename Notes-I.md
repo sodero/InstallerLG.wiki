@@ -408,6 +408,10 @@ Install, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig can
 
 Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
 
+### <a name="text-misc-icelandic-pretend"></a>Icelandic · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
+
 ### <a name="util-dtype-icodt-update"></a>IcoDT · Update
 
 IcoDT/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
