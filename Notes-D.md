@@ -676,6 +676,10 @@ Install-DeluxePaintV, InstallerLG 94b9733. Both end alike with nothing installed
 
 Install-DeluxePaintV, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="deluxe-paint-v-v5-2-pretend"></a>Deluxe Paint V v5.2 · Pretend
+
+Install-DeluxePaintV, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="demo-mania-v1-80-1994-black-legend-de-update"></a>Demo Mania v1.80 (1994)(Black Legend)(DE) · Update
 
 HDinstall, InstallerLG 94b9733. Both end alike with nothing installed.
