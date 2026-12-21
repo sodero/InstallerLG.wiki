@@ -2628,6 +2628,10 @@ Escape-beta2/Install_Escape, InstallerLG ce697ad. Both end alike with nothing in
 
 Escape-beta2/Install_Escape, InstallerLG 94b9733. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-think-escape-pretend"></a>escape · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="driver-net-etherbridge-novice"></a>etherbridge · Novice
 
 etherbridge-installation/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
