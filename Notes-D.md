@@ -3356,6 +3356,10 @@ Install_DosControl, InstallerLG 94b9733. Both end alike with nothing installed. 
 
 DosWedge/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-boot-doswedge213-pretend"></a>DosWedge213 · Pretend
+
+DosWedge/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-www-downloadzeit-novice"></a>DownLoadZeit · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/XEN.font (content 1044 -> 1044 bytes; known: the same font sizes in another order).
