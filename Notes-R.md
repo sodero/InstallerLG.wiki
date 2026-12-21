@@ -170,6 +170,10 @@ Rainboot3/RainbootInstallation, InstallerLG f42facb. Both finish (rc 0) but leav
 
 Rainboot3/RainbootInstallation, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/Rainboot3 (15736 bytes ----rwed). Cause: the program Rainboot3 has no version string; the script puts it in C: with (copylib), and C:Rainboot3 is not there yet. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it (as for Protracker3.61, probes/b14-vver.tsv). PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
+### <a name="game-think-ralepitz-explorative"></a>RalePitz · Explorative
+
+RalePitz/Install-HD, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="text-dtp-rashumon3demo-novice"></a>Rashumon3Demo · Novice
 
 Install_HD, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rashumon_Installer:Rashumon_Drawer" in line 47.".
