@@ -1418,6 +1418,10 @@ Install TurboText 2.0, InstallerLG d20775f. Both end alike with nothing installe
 
 Install TurboText 2.0, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TurboText:Support" in line 1020.". The rig cancelled the request for volume "TurboText" in both runs.
 
+### <a name="dev-misc-tucanstudio-aros-x86_64-pretend"></a>tucanstudio-aros-x86_64 · Pretend
+
+tucanstudio/Install.script, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-play-tunenet_xmp-novice"></a>tunenet_xmp · Novice
 
 xmp-tnplug/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
