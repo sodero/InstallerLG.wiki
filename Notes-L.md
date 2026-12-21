@@ -130,7 +130,7 @@ LW4UP Install/Install-LW4UP, InstallerLG 1cb8f13. Both end alike with nothing in
 
 ### <a name="text-tex-latex-hilfe-novice"></a>LaTeX-Hilfe · Novice
 
-LaTeX-Hilfe/Install-LaTeX-Hilfe, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TEX:help" in line 39.".
+LaTeX-Hilfe/Install-LaTeX-Hilfe, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TEX:help" in line 39.". The rig cancelled the request for volume "TEX" in both runs.
 
 ### <a name="text-tex-latex-hilfe-expert"></a>LaTeX-Hilfe · Expert
 
