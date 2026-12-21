@@ -1244,6 +1244,10 @@ Both stop at the same point and leave the same results (nothing installed): as i
 
 Eucalyptus/Install_Eucalyptus, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-misc-euraconfigu22-update"></a>EuraConfigU22 · Update
+
+EuraConfig/Update, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-misc-euraconfigupd-update"></a>EuraConfigUpd · Update
 
 EuraConfig/Update, InstallerLG 94b9733. Both end alike with nothing installed.
