@@ -3688,6 +3688,10 @@ Nothing to install: a Common Lisp package without an installer script (the synta
 
 ClassAction/ClassAction.install, InstallerLG 7373e1d. Both stop at the same point: the script starts ClassActionPrefs, the package's preferences program, whose window (Save, Use, Cancel) waits for its user, and both runs time out there after 100 s with the same files on disk (71 changes on System: and Work:, no difference). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
 
+### <a name="util-wb-classaction-pretend"></a>classaction · Pretend
+
+ClassAction/ClassAction.install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dtype-clidt_39-4-novice"></a>clidt_39.4 · Novice
 
 clidt/Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "cli.datatype.rev" in line 142.".
