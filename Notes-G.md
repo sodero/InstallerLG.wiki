@@ -790,7 +790,7 @@ geoworld_developer/Install, InstallerLG eb6cb8d. Both end alike with nothing ins
 
 ### <a name="misc-edu-geoworld-upd01-novice"></a>GeoWorld-Upd01 · Novice
 
-GeoWorld-Update/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+GeoWorld-Update/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 ### <a name="misc-edu-geoworld-upd01-average"></a>GeoWorld-Upd01 · Average
 
