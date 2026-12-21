@@ -2592,6 +2592,10 @@ hw4cubic/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 hw4cubic/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="dev-hwood-cubicide_hw80-update"></a>CubicIDE_HW80 · Update
+
+hw4cubic/Install, InstallerLG 91b22c0. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-hwood-cubicide_hw90-novice"></a>CubicIDE_HW90 · Novice
 
 hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
