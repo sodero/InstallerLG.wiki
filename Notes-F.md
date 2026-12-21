@@ -3292,6 +3292,10 @@ FPCInstall/fpc_install, InstallerLG ce697ad. The only differences are icons for 
 
 FPCInstall/fpc_install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="fpc-install-3-2-ppc-mos_320-pretend"></a>fpc-install.3.2.ppc-mos_320 · Pretend
+
+FPCInstall/fpc_install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="freeciv-sdl-novice"></a>freeciv-sdl · Novice
 
 freeciv-2.3.3/Install, InstallerLG 43e727d. Both end alike with nothing installed.
