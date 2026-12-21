@@ -232,6 +232,10 @@ iicopier2.0pl/Install, InstallerLG 9bb0b8a. Both end alike with nothing installe
 
 IMake_0.99/Install_IMake, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="dev-misc-imake099c-pretend"></a>IMake099c · Pretend
+
+IMake_0.99/Install_IMake, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="driver-other-ioblixusr-explorative"></a>IOBlixUsr · Explorative
 
 Goodies/NSDPatch/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
