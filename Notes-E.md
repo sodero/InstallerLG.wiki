@@ -460,6 +460,10 @@ EasyFR/Install/Workbench_2.1+/Install EasyFR, InstallerLG 94b9733. Both end alik
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:EasyLedgers.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:EasyLedgers/EasyLedgers2.info (content 1759 -> 1759 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="easyledgers-2-rev-c1-05-update"></a>EasyLedgers 2 rev C1.05 · Update
+
+Install-EasyLedgers2, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="easylife-v1-10-novice"></a>EasyLife v1.10 · Novice
 
 Install-Engish, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AMOSPro_EasyLife.Lib" in line 330.".
