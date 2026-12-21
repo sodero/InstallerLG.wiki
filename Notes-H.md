@@ -840,6 +840,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 HexSee/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="util-misc-hexsee_os4-pretend"></a>HexSee_OS4 · Pretend
+
+HexSee/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="game-board-hexagonii-update"></a>HexagonII · Update
 
 TRC/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
