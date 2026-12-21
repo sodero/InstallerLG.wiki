@@ -3644,6 +3644,10 @@ chktex/amiga/ChkTeX.install, InstallerLG ce697ad. The only differences are icons
 
 chktex/amiga/ChkTeX.install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-misc-cim_v3-pretend"></a>cim_v3 · Pretend
+
+cim_v3/is/ciminstall81.iscript, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "fonts/" in line 203.".
+
 ### <a name="game-edit-civhack-novice"></a>civhack · Novice
 
 CivHackV4/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CivHack" in line 74.".
