@@ -2120,6 +2120,10 @@ Was FAIL (2020-07-30): InstallerLG then refused a (choices) embedded in (prompt)
 
 InstallProgram, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-misc-goosa-pretend"></a>goosa · Pretend
+
+InstallProgram, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="util-misc-gpatch-novice"></a>gpatch · Novice
 
 GPatch/ExampleScripts/UpdateMyProgram.installer, InstallerLG 43e727d. Both end alike with nothing installed.
