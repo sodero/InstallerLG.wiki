@@ -604,6 +604,10 @@ DefBrowser/Install-DefBrowser, InstallerLG 94b9733. Both end alike with nothing 
 
 Install-DT_II, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="delitracker-v2-0-pretend"></a>Delitracker v2.0 · Pretend
+
+Install-DT_II, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:DeliTracker_II/DeliPlayers" in line 466.".
+
 ### <a name="deluxe-music-ii-v2-0-average"></a>Deluxe Music II v2.0 · Average
 
 Install-DeluxeMusic, InstallerLG 3705439. Both end alike with nothing installed.
