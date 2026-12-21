@@ -1992,6 +1992,10 @@ Convert35Icon/Install, InstallerLG ce697ad. Both end alike with nothing installe
 
 Convert35Icon/Install, InstallerLG 91b22c0. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:C/Convert35Icon (content 6104 -> 5640 bytes); changed System:C/Convert35Icon.info (content 1565 -> 1551 bytes); only in B RAM:T/Convert35Icon (5640 bytes ----rwed); only in B RAM:T/Convert35Icon.info (1551 bytes ----rwed); changed pkg:Convert35Icon/Convert35Icon.info (content 1565 -> 1528 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-sys-convert35icon-pretend"></a>Convert35Icon · Pretend
+
+Convert35Icon/Install, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:Convert35Icon" in line 135.".
+
 ### <a name="util-app-convert-update"></a>Convert · Update
 
 Convert107/Install Convert, InstallerLG 91b22c0. Both end alike with nothing installed.
