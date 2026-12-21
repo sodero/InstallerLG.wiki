@@ -1508,6 +1508,10 @@ Gimp-2.6.11-loaders-2/Install, InstallerLG d130bf7. Both end alike with nothing 
 
 Gimp-2.6.11-loaders-2/Install, InstallerLG 6dcc600. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gimp-loaders-2-update"></a>gimp-loaders-2 · Update
+
+Gimp-2.6.11-loaders-2/Install, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gimp-plugin-pack-novice"></a>gimp-plugin-pack · Novice
 
 Gimp-2.6.11-plugin-pack/Install, InstallerLG 43e727d. Both end alike with nothing installed.
