@@ -1772,6 +1772,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 HPAsm3.10e/InstallHPAsm, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="misc-emu-hpasm3-10e-pretend"></a>hpasm3.10e · Pretend
+
+HPAsm3.10e/InstallHPAsm, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ENVARC:HPAsm/source.info" in line 82.".
+
 ### <a name="text-hyper-hsc-source-novice"></a>hsc-source · Novice
 
 hsc/hsc-Tschak, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
