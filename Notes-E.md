@@ -1372,6 +1372,10 @@ Execute/Install, InstallerLG ce697ad. Both end alike with nothing installed. Com
 
 Execute/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/bgui.library" in line 59.".
 
+### <a name="util-sys-execute_101-update"></a>Execute_101 · Update
+
+Execute/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-misc-executive-novice"></a>Executive · Novice
 
 Executive_V2.10/Install, InstallerLG 45635d4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:Executive/DashboardPrefs/Icon (content 612 -> 612 bytes). Cause: DashboardPrefs/Icon is written by the package's own tool, which the script runs to set the icon's default tool before it renames the icon, not by the installer. Counted as PASS (the user's decision, 2026-12-12).
