@@ -1364,6 +1364,10 @@ DOpus565_magyar/Install_Magellan_magyar, InstallerLG ce697ad. Both end alike wit
 
 DOpus565_magyar/Install_Magellan_magyar, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-dopus56magyar-pretend"></a>DOpus56Magyar · Pretend
+
+DOpus565_magyar/Install_Magellan_magyar, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dopus-dopus56nl-novice"></a>DOpus56NL · Novice
 
 opus56nl/Installeer, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
