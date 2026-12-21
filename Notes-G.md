@@ -1312,6 +1312,10 @@ GetVer/Install, InstallerLG ce697ad. Both end alike with nothing installed. Comm
 
 GetVer/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 204.".
 
+### <a name="util-misc-getver400-pretend"></a>GetVer400 · Pretend
+
+GetVer/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 204.".
+
 ### <a name="text-dtp-ghostscrgui_pl-novice"></a>GhostScrGUI_PL · Novice
 
 ghostscrgui1.20pl/Instalacja, InstallerLG 75ed5d2. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "GhostscriptGUI.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/GhostscriptGUI.catalog (1088 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
