@@ -1716,6 +1716,10 @@ Install-FinalCalc, InstallerLG d20775f. Both end alike and leave the same result
 
 Install-FinalCalc, InstallerLG 83efb91. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "FinalCalc Disk 2" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="final-calc-19xx-cr-trini-disk-1-of-4-pretend"></a>Final Calc 19xx - cr Trini Disk 1 of 4 · Pretend
+
+Install-FinalCalc, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="final-calc-v1-0-update"></a>Final Calc v1.0 · Update
 
 Install-FinalCalc, InstallerLG 83efb91. Both end alike with nothing installed.
