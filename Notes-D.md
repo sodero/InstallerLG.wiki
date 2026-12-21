@@ -4074,6 +4074,10 @@ morphos/DIL/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DirTree/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-cli-dirtree-i386-aros-pretend"></a>dirtree.i386-aros · Pretend
+
+DirTree/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-cross-dis8080-i386-aros-update"></a>dis8080.i386-aros · Update
 
 dis8080/Install, InstallerLG 94b9733. Both end alike with nothing installed.
