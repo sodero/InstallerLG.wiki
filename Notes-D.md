@@ -1080,6 +1080,10 @@ Dopus565SPA/Instalar, InstallerLG d20775f. Both end alike with nothing installed
 
 Dopus565SPA/Instalar, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-dopus565spa-update"></a>DOpus565SPA · Update
+
+Dopus565SPA/Instalar, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dopus-dopus56magyar-novice"></a>DOpus56Magyar · Novice
 
 DOpus565_magyar/Install_Magellan_magyar, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
