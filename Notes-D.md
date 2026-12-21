@@ -508,6 +508,10 @@ DOpus4NG_src/src/Install, InstallerLG 94b9733. Both end alike with nothing insta
 
 DOpus4Vamp/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-dopus-dopus4vamp-pretend"></a>DOpus4Vamp · Pretend
+
+DOpus4Vamp/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SYS:DOpus4Vamp/C" in line 150.".
+
 ### <a name="util-dopus-dopus4vamp-src-update"></a>DOpus4Vamp-src · Update
 
 DOpus4Vamp-src/tools/pkg/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Program" in line 40.".
