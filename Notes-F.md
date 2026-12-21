@@ -3036,6 +3036,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 Format/Install_Format, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-sys-format171-pretend"></a>format171 · Pretend
+
+Format/Install_Format, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="formbrod-update"></a>formbrod · Update
 
 Install, InstallerLG dfc324e. Both end alike with nothing installed.
