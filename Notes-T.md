@@ -846,6 +846,10 @@ INSTALL-MaxonTWIST-HD, InstallerLG 94b9733. The only differences are icons for a
 
 Install-Twist, InstallerLG c1dbe55. Commodore's Installer 44.10 stops at line 20, "SET: Can't change a reserved name": a (set) of MEDIA, the name of a procedure of the script; it runs the script's onerror and changes nothing. InstallerLG goes on; at Novice the serial number question gives an empty answer, which the script's check rejects, so it asks again until the run timed out. Counted as PASS (the user's decision, 2026-12-16).
 
+### <a name="twist2-v2-11-explorative"></a>Twist2 v2.11 · Explorative
+
+Install-Twist, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change a reserved name in line 20.". The rig cancelled the request for a volume in InstallerLG's run.
+
 ### <a name="twist3-v3-00-novice"></a>Twist3 v3.00 · Novice
 
 Install MaxonTWIST, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "TWIST3" in line 170.".
