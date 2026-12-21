@@ -844,6 +844,10 @@ Install-Edge, InstallerLG 94b9733. Both end alike with nothing installed. Commod
 
 Install-Edge, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="edge-v1-721-1994-01-31-inovatronics-de-pretend"></a>Edge v1.721 (1994-01-31)(Inovatronics)(DE) · Pretend
+
+Install-Edge, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="edge-v1-721-1994-02-01-inovatronics-update"></a>Edge v1.721 (1994-02-01)(Inovatronics) · Update
 
 Install-Edge, InstallerLG 94b9733. Both end alike with nothing installed.
