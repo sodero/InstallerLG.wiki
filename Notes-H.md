@@ -504,6 +504,10 @@ OggVorbis_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing insta
 
 PCX_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_pcx-pretend"></a>HWP_PCX · Pretend
+
+PCX_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_pdf-update"></a>HWP_PDF · Update
 
 PDF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
