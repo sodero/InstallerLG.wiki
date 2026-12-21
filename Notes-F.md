@@ -232,6 +232,10 @@ faxx-Datatype/akDT_Install, InstallerLG d20775f. Commodore's Installer ran the s
 
 faxx-Datatype/akDT_Install, InstallerLG 94b9733. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-dtype-faxx43x-pretend"></a>FAXX43x · Pretend
+
+faxx-Datatype/akDT_Install, InstallerLG 63f3e10. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="game-think-fbn-soii-novice"></a>FBN-SoII · Novice
 
 mt-program/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MT-Program:Fonts/" in line 16.".
