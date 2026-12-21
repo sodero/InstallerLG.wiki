@@ -1012,6 +1012,10 @@ geoworld_update13/Install, InstallerLG eb6cb8d. Both end alike with nothing inst
 
 GeoWorld/Install_Fonts, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="misc-edu-geoworld-pretend"></a>GeoWorld · Pretend
+
+GeoWorld/Install_Fonts, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="geografia-update"></a>Geografia · Update
 
 HD_INSTALL, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's run is 20261221-174128-pkg-commodore, from an earlier round with the same package, settings and rig.
