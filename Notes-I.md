@@ -1794,6 +1794,10 @@ Iris/Install-Iris, InstallerLG 4f89436. Both end alike with nothing installed.
 
 IR-Master333/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-misc-irmaster333-update"></a>irmaster333 · Update
+
+IR-Master333/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-misc-itacats-novice"></a>itacats · Novice
 
 Installa ItaCats, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "CT:" in line 135.".
