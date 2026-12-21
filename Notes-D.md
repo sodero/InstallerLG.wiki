@@ -3288,6 +3288,10 @@ Update_Dopus511, InstallerLG ce697ad. Both end alike with nothing installed. Com
 
 Update_Dopus511, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-dopus511d-pretend"></a>Dopus511D · Pretend
+
+Update_Dopus511, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "OLDOPUS" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dopus-dopus511-novice"></a>Dopus511 · Novice
 
 LhADir/Install LhADir, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
