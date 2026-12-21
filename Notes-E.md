@@ -1024,6 +1024,10 @@ enigmaii_project/enigmaii_install_script, InstallerLG d20775f. The only differen
 
 enigmaii_project/enigmaii_install_script, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="enigma-ii-project-update"></a>Enigma II Project · Update
+
+enigmaii_project/enigmaii_install_script, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-net-envoy20patch1-novice"></a>Envoy20Patch1 · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
