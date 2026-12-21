@@ -808,6 +808,10 @@ geoworld_update13/Install, InstallerLG dfc324e. Both end alike with nothing inst
 
 GeoWorld/Install_Fonts, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="geografia-update"></a>Geografia · Update
+
+HD_INSTALL, InstallerLG dfc324e. Commodore's Installer 44.10 finishes (rc 0); InstallerLG ends with Amiga rc 20.
+
 ### <a name="misc-edu-geoworld-upd03-novice"></a>Geoworld-Upd03 · Novice
 
 GeoWorld_Upd03/Install_V1.04_English, InstallerLG d4ad6bc. Both end alike with nothing installed.
