@@ -2616,6 +2616,10 @@ dirscanner2.9pl/Install, InstallerLG ce697ad. The script copies into System:Loca
 
 dirscanner2.9pl/Install, InstallerLG 94b9733. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "DirScanner.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/DirScanner.catalog (3064 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-wb-dirscanner29pl-pretend"></a>DirScanner29PL · Pretend
+
+dirscanner2.9pl/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-cli-dirsize-update"></a>DirSize · Update
 
 DirSize/Install_DirSize, InstallerLG 94b9733. Both end alike with nothing installed.
