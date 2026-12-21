@@ -926,6 +926,10 @@ Install, InstallerLG 91b22c0. The only differences are icons for a (copyfiles) d
 
 Picasso96Install/InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="driver-video-picasso96-pretend"></a>Picasso96 · Pretend
+
+Picasso96Install/InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="driver-video-picasso96_1-25-novice"></a>Picasso96_1.25 · Novice
 
 Picasso96Install/InstallPicasso96, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
