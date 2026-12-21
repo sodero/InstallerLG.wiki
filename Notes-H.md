@@ -532,6 +532,10 @@ Herald/Install, InstallerLG c7cbab5. The one difference: changed RAM:T/Notificat
 
 Herald/Install, InstallerLG d130bf7. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed RAM:T/Notification.log (content 394 -> 394 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-cdity-herald-update"></a>Herald · Update
+
+Herald/Install, InstallerLG eb6cb8d. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed RAM:T/Notification.log (content 394 -> 394 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-misc-hexsee-novice"></a>HexSee · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 468 -> 464 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
