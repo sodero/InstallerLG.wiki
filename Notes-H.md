@@ -552,6 +552,10 @@ XLSX_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 XML_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_xml-pretend"></a>HWP_XML · Pretend
+
+XML_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_xmp-update"></a>HWP_XMP · Update
 
 XMP_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
