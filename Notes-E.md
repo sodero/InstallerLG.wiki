@@ -448,6 +448,10 @@ install, InstallerLG d20775f. The only differences are icons for a (copyfiles) d
 
 Eagleplayer_2.06/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-easyacdda-update"></a>EasyACDDA · Update
+
+EasyACDDA/EasyACDDA-Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="easyledgers-2-rev-c1-05-novice"></a>EasyLedgers 2 rev C1.05 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:EasyLedgers.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed Work:EasyLedgers/EasyLedgers2.info (content 1759 -> 1759 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
