@@ -522,7 +522,7 @@ Install, InstallerLG d108431. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-ppc-morphos-novice"></a>InstallerLG.ppc-morphos · Novice
 
-Install, InstallerLG 7373e1d. Both end alike with nothing installed.
+Install, InstallerLG e25a985. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-ppc-morphos-average"></a>InstallerLG.ppc-morphos · Average
 
