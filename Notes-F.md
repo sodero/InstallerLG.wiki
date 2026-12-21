@@ -300,6 +300,10 @@ Install-FKM, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Install-FKM, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="biz-misc-fkm302_demo-pretend"></a>FKM302_Demo · Pretend
+
+Install-FKM, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:FKM-Install" in line 82.".
+
 ### <a name="biz-dbase-fleagues-update"></a>FLeagues · Update
 
 FLeagues/Install, InstallerLG 94b9733. Both end alike with nothing installed.
