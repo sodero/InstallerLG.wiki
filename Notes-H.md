@@ -584,6 +584,10 @@ SID/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 SQLite3_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_sqlite3-pretend"></a>HWP_SQLite3 · Pretend
+
+SQLite3_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_svg-update"></a>HWP_SVG · Update
 
 SVG_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
