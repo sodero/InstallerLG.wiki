@@ -1388,6 +1388,10 @@ ChemicalDB.install, InstallerLG 91b22c0. Both end alike with nothing installed.
 
 Chooser/Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="util-misc-chooser-pretend"></a>Chooser · Pretend
+
+Chooser/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="cinemorph-v1-0-novice"></a>Cinemorph v1.0 · Novice
 
 Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Cinemorph/Cinemorph.guide" in line 41.".
