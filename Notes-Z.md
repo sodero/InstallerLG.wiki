@@ -28,6 +28,10 @@ ZedREXX/Install, InstallerLG 83efb91. Both end alike and leave the same results.
 
 Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after making four drawers in the destination (the unpacking commands the script runs leave nothing in either run), the script asks with (askdisk) for its second disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="comm-bbs-zeus_bbs_release_1-7-explorative"></a>Zeus_BBS_release_1.7 · Explorative
+
+RELEASE_1.7/Install_Zeus, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-cnet-zooldizii-average"></a>ZoolDIZII · Average
 
 ZoolDIZ_Distribution/Extras/xpk_User/Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
