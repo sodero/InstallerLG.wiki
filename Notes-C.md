@@ -2572,6 +2572,10 @@ Patcher, InstallerLG d20775f. Both Installers stop at the same point and leave t
 
 Crypt-O-Mat/Install-Crypt-O-Mat_ENG, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="util-crypt-crypt-o-mat-pretend"></a>Crypt-O-Mat · Pretend
+
+Crypt-O-Mat/Install-Crypt-O-Mat_ENG, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-cubicide_hw100-novice"></a>CubicIDE_HW100 · Novice
 
 hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
