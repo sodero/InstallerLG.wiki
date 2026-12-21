@@ -52,6 +52,10 @@ Zoom/Install_Zoom, InstallerLG 65fa058. The only differences are icons for a (co
 
 Zoom/Install_Zoom, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-app-zoom-explorative"></a>Zoom · Explorative
+
+Zoom/Install_Zoom, InstallerLG e25a985. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="mus-edit-zormanita-novice"></a>Zormanita · Novice
 
 Commodore's Installer 44.10 refuses the script (line 121) and installs nothing. InstallerLG runs it and installs Zormanita with its guide and icons in Work:Zormanita. Counted as PASS: Commodore's Installer refuses the script and InstallerLG installs (the user's decision, 2026-12-17).
