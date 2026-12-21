@@ -144,6 +144,10 @@ ICFDesert_fix/Install_Patch, InstallerLG d108431. Both end alike with nothing in
 
 ICFDesert_fix/Install_Patch, InstallerLG 9bb0b8a. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-patch-icfdesert_fix-pretend"></a>ICFDesert_fix · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="driver-other-ics101-novice"></a>ICS101 · Novice
 
 ICS/Install-ICS, InstallerLG 45635d4. Both end alike and leave the same results.
