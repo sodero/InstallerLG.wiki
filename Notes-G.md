@@ -1,5 +1,9 @@
 Notes for the [G](G) table.
 
+### <a name="text-edit-g3ed-0-2-93-novice"></a>G3Ed-0.2.93 · Novice
+
+install, InstallerLG e25a985. Commodore's Installer ran the script with line 4: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="driver-other-galer21-novice"></a>GALer21 · Novice
 
 GALer21/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
