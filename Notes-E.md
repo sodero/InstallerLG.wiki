@@ -776,6 +776,10 @@ EasyTM/Install-EasyTM, InstallerLG 94b9733. Both end alike with nothing installe
 
 EasyVideo/Install-EasyVideo, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "VideoInstallDisk:c/RX" in line 120.".
 
+### <a name="biz-dbase-easyvideo43-pretend"></a>EasyVideo43 · Pretend
+
+EasyVideo/Install-EasyVideo, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 68.".
+
 ### <a name="dev-amos-easylife110_p1-novice"></a>Easylife110_P1 · Novice
 
 Install-Engish, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AMOSPro_EasyLife.Lib" in line 330.".
