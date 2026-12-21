@@ -1416,6 +1416,10 @@ Gloom3demo/Install_Gloom3, InstallerLG eb6cb8d. Both end alike with nothing inst
 
 GloomReforged/Install-GloomReforged, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="game-shoot-gloomreforged-pretend"></a>GloomReforged · Pretend
+
+GloomReforged/Install-GloomReforged, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="game-patch-gloomtrainer-novice"></a>GloomTrainer · Novice
 
 GloomTrainer/GloomTrainer/Install_GloomTrainer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
