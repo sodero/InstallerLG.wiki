@@ -1960,6 +1960,10 @@ Connexion/Install_Connexion, InstallerLG ce697ad. Commodore's Installer ran the 
 
 Connexion/Install_Connexion, InstallerLG 91b22c0. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="game-think-connexion-pretend"></a>Connexion · Pretend
+
+Connexion/Install_Connexion, InstallerLG 91b22c0. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-crypt-conundrum-explorative"></a>Conundrum · Explorative
 
 Conundrum/Install, InstallerLG ce697ad. The script copies into System:Locale/Catalogs/magyar, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "conundrum.catalog" in line 387.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/gtlayout.library (105964 bytes ----rwed); only in B System:Libs/screennotify.library (2608 bytes ----rwed); only in B System:Locale/Catalogs/magyar (dir ----rwed); only in B System:Locale/Catalogs/magyar/conundrum.catalog (4046 bytes ----rwed); only in B Work:Conundrum_Blank.cd (11242 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
