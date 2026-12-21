@@ -968,6 +968,10 @@ hitpuzzle/HitPuzzle_Installer, InstallerLG 9bb0b8a. Both end alike with nothing 
 
 hittiles2se/HitTiles2SE_Installer, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="game-think-hittiles2se-pretend"></a>HitTiles2SE · Pretend
+
+hittiles2se/HitTiles2SE_Installer, InstallerLG 9bb0b8a. Both end alike with nothing installed. The rig cancelled the request for volume "assigns" in both runs.
+
 ### <a name="game-think-hittiles2sereg-update"></a>HitTiles2SEreg · Update
 
 HitTiles2SE/HitTiles2SE_Installer, InstallerLG eb6cb8d. Both end alike with nothing installed.
