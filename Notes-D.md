@@ -188,6 +188,10 @@ DDaemon_Reg241/Install_Keyfile, InstallerLG ce697ad. Both end alike with nothing
 
 DDaemon_Reg241/Install_Keyfile, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-ddaemonkey-pretend"></a>DDaemonKey · Pretend
+
+DDaemon_Reg241/Install_Keyfile, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-shoot-df2_install-novice"></a>DF2_Install · Novice
 
 df2_install/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:Gamedata/Resource" in line 139.".
