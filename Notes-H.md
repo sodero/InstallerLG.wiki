@@ -1112,6 +1112,10 @@ HuntnGather/Install, InstallerLG 1cb8f13. The only differences are icons for a (
 
 HuntnGather/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="util-dir-huntngather-pretend"></a>HuntnGather · Pretend
+
+HuntnGather/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="comm-mail-hurl-novice"></a>Hurl · Novice
 
 Hurl!/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "YAM:Rexx/" in line 53.".
