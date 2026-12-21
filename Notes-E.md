@@ -1032,6 +1032,10 @@ enigmaii_project/enigmaii_install_script, InstallerLG ce697ad. The only differen
 
 enigmaii_project/enigmaii_install_script, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-wb-envman-update"></a>Envman · Update
+
+EnvMan/Installation/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-net-envoy20patch1-novice"></a>Envoy20Patch1 · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
