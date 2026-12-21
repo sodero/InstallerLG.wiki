@@ -368,6 +368,10 @@ IconCopier/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 IconDT402/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-dtype-icondt44-update"></a>IconDT44 · Update
+
+IconDT44/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-icondeluxe2_0-expert"></a>IconDeluxe2_0 · Expert
 
 IconDeluxe/IDInstall, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:T/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:T/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
