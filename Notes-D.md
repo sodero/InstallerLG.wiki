@@ -844,6 +844,10 @@ DM_DOpus4/Install, InstallerLG ce697ad. The script copies into Work:Explore New,
 
 DM_DOpus4/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-cdity-dm_dopus5-update"></a>DM_DOpus5 · Update
+
+DM_DOpus5/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-cdity-dm_minmax-novice"></a>DM_MinMax · Novice
 
 DM_MinMax/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
