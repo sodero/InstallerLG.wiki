@@ -512,6 +512,10 @@ Vectorgraphics_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing 
 
 XAD_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_xad-pretend"></a>HWP_XAD · Pretend
+
+XAD_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_xlsx-update"></a>HWP_XLSX · Update
 
 XLSX_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
