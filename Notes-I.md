@@ -508,6 +508,10 @@ InstallerLG installer, InstallerLG 63f3e10. Both end alike with nothing installe
 
 Install, InstallerLG e25a985. Both end alike with nothing installed.
 
+### <a name="util-sys-installerlg-m68k-amiga-update"></a>InstallerLG.m68k-amiga · Update
+
+Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="util-sys-installerlg-m68k-amiga-pretend"></a>InstallerLG.m68k-amiga · Pretend
 
 Install, InstallerLG b69c34a. Both end alike with nothing installed.
