@@ -288,6 +288,10 @@ IRQuery/Install, InstallerLG 1cb8f13. The only differences are icons for a (copy
 
 IRQuery/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="comm-tcp-irquery-1-1-pretend"></a>IRQuery-1.1 · Pretend
+
+IRQuery/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-misc-isep-update"></a>ISEP · Update
 
 ISEP/Install-ISEP, InstallerLG 9bb0b8a. Both end alike with nothing installed.
