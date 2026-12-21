@@ -200,6 +200,10 @@ ViewCSV/Install ViewCSV, InstallerLG d20775f. Commodore's Installer ran the scri
 
 ViewCSV/Install ViewCSV, InstallerLG ce697ad. Commodore's Installer ran the script with line 28: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="biz-dbase-viewcsv-explorative"></a>ViewCSV · Explorative
+
+ViewCSV/Install ViewCSV, InstallerLG 94b9733. Commodore's Installer ran the script with line 28: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="gfx-show-viewtool-novice"></a>ViewTool · Novice
 
 ViewTool/Install/Install-Script, InstallerLG de3896e. Both end alike with nothing installed.
