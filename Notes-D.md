@@ -952,6 +952,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
 
+### <a name="misc-edu-dito-pretend"></a>DITO · Pretend
+
+DITO/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="misc-edu-ditodev-novice"></a>DITOdev · Novice
 
 DITOdev/Install_Includes, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Include:" in line 26.".
