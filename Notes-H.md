@@ -1960,6 +1960,10 @@ httpproxy/Install, InstallerLG 1cb8f13. Both finish (rc 0) but leave different r
 
 httpproxy/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-tcp-httpproxy-0_14-pretend"></a>httpproxy-0_14 · Pretend
+
+httpproxy/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-libs-hubbub-update"></a>hubbub · Update
 
 hubbub/Install-OS4, InstallerLG eb6cb8d. Both end alike with nothing installed.
