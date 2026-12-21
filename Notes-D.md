@@ -532,6 +532,10 @@ Install DOpus5, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Install DOpus5, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-dopus-dopus5_mos-pretend"></a>DOpus5_mos · Pretend
+
+Install DOpus5, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dopus-dopus5_os3-68000-explorative"></a>DOpus5_os3-68000 · Explorative
 
 Install DOpus5, InstallerLG ce697ad. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "DOpus5.info" in line 284.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Prefs/Env-Archive/DOpus5Assign (2 bytes ----rwed); only in B System:Prefs/Env-Archive/DOpus5Icons (8 bytes ----rwed); only in B System:Prefs/Env-Archive/DOpus5Preload (2 bytes ----rwed); only in B System:Prefs/Env-Archive/DOpus5Startup (6 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/DOpus5 (dir ----rwed); only in B Work:Explore New/Sub/DOpus5.info (17916 bytes ----rwed); only in B Work:Explore New/Sub/DOpus5/ARexx (dir ----rwed); only in B Work:Explore New/Sub/DOpus5/ARexx/ADPro_BatchConvert.dopus5 (10373 bytes ----rwed); and 375 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
