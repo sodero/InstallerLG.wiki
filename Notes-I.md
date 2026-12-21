@@ -516,6 +516,10 @@ IconTool_V1.1/Install, InstallerLG 9bb0b8a. Commodore's Installer ran the script
 
 IconTool_V1.1/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="dev-lang-iconv9-pretend"></a>IconV9 · Pretend
+
+IconV9/Install_IconV9, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-iconian2_98u-average"></a>Iconian2_98u · Average
 
 iconian/install, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:Libs/.info; System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed); only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
