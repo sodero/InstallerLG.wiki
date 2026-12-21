@@ -4082,6 +4082,10 @@ DirTree/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 dis8080/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="dev-cross-dis8080-i386-aros-pretend"></a>dis8080.i386-aros · Pretend
+
+dis8080/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-cross-dis8080_os4-update"></a>dis8080_OS4 · Update
 
 dis8080/Install, InstallerLG 94b9733. Both end alike with nothing installed.
