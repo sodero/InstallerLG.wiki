@@ -1544,6 +1544,10 @@ ExtraInfo/ExtraInfo.install, InstallerLG d20775f. Commodore's Installer ran the 
 
 ExtraInfo/ExtraInfo.install, InstallerLG ce697ad. Commodore's Installer ran the script with line 28: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="gfx-show-eyeviewer2-1-update"></a>EyeViewer2-1 · Update
+
+Eye Viewer2.1/Instalador, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="text-misc-enote1-4pl-novice"></a>eNote1.4PL · Novice
 
 enote1.4pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "eNote.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/eNote.catalog (4712 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
