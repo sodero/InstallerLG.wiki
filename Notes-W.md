@@ -620,6 +620,10 @@ WordNet/Install, InstallerLG ce697ad. Commodore's Installer ran the script with 
 
 WordNet/Install, InstallerLG 94b9733. Commodore's Installer ran the script with line 5: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="text-edit-wordpad16-explorative"></a>wordpad16 · Explorative
+
+Wordpad/Install, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Wordpad" in line 26.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/Images (dir ----rwed); only in B Work:Explore New/Sub/Images.info (2095 bytes ----rwed); only in B Work:Explore New/Sub/Wordpad (45264 bytes ----rwed); only in B Work:Explore New/Sub/Wordpad.info (1274 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="text-edit-write_4-144-novice"></a>write_4.144 · Novice
 
 WRITE/WRITE.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 6: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
