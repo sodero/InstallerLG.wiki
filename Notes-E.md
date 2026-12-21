@@ -2426,7 +2426,7 @@ Emperor/Emperor.install, InstallerLG 63f3e10. Both end alike with nothing instal
 
 ### <a name="emplant_macsw_55-novice"></a>emplant_macsw_55 · Novice
 
-InstallerScript, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:MAC_EMU/c/" in line 131.".
+InstallerScript, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MacII:MAC_EMU/c/" in line 131.". The rig cancelled the request for volume "MacII" in both runs.
 
 ### <a name="emplant_macsw_55-average"></a>emplant_macsw_55 · Average
 
