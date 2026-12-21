@@ -544,6 +544,10 @@ Voimariini/Install, InstallerLG d20775f. Both end alike with nothing installed. 
 
 Voimariini/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Voimariini" in line 34.".
 
+### <a name="comm-www-voyager-explorative"></a>Voyager · Explorative
+
+Voyager-270-USA/Install_Voyager, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Explore Dir/Voyager/rexx/Still_Empty (0 bytes ----rwed); only in B Work:Explore Dir/Voyager/Submissions/Still_Empty (0 bytes ----rwed).
+
 ### <a name="dev-misc-vahunz-novice"></a>vahunz · Novice
 
 vahunz/Vahunz-Tschak, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at its end the script opens the names file it made in the editor (Ed, as EDITOR is not set), which waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
