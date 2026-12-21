@@ -572,6 +572,10 @@ Install-A1291SCSIKit, InstallerLG eb6cb8d. Both end alike with nothing installed
 
 InstallA4008, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="gvp-a4008-install-disk-v2-07-pretend"></a>GVP A4008 Install Disk v2.07 · Pretend
+
+InstallA4008, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-gui-gadtoolsbox3-update"></a>GadToolsBox3 · Update
 
 GadToolsBox3/Install-GadToolsBox, InstallerLG dfc324e. Both end alike with nothing installed.
