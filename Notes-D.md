@@ -1900,6 +1900,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's
 
 DateBookIV/InstallDateBook, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-time-datebkiv-pretend"></a>DateBKIV · Pretend
+
+DateBookIV/InstallDateBook, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-libs-datelib-expert"></a>DateLib · Expert
 
 DateLib/Lib-Install, InstallerLG d20775f. Both end alike and leave the same results.
