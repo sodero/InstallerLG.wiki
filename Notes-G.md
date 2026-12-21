@@ -1786,7 +1786,7 @@ gifcomposer_0.10/GIFComposer.install, InstallerLG eb6cb8d. Both end alike with n
 
 ### <a name="gimp-beautify-novice"></a>gimp-beautify · Novice
 
-Gimp-2.6.11-beautify-0.5.3/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+Gimp-2.6.11-beautify-0.5.3/Install, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="gimp-beautify-average"></a>gimp-beautify · Average
 
