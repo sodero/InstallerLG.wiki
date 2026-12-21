@@ -3128,6 +3128,10 @@ FPC-3.2.0/fpc_install, InstallerLG dfc324e. Both end alike with nothing installe
 
 FPC-3.2.0/fpc_install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="fpc-3-2-0a-m68k-amiga-pretend"></a>fpc-3.2.0a-m68k-amiga · Pretend
+
+FPC-3.2.0/fpc_install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="fpc-3-2-0a-ppc-amiga-update"></a>fpc-3.2.0a-ppc-amiga · Update
 
 FPC-3.2.0/fpc_install, InstallerLG dfc324e. Both end alike with nothing installed.
