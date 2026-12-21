@@ -540,6 +540,10 @@ Herald/Install, InstallerLG eb6cb8d. The differences are the ones of the Novice 
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 468 -> 464 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-misc-hexsee-update"></a>HexSee · Update
+
+HexSee/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="util-misc-hexsee_os4-novice"></a>HexSee_OS4 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 1928 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
