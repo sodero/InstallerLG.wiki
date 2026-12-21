@@ -292,6 +292,10 @@ APNG_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 AVCodec/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="hwp_avcodec_1-5-update"></a>HWP_AVCodec_1.5 · Update
+
+AVCodec_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_flicanim-update"></a>HWP_FLICAnim · Update
 
 FLICAnim_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
