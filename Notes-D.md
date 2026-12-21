@@ -2044,6 +2044,10 @@ DefIcons44/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DefaultTool-Changer/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-wb-defaulttool-ch-pretend"></a>DefaultTool-Ch · Pretend
+
+DefaultTool-Changer/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="game-patch-defender-train-novice"></a>Defender-Train · Novice
 
 Defender-Trainer/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert disk Defender1:", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-094710-pkg-commodore and 20261210-094912-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
