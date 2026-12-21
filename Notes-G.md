@@ -296,6 +296,10 @@ GLTron/Install, InstallerLG ce697ad. Both end alike with nothing installed. Comm
 
 GLTron/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-actio-gltron-pretend"></a>GLTron · Pretend
+
+GLTron/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="disk-misc-glist10-update"></a>GList10 · Update
 
 guidelist/Install, InstallerLG dfc324e. Both end alike with nothing installed.
