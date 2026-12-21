@@ -120,6 +120,10 @@ Zune68/Install, InstallerLG d20775f. Commodore's Installer ran the script with l
 
 Zune68/Install, InstallerLG ce697ad. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="zune68-os3-2026116-beta3-explorative"></a>Zune68.OS3.2026116-beta3 · Explorative
+
+Zune68/Install, InstallerLG e25a985. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="comm-bbs-zapp_12-average"></a>zapp_12 · Average
 
 ZAPP_Install/ZappInstall, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Prefs/Env-Archive/ZAPP/ZappDevice.0 (content 61 -> 74 bytes); changed ENV:ZAPP/ZappDevice.0 (content 61 -> 74 bytes). Cause: the (askfile) default written into ZappDevice.0 (ENV: and ENVARC:): 44.10 splits it, InstallerLG keeps it as given (61 -> 74 bytes). Counted as PASS: 44.10's (askfile) splits a default at its last '/' (without one the name after ':' is lost, "S:Startup-Sequence" -> "S:"; "X:/name" -> "X:name"; the test machine's probe tests/probes/askfile-split), a quirk the user considers a 44.10 bug; InstallerLG returns the default as given (the user on issue #118, 2026-12-19).
