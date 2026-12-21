@@ -652,6 +652,10 @@ OchmannInstall/Install DIGIOchmann, InstallerLG d20775f. The only differences ar
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); changed System:Fonts/Espy_sans.font (content 524 -> 524 bytes; known: the same font sizes in another order).
 
+### <a name="misc-edu-digiochmann09-update"></a>DIGIOchmann09 · Update
+
+OchmannInstall/Install DIGIOchmann, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-edu-dito41-average"></a>DITO41 · Average
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
