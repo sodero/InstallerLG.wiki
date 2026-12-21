@@ -560,6 +560,10 @@ RapaGUI/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 RapaGUI/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="hwp_rapagui_2-2-pretend"></a>HWP_RapaGUI_2.2 · Pretend
+
+RapaGUI/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_rebelsdl-update"></a>HWP_RebelSDL · Update
 
 RebelSDL/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
