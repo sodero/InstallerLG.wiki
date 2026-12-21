@@ -1748,6 +1748,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-irc-dalhelper-pretend"></a>DalHelper · Pretend
+
+DalHelper/Install_DalHelper, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="text-misc-danish-novice"></a>Danish · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
