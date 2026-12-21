@@ -1256,6 +1256,10 @@ Install, InstallerLG 470259d. Both end alike and leave the same results. Commodo
 
 Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="driver-other-gagedrv_demo-update"></a>gagedrv_demo · Update
+
+Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "gage_xxx.doc" in line 95.". The rig cancelled the request for volume "AUTODOCS" in both runs.
+
 ### <a name="driver-input-gb_mac-novice"></a>gb_mac · Novice
 
 gb_mac/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gb_mac_ISO-8859-15" in line 5.".
