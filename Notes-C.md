@@ -534,7 +534,7 @@ CL-Install/InstallCL, InstallerLG 4655a72. Both end alike with nothing installed
 
 ### <a name="comm-misc-cmanagermos-novice"></a>CManagerMOS · Novice
 
-CManager/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CManager" in line 179.".
+CManager/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CManager" in line 179.".
 
 ### <a name="comm-misc-cmanagermos-expert"></a>CManagerMOS · Expert
 
