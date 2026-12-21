@@ -532,6 +532,10 @@ GSGuiItaCat/Install_GSGuiItaCat, InstallerLG eb6cb8d. Both end alike with nothin
 
 GUIToolsV38_1/GUITools-Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-gui-guitoolsv38_1-pretend"></a>GUIToolsV38_1 · Pretend
+
+GUIToolsV38_1/GUITools-Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="gvp-a1200-scsi-ram-install-disk-update"></a>GVP A1200 SCSI-RAM Install Disk · Update
 
 Install-SCSI-RAM, InstallerLG dfc324e. Both end alike with nothing installed.
