@@ -510,7 +510,7 @@ Install, InstallerLG d108431. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-ppc-amigaos-novice"></a>InstallerLG.ppc-amigaos · Novice
 
-Install, InstallerLG 7373e1d. Both end alike with nothing installed.
+Install, InstallerLG e25a985. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-ppc-amigaos-average"></a>InstallerLG.ppc-amigaos · Average
 
