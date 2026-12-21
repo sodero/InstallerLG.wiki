@@ -1192,6 +1192,10 @@ PCH581/Opus_Patch580-581, InstallerLG d20775f. Both end alike with nothing insta
 
 PCH581/Opus_Patch580-581, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 127.". The rig cancelled the request for volume "DOpus5" in both runs.
 
+### <a name="util-dopus-dopuspatch8081c-update"></a>DOpusPatch8081C · Update
+
+PCH581/Opus_Patch580-581, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 127.". The rig cancelled the request for volume "DOpus5" in both runs.
+
 ### <a name="util-dopus-dopuspatch8182c-novice"></a>DOpusPatch8182C · Novice
 
 PCH582/Opus_Patch581-582, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 131.".
