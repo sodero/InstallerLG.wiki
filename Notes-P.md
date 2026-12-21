@@ -20,6 +20,10 @@ P96Speed_1.2pl/Instalacja, InstallerLG 91b22c0. The script copies into System:Lo
 
 P96Speed/InstallP96Speed, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="misc-emu-p96_svd_14-update"></a>P96_SVD_14 · Update
+
+Install_P96_SVD, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="game-demo-pbdemoup01-novice"></a>PBDemoUp01 · Novice
 
 PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 0812e2e. Both end alike with nothing installed.
