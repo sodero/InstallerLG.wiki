@@ -534,7 +534,7 @@ Lupa-1.1.13/Install, InstallerLG d108431. The differences are the ones of the Av
 
 ### <a name="util-cdity-lupa-update"></a>Lupa · Update
 
-Lupa-1.1.13/Install, InstallerLG 63f3e10. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:WBStartup/Lupa.vol/Rig-D8B614A7.idx (content 1236 -> 1340 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.sdx (content 27720 -> 27896 bytes); changed System:WBStartup/Lupa.vol/System-0031986A.idx (content 42068 -> 42068 bytes); changed System:WBStartup/Lupa.vol/Work-AE3498C8.idx (content 104668 -> 104668 bytes).
+Lupa-1.1.13/Install, InstallerLG 63f3e10. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:WBStartup/Lupa.vol/Rig-D8B614A7.idx (content 1236 -> 1340 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.sdx (content 27720 -> 27896 bytes); changed System:WBStartup/Lupa.vol/System-0031986A.idx (content 42068 -> 42068 bytes); changed System:WBStartup/Lupa.vol/Work-AE3498C8.idx (content 104668 -> 104668 bytes). Cause, as at Novice: the script runs the Lupa program it installs ("Lupa QUIT"), and Lupa writes an index of every mounted volume into Lupa.vol; the rig's own Rig volume holds different files in the two runs, and the other indexes differ in content only. Counted as PASS: files written by a program the script runs (the user's decision, 2026-12-09).
 
 ### <a name="util-cdity-lupa-pretend"></a>Lupa · Pretend
 
