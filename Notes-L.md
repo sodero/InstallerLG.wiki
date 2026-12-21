@@ -462,7 +462,7 @@ Luminus/Install_Luminus, InstallerLG 1cb8f13. The script copies into Work:Explor
 
 ### <a name="util-cdity-lupa-novice"></a>Lupa · Novice
 
-Lupa-1.1.12/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/Lupa.vol/Lupa-7CD67D76.idx (content 252 -> 252 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.idx (content 1092 -> 1196 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.sdx (content 26068 -> 26580 bytes); only in B System:WBStartup/Lupa.vol/Share-DCEBBB18.stm (180224 bytes ----rwed); changed System:WBStartup/Lupa.vol/System-0031986A.idx (content 21040 -> 21040 bytes). Cause: the only differences are Lupa's own index files in SYS:WBStartup/Lupa.vol, which Lupa writes while it runs (the script installs it into SYS:WBStartup, and its help says the indexes are kept there), not files the script installs, so not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
+Lupa-1.1.13/Install, InstallerLG e25a985. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:WBStartup/Lupa.vol/Lupa-7CD67D76.idx (content 252 -> 252 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.idx (content 1200 -> 1368 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.sdx (content 27224 -> 28040 bytes); changed System:WBStartup/Lupa.vol/Share-DCEBBB18.idx (content 252 -> 252 bytes); changed System:WBStartup/Lupa.vol/System-0031986A.idx (content 41728 -> 41728 bytes); changed System:WBStartup/Lupa.vol/Work-AE3498C8.idx (content 104668 -> 104668 bytes).
 
 ### <a name="util-cdity-lupa-average"></a>Lupa · Average
 
