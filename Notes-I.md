@@ -108,6 +108,10 @@ ICFDesert_Greek/Install_Translation, InstallerLG d108431. Both end alike with no
 
 ICFDesert_Greek/Install_Translation, InstallerLG 1cb8f13. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-patch-icfdesert_greek-update"></a>ICFDesert_Greek · Update
+
+ICFDesert_Greek/Install_Translation, InstallerLG 9bb0b8a. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-patch-icfdesert_fix-novice"></a>ICFDesert_fix · Novice
 
 ICFDesert_fix/Install_Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.
