@@ -3454,6 +3454,10 @@ cdxSizer/Install_cdxSizer, InstallerLG ce697ad. Commodore's Installer ran the sc
 
 CygnusEd_Pro_5-Update2/Update_CygnusEd, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing changed): at Novice the script's (askdir) for the drawer of the already installed program takes its default, finds no program there and asks again in an endless (while) loop, its (message) saying so not being shown at Novice; Commodore's shows "Working on installation...", InstallerLG's welcome page stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="driver-video-cgxmode-frcat-update"></a>cgxmode-frcat · Update
+
+Installation, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="driver-video-cgxv42_r1-novice"></a>cgxv42_r1 · Novice
 
 Both stop at the same point with nothing installed. The update asks for the CyberGraphX V4 CD with (askdisk), which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press (Skip would go past a request 43.3 has no way past). Both wait there until the run times out (100 s).
