@@ -2412,6 +2412,10 @@ elCID/Install_elCID, InstallerLG d20775f. The one difference: only in B Work:elC
 
 elCID/Install_elCID, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-misc-elcid22-pretend"></a>elCID22 · Pretend
+
+elCID/Install_elCID, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="dev-gui-emperor-update"></a>emperor · Update
 
 Emperor/Emperor.install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Emperor.info" in line 286.".
