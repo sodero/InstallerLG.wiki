@@ -756,6 +756,10 @@ LionKingAGA/Lion King Install, InstallerLG 9bb0b8a. Both end alike with nothing 
 
 Headquarters/Install, InstallerLG f42facb. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "AffilNames" in line 23.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Explore/gadutil.library (13420 bytes ----rwed); only in B System:Explore/powerpacker.library (5864 bytes ----rwed); only in B System:Explore/reqtools.library (45384 bytes ----rwed); only in B System:Explore/spobjects (dir ----rwed); only in B System:Explore/spobjects/8SVX.spobject (6432 bytes ----rwed); only in B System:Explore/spobjects/JAM.spobject (6840 bytes ----rwed); only in B System:Explore/spobjects/MED.spobject (3428 bytes ----rwed); only in B System:Explore/spobjects/SoundDT.spobject (4752 bytes ----rwed); only in B System:Explore/spobjects/SPO.spobject (5840 bytes ----rwed); only in B System:Explore/spobjects/ST.spobject (9568 bytes ----rwed); and 1152 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="game-misc-headquarters-pretend"></a>Headquarters · Pretend
+
+Headquarters/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="text-hyper-heddley11-update"></a>Heddley11 · Update
 
 Heddley/Install-Heddley, InstallerLG eb6cb8d. Both end alike with nothing installed.
