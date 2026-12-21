@@ -1808,7 +1808,7 @@ StarAm Plan/Installieren, InstallerLG 94b9733. Both end alike with nothing insta
 
 ### <a name="comm-mail-stargate2_2-explorative"></a>StarGate2_2 · Explorative
 
-StarGate/install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/base64.elf (37786 bytes ----rwed).
+StarGate/install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/base64.elf (37786 bytes ----rwed). Cause: the script copies each file of its C drawer to C: with (copylib) (a (foreach) at line 292); base64.elf is an ELF program with no version string, and C: has none of that name yet. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
 ### <a name="util-wb-startmenu-novice"></a>StartMenu · Novice
 
