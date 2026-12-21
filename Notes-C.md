@@ -3394,6 +3394,10 @@ cdt/Install, InstallerLG d20775f. Both end alike and leave the same results. Com
 
 cdt/Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "c.datatype.rev" in line 146.". The rig cancelled the request for volume "AutoDocs" in both runs.
 
+### <a name="util-dtype-cdt_39-15-update"></a>cdt_39.15 · Update
+
+cdt/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "c.datatype.rev" in line 146.". The rig cancelled the request for volume "AutoDocs" in both runs.
+
 ### <a name="comm-tcp-cdxnetl_1b9-novice"></a>cdxNetL_1b9 · Novice
 
 cdxNetL_1b9/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
