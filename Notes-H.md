@@ -180,6 +180,10 @@ HSMathLibs_040/HSML-Installer, InstallerLG dfc324e. Commodore's Installer 44.10 
 
 HSMathLibs_060/HSML-Installer, InstallerLG dfc324e. Commodore's Installer 44.10 finishes (rc 0); InstallerLG ends with Amiga rc 20.
 
+### <a name="util-libs-hsmathlibs_881-update"></a>HSMathLibs_881 · Update
+
+HSMathLibs_881/HSML-Installer, InstallerLG dfc324e. Commodore's Installer 44.10 finishes (rc 0); InstallerLG ends with Amiga rc 20.
+
 ### <a name="text-hyper-html-heaven-average"></a>HTML-Heaven · Average
 
 HTML-Heaven/Install, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
