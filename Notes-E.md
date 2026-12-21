@@ -1528,6 +1528,10 @@ Install-EPSON, InstallerLG ce697ad. The only differences are icons for a (copyfi
 
 Install-EPSON, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="epson-es-600c-install-pretend"></a>Epson ES-600C Install · Pretend
+
+Install-EPSON, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for volume "EPSONINSTALL" in Commodore's run.
+
 ### <a name="misc-math-eqed-novice"></a>EqEd · Novice
 
 EqEd/Install EqEd, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Utopia-Regular" in line 139.".
