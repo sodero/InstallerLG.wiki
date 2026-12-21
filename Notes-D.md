@@ -1728,6 +1728,10 @@ Decode_Intui/InstallerScript, InstallerLG d20775f. Both end alike with nothing i
 
 Decode_Intui/InstallerScript, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Decode.intui" in line 74.". The rig cancelled the request for volume "UMS" in both runs.
 
+### <a name="util-dtype-deep43-1-update"></a>Deep43.1 · Update
+
+Deep/Install-Deep, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-wb-deficons44-novice"></a>DefIcons44 · Novice
 
 DefIcons44/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
