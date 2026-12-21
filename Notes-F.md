@@ -2916,6 +2916,10 @@ FreeDBMOS/Install, InstallerLG ce697ad. Both end alike and leave the same result
 
 FreeDBMOS/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NList.mcc" in line 235.". The rig cancelled the request for volume "MOSSYS" in both runs.
 
+### <a name="comm-tcp-freedb-update"></a>freedb · Update
+
+FreeDB/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="dev-e-frumsplugs11-novice"></a>frumSPlugs11 · Novice
 
 frumSPlugs/Install frumSPlugs, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "EModules:Plugins" in line 45.".
