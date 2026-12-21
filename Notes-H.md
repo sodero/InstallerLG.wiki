@@ -1888,6 +1888,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 HTML-TEXT/Installv1.8, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="text-misc-html-text-pretend"></a>html-text · Pretend
+
+HTML-TEXT/Installv1.8, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-gui-html_gadget-update"></a>html_gadget · Update
 
 html_gadget/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
