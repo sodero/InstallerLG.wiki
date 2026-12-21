@@ -728,6 +728,10 @@ ImEngV3.41p2/Install_Part_2, InstallerLG 4f89436. Both end alike with nothing in
 
 Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="image-studio-v2-0-0-pretend"></a>Image Studio v2.0.0 · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-conv-image2pdf_ak-update"></a>Image2PDF_AK · Update
 
 Image2PDF/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
