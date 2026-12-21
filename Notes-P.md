@@ -328,6 +328,10 @@ PP71B_68020/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 PP71B_68020/Install, InstallerLG 7128ffa. Both end alike with nothing installed.
 
+### <a name="gfx-ppaint-pp71b_68020-explorative"></a>PP71B_68020 · Explorative
+
+PP71B_68020/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="gfx-ppaint-pp71b_680x0_in-novice"></a>PP71B_680x0_in · Novice
 
 Install, InstallerLG 994aa38. Both end alike with nothing installed.
