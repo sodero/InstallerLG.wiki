@@ -1716,6 +1716,10 @@ Install-Exchange, InstallerLG 83efb91. Both end alike with nothing installed. Co
 
 ExeDT402/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-dtype-exedt402-pretend"></a>ExeDT402 · Pretend
+
+ExeDT402/Install, InstallerLG 83efb91. Both end alike with nothing installed.
+
 ### <a name="util-dtype-exedatatypeitacat-update"></a>ExeDataTypeItaCat · Update
 
 ExeDataTypeItaCat/Install_ExeDataTypeItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
