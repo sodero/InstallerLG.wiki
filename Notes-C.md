@@ -1668,6 +1668,10 @@ Cocolino-Install, InstallerLG ce697ad. The only differences are icons for a (cop
 
 Cocolino-Install, InstallerLG 145bf72. Both end alike with nothing installed.
 
+### <a name="cocolino-ps-2-mouse-interface-v1-3c-pretend"></a>Cocolino PS-2 Mouse Interface v1.3c · Pretend
+
+Cocolino-Install, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="codecraft-v1-15-novice"></a>Codecraft v1.15 · Novice
 
 Install, InstallerLG e0927c1. Both end alike with nothing installed.
