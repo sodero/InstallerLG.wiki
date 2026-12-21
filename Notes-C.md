@@ -3622,6 +3622,10 @@ CNMP/install_cnmp, InstallerLG ce697ad. Both end alike and leave the same result
 
 CNMP/install_cnmp, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "cnmp.o" in line 31.". The rig cancelled the request for volume "lib" in both runs.
 
+### <a name="util-libs-codesets-6-22-update"></a>codesets-6.22 · Update
+
+codesets/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-gui-colorfield-novice"></a>colorfield · Novice
 
 ColorField/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
