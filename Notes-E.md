@@ -28,6 +28,10 @@ ElMeterItaCat/Install_ElMeterItaCat, InstallerLG 94b9733. Both end alike with no
 
 E2140MP_060102/English, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-e2140mp_060102-update"></a>E2140MP_060102 · Update
+
+E2140MP_060102/English, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-patch-e2140_english_020401-novice"></a>E2140_English_020401 · Novice
 
 E2140_English_020401/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
