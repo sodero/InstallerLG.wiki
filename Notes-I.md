@@ -324,6 +324,10 @@ iconian/install, InstallerLG 1cb8f13. The only differences are icons for a (copy
 
 iconian/install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="mus-edit-id3taglibguiitacat-update"></a>Id3tagLibGUIItaCat · Update
+
+Id3tagLibGUIItaCat/Install_Id3tagLibGUIItaCat, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-idb-novice"></a>IdB · Novice
 
 idb/Install-IdB, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "lockcolors.guide" in line 164.".
