@@ -934,6 +934,10 @@ Picasso96Install/InstallPicasso96, InstallerLG dfc324e. Both end alike with noth
 
 InstallPicasso96, InstallerLG dfc324e. Both Installers run the whole script and leave the same results (75 changes each). Its last page says the install is complete and that the Amiga must be reset to activate the software; both reset the Amiga there, so the rig marks both runs as reset (Rig:run not run twice). PASS under the rule that both stop at the same point (the user, 2026-12-13) (issue #119).
 
+### <a name="picasso96-install-v1-33-expert"></a>Picasso96 Install v1.33 · Expert
+
+InstallPicasso96, InstallerLG dfc324e. Both run the whole script; the only differences: only in B Work:Picasso96/PicassoModeTNG/PicassoModeTNG (53592 bytes) and its .info (694 bytes). PicassoModeTNG has no version string and both Installers read version 0 for it (checked on slot 20); 44.10's (copylib) skips a source of version 0 even when nothing is at the destination, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing"). The script's last page says the install is complete and that the Amiga must be reset; both reset it there (Rig:run not run twice): both stop at the same point (the user, 2026-12-13) (issue #119).
+
 ### <a name="driver-video-picasso96_1-25-novice"></a>Picasso96_1.25 · Novice
 
 Picasso96Install/InstallPicasso96, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
