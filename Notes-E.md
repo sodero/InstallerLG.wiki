@@ -912,6 +912,10 @@ Emperor.install, InstallerLG 0092bb1. Both end alike with nothing installed. Com
 
 Emperor.install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="dev-c-emperor-pretend"></a>Emperor · Pretend
+
+Emperor.install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-gui-emperor_v4-3-novice"></a>Emperor_v4.3 · Novice
 
 Emperor.install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
