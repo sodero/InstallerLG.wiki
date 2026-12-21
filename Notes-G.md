@@ -8,6 +8,10 @@ install, InstallerLG e25a985. Commodore's Installer ran the script with line 4: 
 
 install, InstallerLG b69c34a. Commodore's Installer ran the script with line 4: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="text-edit-g3ed-0-2-93-update"></a>G3Ed-0.2.93 · Update
+
+install, InstallerLG 63f3e10. Commodore's Installer ran the script with line 4: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="text-edit-g3ed-0-2-93-pretend"></a>G3Ed-0.2.93 · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
