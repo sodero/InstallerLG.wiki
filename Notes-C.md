@@ -3704,6 +3704,10 @@ ConfScan/Install-ConfScan, InstallerLG d20775f. Both end alike with nothing inst
 
 ConfScan/Install-ConfScan, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Commands/BBSCmd" in line 240.". The rig cancelled the request for volume "BBS" in both runs.
 
+### <a name="misc-math-convertor-update"></a>convertor · Update
+
+Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="misc-emu-cp4_update-novice"></a>cp4_update · Novice
 
 cp4_update/Uninstall, InstallerLG 2e47acd. Both end alike with nothing installed.
