@@ -1600,6 +1600,10 @@ EuraConfig/Update, InstallerLG 83efb91. Both end alike with nothing installed.
 
 EuraConfig/Update, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-misc-euraconfigu23-pretend"></a>EuraConfigU23 · Pretend
+
+EuraConfig/Update, InstallerLG 83efb91. Both end alike with nothing installed.
+
 ### <a name="util-misc-euraconfigupd-update"></a>EuraConfigUpd · Update
 
 EuraConfig/Update, InstallerLG 94b9733. Both end alike with nothing installed.
