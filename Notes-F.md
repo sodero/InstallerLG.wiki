@@ -2844,6 +2844,10 @@ fback-dist/Install_Fback, InstallerLG ce697ad. Commodore's Installer ran the scr
 
 fback-dist/Install_Fback, InstallerLG dfc324e. Commodore's Installer ran the script with line 12: (set @user-level 0) -> (user 0); line 25: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="disk-bakup-fback-pretend"></a>fback · Pretend
+
+fback-dist/Install_Fback, InstallerLG dfc324e. Commodore's Installer ran the script with line 12: (set @user-level 0) -> (user 0); line 25: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="disk-cache-fda-upd-update"></a>fda-upd · Update
 
 FDA_update/Install_FDA-upd, InstallerLG dfc324e. Both end alike with nothing installed.
