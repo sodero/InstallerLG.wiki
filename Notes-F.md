@@ -3384,6 +3384,10 @@ frumSPlugs/Install frumSPlugs, InstallerLG ce697ad. The only differences are ico
 
 frumSPlugs/Install frumSPlugs, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "EModules:Plugins" in line 45.". The rig cancelled the request for volume "EModules" in both runs.
 
+### <a name="dev-e-frumsplugs11-pretend"></a>frumSPlugs11 · Pretend
+
+frumSPlugs/Install frumSPlugs, InstallerLG dfc324e. Both end alike with nothing installed. The rig cancelled the request for volume "EModules" in Commodore's run.
+
 ### <a name="comm-misc-fserv139c_pl2-explorative"></a>fserv139c_pl2 · Explorative
 
 FServ/Install-FServ, InstallerLG ce697ad. Both end alike with nothing installed.
