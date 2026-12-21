@@ -1172,6 +1172,10 @@ Install-DOSPrefs, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DOpus/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-dopus-dopus416jrbin-pretend"></a>DOpus416JRbin · Pretend
+
+DOpus/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dopus-dopus511ita-novice"></a>DOpus511Ita · Novice
 
 DOpus511ita/Installer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
