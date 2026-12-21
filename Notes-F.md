@@ -2004,6 +2004,10 @@ Install-Player, InstallerLG d20775f. The only differences are icons for a (copyf
 
 Install-Player, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="fontdesigner-v2-28-update"></a>FontDesigner v2.28 · Update
+
+Install-FontDesigner, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="forge-texture-designer-v1-0-update"></a>Forge - Texture Designer v1.0 · Update
 
 Install_Forge, InstallerLG 63f3e10. Both end alike with nothing installed.
