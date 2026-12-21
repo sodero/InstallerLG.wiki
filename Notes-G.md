@@ -270,7 +270,7 @@ Part 2 of 4, Install/MUI/Install-MUI: PASS. Install/MUI/Install-MUI, InstallerLG
 
 Part 3 of 4, Install/Picasso96/InstallPicasso96: PASS. Install/Picasso96/InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
 
-Part 4 of 4, Install/RTGmaster/Install_Rtgmaster: PASS. Both end alike and leave the same results.
+Part 4 of 4, Install/RTGmaster/Install_Rtgmaster: PASS. Install/RTGmaster/Install_Rtgmaster, InstallerLG dfc324e. Both end alike with nothing installed.
 
 ### <a name="text-dtp-gs510-install-novice"></a>GS510-Install · Novice
 
