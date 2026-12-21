@@ -1388,6 +1388,10 @@ opus56nl/Installeer, InstallerLG ce697ad. Both end alike with nothing installed.
 
 opus56nl/Installeer, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-dopus56nl-pretend"></a>DOpus56NL · Pretend
+
+opus56nl/Installeer, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dopus-dopus56norsk-novice"></a>DOpus56Norsk · Novice
 
 opus56norsk/Install Norsk, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
