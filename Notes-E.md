@@ -1452,6 +1452,10 @@ Envoy_FR/Install_Catalog, InstallerLG ce697ad. The script copies into System:Loc
 
 Envoy_FR/Install_Catalog, InstallerLG 94b9733. The script copies into System:Locale/Catalogs/français, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "envoyprefs.catalog" in line 39.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/français (dir ----rwed); only in B System:Locale/Catalogs/français/sys (dir ----rwed); only in B System:Locale/Catalogs/français/sys/envoyprefs.catalog (9640 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-net-envoy_fr-pretend"></a>Envoy_FR · Pretend
+
+Envoy_FR/Install_Catalog, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="misc-misc-epiclexikonpa-novice"></a>EpicLexikonPa · Novice
 
 lexikon/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
