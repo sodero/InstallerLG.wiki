@@ -1944,6 +1944,10 @@ Flink Install/Install, InstallerLG 63f3e10. Both end alike with nothing installe
 
 Flink Install/Install, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-blank-flowers-update"></a>Flowers · Update
+
+FlowerScreenSaver/Instalador, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="game-patch-flyinhighpatch-novice"></a>FlyinHighPatch · Novice
 
 Flyin'High-Patch/Install Patch, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's message "No installation of Flyin'High was found in the selected directory.", shown again after each Proceed. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-103207-pkg-commodore and 20261210-103350-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
