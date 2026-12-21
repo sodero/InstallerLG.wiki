@@ -3360,6 +3360,10 @@ CBMConvert/Install, InstallerLG 94b9733. Both end alike with nothing installed. 
 
 cd2guide/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-misc-cd2guidev0-3-pretend"></a>cd2guidev0.3 · Pretend
+
+cd2guide/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dopus-cdda_mpeg_op5-novice"></a>cdda_mpeg_op5 · Novice
 
 cdda_mpeg_op5/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
