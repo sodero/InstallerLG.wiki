@@ -1108,6 +1108,10 @@ Install, InstallerLG b69c34a. Both end alike with nothing installed.
 
 Install, InstallerLG 1770b9a. Both end alike with nothing installed.
 
+### <a name="archives-arosworld-org-share-utility-workbench-installerlg-x86_64-aros-v11-average"></a>installerlg.x86_64-aros-v11 · Average
+
+Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="archives-arosworld-org-share-utility-workbench-installerlg-x86_64-aros-v11-update"></a>installerlg.x86_64-aros-v11 · Update
 
 Install, InstallerLG 63f3e10. Both end alike with nothing installed.
