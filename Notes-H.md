@@ -80,6 +80,10 @@ HFMounter2_2/Install_HFM, InstallerLG d130bf7. Commodore's Installer 44.10 stops
 
 HFMounter2_2/Install_HFM, InstallerLG 1ba562e. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Explore/.info; Work:.info; Work:Explore Dir/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Explore.info (2811 bytes ----rwed); only in A System:Explore/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed); only in B Work:Explore Dir.info (2811 bytes ----rwed); only in A Work:Explore Dir/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="disk-misc-hfm2_2-update"></a>HFM2_2 · Update
+
+HFMounter2_2/Install_HFM, InstallerLG dfc324e. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C.info (2811 bytes ----rwed); only in B System:Locale/Help/deutsch (dir ----rwed); only in B System:Locale/Help/deutsch/HFM.guide (16654 bytes ----rwed); only in B System:Locale/Help/deutsch/HFM.guide.info (1658 bytes ----rwed); changed System:S/user-startup (content 896 -> 945 bytes); only in B assign FMS: System:. Commodore's log ends with "COPYFILES: Couldn't copy file "HFM.guide" in line 391.".
+
 ### <a name="game-wb-hit1_0-novice"></a>HIT1_0 · Novice
 
 HangInThere!/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Games:HangInThere!" in line 19.".
