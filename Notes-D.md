@@ -816,6 +816,10 @@ Install Diavolo, InstallerLG 94b9733. Both end alike with nothing installed. The
 
 Install Diavolo, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:Diavolo/catalogs" in line 608.".
 
+### <a name="diavolo-backup-pro-v3-4-pretend"></a>Diavolo Backup Pro v3.4 · Pretend
+
+Install Diavolo, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for a volume in Commodore's run.
+
 ### <a name="diavolo-backup-v1-10-update"></a>Diavolo Backup v1.10 · Update
 
 Install Diavolo, InstallerLG 94b9733. Both end alike with nothing installed.
