@@ -4,6 +4,10 @@ Notes for the [F](F) table.
 
 F-Base_2.40/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="biz-dbase-f-basev2_40-pretend"></a>F-BaseV2_40 · Pretend
+
+F-Base_2.40/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="util-wb-f-benchv1_0-update"></a>F-BenchV1_0 · Update
 
 F-Bench/Install_English, InstallerLG 94b9733. Both end alike with nothing installed.
