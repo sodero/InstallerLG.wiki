@@ -372,6 +372,10 @@ AIFF_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 APNG_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_apng-pretend"></a>HWP_APNG · Pretend
+
+APNG_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_avcodec-update"></a>HWP_AVCodec · Update
 
 AVCodec/Install, InstallerLG dfc324e. Both end alike with nothing installed.
