@@ -1404,6 +1404,10 @@ Executive_V2.10/Install, InstallerLG 45635d4. Both finish (rc 0) but leave diffe
 
 ExgExe/Install ExgExe, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 162.".
 
+### <a name="util-cli-exgexe12-update"></a>ExgExe12 · Update
+
+ExgExe/Install ExgExe, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-sys-extrainfo-novice"></a>ExtraInfo · Novice
 
 ExtraInfo/ExtraInfo.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 28: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
