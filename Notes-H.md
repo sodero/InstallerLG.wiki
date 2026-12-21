@@ -1544,6 +1544,10 @@ update, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 hboot/HBootv2_Public/Install_HBoot, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="util-boot-hboot201-pretend"></a>hboot201 · Pretend
+
+hboot/HBootv2_Public/Install_HBoot, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="mus-misc-hdfrequency-novice"></a>hdfrequency · Novice
 
 HD_Freq/Install_HDFrequency, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "HD_Frequency:HDFrequency_68000" in line 141.".
