@@ -704,6 +704,10 @@ gedinstaller/Install, InstallerLG ce697ad. Both end alike with nothing installed
 
 gedinstaller/Install, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-edit-gedinstaller-pretend"></a>GedInstaller · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="game-demo-geneticspecies_demo3-update"></a>GeneticSpecies_Demo3 · Update
 
 GeneticSpecies/Picasso96Install/InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
