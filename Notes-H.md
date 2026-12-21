@@ -1088,6 +1088,10 @@ Install, InstallerLG d108431. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG 1cb8f13. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/checkExe (3796 bytes ----rwed); only in B System:C/checkPic (79392 bytes ----rwed); only in B System:C/dmsdescript (16156 bytes ----rwed); only in B System:C/MP3info (15504 bytes ----rwed). Commodore's log ends with "Run Program: "InstallCommand BN=HardEditor A="Work:Explore Dir/harded $PO P" SC=5 Kommentar="Online Konfig-Editor fuer den HardChecker" SB B T=2 G=SYSOP"". The rig cancelled the request for volume "prometheus" in both runs. InstallerLG 1cb8f13. Only in B System:C/checkExe, checkPic, dmsdescript and MP3info: the seeded Expert default (511) selects all nine tools for C: in both runs, and each is a (copylib) into c:. MP3info, checkPic and checkExe have no version string and dmsdescript's ("$VER: DMSDescript v1.1 ...") gives no number where the Installer looks for one, so Commodore's Installer 44.10 skips the four without a log line; C: has none of them, and InstallerLG installs them, by the user's decision on issue #171 ("Copy versionless when destination is missing", PR #176). The other levels ran before #176. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's #171 decision, as Backbone_Full at Update (_lg_fix_'s review, 2026-12-20).
 
+### <a name="comm-bbs-hardchecker1_8-update"></a>hardchecker1_8 · Update
+
+Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 107.". The rig cancelled the request for volume "prometheus" in both runs.
+
 ### <a name="comm-bbs-hardchecker-novice"></a>hardchecker · Novice
 
 update, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 40.".
