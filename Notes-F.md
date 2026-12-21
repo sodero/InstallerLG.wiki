@@ -2432,6 +2432,10 @@ FramsticksInstall/Install, InstallerLG dfc324e. Both end alike with nothing inst
 
 FreeDBItaCat/Install_FreeDBItaCat, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="comm-tcp-freedbitacat-pretend"></a>FreeDBItaCat · Pretend
+
+FreeDBItaCat/Install_FreeDBItaCat, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="game-demo-freespacedemo-novice"></a>FreeSpaceDemo · Novice
 
 Both Installers stop at the same point with the same changes: the package's C/hUnpack crashes while unpacking effects/nebula01.neb (Software Failure, error 8000000B, the line-F trap: a floating-point instruction, and the rig's A1200 has no FPU), and the run times out. Both stop at the same point: PASS (the user, 2026-12-10). InstallerLG's run was taken from its first try; the rig's retry never booted.
