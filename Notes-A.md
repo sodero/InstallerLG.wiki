@@ -6946,6 +6946,10 @@ artconvert1.6pl/Install, InstallerLG ce697ad. Both end alike with nothing instal
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
 
+### <a name="gfx-arteff-arteffect4demo-pretend"></a>ArtEffect4Demo · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="gfx-conv-artpro1-20-update"></a>ArtPRO1.20 · Update
 
 ArtPRO_Install/Install, InstallerLG ce697ad. Both end alike with nothing installed.
