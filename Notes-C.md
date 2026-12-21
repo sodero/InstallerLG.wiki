@@ -3306,6 +3306,20 @@ Part 4 of 5, capus2/WhatView/Executables/Install-WhatView: PASS. Both end alike 
 
 Part 5 of 5, capus2/ZiqBoom!/Executables/Install-ZiqBoom!: PASS. Both end alike and leave the same results.
 
+### <a name="dev-e-capus2-pretend"></a>capus2 · Pretend
+
+This package has several install scripts and none is the main one: each of its 5 scripts runs on its own (the user, 2026-12-12): capus2/3DView/Executables/Install-3DView, capus2/ClickCx/Executables/Install-ClickCx, capus2/CxXref/Executables/Install-CxXref, capus2/WhatView/Executables/Install-WhatView, capus2/ZiqBoom!/Executables/Install-ZiqBoom!. The cell is PASS only when every one is PASS.
+
+Part 1 of 5, capus2/3DView/Executables/Install-3DView: PASS. Both end alike and leave the same results.
+
+Part 2 of 5, capus2/ClickCx/Executables/Install-ClickCx: PASS. Both end alike and leave the same results.
+
+Part 3 of 5, capus2/CxXref/Executables/Install-CxXref: PASS. Both end alike and leave the same results.
+
+Part 4 of 5, capus2/WhatView/Executables/Install-WhatView: PASS. Both end alike and leave the same results.
+
+Part 5 of 5, capus2/ZiqBoom!/Executables/Install-ZiqBoom!: PASS. Both end alike and leave the same results.
+
 ### <a name="cardtable-update"></a>cardtable · Update
 
 Install-CardTable, InstallerLG 94b9733. Both end alike with nothing installed.
