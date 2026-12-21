@@ -368,6 +368,10 @@ FLICAnim_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing instal
 
 GLGalore/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_glgalore-pretend"></a>HWP_GLGalore · Pretend
+
+GLGalore/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_httpstreamer-update"></a>HWP_HTTPStreamer · Update
 
 HTTPStreamer/Install, InstallerLG dfc324e. Both end alike with nothing installed.
