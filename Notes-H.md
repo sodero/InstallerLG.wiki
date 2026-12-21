@@ -1284,6 +1284,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:HPAsm/examples/MagicDemo.cod.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:HPAsm/HPAsm.info (content 1370 -> 1366 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Prefs/Env-Archive/HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="misc-emu-hpasm3-10e-update"></a>hpasm3.10e · Update
+
+HPAsm3.10e/InstallHPAsm, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="text-hyper-hsc-source-novice"></a>hsc-source · Novice
 
 hsc/hsc-Tschak, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
