@@ -3876,6 +3876,10 @@ ConfScan/Install-ConfScan, InstallerLG 94b9733. Both end alike with nothing inst
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="misc-math-convertor-pretend"></a>convertor · Pretend
+
+Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="misc-emu-cp4_update-novice"></a>cp4_update · Novice
 
 cp4_update/Uninstall, InstallerLG 2e47acd. Both end alike with nothing installed.
