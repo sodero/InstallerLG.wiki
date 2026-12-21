@@ -72,6 +72,10 @@ Cookie/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 Install-GBDK-2.1, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-cross-gbdk-2-1-pretend"></a>GBDK-2.1 · Pretend
+
+Install-GBDK-2.1, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-blank-gblvshuf-novice"></a>GBLvshuf · Novice
 
 LivingShuffle/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
