@@ -3116,6 +3116,10 @@ CannonFodder_NM/InstallScript, InstallerLG ce697ad. The only differences are ico
 
 CannonFodder_NM/InstallScript, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="util-cdity-capshift_1-00-update"></a>capshift_1.00 · Update
+
+CapShift/Install/English, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="dev-e-capus2-novice"></a>capus2 · Novice
 
 This package has several install scripts and none is the main one: each of its 5 scripts runs on its own (the user, 2026-12-12): capus2/3DView/Executables/Install-3DView, capus2/ClickCx/Executables/Install-ClickCx, capus2/CxXref/Executables/Install-CxXref, capus2/WhatView/Executables/Install-WhatView, capus2/ZiqBoom!/Executables/Install-ZiqBoom!. The cell is PASS only when every one is PASS.
