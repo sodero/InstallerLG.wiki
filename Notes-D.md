@@ -1644,6 +1644,10 @@ de-archiveur13/Install.script, InstallerLG 94b9733. Both end alike with nothing 
 
 de-archiveur14/Install.script, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-pack-dearchiveur1_0-update"></a>DeArchiveur1_0 · Update
+
+De-Archiveur1.0/Install.script, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-debug-debuglib-1-0-novice"></a>DebugLib-1.0 · Novice
 
 Install DebugLib, InstallerLG d4ad6bc. Both end alike and leave the same results.
