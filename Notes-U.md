@@ -488,6 +488,10 @@ UltraCombo/Install-clib4, InstallerLG b69c34a. Both finish (rc 0) but leave diff
 
 UltraCombo/Install-clib4, InstallerLG b69c34a. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Libs/clib4.library (1462432 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="os4depot-net-share-game-fighting-ultracombo-update"></a>ultracombo · Update
+
+UltraCombo/Install-clib4, InstallerLG 63f3e10. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Libs/clib4.library (1462432 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="os4depot-net-share-game-fighting-ultracombo-pretend"></a>ultracombo · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
