@@ -2016,6 +2016,10 @@ Install-Player, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 Install-FontDesigner, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="forge-texture-designer-update"></a>Forge - Texture Designer · Update
+
+Install_Forge, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="forge-texture-designer-v1-0-update"></a>Forge - Texture Designer v1.0 · Update
 
 Install_Forge, InstallerLG 63f3e10. Both end alike with nothing installed.
