@@ -1640,6 +1640,10 @@ FileConv/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 FileGizmo/Install_FileGizmo, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="util-app-filegizmo-pretend"></a>FileGizmo · Pretend
+
+FileGizmo/Install_FileGizmo, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-libs-fileiditacat-update"></a>FileIDItaCat · Update
 
 FileIDItaCat/Install_FileIDItaCat, InstallerLG 63f3e10. Both end alike with nothing installed.
