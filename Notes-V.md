@@ -712,6 +712,10 @@ vbcc_target_ppc-amigaos/Install, InstallerLG d20775f. Both end alike with nothin
 
 vbcc_target_ppc-amigaos/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-c-vbcc_target_ppc-amigaos-explorative"></a>vbcc_target_ppc-amigaos · Explorative
+
+vbcc_target_ppc-amigaos/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-c-vbcc_target_ppc-morphos-novice"></a>vbcc_target_ppc-morphos · Novice
 
 vbcc_target_ppc-morphos/Install, InstallerLG de3896e. Both end alike with nothing installed.
