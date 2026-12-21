@@ -56,6 +56,10 @@ E2140_English_020401/Install, InstallerLG 94b9733. Both end alike with nothing i
 
 EAGUI/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="dev-gui-eagui30-pretend"></a>EAGUI30 · Pretend
+
+EAGUI/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-edpatchdeu-novice"></a>EDPatchDeu · Novice
 
 EDPatchDiskDeu/Install_ElasticDreams, InstallerLG de3896e. Both end alike with nothing installed.
