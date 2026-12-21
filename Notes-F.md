@@ -1940,6 +1940,10 @@ HDInstall, InstallerLG 7373e1d. Both stop at the same request at 95%: the script
 
 HDInstall, InstallerLG ce697ad. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="final-writer-r4-1995-07-softwood-us-pretend"></a>Final Writer r4 (1995-07)(SoftWood)(US) · Pretend
+
+HDInstall, InstallerLG dfc324e. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="final-writer-r4-1995-08-softwood-gb-novice"></a>Final Writer r4 (1995-08)(SoftWood)(GB) · Novice
 
 HDInstall, InstallerLG 7373e1d. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
