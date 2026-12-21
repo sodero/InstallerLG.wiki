@@ -596,6 +596,10 @@ Identify/examples/InstallIfy, InstallerLG 0812e2e. Both end alike with nothing i
 
 IdentifyLib_FR/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-libs-identifylib_fr-pretend"></a>IdentifyLib_FR · Pretend
+
+IdentifyLib_FR/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-libs-identifylibraryitacat-update"></a>IdentifyLibraryItaCat · Update
 
 IdentifyLibraryItaCat/Install_IdentifyLibraryItaCat, InstallerLG 9bb0b8a. Both end alike with nothing installed.
