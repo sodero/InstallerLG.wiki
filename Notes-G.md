@@ -600,6 +600,10 @@ Gallery/Install, InstallerLG d20775f. The only differences are icons for a (copy
 
 Gallery/Install, InstallerLG dfc324e. The script copies into Work:Gallery/gfx, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "work:Gallery/gfx" in line 174.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Help/english/Gallery.guide (21400 bytes ----rwed); only in B Work:Gallery (dir ----rwed); only in B Work:Gallery.info (2811 bytes ----rwed); only in B Work:Gallery/Gallery (425624 bytes ----rwed); only in B Work:Gallery/Gallery.info (450 bytes ----rwed); only in B Work:Gallery/gfx (dir ----rwed); only in B Work:Gallery/gfx.info (2811 bytes ----rwed); only in B Work:Gallery/gfx/back.iff (81704 bytes ----rwed); only in B Work:Gallery/gfx/compare.iff (2904 bytes ----rwed); only in B Work:Gallery/gfx/Help.iff (2650 bytes ----rwed); and 29 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="gfx-misc-gallery-pretend"></a>Gallery · Pretend
+
+Gallery/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="gamesmith-novice"></a>GameSmith · Novice
 
 GDS_Install2.0+, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "GDS_System:lha" in line 20.".
