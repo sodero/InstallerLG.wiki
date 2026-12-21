@@ -3032,6 +3032,10 @@ mULTI-tOP/mULTI-tOP.install, InstallerLG ce697ad. Commodore's Installer ran the 
 
 mULTI-tOP/mULTI-tOP.install, InstallerLG dfc324e. Commodore's Installer ran the script with line 18: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "multi-top.040" in line 124.". The rig cancelled the request for volume "FAME" in both runs.
 
+### <a name="comm-bbs-fmt12-pretend"></a>fmt12 · Pretend
+
+mULTI-tOP/mULTI-tOP.install, InstallerLG dfc324e. Commodore's Installer ran the script with line 18: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. The rig cancelled the request for volume "FAME" in both runs.
+
 ### <a name="comm-bbs-fmt132-novice"></a>fmt132 · Novice
 
 mULTI-tOP/mULTI-tOP.install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 20: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
