@@ -140,6 +140,10 @@ GCBVideo/Install_GCBVideo, InstallerLG dfc324e. Both end alike with nothing inst
 
 GCC6.5.0b-Native/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-gcc-gcc6-5-0b-native-pretend"></a>GCC6.5.0b-Native · Pretend
+
+GCC6.5.0b-Native/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="comm-mail-gdmail_1-4-novice"></a>GDMail_1.4 · Novice
 
 gdmail/Install, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "UULib:Icons" in line 231.".
