@@ -1296,6 +1296,10 @@ EngClock86/Install_EngClock, InstallerLG ce697ad. The only differences are icons
 
 EngClock86/Install_EngClock, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-time-engclock86-pretend"></a>EngClock86 · Pretend
+
+EngClock86/Install_EngClock, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="enigma-ii-project-novice"></a>Enigma II Project · Novice
 
 enigmaii_project/enigmaii_install_script, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
