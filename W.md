@@ -93,7 +93,7 @@
 | Workbench v3.1 rev 40.42 (1996)(ESCOM)(M10) | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
 | World Construction Set v1.092 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
 | World Construction Set v1.1 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-W#world-construction-set-v1-1-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
-| World Construction Set v1.25 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
+| World Construction Set v1.25 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
 | World Construction Set v1.26 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | World Construction Set v2.04 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | World Construction Set v2.04 1996-04-10 Questar Productions Disk 1 of 7 HD | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-W#world-construction-set-v2-04-1996-04-10-questar-productions-disk-1-of-7-hd-novice)</sup><br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
