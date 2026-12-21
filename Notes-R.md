@@ -78,6 +78,10 @@ HardDisk_Install, InstallerLG ce697ad. The only differences are icons for a (cop
 
 HardDisk_Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:IMPORT/.info; Work:TOPICS/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B Work:IMPORT.info (2811 bytes ----rwed); only in A Work:IMPORT/.info (2811 bytes ----rwed); only in B Work:TOPICS.info (2811 bytes ----rwed); only in A Work:TOPICS/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="text-misc-rexpand-explorative"></a>RExpand · Explorative
+
+RExpand/Install_RExpand, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:.info (2811 bytes ----rwed); changed Work:Explore Dir/RExpand.info (content 1217 -> 1246 bytes); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/defs.h (2866 bytes ----rwed); only in B Work:Explore New/Sub/DMakeFile (359 bytes ----rwed); only in B Work:Explore New/Sub/main.c (7354 bytes ----rwed); only in B Work:Explore New/Sub/req.c (7729 bytes ----rwed); only in B Work:Explore New/Sub/rexx.c (10395 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't create directory "Work:Explore New/Sub" in line 166.".
+
 ### <a name="comm-fido-rfs275-novice"></a>RFS275 · Novice
 
 Install-RFH, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Can't open file "MAIL:rexx/RFH.REXX" in line 43.".
