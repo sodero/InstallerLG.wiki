@@ -7298,6 +7298,10 @@ aavd/install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Installation/Install_ABackup, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/ABackup/Catalogs/english/abackup.catalog" in line 288.".
 
+### <a name="disk-bakup-abackup-pretend"></a>abackup · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="game-board-abacus220-update"></a>abacus220 · Update
 
 Abacus/Abacus-Install, InstallerLG ce697ad. Both end alike with nothing installed.
