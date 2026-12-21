@@ -1812,6 +1812,10 @@ Install/Color-Riddle.install, InstallerLG 91b22c0. Both end alike with nothing i
 
 colourcycle/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="gfx-misc-colourcycle-pretend"></a>ColourCycle · Pretend
+
+colourcycle/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="util-wb-coloursetter-novice"></a>ColourSetter · Novice
 
 ColourSetter/Install_ColourSetter, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "ColourSetter" in line 36.".
