@@ -1468,6 +1468,10 @@ GoFetch!/Install_GoFetch!, InstallerLG eb6cb8d. Both end alike with nothing inst
 
 GoPortscan/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="comm-net-goportscan-pretend"></a>GoPortscan · Pretend
+
+GoPortscan/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-c-goldice-novice"></a>GolDICE · Novice
 
 GolDICE/Install, InstallerLG 2e47acd. Both end alike with nothing installed.
