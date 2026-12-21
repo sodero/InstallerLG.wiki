@@ -1840,6 +1840,10 @@ enote1.4pl/Install, InstallerLG 83efb91. Both end alike with nothing installed.
 
 HD_Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="eteacher-angielski-pretend"></a>eTeacher angielski · Pretend
+
+HD_Install, InstallerLG 83efb91. Both end alike with nothing installed.
+
 ### <a name="misc-edu-eteacherde-upd-novice"></a>eTeacherDE-Upd · Novice
 
 eTeacher-GermanManualUpd/UpdateETeacher_DEHandbook, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
