@@ -2764,6 +2764,10 @@ INSTALL, InstallerLG d20775f. Both end alike and leave the same results. Commodo
 
 INSTALL, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FAME_Install:bin/Server" in line 644.". The rig cancelled the request for volume "FAME_Install" in both runs.
 
+### <a name="comm-bbs-fame_install-pretend"></a>fame_install · Pretend
+
+INSTALL, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="fat95-v20261115-os3-20261115-update"></a>fat95.v20261115.OS3.20261115 · Update
 
 fat95/Install, InstallerLG dfc324e. Both end alike with nothing installed.
