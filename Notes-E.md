@@ -668,6 +668,10 @@ EasyPLUGINs/Install_English, InstallerLG ce697ad. Both end alike with nothing in
 
 EasyPLUGINs/Install_English, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "EModules:EasyPLUGINs" in line 32.". The rig cancelled the request for volume "EModules" in both runs.
 
+### <a name="dev-e-easyplugins-pretend"></a>EasyPLUGINs · Pretend
+
+EasyPLUGINs/Install_English, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-cdity-easypatch140a-explorative"></a>EasyPatch140a · Explorative
 
 EasyPatch140a/Install/Install, InstallerLG ce697ad. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "EasyPatch.info" in line 286.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/EasyPatch (dir ----rwed); only in B Work:Explore New/Sub/EasyPatch.info (1233 bytes ----rwed); only in B Work:Explore New/Sub/EasyPatch/Config (6546 bytes ----rwed); only in B Work:Explore New/Sub/EasyPatch/Docs (dir ----rwed); only in B Work:Explore New/Sub/EasyPatch/Docs.info (1192 bytes ----rwed); only in B Work:Explore New/Sub/EasyPatch/Docs/AFD-COPYRIGHT (7532 bytes ----rwed); only in B Work:Explore New/Sub/EasyPatch/Docs/ClipWrite (2832 bytes ----rwed); only in B Work:Explore New/Sub/EasyPatch/Docs/EasyPatch.guide (18708 bytes ----rwed); and 15 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
