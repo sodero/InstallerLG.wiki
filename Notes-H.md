@@ -348,6 +348,10 @@ OggTheora_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing insta
 
 OggVorbis_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_pcx-update"></a>HWP_PCX · Update
+
+PCX_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_tiff-update"></a>HWP_TIFF · Update
 
 TIFF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
