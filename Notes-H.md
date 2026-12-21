@@ -528,6 +528,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 1928 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="game-board-hexagonii-update"></a>HexagonII · Update
+
+TRC/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="hisoft-basic-v2-00-novice"></a>HiSoft BASIC v2.00 · Novice
 
 Install_HiSoft_Basic_2, InstallerLG e467770. Commodore's Installer 44.10 stops with "SET: Can't change a reserved name in line 51.": the script sets variables of its own named with @ (@a@, @aa, @ac, @ad, @ae and 67 more), which it counts as reserved names, and installs nothing. InstallerLG accepts the names and installs (only in B System:Libs/hbasic2.library (53508 bytes ----r-ed); only in B System:Prefs/Env-Archive/HBasic (dir ----rwed); only in B System:Prefs/Env-Archive/HBasic.info (628 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_bas.info (574 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_bh.info (574 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_opts.info (598 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_prefs.info (846 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_project.info (846 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_tool.info (478 bytes ----rw-d); changed System:S/user-startup (content 896 -> 1035 bytes); and 431 more). Counted as PASS: names starting with @ are allowed, InstallerLG is less strict here (the user's decision, 2026-12-13).
