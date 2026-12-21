@@ -804,6 +804,10 @@ MultiplayerPack08/Mod.install, InstallerLG ce697ad. The script copies into Work:
 
 MultiplayerPack08/Mod.install, InstallerLG 94b9733. The script copies into Work:Data, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/" in line 76.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/astriod melee(wo_astriods).fsm (50710 bytes ----rwed); only in B Work:Data/missions/astriod melee.fsm (50565 bytes ----rwed); only in B Work:Data/missions/bang!!!! (no st).fsm (80553 bytes ----rwed); only in B Work:Data/missions/bang!!!!.fsm (80874 bytes ----rwed); only in B Work:Data/missions/blacklion.fsc (994 bytes ----rwed); only in B Work:Data/missions/fduel.fsm (32140 bytes ----rwed); only in B Work:Data/missions/hostiletake.fsm (38003 bytes ----rwed); only in B Work:Data/missions/myth.fsm (45762 bytes ----rwed); and 8 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="game-data-fs_multipack08-pretend"></a>FS_MultiPack08 · Pretend
+
+MultiplayerPack08/Mod.install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="game-data-fs_nightfall-novice"></a>FS_Nightfall · Novice
 
 Nightfall/Mod.install, InstallerLG 7373e1d. The script copies into Work:Data, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Nightfall.fsm (43684 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Nightfall.guide (1655 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
