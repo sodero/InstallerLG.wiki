@@ -492,6 +492,10 @@ DOpus420_src/src/Install, InstallerLG ce697ad. The Explorative seed answered a d
 
 DOpus420_src/src/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-dopus-dopus420_src-pretend"></a>DOpus420_src · Pretend
+
+DOpus420_src/src/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dopus-dopus4ng_src-update"></a>DOpus4NG_src · Update
 
 DOpus4NG_src/src/Install, InstallerLG 94b9733. Both end alike with nothing installed.
