@@ -196,6 +196,10 @@ HTML-Heaven/Install, InstallerLG d130bf7. The only differences are icons for a (
 
 HTML-Heaven/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="text-hyper-html-heaven-update"></a>HTML-Heaven · Update
+
+HTML-Heaven/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="comm-mail-htmlread-novice"></a>HTMLread · Novice
 
 HTMLreadINSTALL/Install, InstallerLG de3896e. Commodore's Installer ran the script with line 7: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "UnInstall" in line 114.".
