@@ -1960,6 +1960,10 @@ DayDream/InstallDD, InstallerLG d20775f. The differences are the ones of the Nov
 
 DayDream/InstallDD, InstallerLG 94b9733. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed pkg:DayDream/Data/UserBase.DAT (content 300 -> 300 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="comm-bbs-daydreambbs-pretend"></a>DayDreamBBS · Pretend
+
+DayDream/InstallDD, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "DayDream:l/fifo-handler" in line 41.". The rig cancelled the request for volume "DayDream" in both runs.
+
 ### <a name="comm-ambos-ddiz-novice"></a>Ddiz · Novice
 
 InstallDdiz, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Ddiz" in line 26.".
