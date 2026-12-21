@@ -1116,6 +1116,10 @@ DM_MinMax/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DM_ScreenType/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-cdity-dm_screentype-pretend"></a>DM_ScreenType · Pretend
+
+DM_ScreenType/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-cdity-dm_workbench-explorative"></a>DM_Workbench · Explorative
 
 DM_Workbench/Install, InstallerLG ce697ad. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Explore New/Sub/Catalogs" in line 60.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/Catalogs (dir ----rwed); only in B Work:Explore New/Sub/Catalogs.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/Catalogs/español (dir ----rwed); only in B Work:Explore New/Sub/Catalogs/español/Workbench.module.catalog (206 bytes ----rwed); only in B Work:Explore New/Sub/Catalogs/italiano (dir ----rwed); only in B Work:Explore New/Sub/Catalogs/italiano/Workbench.module.catalog (208 bytes ----rwed); only in B Work:Explore New/Sub/Catalogs/magyar (dir ----rwed); only in B Work:Explore New/Sub/Catalogs/magyar/Workbench.module.catalog (170 bytes ----rwed); and 18 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
