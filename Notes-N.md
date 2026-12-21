@@ -470,6 +470,10 @@ NovaDock/Install-NovaDock, InstallerLG d20775f. Both end alike with nothing inst
 
 NovaDock/Install-NovaDock, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester. Commodore's run is 20261219-233056-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="novadock-os3-0-1-explorative"></a>novadock.OS3.0.1 · Explorative
+
+NovaDock/Install-NovaDock, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="novadock-os3-0-2-average"></a>novadock.OS3.0.2 · Average
 
 NovaDock/Install-NovaDock, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
