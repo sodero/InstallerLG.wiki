@@ -1626,6 +1626,10 @@ HivelyPlay/Install, InstallerLG 1cb8f13. The script copies into Work:Explore New
 
 HivelyPlay/Install, InstallerLG eb6cb8d. The script copies into RAM:players, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "hvl.player" in line 57.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:C/hvlplayer (3096 bytes ----rwed); only in B System:C/hvlplayerppc (12388 bytes ----rwed); only in B RAM:players (dir ----rwed); only in B RAM:players/hvl.player (4004 bytes ----rwed); only in B RAM:players/hvl.player.elf (8232 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="mus-play-hivelyplay-pretend"></a>hivelyplay · Pretend
+
+HivelyPlay/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="mus-play-hivelyreplay-i386-aros-update"></a>hivelyreplay.i386-aros · Update
 
 HivelyReplayer/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
