@@ -1944,6 +1944,10 @@ Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) d
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="game-wb-detris-update"></a>Detris · Update
+
+Detris3/Detris-Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="mus-misc-deverb10-novice"></a>Deverb10 · Novice
 
 Deverb1.0/InstallDeverb, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Deverb10.doc" in line 33.".
