@@ -1592,6 +1592,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:" in line 38.". The rig cancelled the request for a volume in Commodore's run; for a volume and volume "utils" in InstallerLG's run.
 
+### <a name="util-time-datebkiv-update"></a>DateBKIV · Update
+
+DateBookIV/InstallDateBook, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-libs-datelib-expert"></a>DateLib · Expert
 
 DateLib/Lib-Install, InstallerLG d20775f. Both end alike and leave the same results.
