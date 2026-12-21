@@ -780,6 +780,10 @@ Install DMS, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Both stop at the same point and leave the same results (the same 16 files and drawers, alike in both): the script runs DMS TRANSLATE, which waits in its window for Return, until the rig's timeout.
 
+### <a name="device-masher-system-dms-v2-04-pretend"></a>Device-Masher System - DMS v2.04 · Pretend
+
+Install DMS, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="diavolo-backup-pro-v3-0-novice"></a>Diavolo Backup Pro v3.0 · Novice
 
 Both stop at the same point and leave the same results (the same 86 files and drawers; four icons differ only in the order of their tool types, which is not counted): the script asks with an (askbool) asking for a disk to format in the first floppy drive (Format, Back, default Back) and, on Back, asks again. Novice gives the default, so both go round this question until the rig's timeout.
