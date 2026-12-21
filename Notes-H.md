@@ -1388,6 +1388,10 @@ Install_HyperCache, InstallerLG 9bb0b8a. Both end alike with nothing installed. 
 
 HyperHelp/HyperInstall, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "exe.lst" in line 117.".
 
+### <a name="util-cdity-hyperhelp-pretend"></a>HyperHelp · Pretend
+
+HyperHelp/HyperInstall, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "exe.lst" in line 117.".
+
 ### <a name="h2_extramaps-novice"></a>h2_extramaps · Novice
 
 installer data/Maps Installer, InstallerLG 43e727d. Both end alike with nothing installed.
