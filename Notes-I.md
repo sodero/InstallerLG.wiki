@@ -676,6 +676,10 @@ InfoWin/InfoWin.install, InstallerLG 9bb0b8a. The only differences are icons for
 
 InfoWin/InfoWin.install, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="infonexus-v2-2-update"></a>Infonexus v2.2 · Update
+
+Install-InfoNexus, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-dopus-install-o55cd-novice"></a>Install-O55CD · Novice
 
 InstallOpus/InstallOpus, InstallerLG 0812e2e. Both end alike with nothing installed.
