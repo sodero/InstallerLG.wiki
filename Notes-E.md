@@ -2244,6 +2244,10 @@ EdgeSnap/Install.script, InstallerLG b69c34a. Both end alike with nothing instal
 
 EdgeSnap/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="edgesnap-m68k-amigaos-0-53beta-pretend"></a>edgesnap.m68k-amigaos.0.53beta · Pretend
+
+EdgeSnap/Install, InstallerLG b69c34a. Both end alike with nothing installed.
+
 ### <a name="edgesnap-m68k-amigaos-0-54beta-update"></a>edgesnap.m68k-amigaos.0.54beta · Update
 
 EdgeSnap/Install, InstallerLG 94b9733. Both end alike with nothing installed.
