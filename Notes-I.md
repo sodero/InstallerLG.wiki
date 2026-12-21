@@ -564,6 +564,10 @@ ImageStudioPch/InstallPatch, InstallerLG d108431. Both end alike with nothing in
 
 ImageStudioPch/InstallPatch, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="gfx-conv-imagestudiopch-update"></a>ImageStudioPch · Update
+
+ImageStudioPch/InstallPatch, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="gfx-conv-imagestudio_1-novice"></a>ImageStudio_1 · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ImageStudio_1:" in line 72.".
