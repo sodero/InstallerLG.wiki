@@ -472,6 +472,10 @@ Malibu/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 MovieSetter_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_moviesetter-pretend"></a>HWP_MovieSetter · Pretend
+
+MovieSetter_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_oggtheora-update"></a>HWP_OggTheora · Update
 
 OggTheora_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
