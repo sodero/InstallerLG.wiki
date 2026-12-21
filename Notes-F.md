@@ -1696,6 +1696,10 @@ Filter1.5/Install Filter, InstallerLG ce697ad. Both finish (rc 0) but leave diff
 
 Filter1.5/Install Filter, InstallerLG 83efb91. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:Filter" in line 15.". The rig cancelled the request for volume "AmiTCP" in both runs.
 
+### <a name="comm-mail-filter-pretend"></a>Filter · Pretend
+
+Filter1.5/Install Filter, InstallerLG dfc324e. Both end alike with nothing installed. The rig cancelled the request for volume "AmiTCP", volume "UUMail" and volume "HOME" in Commodore's run.
+
 ### <a name="final-calc-19xx-cr-trini-disk-1-of-4-novice"></a>Final Calc 19xx - cr Trini Disk 1 of 4 · Novice
 
 Install-FinalCalc, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
