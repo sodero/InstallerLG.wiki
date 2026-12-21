@@ -2748,6 +2748,10 @@ FPC-3.2.0/fpc_install, InstallerLG dfc324e. The script copies into System:Develo
 
 FPC-3.2.0/fpc_install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="fpc-3-2-0a-ppc-amiga-update"></a>fpc-3.2.0a-ppc-amiga · Update
+
+FPC-3.2.0/fpc_install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="fpc-3-2-0a-ppc-morphos-average"></a>fpc-3.2.0a-ppc-morphos · Average
 
 FPC-3.2.0/fpc_install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
