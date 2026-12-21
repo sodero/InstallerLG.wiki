@@ -4118,6 +4118,10 @@ DungeonMasterHD/Install_Game, InstallerLG ce697ad. Both end alike with nothing i
 
 DungeonMasterHD/Install_Game, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-patch-dmhd-pretend"></a>dmhd · Pretend
+
+DungeonMasterHD/Install_Game, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dtype-docdatatypes-update"></a>docdatatypes · Update
 
 DocDatatypes/Install_DT, InstallerLG 94b9733. Both end alike with nothing installed.
