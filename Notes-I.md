@@ -928,6 +928,10 @@ ImageFX_GIF/Install, InstallerLG d20775f. Both Installers stop at the same point
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (while tryagain) around an (askdir) for the drawer where ImageFX is installed, and goes round again until that drawer holds ImageFX. At Novice the askdir is not shown and gives its default, which holds no ImageFX on the rig, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
+### <a name="os4depot-net-share-utility-misc-igame-pretend"></a>igame · Pretend
+
+iGame-v3.0.0/Install-iGame, InstallerLG b69c34a. Both end alike with nothing installed.
+
 ### <a name="biz-spread-ign-addon-xlsx-novice"></a>ign-AddOn-XLSX · Novice
 
 ign-AddOn-XLSX/xlsx-install-english, InstallerLG 0092bb1. Both end alike with nothing installed.
