@@ -852,6 +852,10 @@ IceArc/IceArc_Install, InstallerLG d20775f. Both end alike and leave the same re
 
 IceArc/IceArc_Install, InstallerLG d108431. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "IceArc.guide" in line 42.".
 
+### <a name="util-dtype-icodt_santer-novice"></a>icodt_santer · Novice
+
+IcoDT/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-libs-iconv_os4-novice"></a>iconv_os4 · Novice
 
 iconv-shared-lib/Install-OS4, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
