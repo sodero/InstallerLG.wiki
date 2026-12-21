@@ -18,7 +18,7 @@ P96Speed_1.2pl/Instalacja, InstallerLG 91b22c0. The script copies into System:Lo
 
 ### <a name="util-misc-p96speed-explorative"></a>P96Speed · Explorative
 
-P96Speed/InstallP96Speed, InstallerLG 91b22c0. Both end alike with nothing installed.
+P96Speed/InstallP96Speed, InstallerLG dfc324e. Both end alike with nothing installed.
 
 ### <a name="misc-emu-p96_svd_14-update"></a>P96_SVD_14 · Update
 
