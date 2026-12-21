@@ -4250,6 +4250,10 @@ DrawingDT/Install, InstallerLG ce697ad. Both end alike with nothing installed. C
 
 DrawingDT/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dtype-drawingdt-pretend"></a>drawingdt · Pretend
+
+DrawingDT/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-term-dreamterm150-update"></a>dreamterm150 · Update
 
 DreamTerm/Install.Me, InstallerLG 94b9733. Both end alike with nothing installed.
