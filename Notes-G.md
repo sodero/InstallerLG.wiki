@@ -2344,6 +2344,10 @@ GadUtil/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 GadUtil/Install_User, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-libs-gutil_usr-pretend"></a>gutil_usr · Pretend
+
+GadUtil/Install_User, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-libs-gutil_usr_3710-update"></a>gutil_usr_3710 · Update
 
 GadUtil/Install_User, InstallerLG dfc324e. Both end alike with nothing installed.
