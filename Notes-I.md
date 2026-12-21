@@ -1358,6 +1358,10 @@ identify_library/Install, InstallerLG d20775f. The only differences are icons fo
 
 identify_library/Install, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Catalogs/.info; RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Locale/Catalogs.info (2811 bytes ----rwed); only in A System:Locale/Catalogs/.info (2811 bytes ----rwed); only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="identify_library-update"></a>identify_library · Update
+
+identify_library/Install, InstallerLG 9bb0b8a. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Locale/Catalogs.info (2811 bytes ----rwed); only in A RAM:.info (2811 bytes ----rwed). Set aside from that cell: System:Locale/Catalogs/.info only in A there, a file named .info that the Update base install left on both sides here (the .info rule, the user, 2026-12-14). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="comm-bbs-idpfc400-novice"></a>idpfc400 · Novice
 
 FileCheck/Install-FileCheck, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
