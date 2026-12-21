@@ -100,6 +100,10 @@ HangInThere!/Install, InstallerLG d130bf7. Both end alike with nothing installed
 
 HangInThere!/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Games:HangInThere!" in line 19.". The rig cancelled the request for volume "Games" in both runs.
 
+### <a name="game-wb-hit1_0-pretend"></a>HIT1_0 · Pretend
+
+HangInThere!/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Games:HangInThere!/Fonts/" in line 40.". The rig cancelled the request for volume "Games" in both runs.
+
 ### <a name="util-misc-hjsplit_gui-update"></a>HJSplit_GUI · Update
 
 HJSplit/Install, InstallerLG dfc324e. Both end alike with nothing installed.
