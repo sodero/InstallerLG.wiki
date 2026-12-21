@@ -1184,6 +1184,10 @@ wk_100b/Mod.install, InstallerLG ce697ad. The script copies into Work:Explore Di
 
 wk_100b/Mod.install, InstallerLG 94b9733. The script copies into Work:Data, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/wk_100.bak (78433 bytes ----rwed); only in B Work:Data/missions/wk_100.fsm (78595 bytes ----rwed); only in B Work:Data/voice (dir ----rwed); only in B Work:Data/voice/special (dir ----rwed); only in B Work:Data/voice/special/ban.wav (16800 bytes ----rwed); only in B Work:Data/voice/special/cue.wav (27794 bytes ----rwed); only in B Work:Data/voice/special/del.wav (27248 bytes ----rwed); only in B Work:Data/voice/special/en.wav (16624 bytes ----rwed); and 6 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="game-data-fs_wk_100b-pretend"></a>FS_wk_100b · Pretend
+
+wk_100b/Mod.install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="dev-e-fsv00b-update"></a>FSv00b · Update
 
 FS/Install, InstallerLG 94b9733. Both end alike with nothing installed.
