@@ -480,6 +480,10 @@ IconLink/Install_IconLink, InstallerLG d108431. The only differences are icons f
 
 IconLink/Install_IconLink, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-wb-iconlink-pretend"></a>IconLink · Pretend
+
+IconLink/Install_IconLink, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-iconmaster-update"></a>IconMaster · Update
 
 IconMaster/Install/InstallScript, InstallerLG 9bb0b8a. Both end alike with nothing installed.
