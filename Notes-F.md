@@ -260,6 +260,10 @@ FMdriverVHI/Install Software, InstallerLG ce697ad. The only differences are icon
 
 FMdriverVHI/Install Software, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="driver-video-fmdriver-update"></a>FMdriver · Update
+
+FMdriver/Install Software, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-frequest-novice"></a>FRequest · Novice
 
 frequest/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "FRequest.mdmrexx" in line 84.".
