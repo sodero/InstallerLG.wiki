@@ -2776,6 +2776,10 @@ INSTALL, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's
 
 fat95/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="fat95-v20261115-os3-20261115-pretend"></a>fat95.v20261115.OS3.20261115 · Pretend
+
+fat95/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="fat95-v20261127-os3-update"></a>fat95.v20261127.OS3 · Update
 
 fat95/Install, InstallerLG dfc324e. Both end alike with nothing installed.
