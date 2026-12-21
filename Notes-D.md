@@ -2480,6 +2480,10 @@ HDinstall, InstallerLG ce697ad. The script copies into Work:Explore New, a drawe
 
 HDinstall, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="digilab-v3-0-pretend"></a>DigiLab v3.0 · Pretend
+
+HDinstall, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="digita-organiser-update"></a>Digita Organiser · Update
 
 Install Organiser, InstallerLG 94b9733. Both end alike with nothing installed.
