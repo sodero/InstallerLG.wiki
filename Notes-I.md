@@ -1238,6 +1238,10 @@ Install, InstallerLG d108431. The differences are the ones of the Novice cell, t
 
 Install, InstallerLG 1cb8f13. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in A System:Fonts/11 (3144 bytes ----rwed); only in B System:Fonts/icdb (3144 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="biz-dbase-icdb-update"></a>icdb · Update
+
+Install, InstallerLG 9bb0b8a. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Fonts/icdb (3144 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-arc-icearc150-novice"></a>icearc150 · Novice
 
 IceArc/IceArc_Install, InstallerLG 2e47acd. Both copy IceArc into C: (29480 bytes) and then stop (rc 0) at line 42, the copy of IceArc.guide to the askdir default AmigaGuide:, an assign the rig does not have (the rig cancels the volume requester), leaving the same files.
