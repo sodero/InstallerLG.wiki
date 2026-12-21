@@ -1656,6 +1656,10 @@ Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) d
 
 Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "gage_xxx.doc" in line 95.". The rig cancelled the request for volume "AUTODOCS" in both runs.
 
+### <a name="driver-other-gagedrv_demo-pretend"></a>gagedrv_demo · Pretend
+
+Install, InstallerLG eb6cb8d. Both end alike with nothing installed. The rig cancelled the request for volume "AUTODOCS" and volume "INCLUDE" in Commodore's run.
+
 ### <a name="driver-input-gb_mac-novice"></a>gb_mac · Novice
 
 gb_mac/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gb_mac_ISO-8859-15" in line 5.".
