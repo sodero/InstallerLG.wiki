@@ -184,6 +184,10 @@ httx/Install-AWebHTTXPlugin, InstallerLG ce697ad. Both end alike with nothing in
 
 Harlequin Install/Install, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="whdload-de-games-harlequin-average"></a>Harlequin · Average
+
+Harlequin Install/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="whdload-de-games-harlequin-explorative"></a>Harlequin · Explorative
 
 Harlequin Install/Install, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
