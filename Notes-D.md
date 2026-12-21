@@ -1900,6 +1900,10 @@ InstallDdiz, InstallerLG ce697ad. The only differences are icons for a (copyfile
 
 InstallDdiz, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Ddiz" in line 26.". The rig cancelled the request for volume "BBS" in both runs.
 
+### <a name="comm-ambos-ddiz-pretend"></a>Ddiz · Pretend
+
+InstallDdiz, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:Ddiz.scr" in line 84.". The rig cancelled the request for volume "BBS" in Commodore's run.
+
 ### <a name="util-arc-de-archiveur13-update"></a>De-Archiveur13 · Update
 
 de-archiveur13/Install.script, InstallerLG 94b9733. Both end alike with nothing installed.
