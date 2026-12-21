@@ -1438,7 +1438,7 @@ ExgExe/Install ExgExe, InstallerLG 94b9733. Both end alike with nothing installe
 
 ### <a name="util-wb-explorer5-update"></a>Explorer5 · Update
 
-Explorer/Install_Explorer, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explorer/Explorer0x.0 (362924 bytes ----rwed); only in B System:Explorer/Explorer0x.0.info (1217 bytes ----rwed); only in A System:Explorer/Explorer40x.389 (362924 bytes ----rwed); only in A System:Explorer/Explorer40x.389.info (1217 bytes ----rwed). Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:explorer/c" in line 429.".
+Explorer/Install_Explorer, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explorer/Explorer0x.0 (362924 bytes ----rwed); only in B System:Explorer/Explorer0x.0.info (1217 bytes ----rwed); only in A System:Explorer/Explorer40x.389 (362924 bytes ----rwed); only in A System:Explorer/Explorer40x.389.info (1217 bytes ----rwed). Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:explorer/c" in line 429.". Cause: the script names the backup of the installed program after its (getversion) (line 368). The program is crunched and carries no version; Commodore's Installer 44.10 returns 40.389 for it anyway, InstallerLG 0. Both then stop at the same (copyfiles) (line 429). This row waits for the user on issue #207.
 
 ### <a name="util-sys-extrainfo-novice"></a>ExtraInfo · Novice
 
