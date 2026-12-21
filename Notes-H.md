@@ -284,6 +284,10 @@ HTMLreadINSTALL/Install, InstallerLG ce697ad. Commodore's Installer ran the scri
 
 HTMLreadINSTALL/Install, InstallerLG dfc324e. Commodore's Installer ran the script with line 7: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "UnInstall" in line 114.". The rig cancelled the request for volume "YAM" in both runs.
 
+### <a name="comm-mail-htmlread-pretend"></a>HTMLread · Pretend
+
+HTMLreadINSTALL/Install, InstallerLG 9bb0b8a. Commodore's Installer ran the script with line 7: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Line 6 of the script is (set @pretend 0). The rig picked "Pretend" on both options pages: Commodore's Installer 44.10 keeps the dry run, InstallerLG honours the set and installs for real (changed System:Libs/reqtools.library (content 46148 -> 43628 bytes); only in B System:Libs/rexxreqtools.library (11664 bytes ----rwed)). Commodore's log ends with "COPYFILES: Couldn't copy file "UnInstall" in line 114.". PASS under the rule for a script that sets @pretend, which InstallerLG honours (the user, 2026-12-09, quip7e: "No, we shall honour @pretend").
+
 ### <a name="comm-www-httpresume_pol-novice"></a>HTTPResume_Pol · Novice
 
 httpresume1.9pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "HTTPResume.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/HTTPResume.catalog (4598 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
