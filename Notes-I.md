@@ -248,6 +248,10 @@ IRQuery/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 ISEP/Install-ISEP, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="game-strat-it2000-update"></a>IT2000 · Update
+
+IMPERIUM TERRANUM/CopyLibs, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="game-strat-it2000_st-novice"></a>IT2000_ST · Novice
 
 ST/Install_ST, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
