@@ -3184,6 +3184,10 @@ DogsOfWarHD/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DogsOfWarHD/Install, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="whdload-de-games-dogsofwar-update"></a>DogsOfWar · Update
+
+DogsOfWarHD/Install, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="whdload-de-games-dogsofwar-pretend"></a>DogsOfWar · Pretend
 
 DogsOfWarHD/Install, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
