@@ -3404,6 +3404,10 @@ CDDA_Install/Install CDDA WBI, InstallerLG ce697ad. Commodore's Installer ran th
 
 CDDA_Install/Install CDDA WBI, InstallerLG 94b9733. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="disk-cdrom-cdda_wbi-pretend"></a>cdda_wbi · Pretend
+
+CDDA_Install/Install CDDA WBI, InstallerLG 94b9733. Commodore's Installer ran the script with line 14: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="gfx-misc-cdgsxlgui2-update"></a>cdgsxlGUI2 · Update
 
 cdgsxlgui2/Install, InstallerLG 94b9733. Both end alike with nothing installed.
