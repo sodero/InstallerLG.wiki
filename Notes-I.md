@@ -1048,6 +1048,10 @@ InfoID/Install_InfoID, InstallerLG 1cb8f13. The script copies into Work:Explore 
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="os4depot-net-share-utility-misc-installerlg-update"></a>installerlg · Update
+
+Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="os4depot-net-share-utility-misc-installerlg-pretend"></a>installerlg · Pretend
 
 Install, InstallerLG b69c34a. Both end alike with nothing installed.
