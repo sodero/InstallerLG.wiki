@@ -1804,6 +1804,10 @@ ColorFontMaster/install-cfm, InstallerLG d20775f. The only differences are icons
 
 Install/Color-Riddle.install, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rig:pkg/Install///Color-Riddle.info" in line 58.".
 
+### <a name="game-wb-colorriddle13-pretend"></a>ColorRiddle13 · Pretend
+
+Install/Color-Riddle.install, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rig:pkg/Install///Color-Riddle.info" in line 58.".
+
 ### <a name="gfx-misc-colourcycle-update"></a>ColourCycle · Update
 
 colourcycle/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
