@@ -1562,6 +1562,10 @@ Install-Soundprobe, Commodore's Installer 44.10 and InstallerLG 75ed5d2. The scr
 
 SoundBox/Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="mus-play-soundplayer-explorative"></a>SoundPlayer · Explorative
+
+SoundPlayer/Install, InstallerLG 94b9733. The script copies into System:Locale/Catalogs/magyar, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "soundplayer.catalog" in line 387.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/gtlayout.library (105964 bytes ----rwed); only in B System:Libs/screennotify.library (2608 bytes ----rwed); only in B System:Locale/Catalogs/magyar (dir ----rwed); only in B System:Locale/Catalogs/magyar/soundplayer.catalog (3640 bytes ----rwed); only in B Work:Explore Dir/SoundPlayer_Blank.cd (10486 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="comm-www-southtyrolanim-novice"></a>SouthTyrolAnim · Novice
 
 SouthTyrolAnim/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
