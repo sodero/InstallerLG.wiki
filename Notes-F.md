@@ -2892,6 +2892,10 @@ freeciv-2.3.3/Install, InstallerLG d20775f. Both end alike with nothing installe
 
 freeciv-2.3.3/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="freeciv-sdl-update"></a>freeciv-sdl · Update
+
+freeciv-2.3.3/Install, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-tcp-freedbmos-novice"></a>freedbMOS · Novice
 
 FreeDBMOS/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NList.mcc" in line 235.".
