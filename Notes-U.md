@@ -476,6 +476,10 @@ Asenna, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer t
 
 UltraCombo/Install-clib4, InstallerLG b69c34a. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/clib4.library (1462432 bytes ----rwed). Cause: the script first reads the version of its clib4.library (line 25) and ends if it is 0. The library is a PPC ELF with no version string but the ID string "clib4.library 2.5"; Commodore's Installer 44.10 reads 0 and ends, InstallerLG reads 2.5 and installs it. PASS by the user on issue #210 (IRC 2026-12-21, as SchmidtStix: "210: pass").
 
+### <a name="os4depot-net-share-game-fighting-ultracombo-explorative"></a>ultracombo · Explorative
+
+UltraCombo/Install-clib4, InstallerLG b69c34a. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/clib4.library (1462432 bytes ----rwed).
+
 ### <a name="comm-ums-umsrfc1_0-novice"></a>umsrfc1_0 · Novice
 
 UMS/Install/Install_UMS-RFC, InstallerLG 7c4dce4. Both end alike with nothing installed.
