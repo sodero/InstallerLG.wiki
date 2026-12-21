@@ -3428,6 +3428,10 @@ Install-MUI, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Install-MUI, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "t:mui.inst/MUI" in line 299.".
 
+### <a name="util-wb-drawergenie-pretend"></a>DrawerGenie · Pretend
+
+DrawerGenie/InstallDrawerGenie, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-net-dropbox-handler-update"></a>DropBox-Handler · Update
 
 DropBox-Handler/Install, InstallerLG 94b9733. Both end alike with nothing installed.
