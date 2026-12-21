@@ -308,6 +308,10 @@ GLTron/Install, InstallerLG dfc324e. Both end alike with nothing installed. Comm
 
 guidelist/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="disk-misc-glist10-pretend"></a>GList10 · Pretend
+
+guidelist/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-gmc-bbs-262-update"></a>GMC-BBS-262 · Update
 
 GMC-BBS-262/Install, InstallerLG dfc324e. Both end alike with nothing installed.
