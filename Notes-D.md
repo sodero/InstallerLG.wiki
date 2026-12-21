@@ -876,6 +876,10 @@ DiffMaster/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DiffMaster/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="diffmaster-os3-1-0-pretend"></a>DiffMaster.OS3.1.0 · Pretend
+
+DiffMaster/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="diffmaster-os3-1-1-update"></a>DiffMaster.OS3.1.1 · Update
 
 DiffMaster/Install, InstallerLG 94b9733. Both end alike with nothing installed.
