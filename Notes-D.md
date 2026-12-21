@@ -4070,6 +4070,10 @@ Install Diavolo, InstallerLG 94b9733. Both end alike with nothing installed. The
 
 DibDT/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dtype-dibdt-explorative"></a>dibdt · Explorative
+
+DibDT/Install, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-c-dice-3-15-novice"></a>dice-3.15 · Novice
 
 dice-rel-3.15/installer/Install-DICE, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the disk labeled Disk1_V3.0, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
