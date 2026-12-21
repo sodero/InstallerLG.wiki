@@ -1016,6 +1016,10 @@ InfoID/Install_InfoID, InstallerLG 1cb8f13. The script copies into Work:Explore 
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="archives-arosworld-org-share-utility-workbench-installerlg-i386-aros-novice"></a>installerlg.i386-aros · Novice
+
+Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="iodbc-novice"></a>iodbc · Novice
 
 iODBC/Install, InstallerLG 43e727d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "libiodbc.so" in line 67.".
