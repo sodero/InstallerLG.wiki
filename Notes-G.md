@@ -984,6 +984,10 @@ GetMail/Install, InstallerLG 470259d. Both end alike with nothing installed. Com
 
 GetMail/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68000.v4" in line 50.". The rig cancelled the request for volume "AmiTCP" in both runs.
 
+### <a name="comm-www-getmailv1-update"></a>GetMailv1 · Update
+
+GetMail/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68020.v4" in line 62.". The rig cancelled the request for volume "AmiTCP" in both runs.
+
 ### <a name="comm-thor-getnet22-novice"></a>GetNET22 · Novice
 
 GetNET/Install GetNET, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
