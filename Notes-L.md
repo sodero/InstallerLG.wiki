@@ -384,6 +384,10 @@ Loves/Install-Loves, InstallerLG d20775f. Both Installers stop at the same point
 
 LumiAMP/Install, InstallerLG 1770b9a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="mus-play-lumiamp-update"></a>LumiAMP · Update
+
+LumiAMP/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-tcp-lumiftp-novice"></a>LumiFTP · Novice
 
 LumiFTP/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
