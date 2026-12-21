@@ -1516,6 +1516,10 @@ classaction4.2pl/Install, InstallerLG ce697ad. The script copies into System:Loc
 
 classaction4.2pl/Install, InstallerLG 4655a72. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "ClassAction.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/ClassAction.catalog (3002 bytes ----rwed); only in B System:Locale/Catalogs/Polski/ClassActionPrefs.catalog (5450 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-wb-classaction42p-pretend"></a>ClassAction42P · Pretend
+
+classaction4.2pl/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="util-cdity-cliptool38_1-novice"></a>ClipTool38_1 · Novice
 
 ClipTool/Installer-stuff (unfinished)/Install_ClipTool, InstallerLG 7c4dce4. Both end alike with nothing installed.
