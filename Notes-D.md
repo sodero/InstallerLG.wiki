@@ -2444,6 +2444,18 @@ Part 3 of 4, Prefs1.1/InstallPrefs: PASS. Prefs1.1/InstallPrefs, InstallerLG 94b
 
 Part 4 of 4, Sfx1.0/InstallSfx: PASS. Sfx1.0/InstallSfx, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="game-misc-diamondtools17-pretend"></a>DiamondTools17 · Pretend
+
+This package has several install scripts and none is the main one: each of its 4 scripts runs on its own (the user, 2026-12-12): Editor1.1/InstallEditor, Gfx1.0/InstallGfx, Prefs1.1/InstallPrefs, Sfx1.0/InstallSfx. The cell is PASS only when every one is PASS.
+
+Part 1 of 4, Editor1.1/InstallEditor: PASS. Editor1.1/InstallEditor, InstallerLG 94b9733. Both end alike with nothing installed.
+
+Part 2 of 4, Gfx1.0/InstallGfx: PASS. Gfx1.0/InstallGfx, InstallerLG 94b9733. Both end alike with nothing installed.
+
+Part 3 of 4, Prefs1.1/InstallPrefs: PASS. Prefs1.1/InstallPrefs, InstallerLG 94b9733. Both end alike with nothing installed.
+
+Part 4 of 4, Sfx1.0/InstallSfx: PASS. Sfx1.0/InstallSfx, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="misc-sci-dig_universe-update"></a>Dig_Universe · Update
 
 DigitalUniverseDemo/DUDemo-Install, InstallerLG 94b9733. Both end alike with nothing installed.
