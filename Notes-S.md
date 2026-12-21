@@ -1410,6 +1410,10 @@ SkyPollKosten/Installation, InstallerLG d20775f. Both end alike with nothing ins
 
 SkyPollKosten/Installation, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.". The rig cancelled the request for volume "prometheus" in both runs.
 
+### <a name="comm-bbs-skypollkosten-explorative"></a>SkyPollKosten · Explorative
+
+SkyPollKosten/Installation, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.". The rig cancelled the request for volume "prometheus" in both runs.
+
 ### <a name="comm-bbs-skysetdata-novice"></a>SkySetData · Novice
 
 SkySetData/Installation, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.".
