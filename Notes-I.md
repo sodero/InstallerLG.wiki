@@ -608,6 +608,10 @@ IdentifyLib_FR/Install, InstallerLG 4f89436. Both end alike with nothing install
 
 IdentifyLibraryItaCat/Install_IdentifyLibraryItaCat, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-libs-identifylibraryitacat-pretend"></a>IdentifyLibraryItaCat · Pretend
+
+IdentifyLibraryItaCat/Install_IdentifyLibraryItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-libs-identifymos-update"></a>IdentifyMOS · Update
 
 IdentifyMOS/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
