@@ -3220,6 +3220,10 @@ Doom/Install_DoomGATE, InstallerLG ce697ad. Commodore's Installer ran the script
 
 Doom/Install_DoomGATE, InstallerLG 94b9733. Commodore's Installer ran the script with line 48: (set @user-level 0) -> (user 0); line 69: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="util-misc-doomgate08r3-pretend"></a>DoomGATE08r3 · Pretend
+
+Doom/Install_DoomGATE, InstallerLG 94b9733. Commodore's Installer ran the script with line 48: (set @user-level 0) -> (user 0); line 69: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-misc-doomgate08r3a-novice"></a>DoomGATE08r3a · Novice
 
 Install_DoomGATE, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 48: (set @user-level 0) -> (user 0); line 69: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
