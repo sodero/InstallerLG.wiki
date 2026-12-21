@@ -2468,7 +2468,7 @@ MUI/MUI-Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 ### <a name="dev-mui-mui36loc-novice"></a>mui36loc · Novice
 
-mui36loc/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+mui36loc/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 ### <a name="dev-mui-mui36loc-average"></a>mui36loc · Average
 
