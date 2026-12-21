@@ -1566,6 +1566,10 @@ Python-1.6/Install_Python, InstallerLG d20775f. Both end alike with nothing inst
 
 Python-1.6/Install_Python, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-lang-python16-explorative"></a>Python16 · Explorative
+
+Python-1.6/Install_Python, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-lang-python20-expert"></a>Python20 · Expert
 
 Python-2.0/Install_Python, InstallerLG ce697ad. Both end alike with nothing installed.
