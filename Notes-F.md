@@ -1476,6 +1476,10 @@ FantasticDreamsDisk/Install_FantasticDreams, InstallerLG ce697ad. Both end alike
 
 FantasticDreamsDisk/Install_FantasticDreams, InstallerLG 83efb91. Both end alike with nothing installed. The rig cancelled the request for volume "FantasticDreamsCD" in both runs.
 
+### <a name="gfx-edit-fantasticdrupd-pretend"></a>FantasticDrUpd · Pretend
+
+FantasticDreamsDisk/Install_FantasticDreams, InstallerLG dfc324e. Both end alike with nothing installed. The rig cancelled the request for volume "FantasticDreamsCD" in both runs.
+
 ### <a name="gfx-edit-fantasticdream-novice"></a>FantasticDream · Novice
 
 FantasticDreamsDisk/Install_FantasticDreams, InstallerLG e90b872. Both end alike and leave the same results.
