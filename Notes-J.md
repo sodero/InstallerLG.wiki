@@ -56,6 +56,10 @@ JPEG-DT/Install, InstallerLG 1cb8f13. The only differences are icons for a (copy
 
 JPEG-DT/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-libs-jpeglibrary_fr-update"></a>JPEGLibrary_FR · Update
+
+JPEGLibrary_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-fido-js_toss102b-novice"></a>JS_Toss102b · Novice
 
 js_tosser/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "JS_Toss" in line 210.".
