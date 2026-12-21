@@ -550,7 +550,7 @@ wfmhcybergfx_r3d/Install, InstallerLG 94b9733. Both end alike and leave the same
 
 ### <a name="dev-cross-wildsmeg-novice"></a>wildsmeg · Novice
 
-WildSMEG12/First_Time_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 66.".
+WildSMEG12/First_Time_Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 66.". The rig cancelled the request for volume "WildSMEG" in both runs.
 
 ### <a name="dev-cross-wildsmeg-average"></a>wildsmeg · Average
 
