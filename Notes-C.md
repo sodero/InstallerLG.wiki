@@ -1840,6 +1840,10 @@ ColourSetter/Install_ColourSetter, InstallerLG 91b22c0. Both end alike with noth
 
 ComTracker/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="mus-play-comtracker1_1-pretend"></a>ComTracker1_1 · Pretend
+
+ComTracker/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="communications-unlimited-v1-0-average"></a>Communications Unlimited v1.0 · Average
 
 Installation, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Fonts/.info; System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
