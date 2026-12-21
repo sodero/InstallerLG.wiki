@@ -1944,6 +1944,10 @@ sanaII/Install-EB920, InstallerLG ce697ad. Both end alike and leave the same res
 
 sanaII/Install-EB920, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "EB920_SANAII:devs_i2/eb920.device" in line 147.". The rig cancelled the request for volume "EB920_SANAII" in both runs.
 
+### <a name="driver-net-eb920-sanaii-pretend"></a>eb920-sanaII · Pretend
+
+sanaII/Install-EB920, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "EB920_SANAII:devs_i2/eb920.device" in line 147.". The rig cancelled the request for volume "EB920_SANAII" in both runs.
+
 ### <a name="comm-misc-ecfeh107-update"></a>ecfeh107 · Update
 
 ECFAX/Install-ECFAXEH, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FAXS/" in line 166.".
