@@ -8612,7 +8612,7 @@ AWeb_APL/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 ### <a name="comm-www-aweb_os4-novice"></a>aweb_os4 · Novice
 
-AWebPPC/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+AWebPPC/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="comm-www-aweb_os4-average"></a>aweb_os4 · Average
 
