@@ -1368,6 +1368,10 @@ Install-Hydrocis-English, InstallerLG 9bb0b8a. Both end alike with nothing insta
 
 Install_HyperCache, InstallerLG eb6cb8d. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
+### <a name="hypercache-v2-0-pretend"></a>HyperCache v2.0 · Pretend
+
+Install_HyperCache, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:HyperCache2/HyperCache.68000" in line 64.".
+
 ### <a name="util-cdity-hyperhelp-update"></a>HyperHelp · Update
 
 HyperHelp/HyperInstall, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "exe.lst" in line 117.".
