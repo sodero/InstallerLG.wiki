@@ -4018,6 +4018,10 @@ dis8080/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Discus/Install_Discus, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-discus-pretend"></a>discus · Pretend
+
+Discus/Install_Discus, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-diskdatabaseppc-update"></a>diskdatabaseppc · Update
 
 DiskDataBase.install, InstallerLG 94b9733. Both end alike with nothing installed.
