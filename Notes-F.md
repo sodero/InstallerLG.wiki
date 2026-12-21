@@ -1916,6 +1916,10 @@ Freedom/Install Freedom Library, InstallerLG d20775f. Both finish (rc 0) but lea
 
 Freedom/Install Freedom Library, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Installation aborted!".
 
+### <a name="util-libs-freedom-update"></a>Freedom · Update
+
+Freedom/Install Freedom Library, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="text-misc-french-novice"></a>French · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
