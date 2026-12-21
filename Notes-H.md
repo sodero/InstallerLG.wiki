@@ -76,6 +76,10 @@ HangInThere!/Install, InstallerLG d130bf7. Both end alike with nothing installed
 
 HangInThere!/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Games:HangInThere!" in line 19.". The rig cancelled the request for volume "Games" in both runs.
 
+### <a name="util-misc-hjsplit_gui-update"></a>HJSplit_GUI · Update
+
+HJSplit/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="comm-www-hlhandler110-novice"></a>HLHandler110 · Novice
 
 Installer, InstallerLG e90b872. Both end alike with nothing installed.
