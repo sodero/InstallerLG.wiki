@@ -2560,6 +2560,10 @@ FriendSh3ep1.1.338/Install, InstallerLG dfc324e. Both end alike with nothing ins
 
 FrodoItaCat/Install_FrodoItaCat, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="misc-emu-frodoitacat-pretend"></a>FrodoItaCat · Pretend
+
+FrodoItaCat/Install_FrodoItaCat, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-misc-frogger-guiitacat-update"></a>Frogger-GUIItaCat · Update
 
 Frogger-GUIItaCat/Install_Frogger-GUIItaCat, InstallerLG 63f3e10. Both end alike with nothing installed.
