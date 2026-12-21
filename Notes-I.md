@@ -660,6 +660,10 @@ Ilona/Install_Ilona, InstallerLG 1cb8f13. The script copies into Work:Explore Ne
 
 Ilona/Install_Ilona, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="comm-irc-ilona-pretend"></a>Ilona · Pretend
+
+Ilona/Install_Ilona, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-imengv3-41p1-novice"></a>ImEngV3.41p1 · Novice
 
 ImEngV3.41p1/Install_Part_1, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
