@@ -1324,6 +1324,10 @@ hsc/hsc-Tschak, InstallerLG d108431. The differences are the ones of the Novice 
 
 hsc/hsc-Tschak, InstallerLG 1cb8f13. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed Work:Explore Dir/hsc.project (content 188 -> 188 bytes); changed Work:Explore Dir/Makefile (content 805 -> 805 bytes). The Explorative seed's drawer Work:Explore Dir (Rig:explore.txt) stands for Work: there (issue #134). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="text-hyper-hsc-update"></a>hsc · Update
+
+hsc/hsc-Tschak, InstallerLG eb6cb8d. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed Work:hsc.project (content 188 -> 188 bytes); changed Work:Makefile (content 805 -> 805 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="comm-bbs-hsdisk1-novice"></a>hsdisk1 · Novice
 
 InstallerScript, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 35.".
