@@ -1304,6 +1304,10 @@ hsc/hsc-Tschak, InstallerLG d108431. Both end alike with nothing installed. Comm
 
 hsc/hsc-Tschak, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-hyper-hsc-source-update"></a>hsc-source · Update
+
+hsc/hsc-Tschak, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-hyper-hsc-novice"></a>hsc · Novice
 
 hsc/hsc-Tschak, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:hsc.project (content 188 -> 188 bytes); changed Work:Makefile (content 805 -> 805 bytes). Cause: both files are written by hsc's own tools, which the script runs after writing the Makefile: hscpitt creates hsc.project with an "# updated:" line holding the date and time, and hscdepp appends the dependencies to the Makefile with a "# dependencies updated:" line holding the weekday, date and time. The two runs were a minute apart: the same size, other digits. Files written by a program the script runs, not by the installer: PASS (the user's decision, 2026-12-12; set by the user 2026-12-14).
