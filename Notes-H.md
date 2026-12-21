@@ -196,6 +196,10 @@ HQMM/Install_with_Installer, InstallerLG eb6cb8d. Both end alike with nothing in
 
 HQMM/Install_HQMM, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff959-hqmm-pretend"></a>HQMM-ff959 · Pretend
+
+HQMM/Install_HQMM, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff999-hqmm-novice"></a>HQMM-ff999 · Novice
 
 HQMM/Install_with_Installer, InstallerLG 43e727d. Both end alike and leave the same results.
