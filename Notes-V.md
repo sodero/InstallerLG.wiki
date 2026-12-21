@@ -848,6 +848,10 @@ Vim7-AmigaOS4/Install, InstallerLG ce697ad. Both end alike with nothing installe
 
 Vim7-AmigaOS4/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-libs-virtualmemory-novice"></a>virtualmemory · Novice
+
+VirtualMemory/Install, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-e-visualed-novice"></a>visualed · Novice
 
 Install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: after copying Tools/LHA to RAM:, its DestMenu procedure repeats (askdir (default @default-dest)) while @dest equals (pathonly @dest), and the Novice answer, the default volume, is its own pathonly. Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
