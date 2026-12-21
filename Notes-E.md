@@ -1120,6 +1120,10 @@ EnvoyARexx/Install, InstallerLG 3705439. The only differences are icons for a (c
 
 EnvoyARexx/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-net-envoyarexx-update"></a>EnvoyARexx · Update
+
+EnvoyARexx/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-net-envoy_fr-novice"></a>Envoy_FR · Novice
 
 Envoy_FR/Install_Catalog, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/français, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "envoyprefs.catalog" in line 39.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/français (dir ----rwed); only in B System:Locale/Catalogs/français/sys (dir ----rwed); only in B System:Locale/Catalogs/français/sys/envoyprefs.catalog (9640 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
