@@ -536,6 +536,10 @@ Plananarama/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 Polybios/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_polybios-pretend"></a>HWP_Polybios · Pretend
+
+Polybios/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_rapagui-update"></a>HWP_RapaGUI · Update
 
 RapaGUI/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
