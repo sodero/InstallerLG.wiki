@@ -674,6 +674,10 @@ Roland.JV80/Install, InstallerLG 94b9733. The script copies into System:Explore/
 
 Install_RTGMaster, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="driver-video-rtgmaster_dev-explorative"></a>rtgmaster_dev · Explorative
+
+Install_RTGMaster, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-wb-runargs-novice"></a>runargs · Novice
 
 RunArgs/Install, InstallerLG 2e47acd. Both end alike with nothing installed.
