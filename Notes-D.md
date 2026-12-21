@@ -4518,6 +4518,10 @@ Dtr!Drop/Install_Dtr!Drop, InstallerLG d20775f. Both end alike with nothing inst
 
 Dtr!Drop/Install_Dtr!Drop, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Doors:Desaster/Dtr!Drop" in line 44.". The rig cancelled the request for volume "Doors" in both runs.
 
+### <a name="comm-bbs-dtr-d05-pretend"></a>dtr-d05 · Pretend
+
+Dtr!Drop/Install_Dtr!Drop, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="du_xl_maps-novice"></a>du_xl_maps · Novice
 
 Extra_Large_Maps/Install_XL_Planet_Maps, InstallerLG 43e727d. Both end alike with nothing installed.
