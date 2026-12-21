@@ -3264,6 +3264,10 @@ DoopsiInstall, InstallerLG ce697ad. Commodore's Installer ran the script with li
 
 DoopsiInstall, InstallerLG 94b9733. Commodore's Installer ran the script with line 16: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="game-edit-doopsidemo-pretend"></a>DoopsiDemo · Pretend
+
+DoopsiInstall, InstallerLG 94b9733. Commodore's Installer ran the script with line 16: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "/libs/locator.library" in line 182.".
+
 ### <a name="util-dopus-dopus511d-novice"></a>Dopus511D · Novice
 
 Update_Dopus511, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
