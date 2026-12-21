@@ -714,7 +714,7 @@ HDinstall, InstallerLG 94b9733. Both end alike with nothing installed.
 
 ### <a name="demo-mania-v1-80-1995-silicon-motion-sw-pretend"></a>Demo Mania v1.80 (1995)(Silicon Motion)(SW) · Pretend
 
-HDinstall, InstallerLG 94b9733. Both end alike with nothing installed.
+HDinstall, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="demo-mania-v1-80-1994-black-legend-disk-1-of-2-program-novice"></a>Demo Mania v1.80 1994 Black Legend Disk 1 of 2 Program · Novice
 
