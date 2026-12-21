@@ -3132,6 +3132,10 @@ Update_DoDIZv3, InstallerLG ce697ad. Both end alike with nothing installed. Comm
 
 Update_DoDIZv3, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-dodizv3_0b_pch-pretend"></a>DoDIZv3_0b_pch · Pretend
+
+Update_DoDIZv3, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-cli-doicon17-update"></a>DoIcon17 · Update
 
 DoIcon17/Install-DoIcon, InstallerLG 94b9733. Both end alike with nothing installed.
