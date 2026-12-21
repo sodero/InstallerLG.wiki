@@ -376,6 +376,10 @@ RapaGUI/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 RapaGUI/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="hwp_rapagui_2-2-update"></a>HWP_RapaGUI_2.2 · Update
+
+RapaGUI/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_tiff-update"></a>HWP_TIFF · Update
 
 TIFF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
