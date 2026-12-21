@@ -132,6 +132,10 @@ Installer, InstallerLG ce697ad. The only differences are icons for a (copyfiles)
 
 Installer, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="comm-www-hlhandler110-pretend"></a>HLHandler110 · Pretend
+
+Installer, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="comm-maxs-hmax200e-novice"></a>HMAX200e · Novice
 
 HYDRA/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.".
