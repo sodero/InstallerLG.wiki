@@ -1680,6 +1680,10 @@ grep.install, InstallerLG c7cbab5. The only differences are icons for a (copyfil
 
 grep.install, InstallerLG d130bf7. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="text-misc-grepppc-update"></a>grepppc · Update
+
+grep.install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="game-patch-gs2000agafix-novice"></a>gs2000AGAfix · Novice
 
 gs2000AGAfix/Install Patch, InstallerLG d4ad6bc. Both end alike with nothing installed.
