@@ -1428,6 +1428,10 @@ FactsItaCat/Install_FactsItaCat, InstallerLG dfc324e. Both end alike with nothin
 
 Fairies/Installer, InstallerLG 83efb91. Both end alike with nothing installed.
 
+### <a name="util-blank-fairies-pretend"></a>Fairies · Pretend
+
+Fairies/Installer, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-famcon35a_demo-novice"></a>FamCon35a_demo · Novice
 
 Install FamCon 3.5a demo, InstallerLG 7c4dce4. Commodore's Installer 43.3 does not finish: at NOVICE the destination is the (askdir) default "FamCon", a drawer inside the package drawer the script copies from ((copyfiles (source src_disk) (all) (dest FamCon_dest))), and Commodore's copies the new drawer into itself again and again (pkg:FamCon/FamCon/FamCon/...) until it crashes (Software Failure, error 80000003; run 20261210-102742-pkg-commodore). InstallerLG copies the package once into pkg:FamCon (the FamCon drawer with the program, docs and samples, the readme, the installer and its icons) and ends with "Installation complete" (run 20261210-102945-pkg-installerlg). Counted as PASS: the result is plausible (the user's decision, 2026-12-10: when Commodore's Installer hangs, judge InstallerLG's run on its own).
