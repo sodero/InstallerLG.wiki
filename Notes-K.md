@@ -140,6 +140,10 @@ Install KLS, InstallerLG d20775f. The only differences are icons for a (copyfile
 
 Install KLS, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-misc-kls13762-update"></a>Kls13762 · Update
+
+Install KLS, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-knowledgesvr-average"></a>KnowledgeSvr · Average
 
 Istar/Install_Istar from comm/tcp's archive, InstallerLG ddd9643. Commodore's Installer 44.10 stops at line 52, "CONFIRM: Integer or string argument expected": the first (copyfiles) ends with (confirm expert), and the script never sets a variable named expert (it means the user level). InstallerLG goes on, so only in B are Libs:iff.library, the assigns in S:user-startup and the rest of Work:Istar: 84 lines, the list the user counted as PASS on issue #107, which was written on the dev/misc row because the rig had unpacked this archive for both links (fixed 2026-12-19, rig 0d30909). PASS under the rule for an unset variable where Commodore's Installer wants a value (the user, 2026-12-08 and 2026-12-12; issue #107).
