@@ -168,6 +168,10 @@ F1GP-Ed_343to344/Patch_F1GP-Ed, InstallerLG ce697ad. Both end alike with nothing
 
 F1GP-Ed_343to344/Patch_F1GP-Ed, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="game-edit-f1gp-ed_upd343-pretend"></a>F1GP-Ed_Upd343 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="game-edit-f1gp-saveed-novice"></a>F1GP-SaveEd · Novice
 
 F1GP-SaveEd/HD_Install, InstallerLG b1d5aa3. Both end alike with nothing installed.
