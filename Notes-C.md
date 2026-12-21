@@ -1564,6 +1564,10 @@ Clipper_AWNP/Install-Clipper, InstallerLG ce697ad. The only differences are icon
 
 Clipper_AWNP/Install-Clipper, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="util-wb-clipper_awnp-pretend"></a>Clipper_AWNP · Pretend
+
+Clipper_AWNP/Install-Clipper, InstallerLG 91b22c0. Both end alike with nothing installed. The rig cancelled the request for volume "awnpipe" in Commodore's run.
+
 ### <a name="util-cli-cmpdirs-update"></a>CmpDirs · Update
 
 CmpDirs/Install_CmpDirs, InstallerLG 4655a72. Both end alike with nothing installed.
