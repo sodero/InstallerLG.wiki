@@ -82,7 +82,7 @@ HFMounter2_2/Install_HFM, InstallerLG 1ba562e. The only differences are icons fo
 
 ### <a name="disk-misc-hfm2_2-update"></a>HFM2_2 · Update
 
-HFMounter2_2/Install_HFM, InstallerLG dfc324e. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C.info (2811 bytes ----rwed); only in B System:Locale/Help/deutsch (dir ----rwed); only in B System:Locale/Help/deutsch/HFM.guide (16654 bytes ----rwed); only in B System:Locale/Help/deutsch/HFM.guide.info (1658 bytes ----rwed); changed System:S/user-startup (content 896 -> 945 bytes); only in B assign FMS: System:. Commodore's log ends with "COPYFILES: Couldn't copy file "HFM.guide" in line 391.".
+HFMounter2_2/Install_HFM, InstallerLG dfc324e. Commodore's Installer 44.10 stops at line 391, "COPYFILES: Couldn't copy file HFM.guide": the destination (tackon "locale:help/deutsch/" "") does not exist. InstallerLG makes the drawer, copies the guide and runs the lines after it, so only in B: System:Locale/Help/deutsch with HFM.guide and its icon, and the user-startup lines; and System:C.info in B, the drawer's own icon where Commodore's Installer names one System:C/.info (here already left by the base install, so in both). The same differences as at Average, which the user counted as PASS (issue #103). PASS under the rule that carries such a result to the other levels (the user, 2026-12-18, issue #104).
 
 ### <a name="game-wb-hit1_0-novice"></a>HIT1_0 · Novice
 
