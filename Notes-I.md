@@ -384,6 +384,10 @@ Identify/examples/InstallIfy, InstallerLG 0812e2e. Both end alike with nothing i
 
 IdentifyLib_FR/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-libs-identifylibraryitacat-update"></a>IdentifyLibraryItaCat · Update
+
+IdentifyLibraryItaCat/Install_IdentifyLibraryItaCat, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-libs-identifyusr-average"></a>IdentifyUsr · Average
 
 Identify/Install-E, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Catalogs/.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Locale/Catalogs.info (2811 bytes ----rwed); only in A System:Locale/Catalogs/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
