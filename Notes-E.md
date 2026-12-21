@@ -2516,6 +2516,10 @@ Encounter/Install, InstallerLG ce697ad. Both end alike with nothing installed. C
 
 Encounter/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-patch-encounterwhd-pretend"></a>encounterwhd · Pretend
+
+Encounter/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-edit-envsof21-novice"></a>envSOF21 · Novice
 
 envsof21/install, InstallerLG 7c4dce4. Both end alike with nothing installed.
