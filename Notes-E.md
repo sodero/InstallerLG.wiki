@@ -768,6 +768,10 @@ EasyTM/Install-EasyTM, InstallerLG ce697ad. The only differences are icons for a
 
 EasyTM/Install-EasyTM, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-cdity-easytm-pretend"></a>EasyTM · Pretend
+
+EasyTM/Install-EasyTM, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-easyvideo43-update"></a>EasyVideo43 · Update
 
 EasyVideo/Install-EasyVideo, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "VideoInstallDisk:c/RX" in line 120.".
