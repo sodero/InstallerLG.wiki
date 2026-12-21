@@ -88,6 +88,10 @@ IBrowse2.4-020+/Install-IBrowse, InstallerLG dfc324e. The script copies into Wor
 
 IBrowse2.4-020+/Install-IBrowse, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="comm-www-ibrowse_ger-update"></a>IBrowse_ger · Update
+
+IBrowse_german/Install Catalog, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="game-patch-icfdesert_greek-novice"></a>ICFDesert_Greek · Novice
 
 ICFDesert_Greek/Install_Translation, InstallerLG d4ad6bc. Both end alike with nothing installed.
