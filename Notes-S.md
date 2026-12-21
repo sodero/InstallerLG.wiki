@@ -310,7 +310,7 @@ SN_DoorMenu/Install_DoorMenu, InstallerLG ce697ad. Both end alike with nothing i
 
 ### <a name="comm-cnet-sn_lfg33-novice"></a>SN_LFg33 · Novice
 
-SN_LogFig/Install_LogFig, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "LOGIN" in line 52.".
+SN_LogFig/Install_LogFig, InstallerLG 9bb0b8a. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "LOGIN" in line 52.". The rig cancelled the request for volume "SysText" in both runs.
 
 ### <a name="comm-cnet-sn_lfg33-expert"></a>SN_LFg33 · Expert
 
