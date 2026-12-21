@@ -264,6 +264,10 @@ mt-program/Install, InstallerLG 63f3e10. Both end alike with nothing installed. 
 
 FootballBusiness/InstallFBusiness, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="game-misc-fbusiness-pretend"></a>FBusiness · Pretend
+
+FootballBusiness/InstallFBusiness, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="comm-misc-fenstarter-novice"></a>FENStarter · Novice
 
 AmiTCP-4.0/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
