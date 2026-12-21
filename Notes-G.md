@@ -660,6 +660,10 @@ GeNe1.1-Install/Install, InstallerLG ce697ad. Both finish (rc 0) but leave diffe
 
 GeNe1.1-Install/Install, InstallerLG dfc324e. The script installs from ":", the root of the volume it is started from, meant to be the GeNe disk; on the test machine that is the rig's own volume, Rig:. Commodore's Installer 44.10 stops at line 264, "COPYFILES: Problem with source file/drawer output.log" (the rig's log, open while the test runs); InstallerLG copies the rig's files into Rig:GeNe: only in B Rig:GeNe/bin, Rig:GeNe/bin/Installer and InstallerLG, Rig:GeNe/GeNe, Rig:GeNe/RigExec, Rig:GeNe/RigWaitWB (the rig's files at this level). Counted as PASS: an artifact of the test machine, as at Novice (the user's decision, 2026-12-16).
 
+### <a name="biz-misc-gene1_1demo-pretend"></a>GeNe1_1Demo · Pretend
+
+GeNe1.1-Install/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="text-edit-gedeiffel-novice"></a>GedEiffel · Novice
 
 gedeiffel/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
