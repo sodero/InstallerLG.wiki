@@ -408,6 +408,10 @@ gedinstaller/Install, InstallerLG ce697ad. Both end alike with nothing installed
 
 GeneticSpecies/Picasso96Install/InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="game-demo-geneticspecies_demo3-pretend"></a>GeneticSpecies_Demo3 · Pretend
+
+GeneticSpecies/Picasso96Install/InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="game-demo-geneticspecies_demo4-novice"></a>GeneticSpecies_Demo4 · Novice
 
 This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): Genetics/AHI/Install AHI, Genetics/RTG/Install_Rtgmaster. The cell is PASS only when every one is PASS.
