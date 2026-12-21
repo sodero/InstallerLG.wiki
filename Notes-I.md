@@ -538,7 +538,7 @@ Install, InstallerLG e25a985. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-ppc-amigaos-average"></a>InstallerLG.ppc-amigaos · Average
 
-Install, InstallerLG d20775f. Both end alike with nothing installed.
+Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-ppc-amigaos-expert"></a>InstallerLG.ppc-amigaos · Expert
 
