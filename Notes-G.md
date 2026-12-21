@@ -1680,6 +1680,10 @@ gb_mac/Install, InstallerLG ce697ad. Both end alike with nothing installed. Comm
 
 gb_mac/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gb_mac_ISO-8859-15" in line 5.".
 
+### <a name="driver-input-gb_mac-pretend"></a>gb_mac · Pretend
+
+gb_mac/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gb_mac_ISO-8859-15" in line 5.".
+
 ### <a name="dev-gcc-gcc270-readme-novice"></a>gcc270-readme · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script's SelectLHAProgram loops until an (askfile) names a file that exists. At Novice the askfile is not shown and gives its default "LhA", which does not exist relative to the script's drawer, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
