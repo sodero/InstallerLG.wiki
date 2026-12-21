@@ -478,7 +478,7 @@ UltraCombo/Install-clib4, InstallerLG b69c34a. Both finish (rc 0) but leave diff
 
 ### <a name="os4depot-net-share-game-fighting-ultracombo-explorative"></a>ultracombo · Explorative
 
-UltraCombo/Install-clib4, InstallerLG b69c34a. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/clib4.library (1462432 bytes ----rwed).
+UltraCombo/Install-clib4, InstallerLG b69c34a. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Libs/clib4.library (1462432 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
 ### <a name="comm-ums-umsrfc1_0-novice"></a>umsrfc1_0 · Novice
 
