@@ -868,6 +868,10 @@ Install-DICE-HD, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DiffMaster/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-dir-diffmaster-pretend"></a>DiffMaster · Pretend
+
+DiffMaster/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="diffmaster-os3-1-0-update"></a>DiffMaster.OS3.1.0 · Update
 
 DiffMaster/Install, InstallerLG 94b9733. Both end alike with nothing installed.
