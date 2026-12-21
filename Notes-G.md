@@ -4,6 +4,10 @@ Notes for the [G](G) table.
 
 install, InstallerLG e25a985. Commodore's Installer ran the script with line 4: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="text-edit-g3ed-0-2-93-average"></a>G3Ed-0.2.93 · Average
+
+install, InstallerLG 63f3e10. Commodore's Installer ran the script with line 4: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="text-edit-g3ed-0-2-93-explorative"></a>G3Ed-0.2.93 · Explorative
 
 install, InstallerLG b69c34a. Commodore's Installer ran the script with line 4: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
