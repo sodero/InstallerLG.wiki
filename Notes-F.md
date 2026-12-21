@@ -1972,6 +1972,10 @@ frexxed/Install, InstallerLG ce697ad. The only differences are icons for a (copy
 
 frexxed/Install, InstallerLG 63f3e10. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:FrexxEd/FrexxEd/Bin/.info; Work:FrexxEd/FrexxEd/FPL/.info; Work:FrexxEd/FrexxEd/Rexx/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B Work:FrexxEd/FrexxEd/bin.info (2811 bytes ----rwed); only in A Work:FrexxEd/FrexxEd/Bin/.info (2811 bytes ----rwed); only in B Work:FrexxEd/FrexxEd/FPL.info (2811 bytes ----rwed); only in A Work:FrexxEd/FrexxEd/FPL/.info (2811 bytes ----rwed); only in B Work:FrexxEd/FrexxEd/rexx.info (2811 bytes ----rwed); only in A Work:FrexxEd/FrexxEd/Rexx/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-net-friendsh3ep1-0-1-update"></a>FriendSh3ep1.0.1 · Update
+
+FriendSh3ep1.0.1/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="util-wb-frontend1_3-average"></a>FrontEnd1_3 · Average
 
 FrontEnd1.3/Install/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Fonts/.info; System:Locale/Catalogs/.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed); only in B System:Locale/catalogs.info (2811 bytes ----rwed); only in A System:Locale/Catalogs/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
