@@ -3324,6 +3324,10 @@ Part 5 of 5, capus2/ZiqBoom!/Executables/Install-ZiqBoom!: PASS. Both end alike 
 
 Install-CardTable, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="cardtable-pretend"></a>cardtable · Pretend
+
+Install-CardTable, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-misc-catedit12bvf-expert"></a>catedit12bVF · Expert
 
 CatEdit/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Libs/reqtools.library (content 43628 -> 46148 bytes). Cause: Commodore's Installer 44.10 puts the package's older reqtools.library (38.1266) over the rig's newer one (38.1436); InstallerLG keeps the newer. Counted as PASS: 44.10's version bug (CompactPlayer, 2026-12-14), as CatEdit1_2b (issues #120, #121).
