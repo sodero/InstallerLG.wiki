@@ -2632,6 +2632,10 @@ DirSize/Install_DirSize, InstallerLG 94b9733. Both end alike with nothing instal
 
 Install-DirWork, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "DirWork_2:classes/datatypes/bmp.datatype" in line 318.".
 
+### <a name="dirwork-v2-1-pretend"></a>DirWork v2.1 · Pretend
+
+Install-DirWork, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "DirWork_2:classes/datatypes/bmp.datatype" in line 318.".
+
 ### <a name="direct-templates-update"></a>Direct Templates · Update
 
 Install-Templates, InstallerLG 94b9733. Both end alike with nothing installed.
