@@ -580,6 +580,10 @@ install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Eagleplayer_2.06/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="mus-play-eagleplayer-pretend"></a>Eagleplayer · Pretend
+
+Eagleplayer_2.06/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-easyacdda-update"></a>EasyACDDA · Update
 
 EasyACDDA/EasyACDDA-Install, InstallerLG 94b9733. Both end alike with nothing installed.
