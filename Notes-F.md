@@ -2952,6 +2952,10 @@ flare-0.19/Install, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 flare-0.19/Install, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-role-flare_os4_0_19-pretend"></a>flare_os4_0_19 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="game-patch-flashbackhd-novice"></a>flashbackhd · Novice
 
 FlashbackHD/Install-Flashback, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Flashback disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-104346-pkg-commodore and 20261210-104751-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
