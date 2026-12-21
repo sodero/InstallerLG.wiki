@@ -12,6 +12,10 @@ F-Base_2.40/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 F-Bench/Install_English, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-wb-f-benchv1_0-pretend"></a>F-BenchV1_0 · Pretend
+
+F-Bench/Install_English, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="util-wb-f-benchv2_00-update"></a>F-BenchV2_00 · Update
 
 F-Bench/Install, InstallerLG 94b9733. Both end alike with nothing installed.
