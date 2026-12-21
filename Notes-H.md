@@ -620,6 +620,10 @@ YAFA_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 ZIP/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_zip-pretend"></a>HWP_ZIP · Pretend
+
+ZIP/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_htex-update"></a>HWP_hTeX · Update
 
 hTeX/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
