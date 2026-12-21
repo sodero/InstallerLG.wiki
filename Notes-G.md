@@ -132,6 +132,10 @@ GCBPlaner/Install_GCBPlaner, InstallerLG dfc324e. Both end alike with nothing in
 
 GCBVideo/Install_GCBVideo, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="biz-dbase-gcbvideov3-11-pretend"></a>GCBVideoV3.11 · Pretend
+
+GCBVideo/Install_GCBVideo, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="dev-gcc-gcc6-5-0b-native-update"></a>GCC6.5.0b-Native · Update
 
 GCC6.5.0b-Native/Install, InstallerLG dfc324e. Both end alike with nothing installed.
