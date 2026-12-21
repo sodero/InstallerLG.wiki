@@ -1128,6 +1128,10 @@ HD_Freq/Install_HDFrequency, InstallerLG d108431. Both end alike with nothing in
 
 HD_Freq/Install_HDFrequency, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "HD_Frequency:HDFrequency.info" in line 188.". The rig cancelled the request for volume "HD_Frequency" in both runs.
 
+### <a name="mus-misc-hdfrequency-update"></a>hdfrequency · Update
+
+HD_Freq/Install_HDFrequency, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "HD_Frequency:HDFrequency_68000" in line 141.". The rig cancelled the request for volume "HD_Frequency" in both runs.
+
 ### <a name="util-boot-hdpp20-syntax"></a>hdpp20 · Syntax
 
 Install_HDPP line 92: (source="UnInstall-HDPP") reads as a call of a function named source=, since a name runs on over the '=', at the top level, so it is always executed. Commodore's Installer 44.10 reads it the same way and stops there too when run ("Executing non-function", a probe by the test machine; on the test machine it stops earlier, at line 24, which has no Workbench: volume). Neither installer can run the script; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-14). UnInstall_HDPP line 27: one ')' too many. The parser of Commodore's Installer 44.10 rejects the script too ("parameter outside of statement on line 25", the test machine). Neither installer can run the script; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-14).
