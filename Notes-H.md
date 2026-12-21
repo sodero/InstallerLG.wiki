@@ -492,6 +492,10 @@ VectorGfx_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing insta
 
 Vectorgraphics_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="hwp_vectorgfx_12-pretend"></a>HWP_VectorGfx_12 · Pretend
+
+Vectorgraphics_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_xad-update"></a>HWP_XAD · Update
 
 XAD_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
