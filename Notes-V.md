@@ -664,6 +664,10 @@ vbcc_target_m68k-amigaos/Install, InstallerLG d20775f. Both end alike with nothi
 
 vbcc_target_m68k-amigaos/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-c-vbcc_target_m68k-amiga-explorative"></a>vbcc_target_m68k-amiga · Explorative
+
+vbcc_target_m68k-amigaos/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="vbcc_target_m68k-amigaos-novice"></a>vbcc_target_m68k-amigaos · Novice
 
 vbcc_target_m68k-amigaos/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
