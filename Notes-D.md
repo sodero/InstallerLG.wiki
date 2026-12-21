@@ -4542,6 +4542,10 @@ Extra_Large_Maps/Install_XL_Planet_Maps, InstallerLG ce697ad. Both end alike wit
 
 Extra_Large_Maps/Install_XL_Planet_Maps, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for volume "DUOS4" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="du_xl_maps-pretend"></a>du_xl_maps · Pretend
+
+Extra_Large_Maps/Install_XL_Planet_Maps, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for volume "DUOS4" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-sci-dudemo-novice"></a>dudemo · Novice
 
 DUDemo_Install/DUDemo-Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:DUDemo.info" in line 55.".
