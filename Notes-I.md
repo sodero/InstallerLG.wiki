@@ -712,6 +712,10 @@ Install-ImageFX, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Install-ImageFX, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for a further disk of the set, which the package does not include; Commodore's asks again after every Proceed, InstallerLG's request waits, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="imagefx-v1-50-1265-pretend"></a>ImageFX v1.50.1265 · Pretend
+
+Install-ImageFX, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:modules/loaders" in line 174.".
+
 ### <a name="imagefx-v1-50-1339-novice"></a>ImageFX v1.50.1339 · Novice
 
 Install-ImageFX, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for its second disk, which the package does not include; Commodore's asks again after every Proceed, InstallerLG's request waits, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
