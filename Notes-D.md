@@ -428,6 +428,10 @@ Install Datastore, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Install Datastore, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="dear-diary-3-update"></a>Dear Diary 3 · Update
+
+Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="deluxe-music-ii-v2-0-average"></a>Deluxe Music II v2.0 · Average
 
 Install-DeluxeMusic, InstallerLG 3705439. Both end alike with nothing installed.
