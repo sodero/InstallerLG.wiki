@@ -568,6 +568,10 @@ RapaGUI/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 RebelSDL/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_rebelsdl-pretend"></a>HWP_RebelSDL · Pretend
+
+RebelSDL/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_sid-update"></a>HWP_SID · Update
 
 SID/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
