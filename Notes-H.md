@@ -908,6 +908,10 @@ Instaluj_na_HD, InstallerLG d108431. The only differences are icons for a (copyf
 
 Instaluj_na_HD, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="hiper-slownik-polsko-angielski-pretend"></a>Hiper Slownik - Polsko-Angielski · Pretend
+
+Instaluj_na_HD, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="hisoft-c-v4-0-1997-hisoft-disk-1-of-7-novice"></a>Hisoft C v4.0 1997 Hisoft Disk 1 of 7 · Novice
 
 Install-HCPPD, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for its second disk, which the rig does not have (the package is the set's first disk); Commodore's asks again after every Proceed, InstallerLG's request waits, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
