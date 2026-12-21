@@ -1412,6 +1412,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Cinemorph/Cinemorph.guide" in line 41.".
 
+### <a name="cinemorph-v1-0-pretend"></a>Cinemorph v1.0 · Pretend
+
+Install, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Cinemorph/Cinemorph.guide" in line 41.".
+
 ### <a name="cinemorph-v1-01-novice"></a>Cinemorph v1.01 · Novice
 
 Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Cinemorph/Cinemorph.guide" in line 41.".
