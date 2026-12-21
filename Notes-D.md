@@ -3000,6 +3000,10 @@ DiskSalv2/Install, InstallerLG 94b9733. Both end alike with nothing installed. C
 
 DiskSalvItaCat/Install_DiskSalvItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disk-salv-disksalvitacat-pretend"></a>DiskSalvItaCat · Pretend
+
+DiskSalvItaCat/Install_DiskSalvItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="disk-salv-disksalv-update"></a>DiskSalv · Update
 
 DiskSalv4/Install, InstallerLG 94b9733. Both end alike with nothing installed.
