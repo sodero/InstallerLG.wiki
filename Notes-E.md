@@ -36,6 +36,10 @@ E2140MP_060102/English, InstallerLG 94b9733. Both end alike with nothing install
 
 E2140_English_020401/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-e2140_english_020401-update"></a>E2140_English_020401 · Update
+
+E2140_English_020401/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-edit-edpatchdeu-novice"></a>EDPatchDeu · Novice
 
 EDPatchDiskDeu/Install_ElasticDreams, InstallerLG de3896e. Both end alike with nothing installed.
