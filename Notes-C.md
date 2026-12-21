@@ -2768,6 +2768,14 @@ Part 1 of 2, CyberAVI_QT_Src/distrib/Install CyberAVI: PASS. CyberAVI_QT_Src/dis
 
 Part 2 of 2, CyberAVI_QT_Src/distrib/Install CyberQT: PASS. CyberAVI_QT_Src/distrib/Install CyberQT, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="dev-misc-cyberavi_qt_sr-pretend"></a>CyberAVI_QT_Sr · Pretend
+
+This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): CyberAVI_QT_Src/distrib/Install CyberAVI, CyberAVI_QT_Src/distrib/Install CyberQT. The cell is PASS only when every one is PASS.
+
+Part 1 of 2, CyberAVI_QT_Src/distrib/Install CyberAVI: PASS. CyberAVI_QT_Src/distrib/Install CyberAVI, InstallerLG 91b22c0. Both end alike with nothing installed.
+
+Part 2 of 2, CyberAVI_QT_Src/distrib/Install CyberQT: PASS. CyberAVI_QT_Src/distrib/Install CyberQT, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="util-time-cyberclock-expert"></a>CyberClock · Expert
 
 CyberClock/Install CyberClock, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/english/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/english/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
