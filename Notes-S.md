@@ -1906,6 +1906,10 @@ StopMenuUpdate/Update, InstallerLG 94b9733. Both end alike with nothing installe
 
 stopmenuinstall/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Libs/newicon.library (content 4756 -> 3588 bytes). Cause: line 182's (copylib) of the package's libs/newicon.library ("newicon high-end 40.1 (25.6.97)", 4,756 bytes) to LIBS:. 44.10's (copylib) put it over the rig's own newicon.library 45.0 (3,588 bytes; its version in the RomTag's ID string, no "$VER:"); 44.10's own (getversion) reads 45.0 from the rig's file, as InstallerLG does, which keeps the rig's file. Counted as PASS: a version bug of Commodore's Installer 44.10, which reads a version it can't find as 0; InstallerLG reads it and keeps the newer file, which is what (copylib) is for (as NewIcons46; set by the user 2026-12-14).
 
+### <a name="util-wb-stopmenu-explorative"></a>StopMenu · Explorative
+
+stopmenuinstall/Install, InstallerLG 94b9733. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Libs/newicon.library (content 4756 -> 3588 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="storm-c-v1-0-novice"></a>Storm C v1.0 · Novice
 
 StormC Install-Script, InstallerLG d20775f. Both Installers stop at the same point and leave the disk as it was: the script raises the user level and asks with (askdir) for the drawer to install into, offering a default drawer that does not exist; it answers that with a message that the choice is not a valid drawer and asks again. The rig takes the default each time, so both Installers go round this loop until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
