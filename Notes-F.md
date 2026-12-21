@@ -1232,6 +1232,10 @@ FTPMount-1.0/Install, InstallerLG dfc324e. Both end alike with nothing installed
 
 FTPMount/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FTPMountdir:FTP" in line 140.". The rig cancelled the request for volume "FTPMountdir" in both runs.
 
+### <a name="comm-tcp-ftpmount1-4_fixed-pretend"></a>FTPMount1.4_Fixed · Pretend
+
+ftpmount_1.4_fixed/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FTPMountdir:FTP" in line 140.". The rig cancelled the request for volume "FTPMountdir" in both runs.
+
 ### <a name="util-misc-ftransd_2-1a-novice"></a>FTransD_2.1a · Novice
 
 FTransD_2.1a/Install-FTrans, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
