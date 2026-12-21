@@ -5546,7 +5546,7 @@ ab_install, InstallerLG ce697ad. Commodore's Installer ran the script with line 
 
 ### <a name="game-board-amiboard_v1_0-novice"></a>AmiBoard_V1_0 · Novice
 
-AmiBoard_V1.0/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
+AmiBoard_V1.0/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="game-board-amiboard_v1_0-average"></a>AmiBoard_V1_0 · Average
 
