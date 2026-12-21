@@ -1370,6 +1370,10 @@ MLGate/Installation, InstallerLG d20775f. Both end alike with nothing installed.
 
 MLGate/Installation, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.". The rig cancelled the request for volume "prometheus" in both runs.
 
+### <a name="comm-bbs-skymlgate-explorative"></a>SkyMLGate · Explorative
+
+MLGate/Installation, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.". The rig cancelled the request for volume "prometheus" in both runs.
+
 ### <a name="comm-bbs-skymovebin-novice"></a>SkyMoveBin · Novice
 
 SkyMoveBin1_5/Installation, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools/SkyMoveBin" in line 18.".
