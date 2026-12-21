@@ -940,6 +940,10 @@ DNA_Installer/DNA.Install, InstallerLG 7c4dce4. Both Installers stop at the same
 
 Install-DOSPrefs, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DOSPrefs" in line 73.".
 
+### <a name="util-dopus-dopus416jrbin-update"></a>DOpus416JRbin · Update
+
+DOpus/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dopus-dopus511ita-novice"></a>DOpus511Ita · Novice
 
 DOpus511ita/Installer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
