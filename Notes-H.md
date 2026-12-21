@@ -936,6 +936,10 @@ Install-HCPPD, InstallerLG d20775f. Both Installers stop at the same point and l
 
 HitPuzzle/HitPuzzle_Installer, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="game-think-hitpuzzlereg-pretend"></a>HitPuzzleReg · Pretend
+
+HitPuzzle/HitPuzzle_Installer, InstallerLG 9bb0b8a. Both end alike with nothing installed. The rig cancelled the request for volume "assigns" in both runs.
+
 ### <a name="game-think-hitpuzzle-update"></a>HitPuzzle · Update
 
 hitpuzzle/HitPuzzle_Installer, InstallerLG eb6cb8d. Both end alike with nothing installed.
