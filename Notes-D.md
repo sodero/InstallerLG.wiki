@@ -4030,6 +4030,10 @@ Discus/Install_Discus, InstallerLG 94b9733. Both end alike with nothing installe
 
 DiskDataBase.install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-diskdatabaseppc-pretend"></a>diskdatabaseppc · Pretend
+
+DiskDataBase.install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="disk-misc-diskimage_device-update"></a>diskimage_device · Update
 
 diskimage_device/Install, InstallerLG 94b9733. Both end alike with nothing installed.
