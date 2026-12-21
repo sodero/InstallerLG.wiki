@@ -2236,7 +2236,7 @@ strategoprefs/Install, InstallerLG ce697ad. The only differences are icons for a
 
 ### <a name="util-cdity-stroke-novice"></a>Stroke · Novice
 
-Stroke/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+Stroke/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="studio-printer-utility-v1-0-novice"></a>Studio Printer Utility v1.0 · Novice
 
