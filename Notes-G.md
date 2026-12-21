@@ -376,6 +376,10 @@ gngrabber1.0pl/Install, InstallerLG dfc324e. The script copies into System:Local
 
 gngrabber1.0pl/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="misc-emu-goldnest-pretend"></a>GOldNEST · Pretend
+
+GOldNEST042/GOldNEST.Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-gpdialv1-0-expert"></a>GPDialv1.0 · Expert
 
 GPDial/Install.GPDial, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
