@@ -1592,6 +1592,10 @@ Eucalyptus/Install_Eucalyptus, InstallerLG 83efb91. Both end alike with nothing 
 
 EuraConfig/Update, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-misc-euraconfigu22-pretend"></a>EuraConfigU22 · Pretend
+
+EuraConfig/Update, InstallerLG 83efb91. Both end alike with nothing installed.
+
 ### <a name="util-misc-euraconfigu23-update"></a>EuraConfigU23 · Update
 
 EuraConfig/Update, InstallerLG 94b9733. Both end alike with nothing installed.
