@@ -2260,6 +2260,10 @@ Deverb1.0/InstallDeverb, InstallerLG 94b9733. Both end alike with nothing instal
 
 Game2.9/InstallGame, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="game-misc-diamondcave2_9-pretend"></a>DiamondCave2_9 · Pretend
+
+Game2.9/InstallGame, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="game-misc-diamondcavesii-novice"></a>DiamondCavesII · Novice
 
 Update, InstallerLG 75ed5d2. Both end alike with nothing installed.
