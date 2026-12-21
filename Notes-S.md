@@ -340,6 +340,10 @@ SPlayer_1.9e/Install_SPlayer, InstallerLG d20775f. The only differences are icon
 
 SPlayer_1.9e/Install_SPlayer, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="mus-play-splayer_v1-9e-explorative"></a>SPlayer_v1.9e · Explorative
+
+SPlayer_1.9e/Install_SPlayer, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Prefs/Env-Archive/SPlayer (dir ----rwed); only in B System:Prefs/Env-Archive/SPlayer/Splayer.prefs (101 bytes ----rwed); only in B Work:Explore Dir/SPlayer/Plugins (dir ----rwed); only in B Work:Explore Dir/SPlayer/Plugins/GenreList.splug (1300 bytes ----rwed); only in B ENV:SPlayer (dir ----rwed); only in B ENV:SPlayer/Splayer.prefs (101 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 244.".
+
 ### <a name="biz-dbase-sqlman-average"></a>SQLMan · Average
 
 SQLMan/Install_SQLMan, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
