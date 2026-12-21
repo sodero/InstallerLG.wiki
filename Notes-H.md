@@ -1584,6 +1584,10 @@ HDPP2.0/Install_HDPP, InstallerLG 1cb8f13. The only differences are icons for a 
 
 HDPP2.0/Install_HDPP, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Tools/HDPP/" in line 24.". The rig cancelled the request for volume "Workbench" in both runs.
 
+### <a name="util-boot-hdpp20-pretend"></a>hdpp20 · Pretend
+
+HDPP2.0/Install_HDPP, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 92.".
+
 ### <a name="game-data-heretic2_ger-novice"></a>heretic2_ger · Novice
 
 Heretic2_Deutsch_Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
