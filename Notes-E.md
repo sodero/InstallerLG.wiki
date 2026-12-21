@@ -1892,6 +1892,10 @@ EFX_Patch/Install-Patch, InstallerLG d20775f. Both end alike with nothing instal
 
 EFX_Patch/Install-Patch, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gfx-ifx-efxp161-update"></a>efxp161 · Update
+
+EFX_Patch/Install-Patch, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-video-egs71-disk1-novice"></a>egs71-disk1 · Novice
 
 EGS-System/Install_EGS7.1, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "EGS-System:" in line 33.".
