@@ -3164,6 +3164,10 @@ DocMa/Install-DocMa, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DocMa_1.6fix/Install-DocMa, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="gfx-misc-docma_1-6fix-pretend"></a>DocMa_1.6fix · Pretend
+
+DocMa_1.6fix/Install-DocMa, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-wb-dockbot-update"></a>DockBot · Update
 
 DockBot/Install, InstallerLG 94b9733. Both end alike with nothing installed.
