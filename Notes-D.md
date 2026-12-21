@@ -160,6 +160,10 @@ DFA/Install-DFA, InstallerLG d20775f. The only differences are icons for a (copy
 
 DFA/Install-DFA, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff874-dfa-update"></a>DFA-ff874 · Update
+
+DFA/Install-DFA, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dms-intuition-interface-v1-0-novice"></a>DMS Intuition Interface v1.0 · Novice
 
 Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":DMSII/DMSII" in line 85.".
