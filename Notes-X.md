@@ -492,6 +492,10 @@ uucp/XenolinkUUCP-Install, InstallerLG d20775f. The differences are the ones of 
 
 uucp/XenolinkUUCP-Install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 1304 bytes); only in B pkg:uucp/XenolinkUUCP/c (dir ----rwed); only in B pkg:uucp/XenolinkUUCP/c.info (2811 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/adj (15552 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/amiuufilter (17412 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/anymail (21812 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/batchnews (28028 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/bms (69060 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/checkuser (13560 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/compress (21888 bytes ----rwed); and 49 more. The rig cancelled the request for volume "Xenolink" in Commodore's run; for volume "Xenolink" and volume "XCONFIG" in InstallerLG's run. Cause, as at Novice and Average: the default destination is a volume the rig lacks (Xenolink:); after Cancel the destination is the relative path XenolinkUUCP. Commodore's Installer 44.10 stops at line 65, the first (copyfiles) into it, with "COPYFILES: File or drawer "" doesn't exist in line 65." (its error page; this run kept no log); InstallerLG copies and installs the rest: S:User-Startup and the 58 files under pkg:uucp/XenolinkUUCP, as at Average. Counted as PASS (the user, 2026-12-16, issue #80). Carried to Expert by the rule of issue #104 (same files, same cause; _lg_fix_'s review, 2026-12-20).
 
+### <a name="comm-xeno-xuucp-explorative"></a>xuucp · Explorative
+
+uucp/XenolinkUUCP-Install, InstallerLG b69c34a. Both end alike and leave the same results. The rig cancelled the request for volume "Xenolink" and volume "XCONFIG" in both runs.
+
 ### <a name="util-virus-xvslibrary-novice"></a>xvslibrary · Novice
 
 nice background
