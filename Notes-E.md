@@ -2540,6 +2540,10 @@ envsof21/install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 envsof21/install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="text-edit-envsof21-pretend"></a>envSOF21 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="text-edit-envwrd44_itali-novice"></a>envWRD44_itali · Novice
 
 envWRD44/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
