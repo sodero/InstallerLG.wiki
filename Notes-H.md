@@ -256,6 +256,10 @@ HTMLEdit/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 HTMLGrad/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="text-hyper-htmlgrad1_0-pretend"></a>HTMLGrad1_0 · Pretend
+
+HTMLGrad/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ENVARC:HTMLGrad" in line 109.".
+
 ### <a name="comm-mail-htmlread-novice"></a>HTMLread · Novice
 
 HTMLreadINSTALL/Install, InstallerLG de3896e. Commodore's Installer ran the script with line 7: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "UnInstall" in line 114.".
