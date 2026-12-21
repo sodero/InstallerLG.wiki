@@ -3456,6 +3456,10 @@ DropIt!/Install.installer, InstallerLG d20775f. The only differences are icons f
 
 DropIt!/Install.installer, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-wb-dropit-pretend"></a>DropIt · Pretend
+
+DropIt!/Install.installer, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="game-2play-duenix-update"></a>Duenix · Update
 
 Install_Duenix, InstallerLG 94b9733. Both end alike with nothing installed.
