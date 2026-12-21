@@ -560,6 +560,10 @@ Install Datastore, InstallerLG 94b9733. Both end alike and leave the same result
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="depack-v38-893-pretend"></a>DePack! v38.893 · Pretend
+
+Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dear-diary-3-update"></a>Dear Diary 3 · Update
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
