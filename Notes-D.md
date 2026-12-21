@@ -4066,6 +4066,10 @@ dice-rel-3.15/installer/Install-DICE, InstallerLG d20775f. Both Installers stop 
 
 morphos/DIL/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-misc-dilusr-pretend"></a>dilusr · Pretend
+
+morphos/DIL/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-cli-dirtree-i386-aros-update"></a>dirtree.i386-aros · Update
 
 DirTree/Install, InstallerLG 94b9733. Both end alike with nothing installed.
