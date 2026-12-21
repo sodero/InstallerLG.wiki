@@ -2900,6 +2900,10 @@ filesysbox/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 filex/install/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/FileX.020" in line 148.".
 
+### <a name="disk-moni-filex-2-6-morphos-pretend"></a>filex-2.6-morphos · Pretend
+
+filex/install/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/FileX.020" in line 148.".
+
 ### <a name="disk-moni-filex-2-7-morphos-update"></a>filex-2.7-morphos · Update
 
 filex/install/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/FileX.020" in line 148.".
