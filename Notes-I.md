@@ -1310,6 +1310,10 @@ iconv-shared-lib/Install-OS4, InstallerLG d108431. Both end alike and leave the 
 
 iconv-shared-lib/Install-OS4, InstallerLG 1cb8f13. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.". The rig cancelled the request for volume "SObjs" in both runs.
 
+### <a name="util-libs-iconv_os4-update"></a>iconv_os4 · Update
+
+iconv-shared-lib/Install-OS4, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.". The rig cancelled the request for volume "SObjs" in both runs.
+
 ### <a name="gfx-misc-id_v143-novice"></a>id_v143 · Novice
 
 ID/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
