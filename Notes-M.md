@@ -538,7 +538,7 @@ MUIFFR/Install/Install_MUIFFR, InstallerLG 43e727d. Both end alike and leave the
 
 ### <a name="text-dtp-muifontcatalog-novice"></a>MUIFontCatalog · Novice
 
-MUIFontCatalog/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIFontCatalog" in line 75.".
+MUIFontCatalog/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIFontCatalog" in line 75.". The rig cancelled the request for volume "PageStream" in both runs.
 
 ### <a name="text-dtp-muifontcatalog-expert"></a>MUIFontCatalog · Expert
 
