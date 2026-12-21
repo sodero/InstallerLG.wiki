@@ -1810,7 +1810,7 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 ### <a name="gimp-color-plugins-novice"></a>gimp-color-plugins · Novice
 
-Gimp-2.6.11-color-plugins/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+Gimp-2.6.11-color-plugins/Install, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="gimp-color-plugins-average"></a>gimp-color-plugins · Average
 
