@@ -4490,6 +4490,10 @@ ds.library/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DSP3210/Install-DSP3210, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="driver-other-dsp3210-pretend"></a>dsp3210 · Pretend
+
+DSP3210/Install-DSP3210, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="gfx-conv-dt2iff-update"></a>dt2iff · Update
 
 DT2IFF1.0/Install, InstallerLG 94b9733. Both end alike with nothing installed.
