@@ -964,7 +964,7 @@ InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
 
 ### <a name="driver-video-picasso96_1-25-novice"></a>Picasso96_1.25 · Novice
 
-Picasso96Install/InstallPicasso96, InstallerLG dfc324e. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+Picasso96Install/InstallPicasso96, InstallerLG 9bb0b8a. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="driver-video-picasso96_1-25-average"></a>Picasso96_1.25 · Average
 
