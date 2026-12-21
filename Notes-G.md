@@ -1116,6 +1116,10 @@ gestalivre2.0/Installation, InstallerLG 5f6137c. The only differences are icons 
 
 gestalivre2.0/Installation, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:GestaDemo/Livre.info (content 4524 -> 4510 bytes); changed RAM:T/Icones/LivreMed.info (content 4524 -> 4510 bytes). Cause not found yet: the two icons get their tool types from the package's ToolType program (line 437) reading t:Icones/livre.tt, which line 399 writes from the answers; the askstring answers agree (Screen_Livre, rexx_Livre), A probe (2026-12-20) shows the answers and livre.tt are the same on both sides and the icons' tool types are identical; the 14 bytes are in the icon's colour image data, which the ToolType program writes back. On Commodore's Installer 44.10 that program does not give the same icon twice (two runs: 4524 bytes each, different contents), while InstallerLG's two runs give the same 4510 bytes. The ToolType program and icon.library are the package's and the system's, not the Installer's: InstallerLG sets no icon.library state (_lg_dev_). Counted as PASS (the user's decision on issue #179, 2026-12-20).
 
+### <a name="biz-misc-gestalivre20-pretend"></a>GestaLivre20 · Pretend
+
+gestalivre2.0/Installation, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "t:icones/LivreStd" in line 414.".
+
 ### <a name="biz-misc-gestastock20-average"></a>GestaStock20 · Average
 
 gestastock2.0/Installation, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
