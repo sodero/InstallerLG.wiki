@@ -1964,6 +1964,10 @@ HDInstall, InstallerLG ce697ad. Commodore's Installer ran the script with line 8
 
 HDInstall, InstallerLG b69c34a. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="final-writer-r4-1995-08-softwood-gb-pretend"></a>Final Writer r4 (1995-08)(SoftWood)(GB) · Pretend
+
+HDInstall, InstallerLG dfc324e. Commodore's Installer ran the script with line 8: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="final-writer-r4-1995-08-softwood-us-novice"></a>Final Writer r4 (1995-08)(SoftWood)(US) · Novice
 
 Both stop at the same point and leave the same results (the same 86 files and drawers, alike in both): after the Complete installation is chosen, the script asks with (askdisk) for the ninth disk, which this row's disks (1 and 8) do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
