@@ -96,6 +96,10 @@ Installer, InstallerLG d130bf7. Both end alike with nothing installed.
 
 Installer, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-www-hlhandler110-update"></a>HLHandler110 · Update
+
+Installer, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="comm-maxs-hmax200e-novice"></a>HMAX200e · Novice
 
 HYDRA/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.".
