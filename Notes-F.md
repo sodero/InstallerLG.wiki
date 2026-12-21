@@ -2552,6 +2552,10 @@ FriendSh3ep1.1.337/Install, InstallerLG dfc324e. Both end alike with nothing ins
 
 FriendSh3ep1.1.338/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="comm-net-friendsh3ep1-1-338-pretend"></a>FriendSh3ep1.1.338 · Pretend
+
+FriendSh3ep1.1.338/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="misc-emu-frodoitacat-update"></a>FrodoItaCat · Update
 
 FrodoItaCat/Install_FrodoItaCat, InstallerLG 63f3e10. Both end alike with nothing installed.
