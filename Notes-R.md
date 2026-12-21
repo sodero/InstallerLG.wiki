@@ -408,7 +408,7 @@ Rexecute_install, InstallerLG d20775f. Both Installers stop at the same point an
 
 ### <a name="rexecute-explorative"></a>Rexecute · Explorative
 
-Rexecute_install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/rexxapp.library (1596 bytes ----rwed).
+Rexecute_install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/rexxapp.library (1596 bytes ----rwed). Cause: rexxapp.library has no version string and its RomTag gives version 0, so it is versionless; the script puts it in Libs: with (copylib), and it is not there yet. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
 ### <a name="util-rexx-rexxlocaldates-average"></a>RexxLocalDates · Average
 
