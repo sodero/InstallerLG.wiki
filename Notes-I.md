@@ -208,6 +208,10 @@ HDInstall, InstallerLG d108431. Commodore's Installer ran the script with line 9
 
 HDInstall, InstallerLG 1cb8f13. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="gfx-3d-iopeditor-update"></a>IOPEditor · Update
+
+HDInstall, InstallerLG 9bb0b8a. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="comm-tcp-ipmui-novice"></a>IPmui · Novice
 
 IPmui/Setup, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing changed): before its (welcome) the script loops (until (= #accept @license_accept)) over an (askoptions) for the license whose default is @license_decline; at Novice the askoptions is not shown and returns that default, so the loop never ends. Commodore's shows "Working on installation...", InstallerLG's user-level page stays drawn without its welcome text while it loops, and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
