@@ -612,6 +612,10 @@ Lilith2/Mod.install, InstallerLG ce697ad. The script copies into System:Explore/
 
 Lilith2/Mod.install, InstallerLG 94b9733. The script copies into Work:Data, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Lilith2.fsm (39357 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Lilith2.guide (1494 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="game-data-fs_lilith2-pretend"></a>FS_Lilith2 · Pretend
+
+Lilith2/Mod.install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="game-data-fs_multipack01-novice"></a>FS_MultiPack01 · Novice
 
 MultiplayerPack01/Mod.install, InstallerLG 7373e1d. The script copies into Work:Data, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/4vs4_asteroid.fsm (12787 bytes ----rwed); only in B Work:Data/missions/arrival.fsm (50340 bytes ----rwed); only in B Work:Data/missions/coolzach.fsm (27804 bytes ----rwed); only in B Work:Data/missions/football.fsm (11832 bytes ----rwed); only in B Work:Data/missions/onehit.fsm (16332 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/MultiplayerPack01.guide (2930 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
