@@ -2788,6 +2788,10 @@ fat95/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commo
 
 fat95/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="fat95-v20261127-os3-pretend"></a>fat95.v20261127.OS3 · Pretend
+
+fat95/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="disk-misc-fat95-v20261201-update"></a>fat95.v20261201 · Update
 
 fat95/Install, InstallerLG dfc324e. Both end alike with nothing installed.
