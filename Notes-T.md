@@ -1040,7 +1040,7 @@ UpdateTwist2, InstallerLG 94b9733. Both end alike with nothing installed. The ri
 
 ### <a name="biz-dbase-twst212221-novice"></a>Twst212221 · Novice
 
-UpdateTwist2, InstallerLG 75ed5d2. Both end alike with nothing installed.
+UpdateTwist2, InstallerLG 9bb0b8a. Both end alike with nothing installed. The rig cancelled the request for a volume in Commodore's run.
 
 ### <a name="biz-dbase-twst212221-average"></a>Twst212221 · Average
 
