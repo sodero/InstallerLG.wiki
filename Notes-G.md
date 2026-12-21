@@ -1268,6 +1268,10 @@ GetNET/Install GetNET, InstallerLG ce697ad. Both end alike with nothing installe
 
 GetNET/Install GetNET, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-thor-getnet22-pretend"></a>GetNET22 · Pretend
+
+GetNET/Install GetNET, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-cli-getsize-average"></a>GetSize · Average
 
 GetSize/Install_GetSize, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
