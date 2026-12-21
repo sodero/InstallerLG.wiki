@@ -640,6 +640,10 @@ Instaluj_na_HD, InstallerLG c7cbab5. The only differences are icons for a (copyf
 
 Instaluj_na_HD, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="hiper-slownik-polsko-angielski-update"></a>Hiper Slownik - Polsko-Angielski · Update
+
+Instaluj_na_HD, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="hisoft-c-v4-0-1997-hisoft-disk-1-of-7-novice"></a>Hisoft C v4.0 1997 Hisoft Disk 1 of 7 · Novice
 
 Install-HCPPD, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for its second disk, which the rig does not have (the package is the set's first disk); Commodore's asks again after every Proceed, InstallerLG's request waits, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
