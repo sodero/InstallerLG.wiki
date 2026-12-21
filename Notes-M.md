@@ -2052,6 +2052,10 @@ MarbleMadness2/Install_MarbleMadness, InstallerLG 4655a72. Both end alike and le
 
 markdown_dt/Install-markdown_dt, InstallerLG b69c34a. Both end alike with nothing installed.
 
+### <a name="util-dtype-markdown_dt-pretend"></a>markdown_dt · Pretend
+
+markdown_dt/Install-markdown_dt, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for a volume in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dtype-markdown_dt_os4-novice"></a>markdown_dt_os4 · Novice
 
 markdown_dt/Install-markdown_dt, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
