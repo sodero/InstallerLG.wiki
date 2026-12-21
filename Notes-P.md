@@ -1262,6 +1262,10 @@ Install.english, InstallerLG d20775f. Commodore's Installer ran the script with 
 
 Install.english, InstallerLG ce697ad. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "ProTracker" in line 47.".
 
+### <a name="protracker-v3-32-explorative"></a>ProTracker v3.32 · Explorative
+
+Install.english, InstallerLG 94b9733. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Libs/.info; System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Libs/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="protracker-v3-33-novice"></a>ProTracker v3.33 · Novice
 
 Install.english, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 8: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
