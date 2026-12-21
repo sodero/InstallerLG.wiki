@@ -1040,6 +1040,10 @@ hydra/Install, InstallerLG d108431. Both end alike and leave the same results. C
 
 hydra/Install, InstallerLG 1cb8f13. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.". The rig cancelled the request for volume "BBS" in both runs.
 
+### <a name="comm-maxs-h_max_222-update"></a>h_max_222 · Update
+
+hydra/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:FileAreas" in line 77.". The rig cancelled the request for volume "BBS" in both runs.
+
 ### <a name="misc-emu-ha3upgs1-novice"></a>ha3upgs1 · Novice
 
 ha3_update_gs01/INSTALL, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 247.".
