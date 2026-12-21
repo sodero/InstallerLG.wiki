@@ -89,7 +89,7 @@
 | Vim_8.2-ppc-morphos_822121 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
 | Vim_8.2-ppc-morphos_822148 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
 | Vim_8.2-ppc-morphos_8225 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
-| Vim_9.1-i386-aros_9.1.1869 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
+| Vim_9.1-i386-aros_9.1.1869 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
 | Vim_9.1-ppc-amigaos_9.1.1869 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
 | Vim_9.1-ppc-morphos_9.1.1869 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown | Unknown |
 | Vim_9.1-x86_64-aros_9.1.1869 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
