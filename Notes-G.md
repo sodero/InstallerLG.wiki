@@ -1368,6 +1368,10 @@ Gimp-2.6.11-beautify-0.5.3/Install, InstallerLG d130bf7. Both end alike with not
 
 Gimp-2.6.11-beautify-0.5.3/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gimp-beautify-update"></a>gimp-beautify · Update
+
+Gimp-2.6.11-beautify-0.5.3/Install, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gimp-color-plugins-novice"></a>gimp-color-plugins · Novice
 
 Gimp-2.6.11-color-plugins/Install, InstallerLG 43e727d. Both end alike with nothing installed.
