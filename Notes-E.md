@@ -900,6 +900,10 @@ Electrostatic/Install Electrostatic, InstallerLG 94b9733. Both end alike with no
 
 EmojiGear6.1/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="text-edit-emojigear6-1-pretend"></a>EmojiGear6.1 · Pretend
+
+EmojiGear6.1/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-c-emperor-novice"></a>Emperor · Novice
 
 Emperor.install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
