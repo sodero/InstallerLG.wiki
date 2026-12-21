@@ -348,6 +348,10 @@ httx/Install-AWebHTTXPlugin, InstallerLG 9bb0b8a. Both end alike with nothing in
 
 AHX_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_ahx-pretend"></a>HWP_AHX · Pretend
+
+AHX_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_aiff-update"></a>HWP_AIFF · Update
 
 AIFF_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
