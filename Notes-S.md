@@ -2614,6 +2614,10 @@ SMail/install-smail, InstallerLG d20775f. Both end alike with nothing installed.
 
 SMail/install-smail, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/netsupport.library" in line 177.". The rig cancelled the request for volume "UUCP" in both runs.
 
+### <a name="comm-mail-smailsr2-explorative"></a>smailsr2 · Explorative
+
+SMail/install-smail, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/netsupport.library" in line 177.".
+
 ### <a name="comm-net-smbconnect-novice"></a>smbconnect · Novice
 
 smbconnect/Install-smbconnect, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
