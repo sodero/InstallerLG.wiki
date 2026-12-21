@@ -492,6 +492,10 @@ Install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
 Install, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="util-sys-installerlg-i386-aros-update"></a>InstallerLG.i386-aros · Update
+
+Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="util-sys-installerlg-i386-aros-pretend"></a>InstallerLG.i386-aros · Pretend
 
 Install, InstallerLG b69c34a. Both end alike with nothing installed.
