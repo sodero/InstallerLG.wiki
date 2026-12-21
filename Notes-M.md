@@ -2484,7 +2484,7 @@ mui36loc/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 ### <a name="dev-mui-mui36loc-average"></a>mui36loc · Average
 
-mui36loc/Install, InstallerLG ddd9643. Both end alike with nothing installed.
+mui36loc/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 ### <a name="dev-mui-mui36loc-expert"></a>mui36loc · Expert
 
