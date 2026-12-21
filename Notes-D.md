@@ -1220,6 +1220,10 @@ PCH582/Opus_Patch581-582, InstallerLG d20775f. Both end alike with nothing insta
 
 PCH582/Opus_Patch581-582, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 131.". The rig cancelled the request for volume "DOpus5" in both runs.
 
+### <a name="util-dopus-dopuspatch8182c-update"></a>DOpusPatch8182C · Update
+
+PCH582/Opus_Patch581-582, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 131.". The rig cancelled the request for volume "DOpus5" in both runs.
+
 ### <a name="util-dopus-dopusxfd-novice"></a>DOpusXFD · Novice
 
 DOpusXFD/Install_DOpusXFD, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DOpusXFD" in line 11.".
