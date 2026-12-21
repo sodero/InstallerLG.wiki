@@ -116,6 +116,10 @@ GCBDruck/Install_GCBDruck, InstallerLG dfc324e. Both end alike with nothing inst
 
 GCBNotiz/Install_GCBNotiz, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="biz-dbase-gcbnotizv4-00-pretend"></a>GCBNotizV4.00 · Pretend
+
+GCBNotiz/Install_GCBNotiz, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-time-gcbplaner400-update"></a>GCBPlaner400 · Update
 
 GCBPlaner/Install_GCBPlaner, InstallerLG dfc324e. Both end alike with nothing installed.
