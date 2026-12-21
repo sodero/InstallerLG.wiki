@@ -830,6 +830,10 @@ Install Photogenics, InstallerLG d20775f. Both end alike with nothing installed.
 
 Install Photogenics, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="photogenics-v1-2a-rev-1-307-explorative"></a>Photogenics v1.2a rev 1.307 · Explorative
+
+Install Photogenics, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="photogenics-v2-0a-rev-1-338-average"></a>Photogenics v2.0a rev 1.338 · Average
 
 Install Photogenics, InstallerLG d20775f. Both end alike with nothing installed.
