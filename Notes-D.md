@@ -1648,6 +1648,10 @@ DOpusXFD/Install_DOpusXFD, InstallerLG ce697ad. Both end alike with nothing inst
 
 DOpusXFD/Install_DOpusXFD, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DOpusXFD" in line 11.". The rig cancelled the request for volume "Dopus5" in both runs.
 
+### <a name="util-dopus-dopusxfd-pretend"></a>DOpusXFD · Pretend
+
+DOpusXFD/Install_DOpusXFD, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="misc-math-drafu-update"></a>DRAFU · Update
 
 DRAFUplus/Install_DRAFU, InstallerLG 94b9733. Both end alike with nothing installed.
