@@ -516,6 +516,10 @@ Install_Ghost/Install_GS510, InstallerLG ce697ad. Both end alike with nothing in
 
 Install_Ghost/Install_GS510, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-dtp-gs510-install-pretend"></a>GS510-Install · Pretend
+
+Install_Ghost/Install_GS510, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-dtp-gsguiitacat-update"></a>GSGuiItaCat · Update
 
 GSGuiItaCat/Install_GSGuiItaCat, InstallerLG dfc324e. Both end alike with nothing installed.
