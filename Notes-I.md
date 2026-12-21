@@ -1590,6 +1590,10 @@ infoDataType/Install, InstallerLG 1cb8f13. The only differences are icons for a 
 
 Info/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-info_dt-update"></a>info_dt · Update
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mebbs-infoid100-novice"></a>infoid100 · Novice
 
 InfoID/Install_InfoID, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "InfoID" in line 17.".
