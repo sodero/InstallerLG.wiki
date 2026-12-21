@@ -564,6 +564,10 @@ Install-A1291SCSIKit, InstallerLG ce697ad. The script copies into Work:Explore D
 
 Install-A1291SCSIKit, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="gvp-a1291-scsi-kit-perfomance-series-ii-install-disk-v1-0-pretend"></a>GVP A1291 SCSI kit Perfomance Series II Install Disk v1.0 · Pretend
+
+Install-A1291SCSIKit, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="gvp-a4008-install-disk-v2-07-update"></a>GVP A4008 Install Disk v2.07 · Update
 
 InstallA4008, InstallerLG dfc324e. Both end alike with nothing installed.
