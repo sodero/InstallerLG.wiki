@@ -3244,6 +3244,10 @@ FPC-3.2.2/fpc_install, InstallerLG d20775f. The only differences are icons for a
 
 FPC-3.2.2/fpc_install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-lang-fpc-3-2-2-ppc-morphos-pretend"></a>fpc-3.2.2-ppc-morphos · Pretend
+
+FPC-3.2.2/fpc_install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="fpc-install-3-2-m68k_320-update"></a>fpc-install.3.2.m68k_320 · Update
 
 FPCInstall/fpc_install, InstallerLG dfc324e. Both end alike with nothing installed.
