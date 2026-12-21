@@ -132,6 +132,10 @@ ZAPP_Install/ZappInstall, InstallerLG d20775f. Both finish (rc 0) but leave diff
 
 ZAPP_Install/ZappInstall, InstallerLG ce697ad. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Prefs/Env-Archive/ZAPP/ZappDevice.0 (content 61 -> 74 bytes); changed ENV:ZAPP/ZappDevice.0 (content 61 -> 74 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="comm-bbs-zapp_12-explorative"></a>zapp_12 · Explorative
+
+ZAPP_Install/ZappInstall, InstallerLG b69c34a. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Prefs/Env-Archive/ZAPP/ZappDevice.0 (content 77 -> 90 bytes); changed ENV:ZAPP/ZappDevice.0 (content 77 -> 90 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="dev-lib-zlib125-novice"></a>zlib125 · Novice
 
 zlib125/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
