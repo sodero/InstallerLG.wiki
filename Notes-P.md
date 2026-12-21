@@ -460,6 +460,10 @@ PPaint7_Update/Install, InstallerLG c4cd559. Both end alike with nothing install
 
 PPaint7_Update/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="util-cdity-pscalc-explorative"></a>PSCalc · Explorative
+
+PSCalc/Install/PSCalc-Install, InstallerLG 91b22c0. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PSCalc.key_file" in line 252.". The rig cancelled the request for volume "keyfiles" in both runs.
+
 ### <a name="gfx-misc-pvkat-novice"></a>PVKat · Novice
 
 PVKat/PVKat-Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
