@@ -2960,6 +2960,10 @@ frumSPlugs/Install frumSPlugs, InstallerLG dfc324e. Both end alike with nothing 
 
 FServ/Install-FServ, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-misc-fserv139c_pl2-update"></a>fserv139c_pl2 · Update
+
+FServ/Install-FServ, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="text-print-ftree0-3-syntax"></a>ftree0.3 · Syntax
 
 install-ftree line 153: missing ')' at the end of line 151, (set execrel ...). The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
