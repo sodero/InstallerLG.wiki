@@ -1554,6 +1554,10 @@ Python-1.5/Install_Python, InstallerLG d20775f. Both end alike with nothing inst
 
 Python-1.5/Install_Python, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-lang-python152-explorative"></a>Python152 · Explorative
+
+Python-1.5/Install_Python, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-lang-python16-average"></a>Python16 · Average
 
 Python-1.6/Install_Python, InstallerLG d20775f. Both end alike with nothing installed.
