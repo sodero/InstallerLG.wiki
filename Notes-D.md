@@ -1328,6 +1328,10 @@ DTpref40/Install, InstallerLG d20775f. The only differences are icons for a (cop
 
 DTpref40/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disk-misc-dvd-ram-update"></a>DVD-RAM · Update
+
+DVD-RAM/MakeDrivers/MakeDrivers, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Devs/DOSDrivers/DVD0 (content 851 -> 937 bytes).
+
 ### <a name="util-dir-dw2releaseupd1-novice"></a>DW2ReleaseUpd1 · Novice
 
 Install-DirWork, InstallerLG e90b872. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DirWork_2:" in line 134.".
