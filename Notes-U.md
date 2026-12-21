@@ -484,6 +484,10 @@ Asenna, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer t
 
 UltraCombo/Install-clib4, InstallerLG b69c34a. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/clib4.library (1462432 bytes ----rwed). Cause: the script first reads the version of its clib4.library (line 25) and ends if it is 0. The library is a PPC ELF with no version string but the ID string "clib4.library 2.5"; Commodore's Installer 44.10 reads 0 and ends, InstallerLG reads 2.5 and installs it. PASS by the user on issue #210 (IRC 2026-12-21, as SchmidtStix: "210: pass").
 
+### <a name="os4depot-net-share-game-fighting-ultracombo-average"></a>ultracombo · Average
+
+UltraCombo/Install-clib4, InstallerLG 63f3e10. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Libs/clib4.library (1462432 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="os4depot-net-share-game-fighting-ultracombo-explorative"></a>ultracombo · Explorative
 
 UltraCombo/Install-clib4, InstallerLG b69c34a. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Libs/clib4.library (1462432 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
