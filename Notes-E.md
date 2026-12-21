@@ -892,6 +892,10 @@ eldritch1.39/Install_to_HD, InstallerLG 94b9733. Both end alike with nothing ins
 
 Electrostatic/Install Electrostatic, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-emu-electrostatic-pretend"></a>Electrostatic · Pretend
+
+Electrostatic/Install Electrostatic, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="text-edit-emojigear6-1-update"></a>EmojiGear6.1 · Update
 
 EmojiGear6.1/Install, InstallerLG 94b9733. Both end alike with nothing installed.
