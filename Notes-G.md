@@ -1600,6 +1600,10 @@ Guess_Stress/Install, InstallerLG eb6cb8d. Both end alike with nothing installed
 
 Install_GUI4Doom_MUI_PL, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="game-shoot-gui4doom_mui_p-pretend"></a>Gui4Doom_MUI_P · Pretend
+
+Install_GUI4Doom_MUI_PL, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="text-hyper-guidemission-update"></a>GuideMission · Update
 
 GuideMission/Install, InstallerLG dfc324e. Both end alike with nothing installed.
