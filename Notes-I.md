@@ -1008,6 +1008,24 @@ Part 6 of 7, InstallerNG/examples/stringformat.installer: PASS. InstallerNG/exam
 
 Part 7 of 7, InstallerNG/examples/sysinfo.installer: PASS. InstallerNG/examples/sysinfo.installer, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="util-sys-installerng-update"></a>InstallerNG · Update
+
+This package has several install scripts and none is the main one: each of its 7 scripts runs on its own (the user, 2026-12-12): InstallerNG/examples/descent.installer, InstallerNG/examples/functionplugin.installer, InstallerNG/examples/iconpos.installer, InstallerNG/examples/math.installer, InstallerNG/examples/properties.installer, InstallerNG/examples/stringformat.installer, InstallerNG/examples/sysinfo.installer. The cell is PASS only when every one is PASS.
+
+Part 1 of 7, InstallerNG/examples/descent.installer: PASS. InstallerNG/examples/descent.installer, InstallerLG 9bb0b8a. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
+Part 2 of 7, InstallerNG/examples/functionplugin.installer: PASS. InstallerNG/examples/functionplugin.installer, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
+Part 3 of 7, InstallerNG/examples/iconpos.installer: PASS. InstallerNG/examples/iconpos.installer, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
+Part 4 of 7, InstallerNG/examples/math.installer: PASS. InstallerNG/examples/math.installer, InstallerLG 9bb0b8a. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
+Part 5 of 7, InstallerNG/examples/properties.installer: PASS. InstallerNG/examples/properties.installer, InstallerLG 9bb0b8a. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
+Part 6 of 7, InstallerNG/examples/stringformat.installer: PASS. InstallerNG/examples/stringformat.installer, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
+Part 7 of 7, InstallerNG/examples/sysinfo.installer: PASS. InstallerNG/examples/sysinfo.installer, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-misc-installer-novice"></a>Installer · Novice
 
 Not an installable package: this archive is the source of AROS's Installer (version 43.3), and its only scripts, Installer/test.script and test.script_simple, are the Installer's own tests (Syntax PASS comes from them). The PASS this cell held (Novice 2026-12-15, Average and Expert 2026-12-19) was util/sys/Installer.lha's, from its Installer/Install, which the test machine unpacked for both links (fixed 2026-12-19, rig 0d30909). N/A set by the user 2026-12-19 (issue #135: "1: N/A").
