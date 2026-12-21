@@ -348,6 +348,10 @@ idb/Install-IdB, InstallerLG d108431. The only differences are icons for a (copy
 
 idb/Install-IdB, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "TACKON: String argument expected in line 55.".
 
+### <a name="gfx-misc-idb-update"></a>IdB · Update
+
+idb/Install-IdB, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "lockcolors.guide" in line 164.". The rig cancelled the request for volume "DOCS" in both runs.
+
 ### <a name="util-libs-identifydev-novice"></a>IdentifyDev · Novice
 
 Identify/examples/InstallIfy, InstallerLG 0812e2e. Both end alike with nothing installed.
