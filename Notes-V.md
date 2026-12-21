@@ -856,6 +856,10 @@ VirtualMemory/Install, InstallerLG b69c34a. Both end alike with nothing installe
 
 VirtualMemory/Install, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-libs-virtualmemory-update"></a>virtualmemory · Update
+
+VirtualMemory/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-libs-virtualmemory-pretend"></a>virtualmemory · Pretend
 
 VirtualMemory/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
