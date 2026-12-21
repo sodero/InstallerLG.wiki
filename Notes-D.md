@@ -2500,6 +2500,10 @@ Install 96 Plus Pack, InstallerLG 94b9733. Both end alike with nothing installed
 
 Install Organiser, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="digita-organiser-v1-1-pretend"></a>Digita Organiser v1.1 · Pretend
+
+Install Organiser, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="digita-organiser-v2-0-update"></a>Digita Organiser v2.0 · Update
 
 Install Organiser, InstallerLG 94b9733. Both end alike with nothing installed.
