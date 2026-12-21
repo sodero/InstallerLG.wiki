@@ -592,6 +592,10 @@ Eagleplayer_2.06/Install, InstallerLG 94b9733. Both end alike with nothing insta
 
 EasyACDDA/EasyACDDA-Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-easyacdda-pretend"></a>EasyACDDA · Pretend
+
+EasyACDDA/EasyACDDA-Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-fido-easyfr22-update"></a>EasyFR22 · Update
 
 EasyFR/Install/Workbench_2.1+/Install EasyFR, InstallerLG 94b9733. Both end alike with nothing installed.
