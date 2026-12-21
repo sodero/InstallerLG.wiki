@@ -2104,6 +2104,10 @@ GiambyNetGrabber/Install/Install/Install, InstallerLG f42facb. The only differen
 
 GiambyNetGrabber/Install/Install/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="comm-www-gng-pretend"></a>gng · Pretend
+
+GiambyNetGrabber/Install/Install/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="biz-misc-golembetademo-average"></a>golembetademo · Average
 
 Was FAIL (2020-07-30): InstallerLG then refused a (choices) embedded in (prompt). Fixed in InstallerLG 28d9774 (2026-12-06): an option nested in another applies to the command around it, as in Commodore's Installer. The archive is gone from Aminet, so it can't be rerun. Unknown (the user's decision, 2026-12-13).
