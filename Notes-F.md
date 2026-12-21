@@ -1864,6 +1864,10 @@ flashmandel/Install_FlashMandelWOS, InstallerLG d20775f. The only differences ar
 
 flashmandel/Install_FlashMandelWOS, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Explore Dir/FlashMandel/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Explore Dir/FlashMandel/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="gfx-fract-flashmandelwos-update"></a>FlashMandelWOS · Update
+
+flashmandel/Install_FlashMandelWOS, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="pix-theme-flatpapillon_skin_1-4-novice"></a>FlatPapillon_SKIN_1.4 · Novice
 
 FlatPapillon SKIN 1.4/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
