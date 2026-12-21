@@ -248,6 +248,18 @@ Part 3 of 4, Install/Picasso96/InstallPicasso96: PASS. Both end alike and leave 
 
 Part 4 of 4, Install/RTGmaster/Install_Rtgmaster: PASS. Both end alike and leave the same results.
 
+### <a name="game-actio-gs-fullgame01-pretend"></a>GS-FullGame01 · Pretend
+
+This package has several install scripts and none is the main one: each of its 4 scripts runs on its own (the user, 2026-12-12): Install/AHI/Install AHI, Install/MUI/Install-MUI, Install/Picasso96/InstallPicasso96, Install/RTGmaster/Install_Rtgmaster. The cell is PASS only when every one is PASS.
+
+Part 1 of 4, Install/AHI/Install AHI: PASS. Install/AHI/Install AHI, InstallerLG dfc324e. Both end alike with nothing installed.
+
+Part 2 of 4, Install/MUI/Install-MUI: PASS. Install/MUI/Install-MUI, InstallerLG dfc324e. Both end alike with nothing installed.
+
+Part 3 of 4, Install/Picasso96/InstallPicasso96: PASS. Install/Picasso96/InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
+
+Part 4 of 4, Install/RTGmaster/Install_Rtgmaster: PASS. Both end alike and leave the same results.
+
 ### <a name="text-dtp-gs510-install-novice"></a>GS510-Install · Novice
 
 Install_Ghost/Install_GS510, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
