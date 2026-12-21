@@ -1997,3 +1997,7 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed.
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1909 -> 1909 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1909 -> 1909 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
+
+### <a name="util-dtype-hypertext_dtc-pretend"></a>hypertext_dtc · Pretend
+
+hypertext_dtc/DT-Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "classes/datatypes/hypertext.datatype.030" in line 2273.".
