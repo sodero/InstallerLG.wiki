@@ -1628,6 +1628,10 @@ Commodore's Installer 44.10 stops at line 31: (copyfiles) can't copy gcp_device.
 
 gcp_device/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
+### <a name="comm-tcp-gendemo104-pretend"></a>gendemo104 · Pretend
+
+Install, InstallerLG eb6cb8d. Both end alike with nothing installed. The rig cancelled the request for volume "AmiTCP" in both runs.
+
 ### <a name="dev-gui-gfront11-novice"></a>gfront11 · Novice
 
 GUIFront/Install/Workbench2.1+/Install.Installer, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
