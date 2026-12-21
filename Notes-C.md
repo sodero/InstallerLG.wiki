@@ -3664,6 +3664,10 @@ CivHackV4/Install, InstallerLG d20775f. Both end alike with nothing installed. C
 
 CivHackV4/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CivHack" in line 74.".
 
+### <a name="game-edit-civhack-pretend"></a>civhack · Pretend
+
+CivHackV4/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="game-patch-civman-update"></a>civman · Update
 
 CivMan/Install_CivManager, InstallerLG 94b9733. Both end alike with nothing installed.
