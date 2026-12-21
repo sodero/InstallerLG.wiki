@@ -1873,3 +1873,7 @@ Install_IV, InstallerLG d108431. Both end alike and leave the same results. Comm
 ### <a name="gfx-misc-ivdemo-explorative"></a>ivdemo · Explorative
 
 Install_IV, InstallerLG 1cb8f13. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "IV_Install_1.0:Fonts" in line 70.". The rig cancelled the request for volume "IV_Install_1.0" in both runs.
+
+### <a name="gfx-misc-ivdemo-update"></a>ivdemo · Update
+
+Install_IV, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "IV_Install_1.0:Fonts" in line 70.". The rig cancelled the request for volume "IV_Install_1.0" in both runs.
