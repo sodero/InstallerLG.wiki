@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
-<title id="t">Test results, 2026-12-21 10:10</title>
-<desc id="d">Novice: 4,788 PASS, 0 FAIL, 17 N/A, 262 Unknown. Average: 4,525 PASS, 0 FAIL, 15 N/A, 527 Unknown. Expert: 4,392 PASS, 0 FAIL, 15 N/A, 660 Unknown. Explorative: 4,061 PASS, 1 FAIL, 0 N/A, 1,005 Unknown. Update: 1,385 PASS, 1 FAIL, 0 N/A, 3,681 Unknown. Pretend: 1,332 PASS, 0 FAIL, 0 N/A, 3,735 Unknown. 273 tests/h (up from 216), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-21 10:10.</desc>
+<title id="t">Test results, 2026-12-21 10:11</title>
+<desc id="d">Novice: 4,788 PASS, 0 FAIL, 17 N/A, 262 Unknown. Average: 4,525 PASS, 0 FAIL, 15 N/A, 527 Unknown. Expert: 4,392 PASS, 0 FAIL, 15 N/A, 660 Unknown. Explorative: 4,062 PASS, 1 FAIL, 0 N/A, 1,004 Unknown. Update: 1,385 PASS, 1 FAIL, 0 N/A, 3,681 Unknown. Pretend: 1,332 PASS, 0 FAIL, 0 N/A, 3,735 Unknown. 274 tests/h (up from 216), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-21 10:10.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -21,13 +21,13 @@
 </style>
 <rect x="0.5" y="0.5" width="779" height="387" rx="8" class="card"/>
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
-<text x="20" y="56" font-size="12" class="ink2">2026-12-21 10:10</text>
+<text x="20" y="56" font-size="12" class="ink2">2026-12-21 10:11</text>
 <line x1="20" y1="74.5" x2="760" y2="74.5" class="rule"/>
 <polygon points="750.5,34.2 759.5,34.2 755.0,26.8" class="PASS"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,34.2 639.5,34.2 635.0,26.8" class="PASS"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">273</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">274</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -69,15 +69,15 @@
 <text x="663" y="226.5" font-size="13" text-anchor="end" class="num ink">15</text>
 <text x="760" y="226.5" font-size="13" text-anchor="end" class="num ink">660</text>
 <text x="20" y="270.5" font-size="13" class="ink">Explorative</text>
-<rect x="116.0" y="252" width="255.3" height="28" rx="4.0" class="PASS"/>
+<rect x="116.0" y="252" width="255.4" height="28" rx="4.0" class="PASS"/>
 <text x="124.0" y="270.5" font-size="12" font-weight="600" class="num on-PASS">80%</text>
-<rect x="373.3" y="252" width="2.0" height="28" rx="1.0" class="FAIL"/>
-<rect x="377.3" y="252" width="63.7" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="385.3" y="270.5" font-size="12" font-weight="600" class="num on-UNKNOWN">20%</text>
-<text x="520" y="270.5" font-size="13" text-anchor="end" class="num ink">4,061</text>
+<rect x="373.4" y="252" width="2.0" height="28" rx="1.0" class="FAIL"/>
+<rect x="377.4" y="252" width="63.6" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="385.4" y="270.5" font-size="12" font-weight="600" class="num on-UNKNOWN">20%</text>
+<text x="520" y="270.5" font-size="13" text-anchor="end" class="num ink">4,062</text>
 <text x="593" y="270.5" font-size="13" text-anchor="end" class="num ink">1</text>
 <text x="663" y="270.5" font-size="13" text-anchor="end" class="num ink2">0</text>
-<text x="760" y="270.5" font-size="13" text-anchor="end" class="num ink">1,005</text>
+<text x="760" y="270.5" font-size="13" text-anchor="end" class="num ink">1,004</text>
 <text x="20" y="314.5" font-size="13" class="ink">Update</text>
 <rect x="116.0" y="296" width="87.7" height="28" rx="4.0" class="PASS"/>
 <text x="124.0" y="314.5" font-size="12" font-weight="600" class="num on-PASS">27%</text>
