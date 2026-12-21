@@ -1242,6 +1242,10 @@ Homer v1.5P/Install, InstallerLG 15147af. The only differences are icons for a (
 
 Homer v1.5P/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Samples" in line 106.".
 
+### <a name="comm-net-hnet-update"></a>hnet · Update
+
+Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="util-dopus-hotlist_module-novice"></a>hotlist_module · Novice
 
 hotlist_module/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
