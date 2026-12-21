@@ -76,6 +76,10 @@ LivingShuffle/Install, InstallerLG c1dbe55. Both end alike and leave the same re
 
 LivingShuffle/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "LivingShuffle.guide" in line 502.".
 
+### <a name="util-blank-gblvshuf-update"></a>GBLvshuf · Update
+
+LivingShuffle/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-blank-gbsnwplt-novice"></a>GBSnwplt · Novice
 
 SnowPlants/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
