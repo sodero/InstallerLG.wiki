@@ -512,6 +512,10 @@ Install, InstallerLG e25a985. Both end alike with nothing installed.
 
 Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="util-sys-installerlg-m68k-amiga-expert"></a>InstallerLG.m68k-amiga · Expert
+
+Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="util-sys-installerlg-m68k-amiga-update"></a>InstallerLG.m68k-amiga · Update
 
 Install, InstallerLG 63f3e10. Both end alike with nothing installed.
