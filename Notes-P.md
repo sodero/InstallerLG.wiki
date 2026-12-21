@@ -1010,6 +1010,10 @@ Plugged/Install_Plugged, InstallerLG 75ed5d2. Both end alike and leave the same 
 
 Plugged/Install_Plugged, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Plugged.guide" in line 53.". The rig cancelled the request for volume "AMIGAGUIDE" in both runs.
 
+### <a name="disk-cdrom-plugged-explorative"></a>Plugged · Explorative
+
+Plugged/Install_Plugged, InstallerLG 91b22c0. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="mus-play-popl4_1-average"></a>PoPl4_1 · Average
 
 Install-PowerPlayer, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
