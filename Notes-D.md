@@ -1702,7 +1702,7 @@ DTpref40/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 ### <a name="disk-misc-dvd-ram-update"></a>DVD-RAM · Update
 
-DVD-RAM/MakeDrivers/MakeDrivers, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Devs/DOSDrivers/DVD0 (content 851 -> 937 bytes). Cause: the file-system (askchoice) holds (default 3) and (default 4) inside (if) branches for file systems the rig does not have; InstallerLG takes such a default although its branch is not taken, and picks the hidden AllegroCDFS choice; Commodore's Installer 44.10 keeps the one choice shown. Issue #203 (2026-12-21).
+DVD-RAM/MakeDrivers/MakeDrivers, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="disk-misc-dvd-ram-pretend"></a>DVD-RAM · Pretend
 
