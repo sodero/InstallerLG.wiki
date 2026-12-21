@@ -4304,7 +4304,7 @@ DrawingDT53_10/Install, InstallerLG 94b9733. Both end alike with nothing install
 
 ### <a name="util-dtype-drawing_dt-pretend"></a>drawing_dt · Pretend
 
-DrawingDT53_10/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+DrawingDT53_10/Install, InstallerLG b69c34a. Both end alike with nothing installed.
 
 ### <a name="util-dtype-drawing_svg_dt-explorative"></a>drawing_svg_dt · Explorative
 
