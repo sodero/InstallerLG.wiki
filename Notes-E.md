@@ -644,6 +644,10 @@ Install-Engish, InstallerLG d20775f. Both end alike and leave the same results. 
 
 Install-Engish, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AMOSPro_EasyLife.Lib" in line 330.". The rig cancelled the request for volume "AMOSPro_System" in both runs.
 
+### <a name="easylife-v1-10-pretend"></a>EasyLife v1.10 · Pretend
+
+Install-Engish, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Easylife2:Docs" in line 425.". The rig cancelled the request for volume "Easylife2" in both runs.
+
 ### <a name="dev-e-easyplugins-novice"></a>EasyPLUGINs · Novice
 
 EasyPLUGINs/Install_English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "EModules:EasyPLUGINs" in line 32.".
