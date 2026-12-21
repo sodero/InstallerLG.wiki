@@ -728,6 +728,10 @@ DLG_1_27/Install_DLG, InstallerLG 1477f4b. Both end alike with nothing installed
 
 DLG_1_27/Install_DLG, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-dlg-dlg1_27-update"></a>DLG1_27 · Update
+
+DLG_1_27/Install_DLG, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-dlg-dlg_disk1-novice"></a>DLG_Disk1 · Novice
 
 Disk1/Install_DLG, InstallerLG 7c4dce4. Both end alike and leave the same results.
