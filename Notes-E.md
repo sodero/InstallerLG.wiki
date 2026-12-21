@@ -1000,6 +1000,10 @@ EngClock86/Install_EngClock, InstallerLG d20775f. The only differences are icons
 
 EngClock86/Install_EngClock, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-time-engclock86-update"></a>EngClock86 · Update
+
+EngClock86/Install_EngClock, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="enigma-ii-project-novice"></a>Enigma II Project · Novice
 
 enigmaii_project/enigmaii_install_script, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
