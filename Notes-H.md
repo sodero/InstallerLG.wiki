@@ -1880,6 +1880,10 @@ html-php/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 html-php/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="text-edit-html-php-pretend"></a>html-php · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="text-misc-html-text-update"></a>html-text · Update
 
 HTML-TEXT/Installv1.8, InstallerLG eb6cb8d. Both end alike with nothing installed.
