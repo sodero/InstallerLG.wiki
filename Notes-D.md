@@ -1848,6 +1848,10 @@ Update, InstallerLG d20775f. Both end alike with nothing installed.
 
 Update, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="game-misc-diamondcavesii-update"></a>DiamondCavesII · Update
+
+Update, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="game-misc-diamondedit1_6-novice"></a>DiamondEdit1_6 · Novice
 
 Editor1.6/InstallEditor, InstallerLG d4ad6bc. Both end alike with nothing installed.
