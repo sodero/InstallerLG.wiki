@@ -3160,6 +3160,10 @@ DragonDaemon107-Install/Install, InstallerLG 94b9733. Both end alike with nothin
 
 DragonTools-Install/Install-DragonTools, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="drawstudio-v1-0-2-update"></a>DrawStudio v1.0.2 · Update
+
+Install-MUI, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-wb-dropit-novice"></a>DropIt · Novice
 
 DropIt!/Install.installer, InstallerLG 7c4dce4. Both end alike and leave the same results.
