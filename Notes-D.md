@@ -2020,6 +2020,10 @@ Deep/Install-Deep, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DeepXInstall, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-pack-deepx13-pretend"></a>DeepX13 · Pretend
+
+DeepXInstall, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-wb-deficons44-novice"></a>DefIcons44 · Novice
 
 DefIcons44/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
