@@ -2276,6 +2276,10 @@ flashmandel1.5pl/Instalacja, InstallerLG ce697ad. The script copies into System:
 
 flashmandel1.5pl/Instalacja, InstallerLG 63f3e10. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "FlashMandel.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/FlashMandel.catalog (5966 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="gfx-fract-flashmandelpl-pretend"></a>FlashMandelPL · Pretend
+
+flashmandel1.5pl/Instalacja, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="gfx-fract-flashmandelwos-average"></a>FlashMandelWOS · Average
 
 Sound isn't supported.
