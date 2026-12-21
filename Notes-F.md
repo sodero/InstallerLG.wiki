@@ -2556,6 +2556,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 flic_dt/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="mus-misc-flite_device-update"></a>flite_device · Update
+
+Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-fmqwk20-novice"></a>fmqwk20 · Novice
 
 Install-FMQWK, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "bbs:extras/fmqwk" in line 18.".
