@@ -228,6 +228,10 @@ jst_dev/Install-Script, InstallerLG 4f89436. Both end alike with nothing install
 
 jst_usr/Install-Script, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-patch-jst_dev-update"></a>jst_dev · Update
+
+jst_dev/Install-Script, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-patch-jst_hdinstalls-novice"></a>jst_hdinstalls · Novice
 
 installers/Millenium/WarlockAvenger/Install-WarlockAvenger, InstallerLG 9bb0b8a. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
