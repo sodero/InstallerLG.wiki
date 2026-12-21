@@ -2420,6 +2420,10 @@ FramsticksInstall/Install, InstallerLG ce697ad. Both end alike with nothing inst
 
 FramsticksInstall/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-sci-framsticks-pretend"></a>Framsticks · Pretend
+
+FramsticksInstall/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-tcp-freedbitacat-update"></a>FreeDBItaCat · Update
 
 FreeDBItaCat/Install_FreeDBItaCat, InstallerLG 63f3e10. Both end alike with nothing installed.
