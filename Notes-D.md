@@ -156,6 +156,10 @@ DC-Update/Update-DC, InstallerLG ce697ad. Both end alike with nothing installed.
 
 DC-Update/Update-DC, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="game-misc-dcupdate1-2-pretend"></a>DCUpdate1.2 · Pretend
+
+DC-Update/Update-DC, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-dd100b3-update"></a>DD100B3 · Update
 
 InstallDD, InstallerLG 94b9733. Both end alike with nothing installed.
