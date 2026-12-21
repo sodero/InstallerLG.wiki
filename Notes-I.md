@@ -416,6 +416,10 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig can
 
 IcoDT/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-dtype-icodt-pretend"></a>IcoDT · Pretend
+
+IcoDT/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-iconadder-update"></a>IconAdder · Update
 
 IconAdder/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
