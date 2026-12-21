@@ -80,6 +80,10 @@ Both stop at the same point with the same files (apart from the case of some ico
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:DCTV/DCTV.info (content 1158 -> 1154 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="dctv-v1-1b-update"></a>DCTV v1.1b · Update
+
+Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dctv-v1-1c-novice"></a>DCTV v1.1c · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:DCTV/DCTV.info (content 1158 -> 1154 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
