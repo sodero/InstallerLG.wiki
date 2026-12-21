@@ -360,6 +360,10 @@ IconAdder/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 IconCopier/Install, InstallerLG 1cb8f13. The script copies into System:Locale/Catalogs/magyar, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "iconcopier.catalog" in line 387.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/gtlayout.library (105964 bytes ----rwed); only in B System:Libs/screennotify.library (2608 bytes ----rwed); only in B System:Locale/Catalogs/magyar (dir ----rwed); only in B System:Locale/Catalogs/magyar/iconcopier.catalog (3964 bytes ----rwed); only in B Work:Explore Dir/IconCopier_Blank.cd (11190 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-misc-iconcopier-update"></a>IconCopier · Update
+
+IconCopier/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-icondeluxe2_0-expert"></a>IconDeluxe2_0 · Expert
 
 IconDeluxe/IDInstall, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:T/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:T/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
