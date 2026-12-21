@@ -396,6 +396,10 @@ Srpski/Install, InstallerLG ce697ad. Both end alike with nothing installed. Comm
 
 Srpski/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="mus-play-ep_serbian-pretend"></a>EP_Serbian · Pretend
+
+Srpski/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="es3000-amiga-image-receiver-utility-v1-0-update"></a>ES3000 AMIGA Image Receiver Utility v1.0 · Update
 
 Install ES3000, InstallerLG 94b9733. Both end alike with nothing installed.
