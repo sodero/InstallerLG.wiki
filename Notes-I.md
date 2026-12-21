@@ -444,6 +444,10 @@ IconCopier/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 IconDT402/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-dtype-icondt402-pretend"></a>IconDT402 · Pretend
+
+IconDT402/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dtype-icondt44-update"></a>IconDT44 · Update
 
 IconDT44/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
