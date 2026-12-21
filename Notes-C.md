@@ -3721,3 +3721,7 @@ install_HD, InstallerLG 94b9733. Both finish (rc 0) but leave different results 
 ### <a name="driver-video-cybergl3912usr-update"></a>cybergl3912usr · Update
 
 CyberGL/Install_CyberGL, InstallerLG 94b9733. Both end alike with nothing installed.
+
+### <a name="comm-fido-cyclone133a-update"></a>cyclone133a · Update
+
+Cyclone_133/Install_133, InstallerLG 94b9733. Both end alike with nothing installed.
