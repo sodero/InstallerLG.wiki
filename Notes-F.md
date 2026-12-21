@@ -2740,6 +2740,10 @@ INSTALL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's
 
 INSTALL, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "FAME_Developer" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-bbs-fame_develop-pretend"></a>fame_develop · Pretend
+
+INSTALL, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-bbs-fame_install-novice"></a>fame_install · Novice
 
 INSTALL, InstallerLG 7c4dce4. Both end alike and leave the same results.
