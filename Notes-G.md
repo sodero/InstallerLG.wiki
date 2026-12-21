@@ -800,6 +800,10 @@ geoworld_update13/Install, InstallerLG ce697ad. Both end alike with nothing inst
 
 geoworld_update13/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-edu-geoworld-update"></a>GeoWorld · Update
+
+GeoWorld/Install_Fonts, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="misc-edu-geoworld-upd03-novice"></a>Geoworld-Upd03 · Novice
 
 GeoWorld_Upd03/Install_V1.04_English, InstallerLG d4ad6bc. Both end alike with nothing installed.
