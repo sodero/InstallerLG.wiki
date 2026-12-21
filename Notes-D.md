@@ -3262,6 +3262,10 @@ dRE!NEW_PUB/Install/Weektop.install, InstallerLG d20775f. Both end alike with no
 
 dRE!NEW_PUB/Install/Weektop.install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore/dRE!NEW/dRE!NEW (9956 bytes ----rwed); only in B System:Explore/dRE!NEW/dRE!NEW.header (1084 bytes ----rwed); only in B System:Explore/dRE!NEW/dRE!NEW.info (1647 bytes ----rwed); only in B System:Explore/dRE!NEW/Guides/dRE!NEW.guide (14857 bytes ----rwed); only in B System:Explore/dRE!NEW/Guides/dRE!NEW.guide.info (1189 bytes ----rwed); only in B System:Libs/DRE.library (5624 bytes ----rwed); only in B System:Libs/FAME.library (8096 bytes ----rwed). Commodore's log ends with "COPYFILES: No help text specified in line 87.". The rig cancelled the request for volume "FAME" in InstallerLG's run. Cause: issue #170 (as #128). The seed gave the doors drawer as System:Explore, so the script gets past line 84, where both stop at the other levels, to a (copyfiles ... (confirm)) without (help) at line 87. Commodore's Installer 44.10 stops on the missing help text; InstallerLG asks and installs. Counted as PASS (the user's decision on issue #170, 2026-12-20, as #128).
 
+### <a name="comm-bbs-d_new310-update"></a>d_new310 · Update
+
+dRE!NEW_PUB/Install/Weektop.install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!NEW" in line 84.". The rig cancelled the request for volume "DOORS" in both runs.
+
 ### <a name="comm-bbs-d_top10-novice"></a>d_top10 · Novice
 
 dRE!tOP_PUB/Install/INSTALL_DRETOP, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "FAME:MODULES/UTILS" in line 116.".
