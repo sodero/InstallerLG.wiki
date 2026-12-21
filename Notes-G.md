@@ -1799,3 +1799,7 @@ GadUtil/Install_User, InstallerLG dfc324e. Both end alike with nothing installed
 ### <a name="util-libs-gutil_usr_3710-update"></a>gutil_usr_3710 · Update
 
 GadUtil/Install_User, InstallerLG dfc324e. Both end alike with nothing installed.
+
+### <a name="util-arc-gzrt-i386-aros-update"></a>gzrt.i386-aros · Update
+
+GZrecover/Install, InstallerLG dfc324e. Both end alike with nothing installed.
