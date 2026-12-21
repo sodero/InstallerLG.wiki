@@ -392,6 +392,10 @@ AVCodec/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 AVCodec_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="hwp_avcodec_1-5-pretend"></a>HWP_AVCodec_1.5 · Pretend
+
+AVCodec_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_digibooster-update"></a>HWP_DigiBooster · Update
 
 DigiBooster_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
