@@ -664,6 +664,10 @@ Install-HCPPD, InstallerLG d20775f. Both Installers stop at the same point and l
 
 HitPuzzle/HitPuzzle_Installer, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="game-think-hitpuzzle-update"></a>HitPuzzle · Update
+
+hitpuzzle/HitPuzzle_Installer, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hollywoodplayer-novice"></a>HollywoodPlayer · Novice
 
 Both stop at the same point and leave the same results (1 change, alike in both): at its end the script starts the Hollywood Player on its sample presentation, whose "Hollywood Startup" window (Run, Cancel) waits under both Installers, until the rig's timeout.
