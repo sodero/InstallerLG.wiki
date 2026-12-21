@@ -2584,6 +2584,10 @@ dir2html1.1pl/Install, InstallerLG ce697ad. The script copies into System:Locale
 
 dir2html1.1pl/Install, InstallerLG 94b9733. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "dir2html.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/dir2html.catalog (2422 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-dir-dir2html1-1pl-pretend"></a>Dir2HTML1.1PL · Pretend
+
+dir2html1.1pl/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="text-misc-dirsscompareitacat-update"></a>DirSSCompareItaCat · Update
 
 DirSSCompareItaCat/Install_DirSCompareItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
