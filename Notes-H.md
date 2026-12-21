@@ -1690,6 +1690,10 @@ Homer v1.5P/Install, InstallerLG 15147af. The only differences are icons for a (
 
 Homer v1.5P/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Samples" in line 106.".
 
+### <a name="util-misc-hmrpatch-pretend"></a>hmrpatch · Pretend
+
+Homer v1.5P/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="comm-net-hnet-update"></a>hnet · Update
 
 Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
