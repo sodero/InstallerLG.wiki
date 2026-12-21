@@ -592,6 +592,10 @@ DefBrowser/Install-DefBrowser, InstallerLG 94b9733. Both end alike with nothing 
 
 DefBrowser/Install-DefBrowser, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="defbrowser-os3-1-3-pretend"></a>DefBrowser.OS3.1.3 · Pretend
+
+DefBrowser/Install-DefBrowser, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="delitracker-v2-0-update"></a>Delitracker v2.0 · Update
 
 Install-DT_II, InstallerLG 94b9733. Both end alike with nothing installed.
