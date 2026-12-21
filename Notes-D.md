@@ -3970,6 +3970,10 @@ device-handler/Install, InstallerLG ce697ad. Both end alike with nothing install
 
 device-handler/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disk-misc-dev-hdl37-2-pretend"></a>dev-hdl37.2 · Pretend
+
+device-handler/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="disk-misc-dev_hdl-update"></a>dev_hdl · Update
 
 device-handler/Install, InstallerLG 94b9733. Both end alike with nothing installed.
