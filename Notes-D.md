@@ -116,6 +116,10 @@ DC-Update/Update-DC, InstallerLG ce697ad. Both end alike with nothing installed.
 
 DC-Update/Update-DC, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-bbs-dd100b3-update"></a>DD100B3 · Update
+
+InstallDD, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-misc-ddaemonkey-novice"></a>DDaemonKey · Novice
 
 DDaemon_Reg241/Install_Keyfile, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
