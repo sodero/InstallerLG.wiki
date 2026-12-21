@@ -1262,6 +1262,10 @@ IceArc/IceArc_Install, InstallerLG d20775f. Both end alike and leave the same re
 
 IceArc/IceArc_Install, InstallerLG d108431. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "IceArc.guide" in line 42.".
 
+### <a name="util-arc-icearc150-update"></a>icearc150 · Update
+
+IceArc/IceArc_Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "IceArc.guide" in line 42.". The rig cancelled the request for volume "AmigaGuide" in both runs.
+
 ### <a name="util-dtype-icodt_santer-novice"></a>icodt_santer · Novice
 
 IcoDT/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
