@@ -92,6 +92,10 @@ LivingShuffle/Install, InstallerLG d20775f. Both end alike and leave the same re
 
 LivingShuffle/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-blank-gblvshuf-pretend"></a>GBLvshuf · Pretend
+
+LivingShuffle/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-blank-gbsnwplt-novice"></a>GBSnwplt · Novice
 
 SnowPlants/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
