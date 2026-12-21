@@ -1730,6 +1730,10 @@ hotlist_module/Install, InstallerLG 06a16d5. Both end alike with nothing install
 
 hotlist_module/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-hotlist_module-pretend"></a>hotlist_module · Pretend
+
+hotlist_module/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-print-hp_control-update"></a>hp_control · Update
 
 HP_Control/Install/HP_Control.install, InstallerLG eb6cb8d. Both end alike with nothing installed.
