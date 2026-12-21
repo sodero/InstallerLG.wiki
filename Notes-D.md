@@ -1672,6 +1672,10 @@ DRemind/DRemind-Install, InstallerLG ce697ad. Both end alike with nothing instal
 
 DRemind/DRemind-Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-time-dremind-pretend"></a>DRemind · Pretend
+
+DRemind/DRemind-Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dtype-dtprefitacat-update"></a>DTPrefItaCat · Update
 
 DTPrefItaCat/Install_DTPrefItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
