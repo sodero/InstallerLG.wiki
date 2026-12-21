@@ -622,7 +622,7 @@ Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-x86_64-aros-expert"></a>InstallerLG.x86_64-aros · Expert
 
-Install, InstallerLG d108431. Both end alike with nothing installed.
+Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-x86_64-aros-update"></a>InstallerLG.x86_64-aros · Update
 
