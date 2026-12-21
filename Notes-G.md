@@ -1468,6 +1468,10 @@ Gimp-2.6.11-filter-plugins-4/Install, InstallerLG d130bf7. Both end alike with n
 
 Gimp-2.6.11-filter-plugins-4/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gimp-filters-4-update"></a>gimp-filters-4 · Update
+
+Gimp-2.6.11-filter-plugins-4/Install, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gimp-loaders-1-novice"></a>gimp-loaders-1 · Novice
 
 Gimp-2.6.11-loaders-1/Install, InstallerLG 43e727d. Both end alike with nothing installed.
