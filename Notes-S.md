@@ -388,6 +388,10 @@ Studio_Update_V2.10b/Install-StudioUpdate, InstallerLG d20775f. Both end alike w
 
 Studio_Update_V2.10b/Install-StudioUpdate, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StudioDisk_1:lx" in line 179.". The rig cancelled the request for volume "StudioDisk_1" in both runs.
 
+### <a name="driver-print-st210-explorative"></a>ST210 · Explorative
+
+Studio_Update_V2.10b/Install-StudioUpdate, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StudioDisk_1:lx" in line 179.". The rig cancelled the request for volume "StudioDisk_1" in both runs.
+
 ### <a name="game-patch-st25th-patch-novice"></a>ST25th-Patch · Novice
 
 ST25-Patch/Install-Patch, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
