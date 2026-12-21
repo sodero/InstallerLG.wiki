@@ -460,6 +460,10 @@ MUIRoyale/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 Malibu/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_malibu-pretend"></a>HWP_Malibu · Pretend
+
+Malibu/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_moviesetter-update"></a>HWP_MovieSetter · Update
 
 MovieSetter_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
