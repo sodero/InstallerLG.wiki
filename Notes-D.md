@@ -4186,6 +4186,10 @@ InstallOpus, InstallerLG 94b9733. Both end alike with nothing installed. Commodo
 
 DosXS24/Install_DosXS, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-dir-dosxs-pretend"></a>dosxs · Pretend
+
+DosXS24/Install_DosXS, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="game-patch-dragonwarshd-novice"></a>dragonwarshd · Novice
 
 DragonWars/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "dragon.wars.1:" in line 98.".
