@@ -3604,6 +3604,10 @@ cfd/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 cfd/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="driver-media-cfd-v20261127-pretend"></a>cfd.v20261127 · Pretend
+
+cfd/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="driver-video-cgxmode-frcat-update"></a>cgxmode-frcat · Update
 
 Installation, InstallerLG 94b9733. Both end alike with nothing installed.
