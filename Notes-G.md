@@ -1056,6 +1056,10 @@ GloomTrainer/GloomTrainer/Install_GloomTrainer, InstallerLG d4ad6bc. Both end al
 
 GloomTrainer/GloomTrainer/Install_GloomTrainer, InstallerLG c7cbab5. Both end alike with nothing installed.
 
+### <a name="game-patch-gloomtrainer-update"></a>GloomTrainer · Update
+
+GloomTrainer/GloomTrainer/Install_GloomTrainer, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-c-goldice-novice"></a>GolDICE · Novice
 
 GolDICE/Install, InstallerLG 2e47acd. Both end alike with nothing installed.
