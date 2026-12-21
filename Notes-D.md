@@ -4310,6 +4310,10 @@ DrawingDT53_10/Install, InstallerLG b69c34a. Both end alike with nothing install
 
 SVG53_8/Install, InstallerLG e25a985. Both end alike with nothing installed.
 
+### <a name="util-dtype-drawing_svg_dt-pretend"></a>drawing_svg_dt · Pretend
+
+SVG53_8/Install, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "data/os3/svg.datatype" in line 13.".
+
 ### <a name="util-dtype-drawingdt-novice"></a>drawingdt · Novice
 
 DrawingDT/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
