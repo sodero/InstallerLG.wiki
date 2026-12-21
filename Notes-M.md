@@ -478,7 +478,7 @@ MTool/Install, InstallerLG 43e727d. Both end alike and leave the same results.
 
 ### <a name="muidev-de-download-mui-205-0-20-20release-mui-5-0-2018r1-os3-explorative"></a>MUI-5.0-2018R1-os3 · Explorative
 
-MUI/Install-MUI, InstallerLG dfc324e. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Libs/btree.library (6916 bytes ----rwed); only in A System:Libs/bzip2.library (78576 bytes ----rwed); only in A System:Libs/codesets.library (102260 bytes ----rwed); only in A System:Libs/z.library (48636 bytes ----rwed); changed System:S/user-startup (content 902 -> 896 bytes); only in A Work:Explore Dir/MUI (dir ----rwed); only in A Work:Explore Dir/MUI.info (1233 bytes ----rwed); only in A Work:Explore Dir/MUI/Docs (dir ----rwed); only in A Work:Explore Dir/MUI/Docs.info (1233 bytes ----rwed); only in A Work:Explore Dir/MUI/Docs/ChangeLog (388666 bytes ----rwed); and 507 more.
+MUI/Install-MUI, InstallerLG dfc324e. Before it replaces muimaster.library the script runs flushmui to find MUI applications still running (line 583) and asks whether to continue if there are. Under InstallerLG, flushmui finds one: InstallerLG itself, whose GUI is MUI and holds muimaster.library open; the Explorative level answers that question No (its default flipped, line 585), and the script ends with nothing installed. Commodore's Installer 44.10 is not a MUI application, gets no question and installs MUI 5 (515 files only in A, e.g. System:Libs/codesets.library). At the levels that answer the default Yes, both install alike. PASS by the user on issue #212 (2026-12-21: "PASS").
 
 ### <a name="muidev-de-download-mui-205-0-20-20release-mui-5-0-2018r1-os3-update"></a>MUI-5.0-2018R1-os3 · Update
 
