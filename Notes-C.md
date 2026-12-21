@@ -3072,6 +3072,10 @@ Cycas1.78_EN_Install/Install, InstallerLG ce697ad. The only differences are icon
 
 CycasDemo1.78_Install/Install_English, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="gfx-misc-cycasdemonofpu-pretend"></a>CycasDemoNoFPU · Pretend
+
+CycasDemo1.78_Install/Install_English, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-cycasdemo__fpu-update"></a>CycasDemo__FPU · Update
 
 CycasDemo1.78_Install/Install_English, InstallerLG 94b9733. Both end alike with nothing installed.
