@@ -848,6 +848,10 @@ Install Diavolo, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Install Diavolo, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="diavolo-backup-v1-7-pretend"></a>Diavolo Backup v1.7 · Pretend
+
+Install Diavolo, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="diavolo-backup-v1-9-update"></a>Diavolo Backup v1.9 · Update
 
 Install Diavolo, InstallerLG 94b9733. Both end alike with nothing installed.
