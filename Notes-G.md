@@ -1460,6 +1460,10 @@ gnuchess-4.0.pl75/src/Install, InstallerLG dfc324e. Both end alike with nothing 
 
 gnuchess-4.0.pl75/src/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gnuchessx" in line 331.".
 
+### <a name="comm-net-gofetchftp-pretend"></a>GoFetchFTP · Pretend
+
+GoFetch!/Install_GoFetch!, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="comm-net-goportscan-update"></a>GoPortscan · Update
 
 GoPortscan/Install, InstallerLG dfc324e. Both end alike with nothing installed.
