@@ -2276,6 +2276,10 @@ GUICreator2.0/Install, InstallerLG ce697ad. Both end alike and leave the same re
 
 GUICreator2.0/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-gui-guicreator20-pretend"></a>guicreator20 · Pretend
+
+GUICreator2.0/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="text-edit-guideformat-novice"></a>guideformat · Novice
 
 GuideFormat/Install/GuideFormat.install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GoldED:tools/GuideFormat" in line 448.".
