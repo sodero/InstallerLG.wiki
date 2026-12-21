@@ -1284,6 +1284,10 @@ GetSize/Install_GetSize, InstallerLG d20775f. The only differences are icons for
 
 GetSize/Install_GetSize, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-cli-getsize-pretend"></a>GetSize · Pretend
+
+GetSize/Install_GetSize, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="util-misc-getver400-novice"></a>GetVer400 · Novice
 
 GetVer/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Bad parameters for copying from drawer in line 204.".
