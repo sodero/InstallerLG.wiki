@@ -600,10 +600,6 @@ CManager_PL/Install_CManager_PL, InstallerLG 4655a72. Both end alike with nothin
 
 InstallCNet, InstallerLG 4655a72. Both end alike with nothing installed. The rig cancelled the request for volume "CNet" in both runs.
 
-### <a name="cnet-pro-v3-05c-update"></a>CNet Pro v3.05c · Update
-
-InstallCNet, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:CNet/dict (149268 bytes ----rwed); only in A Work:CNet/dict.index (520 bytes ----rwed); only in A Work:CNet/dict_expand (5568 bytes ----rwed); only in A Work:CNet/dict_pack (5936 bytes ----rwed); only in A Work:CNet/PFiles/iuumail (13416 bytes ----rwed); only in A Work:CNet/PFiles/iuunews (14076 bytes ----rwed). Cause: the script's (welcome) finds the earlier installation and calls (user 2) for the update path; Commodore's Installer 44.10 then goes on at Expert (its log: "User Level: EXPERT"), shows its questions and the rig answers Yes, so it reinstalls these files; InstallerLG keeps the welcome's Novice level and takes the defaults. Issue #187 (2026-12-20).
-
 ### <a name="cnet-pro-v3-05c-pretend"></a>CNet Pro v3.05c · Pretend
 
 InstallCNet, InstallerLG 4655a72. Both end alike with nothing installed. The rig cancelled the request for volume "CNet" in both runs.
