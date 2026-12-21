@@ -280,6 +280,10 @@ FLICAnim_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing instal
 
 GLGalore/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_httpstreamer-update"></a>HWP_HTTPStreamer · Update
+
+HTTPStreamer/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="whdload-de-games-harlequin-novice"></a>Harlequin · Novice
 
 Harlequin Install/Install, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
