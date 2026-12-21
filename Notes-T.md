@@ -204,6 +204,10 @@ TritonRexx-Tools/Install, InstallerLG ce697ad. Both finish (rc 0) but leave diff
 
 TritonRexx-Tools/Install, InstallerLG 94b9733. The differences are the ones of the Expert cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:C/FlushTRX (2124 bytes ----rwed); only in B System:C/HandleCX (864 bytes ----rwed); only in B Work:Explore Dir/Break.rexx (3856 bytes ----rwed); only in B Work:Explore Dir/ChangeSTARTPRI.rexx (11083 bytes ----rwed); only in B Work:Explore Dir/Exchange.rexx (17192 bytes ----rwed); only in B Work:Explore Dir/PGP2GUI.rexx (24860 bytes ----rwed). The Explorative seed's drawer Work:Explore Dir (Rig:explore.txt) stands for System:S there (issue #134). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="gfx-edit-tsmorph32-explorative"></a>TSMorph32 · Explorative
+
+Install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:TSMorph/View_HTML (content 56 -> 62 bytes).
+
 ### <a name="turboprint-professional-v4-0-novice"></a>TURBOPrint Professional v4.0 · Novice
 
 InstallerLG 3705439 and before. As in all seven TURBOPrint Professional rows: the run comes to the question for a printer file, which the rig can't answer (in the runs of v4.10 and v7.0 both installers made the same changes up to there). The script then takes the printer name's length minus 4 in a (substr): with no printer file picked the name is empty and the length -4, and Commodore's Installer 44.10 resets the Amiga on that line (shown with marker files on v4.0, 2026-12-16). InstallerLG asks for the printer file again until the rig's timeout. Counted as PASS: a bug in Commodore's Installer (the user, 2026-12-16, issue #82).
