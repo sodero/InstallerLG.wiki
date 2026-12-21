@@ -400,6 +400,10 @@ AVCodec_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing install
 
 DigiBooster_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_digibooster-pretend"></a>HWP_DigiBooster · Pretend
+
+DigiBooster_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_flic-update"></a>HWP_FLIC · Update
 
 FLIC_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
