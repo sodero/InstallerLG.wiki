@@ -24,6 +24,10 @@ P96Speed/InstallP96Speed, InstallerLG dfc324e. Both end alike with nothing insta
 
 Install_P96_SVD, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="misc-emu-p96_svd_14-pretend"></a>P96_SVD_14 · Pretend
+
+Install_P96_SVD, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="game-demo-pbdemoup01-novice"></a>PBDemoUp01 · Novice
 
 PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 0812e2e. Both end alike with nothing installed.
