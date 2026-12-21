@@ -1936,6 +1936,10 @@ Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 http-handler/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="comm-www-httphandler-pretend"></a>httphandler · Pretend
+
+http-handler/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-httpproxy-0_14-novice"></a>httpproxy-0_14 · Novice
 
 httpproxy/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
