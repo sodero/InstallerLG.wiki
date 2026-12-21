@@ -1630,6 +1630,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 hguide_hdtc/DT-Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="util-dtype-hguide_hdtc-pretend"></a>hguide_hdtc · Pretend
+
+hguide_hdtc/DT-Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "classes/datatypes/hyperguide.datatype.030" in line 2382.".
+
 ### <a name="hidtouchusbfd-novice"></a>hidtouchusbfd · Novice
 
 HIDTouchUSBFd/Install, InstallerLG 43e727d. The script copies into System:Devs/USB, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "hidtouch.usbfd" in line 3.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Devs/Touch (dir ----rwed); only in B System:Devs/Touch/hid.touch (17616 bytes ----rwed); only in B System:Devs/USB (dir ----rwed); only in B System:Devs/USB/fd (dir ----rwed); only in B System:Devs/USB/fd/hidtouch.usbfd (61820 bytes ----rwed); only in B System:Devs/USB/fdclasses (dir ----rwed); only in B System:Devs/USB/fdclasses/hidtouch.fdclass (142 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
