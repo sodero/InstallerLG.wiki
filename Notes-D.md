@@ -2964,6 +2964,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disksalv-3-v12-11-pretend"></a>DiskSalv 3 v12.11 · Pretend
+
+Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="disksalv-four-v13-6f-update"></a>DiskSalv Four v13.6f · Update
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
