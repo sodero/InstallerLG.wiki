@@ -2184,6 +2184,10 @@ Installation, InstallerLG d20775f. The only differences are icons for a (copyfil
 
 Installation, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="digital-sound-studio-v2-03-update"></a>Digital Sound Studio v2.03 · Update
+
+Install_DSS8+, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-digitalimaged-novice"></a>DigitalImageD · Novice
 
 Installation, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DigitalImage_Demo:bin" in line 68.".
