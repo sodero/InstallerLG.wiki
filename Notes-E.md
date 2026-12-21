@@ -172,6 +172,10 @@ EGSPlus/Install/Install, InstallerLG ce697ad. The only differences are icons for
 
 EGSPlus/Install/Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="driver-video-egsplus-pretend"></a>EGSPlus · Pretend
+
+EGSPlus/Install/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="biz-misc-elsdemo-novice"></a>ELSDemo · Novice
 
 Both stop at the same point with nothing installed. The script asks with (askdisk) for the master program disk "EasyLedgers_Demo", which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press. Both wait there until the run times out (100 s).
