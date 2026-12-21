@@ -1462,6 +1462,10 @@ SkyWall2_0/Installation, InstallerLG d20775f. Both end alike with nothing instal
 
 SkyWall2_0/Installation, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools" in line 19.". The rig cancelled the request for volume "Prometheus" in both runs.
 
+### <a name="comm-bbs-skywall-explorative"></a>SkyWall · Explorative
+
+SkyWall2_0/Installation, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools" in line 19.". The rig cancelled the request for volume "Prometheus" in both runs.
+
 ### <a name="comm-bbs-slotmachine-novice"></a>SlotMachine · Novice
 
 SlotMachine1_5/Installation, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SkyTools:SlotMachine" in line 26.".
