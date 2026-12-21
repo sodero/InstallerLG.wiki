@@ -40,6 +40,10 @@ DAMAP-DT/Install, InstallerLG d20775f. Both finish (rc 0) but leave different re
 
 DAMAP-DT/Install, InstallerLG 94b9733. The differences are the ones of the Expert cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Classes/DataTypes/damap.datatype (4192 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-dtype-damap-dt-pretend"></a>DAMAP-DT · Pretend
+
+DAMAP-DT/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-misc-daplayeritacat-update"></a>DAPlayerItaCat · Update
 
 DAPlayerItaCat/Install_DAPlayerItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
