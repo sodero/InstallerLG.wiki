@@ -304,6 +304,10 @@ ISEP/Install-ISEP, InstallerLG 4f89436. Both end alike with nothing installed.
 
 IMPERIUM TERRANUM/CopyLibs, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="game-strat-it2000-pretend"></a>IT2000 · Pretend
+
+IMPERIUM TERRANUM/CopyLibs, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-strat-it2000_st-novice"></a>IT2000_ST · Novice
 
 ST/Install_ST, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
