@@ -654,7 +654,7 @@ magellaniipl/Install, InstallerLG 1cb8f13. Both end alike with nothing installed
 
 ### <a name="magic-expansion-v1-3-novice"></a>Magic Expansion v1.3 · Novice
 
-Install/Install_ME13_English, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INCLUDE:libraries/" in line 61.".
+Install/Install_ME13_English, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INCLUDE:libraries/" in line 61.". The rig cancelled the request for volume "INCLUDE" in both runs.
 
 ### <a name="magic-expansion-v1-3-average"></a>Magic Expansion v1.3 · Average
 
