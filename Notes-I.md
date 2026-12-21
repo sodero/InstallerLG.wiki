@@ -1154,6 +1154,10 @@ Install InterTalk, InstallerLG d108431. Both end alike with nothing installed. C
 
 Install InterTalk, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="intertalk-pro-v1-04-update"></a>InterTalk Pro v1.04 · Update
+
+Install InterTalk, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="intertalk-v1-04-novice"></a>InterTalk v1.04 · Novice
 
 INSTALL INTERTALK, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 28.".
