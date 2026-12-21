@@ -1254,6 +1254,10 @@ Interplay4.1/Interplay.Install, InstallerLG d108431. The only differences are ic
 
 Interplay4.1/Interplay.Install, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="disk-cdrom-interplay41-update"></a>Interplay41 · Update
+
+Interplay4.1/Interplay.Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-intuidex22-novice"></a>IntuiDex22 · Novice
 
 IntuiDex/Install_IntuiDex, InstallerLG d4ad6bc. Both end alike with nothing installed.
