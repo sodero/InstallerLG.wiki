@@ -878,7 +878,7 @@ Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-ppc-amigaos-update"></a>InstallerLG.ppc-amigaos · Update
 
-Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-ppc-amigaos-pretend"></a>InstallerLG.ppc-amigaos · Pretend
 
