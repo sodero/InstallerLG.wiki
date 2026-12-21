@@ -572,6 +572,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="dear-diary-3-pretend"></a>Dear Diary 3 · Pretend
+
+Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-www-defbrowser-update"></a>DefBrowser · Update
 
 DefBrowser/Install-DefBrowser, InstallerLG 94b9733. Both end alike with nothing installed.
