@@ -848,6 +848,10 @@ i2cHost/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 i2cHost/Install, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="util-misc-igame-pretend"></a>iGame · Pretend
+
+iGame-v2.6.1/Install-iGame, InstallerLG b69c34a. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-icdb-novice"></a>icdb · Novice
 
 Install, InstallerLG 40c3fbf. PASS by design. The script copies its font with (copyfiles (source "icdbfont") (dest "FONTS:") (newname "icdb") (all)), where icdbfont is a drawer holding the font file 11. Commodore's Installer 43.3 ignores (newname) there and copies the drawer's contents as they are ("Copy contents of drawer icdbfont to FONTS:"), giving System:Fonts/11; InstallerLG uses the new name and writes the file as System:Fonts/icdb (both 3144 bytes). Everything else is the same. Neither makes FONTS:icdb/11, which icdb.font needs (a script bug). InstallerLG honours (newname) here on purpose; ignoring it is a bug in Commodore's Installer (decision 2026-12-08).
