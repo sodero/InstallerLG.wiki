@@ -1416,6 +1416,10 @@ Install, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) d
 
 Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="comm-www-httphandler-update"></a>httphandler · Update
+
+http-handler/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-httpproxy-0_14-novice"></a>httpproxy-0_14 · Novice
 
 httpproxy/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
