@@ -1656,6 +1656,10 @@ Euro-Update/Euro-Install, InstallerLG 94b9733. Both end alike with nothing insta
 
 Euterpe_Installation/install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rig:pkg/Euterpe_Installation/Euterpe" in line 588.".
 
+### <a name="mus-midi-euterpedeutsch-pretend"></a>EuterpeDeutsch · Pretend
+
+Euterpe_Installation/install, InstallerLG 1770b9a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rig:pkg/Euterpe_Installation/Euterpe" in line 588.".
+
 ### <a name="mus-midi-euterpe-update"></a>Euterpe · Update
 
 Euterpe_Installation/Install, InstallerLG 94b9733. Both end alike with nothing installed.
