@@ -1356,6 +1356,10 @@ ghostscrgui1.20pl/Instalacja, InstallerLG eb6cb8d. Both end alike with nothing i
 
 Install-GigaMem, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="gigamem-v3-0-pretend"></a>GigaMem v3.0 · Pretend
+
+Install-GigaMem, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="gigamem-v3-12-update"></a>GigaMem v3.12 · Update
 
 Install-GigaMem, InstallerLG dfc324e. Both end alike with nothing installed.
