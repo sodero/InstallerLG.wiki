@@ -1892,6 +1892,10 @@ deliplaymodule/Module-Install, InstallerLG 94b9733. Both end alike with nothing 
 
 Install-DeliSid4Amiga, InstallerLG ce697ad. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "DeliSid4Amiga" in line 32.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/DeliSid4Amiga (10856 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="mus-play-delisid4amiga-update"></a>DeliSid4Amiga · Update
+
+Install-DeliSid4Amiga, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="mus-play-delitracker232-average"></a>DeliTracker232 · Average
 
 DeliTracker_II/Install-DT_II, InstallerLG 3705439. Both end alike with nothing installed.
