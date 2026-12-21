@@ -16,6 +16,10 @@ E-DEVeloper/Install/Install_E-DEV_english, InstallerLG d20775f. Both end alike w
 
 E-DEVeloper/Install/Install_E-DEV_english, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "E-DEVeloper.info" in line 35.". The rig cancelled the request for volume "ebin" in both runs.
 
+### <a name="dev-e-e-develop1_0pd-pretend"></a>E-DEVelop1_0pd · Pretend
+
+E-DEVeloper/Install/Install_E-DEV_english, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="misc-emu-e-uaereactionitacat-update"></a>E-UAEReactionItaCat · Update
 
 E-UAEReactionItaCat/Install_E-UAEReactionItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
