@@ -408,6 +408,10 @@ DigiBooster_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing ins
 
 FLIC_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_flic-pretend"></a>HWP_FLIC · Pretend
+
+FLIC_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_flicanim-update"></a>HWP_FLICAnim · Update
 
 FLICAnim_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
