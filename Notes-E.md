@@ -2108,6 +2108,10 @@ Epistula Install/Install, InstallerLG d20775f. Both end alike with nothing insta
 
 Epistula Install/Install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/epistula.library (18109 bytes ----rwed). Commodore's log ends with "Copy file "status_online" to "Work:Explore New/Sub/Epistula/images".". Cause: line 61, (copylib (prompt) (source "data/libs/epistula.library") (dest "libs:")), into a LIBS: that has no epistula.library. The library has no $VER string; its version (50.5) is in a RomTag at byte 10172 of 18109. Commodore's Installer 44.10 skipped it without a word or a log line (its version reader found nothing: 0 against the missing file's 0); InstallerLG installed it as the script asks. At the other levels both stop earlier (line 24, no Internet: volume), so only Explorative reaches the copy. PASS under the rule of issue #83: 44.10's (copylib) skipping or misreading a file whose version it has to find far in, where InstallerLG installs as the script asks (the user, 2026-12-16: "PASS with a note.").
 
+### <a name="comm-net-epistula_install-update"></a>epistula_install · Update
+
+Epistula Install/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Internet:Epistula" in line 24.". The rig cancelled the request for volume "Internet" in both runs.
+
 ### <a name="game-think-escape-novice"></a>escape · Novice
 
 Escape-beta2/Install_Escape, InstallerLG 75ed5d2. Both end alike with nothing installed.
