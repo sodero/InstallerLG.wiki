@@ -1104,6 +1104,10 @@ DM_MinMax/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 DM_MinMax/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-cdity-dm_minmax-pretend"></a>DM_MinMax · Pretend
+
+DM_MinMax/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-cdity-dm_screentype-update"></a>DM_ScreenType · Update
 
 DM_ScreenType/Install, InstallerLG 94b9733. Both end alike with nothing installed.
