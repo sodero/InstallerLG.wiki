@@ -966,6 +966,10 @@ Scion508/InstallScion, InstallerLG 94b9733. Commodore's Installer ran the script
 
 InstallScreamerNet, InstallerLG d20775f. Both Installers stop at the same point (35% done) and leave the same disk: after unpacking the network part, the script asks for the drawer of the next part ((askdir), not shown at Novice, which gives a default drawer that does not exist) and repeats a free-space check on it while the space is too small, telling the user with a (message), which Novice does not show. The check never passes on the rig, so neither Installer leaves that loop; both still show the working text of the previous step until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="screamernet-v3-42b-explorative"></a>ScreamerNet v3.42b · Explorative
+
+InstallScreamerNet, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-wb-screenmaster-novice"></a>ScreenMaster · Novice
 
 ScreenMaster/ScreenMaster.install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 45: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
