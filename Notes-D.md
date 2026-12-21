@@ -164,6 +164,10 @@ DFA/Install-DFA, InstallerLG d20775f. The only differences are icons for a (copy
 
 DFA/Install-DFA, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="dfaddress-v2-104-update"></a>DFAddress v2.104 · Update
+
+Install-DFA, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "RAM:DFA" in line 421.".
+
 ### <a name="dms-intuition-interface-v1-0-novice"></a>DMS Intuition Interface v1.0 · Novice
 
 Install, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":DMSII/DMSII" in line 85.".
