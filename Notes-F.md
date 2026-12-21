@@ -3348,6 +3348,10 @@ FreeDBMOS/Install, InstallerLG dfc324e. Both end alike with nothing installed. T
 
 FreeDB/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="comm-tcp-freedb-pretend"></a>freedb · Pretend
+
+FreeDB/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-libs-freetype2_lib-update"></a>freetype2_lib · Update
 
 freetype2/Install, InstallerLG dfc324e. Both end alike with nothing installed.
