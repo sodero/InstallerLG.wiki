@@ -3564,6 +3564,10 @@ cdxSizer/Install_cdxSizer, InstallerLG d20775f. Commodore's Installer ran the sc
 
 cdxSizer/Install_cdxSizer, InstallerLG ce697ad. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-cdity-cdxsizer-pretend"></a>cdxsizer · Pretend
+
+cdxSizer/Install_cdxSizer, InstallerLG 94b9733. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="text-edit-ced35it3-update"></a>ced35it3 · Update
 
 CEd35_I/Installa, InstallerLG 94b9733. Both end alike with nothing installed.
