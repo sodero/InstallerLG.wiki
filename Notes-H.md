@@ -280,6 +280,10 @@ httx/Install-AWebHTTXPlugin, InstallerLG dfc324e. Both end alike with nothing in
 
 AHX_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_aiff-update"></a>HWP_AIFF · Update
+
+AIFF_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_flicanim-update"></a>HWP_FLICAnim · Update
 
 FLICAnim_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
