@@ -588,6 +588,10 @@ XMP_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 XMP_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="hwp_xmp_10-pretend"></a>HWP_XMP_10 · Pretend
+
+XMP_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_yafa-update"></a>HWP_YAFA · Update
 
 YAFA_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
