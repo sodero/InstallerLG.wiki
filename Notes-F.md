@@ -1444,6 +1444,10 @@ Install FamCon 3.5a demo, InstallerLG d108431. As at Novice and Expert: the dest
 
 Install FamCon 3.5a demo, InstallerLG d20775f. As at Novice: the destination is the (askdir) default "FamCon", a drawer inside the package drawer the (copyfiles) at line 84 copies from, and Commodore's Installer 44.10 copies the new drawer into itself again and again (Rig:pkg/FamCon/FamCon/..., hundreds of levels) until the Amiga resets; InstallerLG copies it once and goes on to the end. PASS under the rule for Commodore's Installer resetting where InstallerLG goes on (the user, 2026-12-16, issue #82).
 
+### <a name="biz-dbase-famcon35a_demo-pretend"></a>FamCon35a_demo · Pretend
+
+Install FamCon 3.5a demo, InstallerLG dfc324e. Commodore's Installer ran the script with line 3: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="gfx-edit-fantasticdemoe-explorative"></a>FantasticDemoE · Explorative
 
 FantasticDreamsDemo/Install_FantasticDreams, InstallerLG ce697ad. The script copies into Work:Explore Dir/FantasticDreams, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Affe" in line 558.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/graffiti.library (3064 bytes ----rwed); only in B System:Libs/jpeg2mov.library (5372 bytes ----rwed); only in B Work:Explore Dir/FantasticDreams (dir ----rwed); only in B Work:Explore Dir/FantasticDreams/Images (dir ----rwed); only in B Work:Explore Dir/FantasticDreams/Images/Affe (297436 bytes ----rwed); only in B Work:Explore Dir/FantasticDreams/Images/Image1 (54801 bytes ----rwed); only in B Work:Explore Dir/FantasticDreams/Images/Image2 (243536 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
