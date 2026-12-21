@@ -2676,6 +2676,10 @@ F1GP-SaveEd/HD_Install, InstallerLG d20775f. Both end alike with nothing install
 
 F1GP-SaveEd/HD_Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="game-edit-f1gp-sav-pretend"></a>f1gp-sav · Pretend
+
+F1GP-SaveEd/HD_Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="dev-misc-f1gplib_dev-update"></a>f1gplib_dev · Update
 
 f1gplib_dev/Install_Lib, InstallerLG 63f3e10. Both end alike with nothing installed.
