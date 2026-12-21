@@ -1422,6 +1422,10 @@ Install TurboText 2.0, InstallerLG ce697ad. Both end alike with nothing installe
 
 tucanstudio/Install.script, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="archives-arosworld-org-share-development-edit-tucanstudio-x86_64-aros-v11-pretend"></a>tucanstudio.x86_64-aros-v11 · Pretend
+
+tucanstudio/Install.script, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-play-tunenet_xmp-novice"></a>tunenet_xmp · Novice
 
 xmp-tnplug/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
