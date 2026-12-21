@@ -2228,6 +2228,10 @@ Detris3/Detris-Install, InstallerLG 94b9733. Both end alike with nothing install
 
 DevInfosItaCat/Install_DevInfosItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-misc-devinfositacat-pretend"></a>DevInfosItaCat · Pretend
+
+DevInfosItaCat/Install_DevInfosItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="mus-misc-deverb10-novice"></a>Deverb10 · Novice
 
 Deverb1.0/InstallDeverb, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Deverb10.doc" in line 33.".
