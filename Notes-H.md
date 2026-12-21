@@ -568,6 +568,10 @@ Install_HiSoft_Basic_2, InstallerLG d108431. Commodore's Installer 44.10 stops w
 
 Install_HiSoft_Basic_2, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change a reserved name in line 51.".
 
+### <a name="hisoft-basic-v2-00-1994-hisoft-update"></a>HiSoft BASIC v2.00 1994 HiSoft · Update
+
+Install_HiSoft_Basic_2, InstallerLG eb6cb8d. Commodore's Installer 44.10 stops with "SET: Can't change a reserved name in line 51.": the script sets variables of its own named with @ (@a@, @aa, @ac, @ad, @ae and 67 more), which it counts as reserved names, and installs nothing. InstallerLG accepts the names and installs (only in B System:Libs/hbasic2.library (53508 bytes ----r-ed); only in B System:Prefs/Env-Archive/HBasic (dir ----rwed); only in B System:Prefs/Env-Archive/HBasic.info (628 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_bas.info (574 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_bh.info (574 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_opts.info (598 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_prefs.info (846 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_project.info (846 bytes ----rw-d); only in B System:Prefs/Env-Archive/HBasic/def_tool.info (478 bytes ----rw-d); changed System:S/user-startup (content 896 -> 1035 bytes); and 431 more). Counted as PASS: names starting with @ are allowed, InstallerLG is less strict here (the user's decision, 2026-12-13).
+
 ### <a name="hisoft-c-v4-0-novice"></a>HiSoft C++ v4.0 · Novice
 
 Install-HCPPD, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info; RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed); only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
