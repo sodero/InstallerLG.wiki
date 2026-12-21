@@ -364,6 +364,10 @@ frequest/Install, InstallerLG d20775f. Both end alike with nothing installed. Co
 
 frequest/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "FRequest.mdmrexx" in line 84.". The rig cancelled the request for volume "Microdot" in both runs.
 
+### <a name="comm-bbs-frequest-pretend"></a>FRequest · Pretend
+
+frequest/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="util-libs-fresample-update"></a>FResample · Update
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
