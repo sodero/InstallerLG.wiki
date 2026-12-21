@@ -1824,6 +1824,10 @@ Install-Player, InstallerLG d20775f. The only differences are icons for a (copyf
 
 Install_Forge, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="misc-misc-fortune-update"></a>Fortune · Update
+
+Fortune/Install_Fortune, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="misc-sci-framsticks-novice"></a>Framsticks · Novice
 
 FramsticksInstall/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
