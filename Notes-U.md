@@ -410,7 +410,7 @@ UltimateBB_CD/InstallBlitz2, InstallerLG ce697ad. Both end alike and leave the s
 
 ### <a name="ufraw-novice"></a>ufraw · Novice
 
-UFRaw-0.22/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+UFRaw-0.22/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="ufraw-average"></a>ufraw · Average
 
