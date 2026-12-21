@@ -184,6 +184,10 @@ DOSBox/AHI/Install AHI, InstallerLG d20775f. The only differences are icons for 
 
 DOSBox/AHI/Install AHI, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore/Catalogs (dir ----rwed); only in B System:Explore/Catalogs/Svenska (dir ----rwed); only in B System:Explore/Catalogs/Svenska/ahi.catalog (732 bytes ----rwed); only in B System:Explore/Catalogs/Svenska/ahiprefs.catalog (1490 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't create directory "System:Explore/Catalogs/Svenska" in line 1433.". Cause, two of the user's rules. The Explorative seed answered the catalogs' drawer with System:Explore, so the Swedish catalogs go to System:Explore/Catalogs/Svenska, two levels that do not exist. Commodore's Installer 44.10 cannot create them and stops (line 1433); InstallerLG makes them and installs the two catalogs: PASS under the rule for a destination drawer that Commodore's Installer cannot make or copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13). Work:.info only in A is the icon Commodore's Installer writes for a (copyfiles) destination on a volume, a file named .info; InstallerLG gives a volume none: counted as PASS, a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="dosbox_aga_074011-update"></a>DOSBox_AGA_074011 · Update
+
+DOSBox/AHI/Install AHI, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dosbox_aga_074012-average"></a>DOSBox_AGA_074012 · Average
 
 DOSBox/AHI/Install AHI, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
