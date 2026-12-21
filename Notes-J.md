@@ -148,6 +148,10 @@ JukeBox-Extensions/Install, InstallerLG d108431. The only differences are icons 
 
 JukeBox-Extensions/Install, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="disk-cdrom-jukebox-ext-update"></a>JukeBox-Ext · Update
+
+JukeBox-Extensions/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-janimator1-0pl-novice"></a>jAnimator1.0PL · Novice
 
 janimator1.0pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "jAnimator.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/jAnimator.catalog (4996 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
