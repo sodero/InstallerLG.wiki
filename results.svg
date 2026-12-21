@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-21 13:40</title>
-<desc id="d">Novice: 4,820 PASS, 0 FAIL, 17 N/A, 269 Unknown. Average: 4,507 PASS, 0 FAIL, 15 N/A, 584 Unknown. Expert: 4,370 PASS, 0 FAIL, 15 N/A, 721 Unknown. Explorative: 4,430 PASS, 1 FAIL, 0 N/A, 675 Unknown. Update: 1,569 PASS, 1 FAIL, 0 N/A, 3,536 Unknown. Pretend: 1,516 PASS, 1 FAIL, 6 N/A, 3,583 Unknown. 166 tests/h (down from 267), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-21 13:39.</desc>
+<desc id="d">Novice: 4,820 PASS, 0 FAIL, 17 N/A, 269 Unknown. Average: 4,507 PASS, 0 FAIL, 15 N/A, 584 Unknown. Expert: 4,370 PASS, 0 FAIL, 15 N/A, 721 Unknown. Explorative: 4,430 PASS, 1 FAIL, 0 N/A, 675 Unknown. Update: 1,570 PASS, 1 FAIL, 0 N/A, 3,535 Unknown. Pretend: 1,516 PASS, 1 FAIL, 6 N/A, 3,583 Unknown. 166 tests/h (down from 263), success rate 99.9% (up from 99.9%), 1 hour to 2026-12-21 13:40.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -79,15 +79,15 @@
 <text x="663" y="270.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="760" y="270.5" font-size="13" text-anchor="end" class="num ink">675</text>
 <text x="20" y="314.5" font-size="13" class="ink">Update</text>
-<rect x="116.0" y="296" width="98.6" height="28" rx="4.0" class="PASS"/>
+<rect x="116.0" y="296" width="98.7" height="28" rx="4.0" class="PASS"/>
 <text x="124.0" y="314.5" font-size="12" font-weight="600" class="num on-PASS">31%</text>
-<rect x="216.6" y="296" width="2.0" height="28" rx="1.0" class="FAIL"/>
-<rect x="220.6" y="296" width="220.4" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="228.6" y="314.5" font-size="12" font-weight="600" class="num on-UNKNOWN">69%</text>
-<text x="520" y="314.5" font-size="13" text-anchor="end" class="num ink">1,569</text>
+<rect x="216.7" y="296" width="2.0" height="28" rx="1.0" class="FAIL"/>
+<rect x="220.7" y="296" width="220.3" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="228.7" y="314.5" font-size="12" font-weight="600" class="num on-UNKNOWN">69%</text>
+<text x="520" y="314.5" font-size="13" text-anchor="end" class="num ink">1,570</text>
 <text x="593" y="314.5" font-size="13" text-anchor="end" class="num ink">1</text>
 <text x="663" y="314.5" font-size="13" text-anchor="end" class="num ink2">0</text>
-<text x="760" y="314.5" font-size="13" text-anchor="end" class="num ink">3,536</text>
+<text x="760" y="314.5" font-size="13" text-anchor="end" class="num ink">3,535</text>
 <text x="20" y="358.5" font-size="13" class="ink">Pretend</text>
 <rect x="116.0" y="340" width="94.7" height="28" rx="4.0" class="PASS"/>
 <text x="124.0" y="358.5" font-size="12" font-weight="600" class="num on-PASS">30%</text>
