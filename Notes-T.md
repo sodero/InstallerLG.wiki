@@ -36,6 +36,10 @@ Install_TAFileTagger, InstallerLG 94b9733. The script copies into Work:Explore N
 
 TB4.0/Install-TB, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="whdload-de-demos-tbl_captureddreams-novice"></a>TBL_CapturedDreams · Novice
+
+CapturedDreamsHD/Install-CapturedDreams, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-asm-tbsource-novice"></a>TBSource · Novice
 
 VoiceShell/Final/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 70.".
