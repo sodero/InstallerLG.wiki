@@ -176,6 +176,10 @@ GDTrainer/GDTrainer/Install_GDTrainer, InstallerLG c1dbe55. Both end alike with 
 
 GDTrainer/GDTrainer/Install_GDTrainer, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-patch-gdtrainer-pretend"></a>GDTrainer · Pretend
+
+GDTrainer/GDTrainer/Install_GDTrainer, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-edit-ged-phrcmp1-4-novice"></a>GED-PhrCmp1.4 · Novice
 
 ged-phrasecomp/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PhraseCompletion" in line 93.".
