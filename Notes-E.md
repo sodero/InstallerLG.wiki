@@ -2208,6 +2208,10 @@ bbsdemo/Install_BBS, InstallerLG d20775f. The only differences are icons for a (
 
 bbsdemo/Install_BBS, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Explore Dir/EXCELBBS/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B Work:Explore Dir/EXCELBBS.info (2811 bytes ----rwed); only in A Work:Explore Dir/EXCELBBS/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-bbs-ex121kdemo-update"></a>ex121kdemo · Update
+
+bbsdemo/Install_BBS, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:EXCELBBS/SystemData (content 2986 -> 2986 bytes).
+
 ### <a name="disk-misc-exec-hdl37-1-explorative"></a>exec-hdl37.1 · Explorative
 
 exec-handler/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "l/exec-handler.040" in line 177.".
