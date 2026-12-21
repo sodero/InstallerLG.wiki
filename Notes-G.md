@@ -1036,6 +1036,10 @@ ghostscrgui1.20pl/Instalacja, InstallerLG ce697ad. The script copies into System
 
 GlobalTrash/InstallGlobalTrash, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/GlobalTrash.info (protection ----rw-d -> ----rwed). Cause: at the default prefs path the script deletes the tool type PREFERENCES (lines 1105-1108), and the icon has none (only "(PREFERENCES=SYS:Prefs/GlobalTrashPrefs)", in parentheses). Commodore's Installer 43.3 writes the icon back although nothing changed, and the new file loses its e bit; InstallerLG leaves the icon as it was copied. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
 
+### <a name="game-demo-gloom3demo-update"></a>Gloom3demo · Update
+
+Gloom3demo/Install_Gloom3, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "c" in line 88.".
+
 ### <a name="game-patch-gloomtrainer-novice"></a>GloomTrainer · Novice
 
 GloomTrainer/GloomTrainer/Install_GloomTrainer, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
