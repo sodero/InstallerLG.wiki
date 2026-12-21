@@ -2608,6 +2608,10 @@ Epistula Install/Install, InstallerLG ce697ad. Both finish (rc 0) but leave diff
 
 Epistula Install/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Internet:Epistula" in line 24.". The rig cancelled the request for volume "Internet" in both runs.
 
+### <a name="comm-net-epistula_install-pretend"></a>epistula_install · Pretend
+
+Epistula Install/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Copy file "status_online" to "Internet:Epistula/images".".
+
 ### <a name="game-think-escape-novice"></a>escape · Novice
 
 Escape-beta2/Install_Escape, InstallerLG 75ed5d2. Both end alike with nothing installed.
