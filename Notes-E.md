@@ -404,6 +404,10 @@ EVSkullSigns/InstallEVSigns, InstallerLG 94b9733. Both end alike with nothing in
 
 EVSkullflags/InstallEVFlags, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="gfx-show-evskullflags-pretend"></a>EVSkullflags · Pretend
+
+EVSkullflags/InstallEVFlags, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="gfx-show-evvelazquez-update"></a>EVVelazquez · Update
 
 EVVelazquez/Instalador, InstallerLG 94b9733. Both end alike with nothing installed.
