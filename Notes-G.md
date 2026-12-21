@@ -1216,6 +1216,10 @@ GuardAmy_PL/GuardAmy_PL, InstallerLG dfc324e. Both end alike with nothing instal
 
 Guess_Stress/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="game-shoot-gui4doom_mui_p-update"></a>Gui4Doom_MUI_P · Update
+
+Install_GUI4Doom_MUI_PL, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="text-hyper-guidetotex-novice"></a>GuideToTeX · Novice
 
 GuideToTeX/Install/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "Can't open file "TEX:config/GuideToDVI.config" in line 522.".
