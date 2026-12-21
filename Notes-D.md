@@ -2664,6 +2664,10 @@ InstallOpus, InstallerLG 94b9733. Both end alike with nothing installed. Commodo
 
 InstallOpus, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="directory-opus-v4-12a-pretend"></a>Directory Opus v4.12A · Pretend
+
+InstallOpus, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Dopus_Install:" in line 122.". The rig cancelled the request for volume "Dopus_Install" in both runs.
+
 ### <a name="directory-opus-v5-0-update"></a>Directory Opus v5.0 · Update
 
 InstallOpus, InstallerLG 94b9733. Both end alike with nothing installed.
