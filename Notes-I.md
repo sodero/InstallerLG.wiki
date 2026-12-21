@@ -444,6 +444,10 @@ Ilona/Install_Ilona, InstallerLG d108431. The only differences are icons for a (
 
 Ilona/Install_Ilona, InstallerLG 1cb8f13. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Explore New/Sub" in line 41.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/htmlheader.html (49 bytes ----rwed); only in B Work:Explore New/Sub/Ilona (49880 bytes ----rwed); only in B Work:Explore New/Sub/ilona.cfg (2301 bytes ----rwed); only in B Work:Explore New/Sub/Ilona.Guide (42476 bytes ----rwed); only in B Work:Explore New/Sub/Ilona.Guide.info (1816 bytes ----rwed); only in B Work:Explore New/Sub/Ilona.info (835 bytes ----rwed); only in B Work:Explore New/Sub/Ilona.Registration (3813 bytes ----rwed); and 8 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-irc-ilona-update"></a>Ilona · Update
+
+Ilona/Install_Ilona, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-imengv3-41p1-novice"></a>ImEngV3.41p1 · Novice
 
 ImEngV3.41p1/Install_Part_1, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
