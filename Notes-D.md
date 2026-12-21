@@ -3006,7 +3006,7 @@ Install_DosControl, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 ### <a name="doscontrol-v5-2-update"></a>DosControl v5.2 · Update
 
-Install_DosControl, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/KD_Freq.library (48332 bytes ----rwed).
+Install_DosControl, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/KD_Freq.library (48332 bytes ----rwed). Cause: the script copies KD_Freq.library with (copylib) (line 151); the library has no version string, and both Installers read its version as 0 (checked on slot 20, 2026-12-21). Commodore's first install left none in LIBS:, and for a versionless file and no file at the destination Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
 ### <a name="doscontrol-v6-0m-novice"></a>DosControl v6.0m · Novice
 
