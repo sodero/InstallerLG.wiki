@@ -2784,6 +2784,10 @@ exodus_patch/Exodus_AmigaOS4_Patch_Installer, InstallerLG ce697ad. Both end alik
 
 exodus_patch/Exodus_AmigaOS4_Patch_Installer, InstallerLG 94b9733. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="exodus_patch-pretend"></a>exodus_patch · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-time-ezcron4-update"></a>ezcron4 · Update
 
 ezcron/ezcron4/ezcron.install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "README.FIRST" in line 145.".
