@@ -1608,6 +1608,10 @@ Heretic2_Deutsch_Install, InstallerLG 1cb8f13. Both end alike with nothing insta
 
 Heretic2_Deutsch_Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="game-data-heretic2_ger-pretend"></a>heretic2_ger · Pretend
+
+Heretic2_Deutsch_Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. The rig cancelled the request for volume "h2dins" in Commodore's run.
+
 ### <a name="util-dtype-hguide_hdtc-novice"></a>hguide_hdtc · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
