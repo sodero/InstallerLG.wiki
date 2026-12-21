@@ -1602,6 +1602,10 @@ SnapshotF1GP/Install_SnapshotF1GP, InstallerLG ce697ad. The only differences are
 
 SoftIEEE/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="sound-probe-v1-72-explorative"></a>Sound Probe v1.72 · Explorative
+
+Install-SoundProbe, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:SoundProbe/Audio/AHI.spadlibrary (content 4940 -> 4940 bytes); changed Work:SoundProbe/Audio/Amiga.spadlibrary (content 5820 -> 5820 bytes); changed Work:SoundProbe/Audio/Amiga12bit.spadlibrary (content 6064 -> 6064 bytes); changed Work:SoundProbe/Audio/Amiga14bit.spadlibrary (content 6064 -> 6064 bytes); changed Work:SoundProbe/Audio/Amiga28k.spadlibrary (content 6000 -> 6000 bytes); changed Work:SoundProbe/Audio/AmigaFast.spadlibrary (content 5920 -> 5920 bytes); changed Work:SoundProbe/Audio/AmigaFast2.spadlibrary (content 5908 -> 5908 bytes); changed Work:SoundProbe/Audio/Aura.spadlibrary (content 5992 -> 5992 bytes); changed Work:SoundProbe/Audio/Clarity16.spadlibrary (content 6120 -> 6120 bytes); changed Work:SoundProbe/Audio/FastAmiga28k.spadlibrary (content 5952 -> 5952 bytes); and 3 more.
+
 ### <a name="sound-probe-v1-76-novice"></a>Sound Probe v1.76 · Novice
 
 Install-Soundprobe, Commodore's Installer 44.10 and InstallerLG 75ed5d2. The script starts its last unlzx with Run, in the background, and exits; the rig saves the disk when the script ends, so the one difference (the sample TangRhapsody.IFF only in B, whose run took 18 s longer) was the rig's timing. Rerun of A with a 60 s wait added before the script's (exit): it has the sample, and every Soundprobe file is identical to B's.
