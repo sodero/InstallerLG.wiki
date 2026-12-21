@@ -2704,6 +2704,8 @@ E-VO_Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 Work:EXCELBBS/SystemData differs in content (same size). Two runs of Commodore's Installer differ the same way: a program the script runs writes it, not the Installer.
 
+bbsdemo/Install_BBS, InstallerLG 4f89436. The differences are the ones of the Update cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in A Work:EXCELBBS/.info (2811 bytes ----rwed); changed Work:EXCELBBS/SystemData (content 2986 -> 2986 bytes). Set aside: Work:EXCELBBS/.info only in A, a file named .info that Commodore's Installer writes for a (copyfiles) destination, under the rule that a .info is never a valid icon (the user, 2026-12-14). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="comm-bbs-ex121kdemo-average"></a>ex121kdemo · Average
 
 bbsdemo/Install_BBS, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:EXCELBBS/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:EXCELBBS/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
