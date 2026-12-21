@@ -824,6 +824,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 HexSee/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="util-misc-hexsee-pretend"></a>HexSee · Pretend
+
+HexSee/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-misc-hexsee_os4-novice"></a>HexSee_OS4 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:HexSee/HexSee.guide.info (content 1928 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
