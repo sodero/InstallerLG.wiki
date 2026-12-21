@@ -380,6 +380,10 @@ IconDeluxe/IDInstall, InstallerLG d108431. The only differences are icons for a 
 
 IconDeluxe/IDInstall, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:T/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:T/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="gfx-edit-icondeluxe2_0-update"></a>IconDeluxe2_0 · Update
+
+IconDeluxe/IDInstall, InstallerLG 9bb0b8a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:T/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:T/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="util-wb-iconlink-expert"></a>IconLink · Expert
 
 IconLink/Install_IconLink, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info; System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
