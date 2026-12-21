@@ -2622,6 +2622,10 @@ show_opus5/Install, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 show_opus5/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-www-showurl-explorative"></a>showurl · Explorative
+
+showurl/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="game-role-silver_1-novice"></a>silver_1 · Novice
 
 Installiere_Silver, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
