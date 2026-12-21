@@ -174,7 +174,7 @@ A4091Setup/A4091Setup, InstallerLG b69c34a. Both end alike with nothing installe
 
 ### <a name="a4091-scsi-controller-install-disk-commodore-1993-average"></a>A4091 SCSI Controller Install Disk Commodore 1993 · Average
 
-A4091Setup/A4091Setup, InstallerLG d20775f. Both end alike with nothing installed.
+A4091Setup/A4091Setup, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="a4091-scsi-controller-install-disk-commodore-1993-expert"></a>A4091 SCSI Controller Install Disk Commodore 1993 · Expert
 
