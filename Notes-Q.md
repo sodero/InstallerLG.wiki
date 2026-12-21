@@ -72,6 +72,10 @@ Hard Drive Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Hard Drive Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="quarterback-v5-04-explorative"></a>Quarterback v5.04 · Explorative
+
+Hard Drive Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="quarterback-v6-0-average"></a>Quarterback v6.0 · Average
 
 Hard Drive Install, InstallerLG d20775f. Both end alike with nothing installed.
