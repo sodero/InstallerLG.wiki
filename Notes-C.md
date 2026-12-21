@@ -1760,6 +1760,10 @@ collector3.5pl/Install, InstallerLG 91b22c0. Both end alike with nothing install
 
 Install-Collector, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="gfx-misc-collector33-pretend"></a>Collector33 · Pretend
+
+Install-Collector, InstallerLG 91b22c0. Both end alike with nothing installed. The rig cancelled the request for volume "Collector" in Commodore's run.
+
 ### <a name="gfx-misc-collector-update"></a>Collector · Update
 
 Install-Collector, InstallerLG 91b22c0. Both end alike with nothing installed.
