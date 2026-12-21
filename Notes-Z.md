@@ -104,6 +104,10 @@ Zune68/Install, InstallerLG d20775f. The differences are the ones of the Novice 
 
 Zune68/Install, InstallerLG ce697ad. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:System/MUI/Zune68/Install.log (content 13098 -> 13152 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="zune68-os3-20261122b5-explorative"></a>Zune68.OS3.20261122b5 · Explorative
+
+Zune68/Install, InstallerLG e25a985. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:System/MUI/Zune68/Install.log (content 13098 -> 13152 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="zune68-os3-2026116-beta3-novice"></a>Zune68.OS3.2026116-beta3 · Novice
 
 Zune68/Install, InstallerLG 238591a. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
