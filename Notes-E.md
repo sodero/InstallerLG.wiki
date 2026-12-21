@@ -444,6 +444,10 @@ EZP@gerNG_CE-1.7/Install-EZP@gerNG, InstallerLG d20775f. The only differences ar
 
 EZP@gerNG_CE-1.7/Install-EZP@gerNG, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-misc-ezpagerng_ce-pretend"></a>EZPagerNG_CE · Pretend
+
+EZP@gerNG_CE-1.7/Install-EZP@gerNG, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-misc-ezpager-update"></a>EZPager · Update
 
 EZPager/install-EZPager, InstallerLG 94b9733. Both end alike with nothing installed.
