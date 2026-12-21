@@ -860,6 +860,10 @@ Install-Edge, InstallerLG 94b9733. Both end alike with nothing installed. Commod
 
 ElMeterItaCat/Install_ElMeterItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-misc-elmeteritacat-pretend"></a>ElMeterItaCat · Pretend
+
+ElMeterItaCat/Install_ElMeterItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-misc-elmeter-update"></a>ElMeter · Update
 
 ElMeterArchive/Install-ElMeter, InstallerLG 94b9733. Both end alike with nothing installed.
