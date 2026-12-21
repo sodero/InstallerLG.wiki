@@ -3284,6 +3284,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
 
+### <a name="text-misc-dutch-update"></a>Dutch · Update
+
+Install, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
+
 ### <a name="comm-irc-dwarfxnw-novice"></a>DwarfxNW · Novice
 
 DWaRFx-TNG/InstallDFX, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DWaRFx.Guide" in line 127.".
