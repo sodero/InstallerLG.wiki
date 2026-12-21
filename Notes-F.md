@@ -2572,6 +2572,10 @@ flic_dt/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="misc-misc-flm232-update"></a>flm232 · Update
+
+FLM2.32/Install-FLM, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-fmqwk20-novice"></a>fmqwk20 · Novice
 
 Install-FMQWK, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "bbs:extras/fmqwk" in line 18.".
