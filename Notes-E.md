@@ -620,6 +620,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Install-EasyLedgers2, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="easyledgers-2-rev-c1-05-pretend"></a>EasyLedgers 2 rev C1.05 · Pretend
+
+Install-EasyLedgers2, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="easylife-v1-10-novice"></a>EasyLife v1.10 · Novice
 
 Install-Engish, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "AMOSPro_EasyLife.Lib" in line 330.".
