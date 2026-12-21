@@ -180,6 +180,10 @@ HP-Cheat, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 hp_control_italiano/INSTALLA, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="text-print-hp_control_ita-pretend"></a>HP_Control_ita · Pretend
+
+hp_control_italiano/INSTALLA, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="game-edit-hqmm-update"></a>HQMM · Update
 
 HQMM/Install_with_Installer, InstallerLG dfc324e. Both end alike with nothing installed.
