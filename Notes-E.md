@@ -1938,7 +1938,7 @@ Easy_Money/Install, InstallerLG e25a985. Both end alike with nothing installed.
 
 ### <a name="easytag-novice"></a>easytag · Novice
 
-EasyTAG-2.1.8r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+EasyTAG-2.1.8r2/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="easytag-average"></a>easytag · Average
 
