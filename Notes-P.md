@@ -1646,6 +1646,10 @@ InstallerScript, InstallerLG 94b9733. Both end alike and leave the same results.
 
 PcxDT/Install, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dtype-pcxdt-explorative"></a>pcxdt · Explorative
+
+PcxDT/Install, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-patch-pdreamhd-novice"></a>pdreamhd · Novice
 
 PinballDreams/Install-Pinball, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
