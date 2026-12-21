@@ -396,6 +396,10 @@ IconLink/Install_IconLink, InstallerLG d108431. The only differences are icons f
 
 IconLink/Install_IconLink, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-wb-iconmaster-update"></a>IconMaster · Update
+
+IconMaster/Install/InstallScript, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-wb-icontool-novice"></a>IconTool · Novice
 
 IconTool_V1.1/Install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
