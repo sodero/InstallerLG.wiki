@@ -964,6 +964,10 @@ DOpus511ita/Installer, InstallerLG d20775f. Both end alike with nothing installe
 
 DOpus511ita/Installer, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-dopus511ita-update"></a>DOpus511Ita · Update
+
+DOpus511ita/Installer, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dopus-dopus511nl-novice"></a>DOpus511NL · Novice
 
 DOpus511NL/Installeer, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
