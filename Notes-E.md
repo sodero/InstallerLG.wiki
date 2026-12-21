@@ -24,6 +24,10 @@ E-DEVeloper/Install/Install_E-DEV_english, InstallerLG 94b9733. Both end alike w
 
 E-UAEReactionItaCat/Install_E-UAEReactionItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="misc-emu-e-uaereactionitacat-pretend"></a>E-UAEReactionItaCat · Pretend
+
+E-UAEReactionItaCat/Install_E-UAEReactionItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-misc-e-uaereactionitacat-update"></a>E-UAEReactionItaCat · Update
 
 ElMeterItaCat/Install_ElMeterItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
