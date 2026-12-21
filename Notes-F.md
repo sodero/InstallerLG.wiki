@@ -1,5 +1,9 @@
 Notes for the [F](F) table.
 
+### <a name="util-wb-f-benchv2_00-update"></a>F-BenchV2_00 · Update
+
+F-Bench/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-f123_dev-novice"></a>F123_DEV · Novice
 
 INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
