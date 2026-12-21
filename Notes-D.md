@@ -808,6 +808,10 @@ Both stop at the same point and leave the same results (the same 86 files and dr
 
 Both stop at the same point and leave the same results (the same 86 files and drawers; four icons differ only in the order of their tool types, which is not counted): the script asks with an (askbool) asking for a disk to format in the first floppy drive (Format, Back, default Back) and asks again after Back. The rig answers with the default, so both go round this question until the rig's timeout.
 
+### <a name="diavolo-backup-pro-v3-2-pretend"></a>Diavolo Backup Pro v3.2 · Pretend
+
+Install Diavolo, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for a volume in Commodore's run.
+
 ### <a name="diavolo-backup-pro-v3-4-update"></a>Diavolo Backup Pro v3.4 · Update
 
 Install Diavolo, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:Diavolo/catalogs" in line 608.".
