@@ -520,6 +520,10 @@ THORdeutsch/InstallLocales, InstallerLG d20775f. Both end alike with nothing ins
 
 THORdeutsch/InstallLocales, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-thor-thorger2_4-explorative"></a>ThorGer2_4 · Explorative
+
+THORdeutsch/InstallLocales, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-misc-timeconnect-novice"></a>TimeConnect · Novice
 
 TC/Install/Install_TC, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:TC" in line 297.".
