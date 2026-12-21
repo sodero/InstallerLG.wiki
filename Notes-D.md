@@ -3962,6 +3962,10 @@ DragonWars/Install, InstallerLG d20775f. Both end alike and leave the same resul
 
 DragonWars/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="game-patch-dragonwarshd-update"></a>dragonwarshd · Update
+
+DragonWars/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "dragon.wars.1:" in line 98.". The rig cancelled the request for volume "dragon.wars.1" in both runs.
+
 ### <a name="util-dtype-drawingdt-novice"></a>drawingdt · Novice
 
 DrawingDT/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
