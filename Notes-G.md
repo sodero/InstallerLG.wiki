@@ -1592,6 +1592,10 @@ GuardAmy_PL/GuardAmy_PL, InstallerLG eb6cb8d. Both end alike with nothing instal
 
 Guess_Stress/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="game-think-guessstress-pretend"></a>GuessStress · Pretend
+
+Guess_Stress/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="game-shoot-gui4doom_mui_p-update"></a>Gui4Doom_MUI_P · Update
 
 Install_GUI4Doom_MUI_PL, InstallerLG dfc324e. Both end alike with nothing installed.
