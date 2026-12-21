@@ -688,6 +688,10 @@ Install-DeluxePaintV, InstallerLG 94b9733. Both end alike with nothing installed
 
 HDinstall, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="demo-mania-v1-80-1994-black-legend-de-pretend"></a>Demo Mania v1.80 (1994)(Black Legend)(DE) · Pretend
+
+HDinstall, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="demo-mania-v1-80-1995-silicon-motion-sw-update"></a>Demo Mania v1.80 (1995)(Silicon Motion)(SW) · Update
 
 HDinstall, InstallerLG 94b9733. Both end alike with nothing installed.
