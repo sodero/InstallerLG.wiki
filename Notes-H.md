@@ -1742,6 +1742,10 @@ hotlist_module/Install, InstallerLG 9bb0b8a. Both end alike with nothing install
 
 HP_Control/Install/HP_Control.install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="text-print-hp_control-pretend"></a>hp_control · Pretend
+
+HP_Control/Install/HP_Control.install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SYS:Tools/HP_Control/HP_Control.info" in line 413.".
+
 ### <a name="misc-emu-hpasm3-10e-novice"></a>hpasm3.10e · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:HPAsm/examples/MagicDemo.cod.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:HPAsm/HPAsm.info (content 1370 -> 1366 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Prefs/Env-Archive/HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
