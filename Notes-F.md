@@ -2464,6 +2464,10 @@ FDA_Demo/Install_FDA, InstallerLG dfc324e. Both end alike with nothing installed
 
 filesysbox/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-libs-filesysbox-m68k-amigaos-update"></a>filesysbox.m68k-amigaos · Update
+
+filesysbox/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-fixzappo-average"></a>fixzappo · Average
 
 FixZappo/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
