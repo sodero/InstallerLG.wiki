@@ -1672,6 +1672,10 @@ FiloFax_Pro_v15/HD_Install, InstallerLG d20775f. The only differences are icons 
 
 FiloFax_Pro_v15/HD_Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="util-time-filofaxpro_v15-pretend"></a>FiloFaxPro_v15 · Pretend
+
+FiloFax_Pro_v15/HD_Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SYS:FiloFax/FiloCheck" in line 225.".
+
 ### <a name="comm-mail-filter-novice"></a>Filter · Novice
 
 Filter1.5/Install Filter, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:Filter" in line 15.".
