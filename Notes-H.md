@@ -244,6 +244,10 @@ HTML-Heaven/Install, InstallerLG ce697ad. The only differences are icons for a (
 
 HTML-Heaven/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="text-hyper-html-heaven-pretend"></a>HTML-Heaven · Pretend
+
+HTML-Heaven/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:HTML-Heaven/ARexx/HTML-AME.rexx" in line 153.".
+
 ### <a name="text-hyper-htmledit-update"></a>HTMLEdit · Update
 
 HTMLEdit/Install, InstallerLG dfc324e. Both end alike with nothing installed.
