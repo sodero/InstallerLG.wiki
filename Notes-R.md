@@ -418,6 +418,10 @@ RexxLocalDates/Install-RexxLocalDates, InstallerLG d20775f. The only differences
 
 RexxLocalDates/Install-RexxLocalDates, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-rexx-rexxlocaldates-explorative"></a>RexxLocalDates · Explorative
+
+RexxLocalDates/Install-RexxLocalDates, InstallerLG 94b9733. The Explorative seed answered a drawer that does not exist, Work:Explore New/Sub (Rig:explore.txt). Commodore's Installer 44.10 cannot make it or copy into it and stops (line 128: "COPYFILES: Couldn't copy file "rexxlocaldates.library" in line 128."). InstallerLG makes it, installs into it and goes on with the script: changed System:S/user-startup (content 896 -> 1031 bytes); only in B Work:Explore Dir.info (2811 bytes ----rwed); only in B Work:Explore Dir/RexxLocalDates.guide (14516 bytes ----rwed); only in B Work:Explore Dir/RexxLocalDates.guide.info (4484 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/rexxlocaldates.library (6860 bytes ----rwed); only in B Work:Explore New/Sub/RLD_demo.rexx (4319 bytes ----rwed). PASS under the rule for a destination drawer that Commodore's Installer cannot make or copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13).
+
 ### <a name="comm-net-rexxnet-novice"></a>RexxNet · Novice
 
 RexxNet/Install-RexxNet, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "Can't open file "Work:db/services" in line 219.".
