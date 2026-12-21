@@ -2220,6 +2220,10 @@ flare-0.15/Install, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 flare-0.15/Install, InstallerLG 63f3e10. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-role-flare_os4-pretend"></a>Flare_OS4 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="gfx-fract-flashmandelng_os4-update"></a>FlashMandelNG_OS4 · Update
 
 FlashMandelNG_OS4/ARexx/AWNP/Install-AWNPipe, InstallerLG 63f3e10. Both end alike with nothing installed.
