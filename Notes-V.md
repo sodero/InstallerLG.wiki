@@ -696,6 +696,10 @@ vbcc_target_m68k-kick13/Install, InstallerLG d20775f. Both end alike with nothin
 
 vbcc_target_m68k-kick13/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-c-vbcc_target_m68k-kick13-explorative"></a>vbcc_target_m68k-kick13 · Explorative
+
+vbcc_target_m68k-kick13/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-c-vbcc_target_ppc-amigaos-novice"></a>vbcc_target_ppc-amigaos · Novice
 
 vbcc_target_ppc-amigaos/Install, InstallerLG de3896e. Both end alike with nothing installed.
