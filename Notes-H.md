@@ -368,6 +368,10 @@ Plananarama/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 Polybios/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_rapagui-update"></a>HWP_RapaGUI · Update
+
+RapaGUI/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_tiff-update"></a>HWP_TIFF · Update
 
 TIFF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
