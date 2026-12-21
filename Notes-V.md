@@ -620,6 +620,10 @@ vbcc_bin_warpos/Install, InstallerLG d20775f. Both end alike with nothing instal
 
 vbcc_bin_warpos/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-c-vbcc_bin_warpos-explorative"></a>vbcc_bin_warpos · Explorative
+
+vbcc_bin_warpos/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="vbcc_bin_warpos_09f-novice"></a>vbcc_bin_warpos_09f · Novice
 
 vbcc_bin_warpos/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
