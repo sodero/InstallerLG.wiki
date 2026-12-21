@@ -3084,6 +3084,10 @@ Install DS 5.0, InstallerLG 94b9733. Both end alike with nothing installed. Comm
 
 Install_DoDIZ, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-misc-dodizv3_0-pretend"></a>DoDIZv3_0 · Pretend
+
+Install_DoDIZ, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-misc-dodizv3_0a_pch-novice"></a>DoDIZv3_0a_pch · Novice
 
 Update_DoDIZv3, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
