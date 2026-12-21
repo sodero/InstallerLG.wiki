@@ -34,7 +34,7 @@ M2IUPD5_78/UpDateM2I, InstallerLG 1cb8f13. Both end alike with nothing installed
 
 ### <a name="gfx-edit-mabpatch103fix-novice"></a>MABPatch103FIX · Novice
 
-MAB_Patch103/Install-Patch, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+MAB_Patch103/Install-Patch, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "MABroadcast" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="gfx-edit-mabpatch103fix-average"></a>MABPatch103FIX · Average
 
