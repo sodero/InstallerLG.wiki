@@ -328,6 +328,10 @@ ST/Install_ST, InstallerLG 1cb8f13. Both end alike with nothing installed. Commo
 
 ST/Install_ST, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-strat-it2000_st-pretend"></a>IT2000_ST · Pretend
+
+ST/Install_ST, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-misc-ita1004cfg-update"></a>ITA1004Cfg · Update
 
 ITA1004-Install/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
