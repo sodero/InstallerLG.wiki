@@ -490,7 +490,7 @@ Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-i386-aros-expert"></a>InstallerLG.i386-aros · Expert
 
-Install, InstallerLG d108431. Both end alike with nothing installed.
+Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-i386-aros-update"></a>InstallerLG.i386-aros · Update
 
