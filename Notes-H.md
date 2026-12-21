@@ -592,6 +592,10 @@ SQLite3_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing install
 
 SVG_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_svg-pretend"></a>HWP_SVG · Pretend
+
+SVG_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_svgimage-update"></a>HWP_SVGImage · Update
 
 SVGImage_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
