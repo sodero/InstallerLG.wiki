@@ -1472,6 +1472,10 @@ Explorer/Install_Explorer, InstallerLG 94b9733. Both finish (rc 0) but leave dif
 
 ExtensionsManager/Install-ExtensionsManager, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-wb-extenmgr2-0-update"></a>ExtenMgr2.0 · Update
+
+ExtensionsManager/Install-ExtensionsManager, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-sys-extrainfo-novice"></a>ExtraInfo · Novice
 
 ExtraInfo/ExtraInfo.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 28: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
