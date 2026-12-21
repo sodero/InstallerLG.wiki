@@ -696,6 +696,10 @@ Image2PDF/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 https://morph.zone/modules/newbb_plus/viewtopic.php?forum=9&topic_id=13707&post_id=157922&viewmode=flat&sortorder=0&showonepost=1
 
+### <a name="imagefx-v1-03-163-pretend"></a>ImageFX v1.03.163 · Pretend
+
+Install-ImageFX, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="imagefx-v1-50-1265-novice"></a>ImageFX v1.50.1265 · Novice
 
 Install-ImageFX, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for a further disk of the set, which the package does not include; Commodore's asks again after every Proceed, InstallerLG's request waits, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).

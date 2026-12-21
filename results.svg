@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
-<title id="t">Test results, 2026-12-22 00:34</title>
-<desc id="d">Novice: 4,825 PASS, 0 FAIL, 17 N/A, 264 Unknown. Average: 4,563 PASS, 0 FAIL, 15 N/A, 528 Unknown. Expert: 4,430 PASS, 0 FAIL, 15 N/A, 661 Unknown. Explorative: 4,446 PASS, 0 FAIL, 0 N/A, 660 Unknown. Update: 2,166 PASS, 1 FAIL, 0 N/A, 2,939 Unknown. Pretend: 2,078 PASS, 0 FAIL, 42 N/A, 2,986 Unknown. 166 tests/h (down from 179), success rate 99.9% (down from 100%), 1 hour to 2026-12-22 00:34.</desc>
+<title id="t">Test results, 2026-12-22 00:35</title>
+<desc id="d">Novice: 4,825 PASS, 0 FAIL, 17 N/A, 264 Unknown. Average: 4,563 PASS, 0 FAIL, 15 N/A, 528 Unknown. Expert: 4,430 PASS, 0 FAIL, 15 N/A, 661 Unknown. Explorative: 4,446 PASS, 0 FAIL, 0 N/A, 660 Unknown. Update: 2,166 PASS, 1 FAIL, 0 N/A, 2,939 Unknown. Pretend: 2,079 PASS, 0 FAIL, 42 N/A, 2,985 Unknown. 167 tests/h (down from 179), success rate 99.9% (down from 100%), 1 hour to 2026-12-22 00:34.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -21,13 +21,13 @@
 </style>
 <rect x="0.5" y="0.5" width="779" height="387" rx="8" class="card"/>
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
-<text x="20" y="56" font-size="12" class="ink2">2026-12-22 00:34</text>
+<text x="20" y="56" font-size="12" class="ink2">2026-12-22 00:35</text>
 <line x1="20" y1="74.5" x2="760" y2="74.5" class="rule"/>
 <polygon points="750.5,26.8 759.5,26.8 755.0,34.2" class="FAIL"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">99.9%</text>
 <text x="760" y="54" font-size="12" text-anchor="end" class="ink2">success rate</text>
 <polygon points="630.5,26.8 639.5,26.8 635.0,34.2" class="FAIL"/>
-<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">166</text>
+<text x="624.956" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">167</text>
 <text x="639.956" y="54" font-size="12" text-anchor="end" class="ink2">tests/h</text>
 <circle cx="470.0" cy="100" r="7" class="PASS"/>
 <path d="M466.5 100.2 L469.0 102.7 L473.5 97.5" class="mark" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -87,13 +87,13 @@
 <text x="663" y="314.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="760" y="314.5" font-size="13" text-anchor="end" class="num ink">2,939</text>
 <text x="20" y="358.5" font-size="13" class="ink">Pretend</text>
-<rect x="116.0" y="340" width="130.6" height="28" rx="4.0" class="PASS"/>
+<rect x="116.0" y="340" width="130.7" height="28" rx="4.0" class="PASS"/>
 <text x="124.0" y="358.5" font-size="12" font-weight="600" class="num on-PASS">41%</text>
-<rect x="248.6" y="340" width="2.6" height="28" rx="1.3" class="NA"/>
+<rect x="248.7" y="340" width="2.6" height="28" rx="1.3" class="NA"/>
 <rect x="253.3" y="340" width="187.7" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="261.3" y="358.5" font-size="12" font-weight="600" class="num on-UNKNOWN">58%</text>
-<text x="520" y="358.5" font-size="13" text-anchor="end" class="num ink">2,078</text>
+<text x="520" y="358.5" font-size="13" text-anchor="end" class="num ink">2,079</text>
 <text x="593" y="358.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="663" y="358.5" font-size="13" text-anchor="end" class="num ink">42</text>
-<text x="760" y="358.5" font-size="13" text-anchor="end" class="num ink">2,986</text>
+<text x="760" y="358.5" font-size="13" text-anchor="end" class="num ink">2,985</text>
 </svg>
