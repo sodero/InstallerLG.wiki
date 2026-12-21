@@ -2300,6 +2300,10 @@ flashmandel/Install_FlashMandelWOS, InstallerLG ce697ad. The only differences ar
 
 flashmandel/Install_FlashMandelWOS, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="gfx-fract-flashmandelwos-pretend"></a>FlashMandelWOS · Pretend
+
+flashmandel/Install_FlashMandelWOS, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="pix-theme-flatpapillon_skin_1-4-novice"></a>FlatPapillon_SKIN_1.4 · Novice
 
 FlatPapillon SKIN 1.4/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
