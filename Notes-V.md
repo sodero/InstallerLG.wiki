@@ -128,6 +128,10 @@ VersCheckGUI/Install, InstallerLG d20775f. The only differences are icons for a 
 
 VersCheckGUI/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-cli-verscheckgui-explorative"></a>VersCheckGUI · Explorative
+
+VersCheckGUI/Install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Fonts/XEN (dir ----rwed); only in B System:Fonts/XEN.font (1044 bytes ----rwed); only in B System:Fonts/XEN/11 (3692 bytes ----rwed); only in B System:Fonts/XEN/13 (1572 bytes ----rwed); only in B System:Fonts/XEN/8 (2440 bytes ----rwed); only in B System:Fonts/XEN/9 (2284 bytes ----rwed); only in B System:Libs/intuisup.library (44152 bytes ----rwed); only in B Work:Explore Dir/VersCheckGuide (dir ----rwed); only in B Work:Explore Dir/VersCheckGuide/GUISource (dir ----rwed); only in B Work:Explore Dir/VersCheckGuide/GUISource/HVC.h (244 bytes ----rwed); and 16 more.
+
 ### <a name="util-cli-verscheckv2-novice"></a>VersCheckV2 · Novice
 
 VersCheckV2/VersCheckInstallScript, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
