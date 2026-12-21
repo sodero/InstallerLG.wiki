@@ -1488,6 +1488,10 @@ HDInstall, InstallerLG d20775f. Commodore's Installer ran the script with line 9
 
 HDInstall, InstallerLG ce697ad. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="final-writer-r3-update"></a>Final Writer r3 · Update
+
+HDInstall, InstallerLG b69c34a. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="final-writer-r4-1995-07-softwood-us-novice"></a>Final Writer r4 (1995-07)(SoftWood)(US) · Novice
 
 HDInstall, InstallerLG 7373e1d. Both stop at the same request at 95%: the script asks for a disk of the set that the row's images lack (the set has the others, all mounted, the ones past six in DF0: and DF1:); Commodore's asks again after Proceed, InstallerLG waits in Retry/Skip/Abort. Both time out there after 600 s with the same files on disk (270 changes, no difference). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
