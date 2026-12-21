@@ -408,6 +408,10 @@ xpkLZ40/Install, InstallerLG 65fa058. Both end alike with nothing installed. Com
 
 xpkLZ40/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-pack-xpklz40-explorative"></a>xpkLZ40 · Explorative
+
+xpkLZ40/Install, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-pack-xpksqsh_os4-novice"></a>xpkSQSH_OS4 · Novice
 
 xpkSQSH/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Libs/Compressors (dir ----rwed); only in B System:Libs/Compressors/xpkSQSH.library (7180 bytes ----rwed). Cause: (copylib) of xpkSQSH.library to LIBS:Compressors, an AmigaOS 4 file (PowerPC ELF) without a "$VER: " string. Commodore's Installer 43.3, AmigaOS 3 only, can't read its version, counts it as 0 and so installs nothing where no xpkSQSH.library is; InstallerLG reads the version from the file's RomTag and installs it. InstallerLG reads the versions of AmigaOS 4, AROS and MorphOS files on purpose (decision 2026-12-07). Counted as PASS (the user's decision, 2026-12-12).
