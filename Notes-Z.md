@@ -164,6 +164,10 @@ zmime-1.5/zmime.inst, InstallerLG d20775f. Both end alike with nothing installed
 
 zmime-1.5/zmime.inst, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "zmime1_5" in line 99.".
 
+### <a name="comm-mail-zmime1_5-explorative"></a>zmime1_5 · Explorative
+
+zmime-1.5/zmime.inst, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "zmime1_5" in line 99.".
+
 ### <a name="mus-play-zxssk_tnplug-novice"></a>zxssk_tnplug · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
