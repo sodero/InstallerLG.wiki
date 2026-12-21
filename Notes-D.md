@@ -4174,6 +4174,10 @@ InstallOpus, InstallerLG ce697ad. Both finish (rc 0) but leave different results
 
 InstallOpus, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/DOpus_Disk (27620 bytes ----rwed); only in B System:C/DOpus_Icon (11592 bytes --p-rwed); only in B System:C/DOpus_Print (21956 bytes ----rwed); only in B System:C/DOpusRT (5080 bytes ----rwed); only in B System:ConfigOpus (135968 bytes ----rwed); only in B System:ConfigOpus.info (1718 bytes ----rw-d); only in B System:DirectoryOpus (273256 bytes ----rwed); only in B System:DirectoryOpus.info (1722 bytes ----rw-d); only in B System:Libs/DOpus.Library (63476 bytes ----rwed); only in B System:Libs/InovaMusic.Library (34208 bytes ----rwed); and 3 more. Commodore's log ends with "TACKON: String argument expected in line 504.". Cause, as for Directory Opus v4.10 to v4.12: on the update run the script stores the value of a (copyfiles) (a number) in its install-drawer variable and later passes that to (tackon); Commodore's Installer 44.10 stops there, InstallerLG takes the number and installs the rest. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose: counted as PASS: unset variable / number (2026-12-08) (issue #111).
 
+### <a name="dopus422-pretend"></a>dopus422 · Pretend
+
+InstallOpus, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "TACKON: String argument expected in line 504.".
+
 ### <a name="util-dir-dosxs-update"></a>dosxs · Update
 
 DosXS24/Install_DosXS, InstallerLG 94b9733. Both end alike with nothing installed.
