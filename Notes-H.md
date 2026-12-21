@@ -356,6 +356,10 @@ PCX_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 PDF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_pangomonium-update"></a>HWP_Pangomonium · Update
+
+Pangomonium/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_tiff-update"></a>HWP_TIFF · Update
 
 TIFF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
