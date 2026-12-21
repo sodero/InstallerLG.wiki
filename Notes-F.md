@@ -2128,6 +2128,10 @@ funfont2.3/INSTALL, InstallerLG 63f3e10. Both end alike with nothing installed. 
 
 InstallerScript, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="fusion-v3-2-update"></a>Fusion v3.2 · Update
+
+InstallerScript, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="game-edit-f1gp-sav-novice"></a>f1gp-sav · Novice
 
 F1GP-SaveEd/HD_Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
