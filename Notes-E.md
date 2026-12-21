@@ -1664,6 +1664,10 @@ Euterpe_Installation/install, InstallerLG 1770b9a. Both end alike with nothing i
 
 Euterpe_Installation/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="mus-midi-euterpe-pretend"></a>Euterpe · Pretend
+
+Euterpe_Installation/Install, InstallerLG 83efb91. Both end alike with nothing installed.
+
 ### <a name="game-demo-evilsdoom_demo-update"></a>EvilsDoom_demo · Update
 
 evilsdoom_demo/Install_EvilsDOOM_DEMO, InstallerLG 94b9733. Both end alike with nothing installed.
