@@ -544,6 +544,10 @@ Install Datastore, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Install Datastore, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="datastore-v2-0-pretend"></a>Datastore v2.0 · Pretend
+
+Install Datastore, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dear-diary-3-update"></a>Dear Diary 3 · Update
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
