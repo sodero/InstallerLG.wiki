@@ -1248,6 +1248,10 @@ EuraTools/Install, InstallerLG d20775f. The only differences are icons for a (co
 
 EuraTools/Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:EuraTools/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:EuraTools/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="euro-uebersetzer-v1-2-update"></a>Euro Uebersetzer v1.2 · Update
+
+InstallHD, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="misc-os-euro-update-novice"></a>Euro-Update · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/courier.font (content 1304 -> 1304 bytes; known: the same font sizes in another order); changed System:Fonts/diamond.font (content 524 -> 524 bytes; known: the same font sizes in another order); changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); changed System:Fonts/emerald.font (content 524 -> 524 bytes; known: the same font sizes in another order); changed System:Fonts/garnet.font (content 524 -> 524 bytes; known: the same font sizes in another order); changed System:Fonts/helvetica.font (content 1564 -> 1564 bytes; known: the same font sizes in another order); changed System:Fonts/opal.font (content 524 -> 524 bytes; known: the same font sizes in another order); changed System:Fonts/ruby.font (content 784 -> 784 bytes; known: the same font sizes in another order); changed System:Fonts/sapphire.font (content 524 -> 524 bytes; known: the same font sizes in another order); changed System:Fonts/times.font (content 1304 -> 1304 bytes; known: the same font sizes in another order).
