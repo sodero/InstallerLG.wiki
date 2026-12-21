@@ -3008,6 +3008,10 @@ Install-ENG, InstallerLG ce697ad. Both end alike with nothing installed. Commodo
 
 Install-ENG, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DF0:Treiber" in line 108.". The rig cancelled the request for a volume in both runs.
 
+### <a name="cybervision64-install-disk-v1-31-pretend"></a>CyberVision64 Install Disk v1.31 · Pretend
+
+Install-ENG, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DF0:Treiber" in line 108.". The rig cancelled the request for volume "MYASS" and a volume in both runs.
+
 ### <a name="driver-video-cybervisionppc_install-novice"></a>CyberVisionPPC_install · Novice
 
 Commodore's Installer 43.3 hangs: after the bootlogo choice it has installed Devs/Monitors/CVisionPPC, Libs/cgxbootpic.library and Libs/cgxsystem.library, the same files as InstallerLG, and then the Amiga stops answering the rig, in two runs. Judged on InstallerLG alone (the user's rule for Commodore hangs, 2026-12-10): it answers 24 questions and ends with "Installation complete", having installed the monitor driver, Prefs/CGXMode, Env-Archive/CyberGraphX/SUPERGELS and Tools/showcgxconfig, which is what the script sets out to do. InstallerLG's first run stalled on the rig too and was run again; the rerun counts.
