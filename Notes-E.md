@@ -836,6 +836,10 @@ EdSpell/Install/EdSpell_Install, InstallerLG 94b9733. Both end alike with nothin
 
 Install-Edge, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="edge-v1-704-pretend"></a>Edge v1.704 · Pretend
+
+Install-Edge, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="edge-v1-721-1994-01-31-inovatronics-de-update"></a>Edge v1.721 (1994-01-31)(Inovatronics)(DE) · Update
 
 Install-Edge, InstallerLG 94b9733. Both end alike with nothing installed.
