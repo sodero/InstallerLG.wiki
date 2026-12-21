@@ -588,6 +588,10 @@ LaserPrototype/Mod.install, InstallerLG ce697ad. The script copies into Work:Exp
 
 LaserPrototype/Mod.install, InstallerLG 94b9733. The script copies into Work:Data, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/LaserPrototype.fsm (26813 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/LaserPrototype.guide (1521 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="game-data-fs_lprototype-pretend"></a>FS_LPrototype · Pretend
+
+LaserPrototype/Mod.install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="game-data-fs_lilith2-novice"></a>FS_Lilith2 · Novice
 
 Lilith2/Mod.install, InstallerLG 7373e1d. The script copies into Work:Data, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/Lilith2.fsm (39357 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/Lilith2.guide (1494 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
