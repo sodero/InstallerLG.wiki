@@ -316,6 +316,10 @@ iconian/install, InstallerLG d108431. The only differences are icons for a (copy
 
 iconian/install, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Libs/.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Libs/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="gfx-edit-iconian2_98u-update"></a>Iconian2_98u · Update
+
+iconian/install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-idb-novice"></a>IdB · Novice
 
 idb/Install-IdB, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "lockcolors.guide" in line 164.".
