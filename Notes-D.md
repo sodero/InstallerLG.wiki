@@ -2816,6 +2816,10 @@ Disect.Install, InstallerLG ce697ad. The only differences are icons for a (copyf
 
 Disect.Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Tutorial/" in line 51.".
 
+### <a name="dev-debug-disectv20b-pretend"></a>Disectv20b · Pretend
+
+Disect.Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Tutorial/" in line 51.".
+
 ### <a name="diskexpander-v2-1-update"></a>DiskExpander v2.1 · Update
 
 InstallHD, InstallerLG 94b9733. Both end alike with nothing installed.
