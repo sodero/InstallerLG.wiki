@@ -2868,6 +2868,10 @@ Both stop at the same point with nothing installed. The update asks for the Cybe
 
 Both stop at the same point with nothing installed. The update asks for the CyberGraphX V4 CD with (askdisk), which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press (Skip would go past a request 43.3 has no way past). Both wait there until the run times out (100 s).
 
+### <a name="gfx-show-cyberqt-update"></a>CyberQT · Update
+
+CyberQT/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="game-role-cyberspc-novice"></a>CyberSpc · Novice
 
 CS-Install/CS-Install.english, InstallerLG 7c4dce4. Both Installers stop at the same point: an endless loop the script makes at NOVICE. Its procedure SelectLHAProgram repeats (askfile (default "LhA")) in (while l ...) until (exists lhaProgram), and at NOVICE (askfile) returns "LhA" without asking, which does not exist in the script's drawer. Commodore's Installer 43.3 shows "Working on installation..." meanwhile, InstallerLG its welcome window, where Proceed no longer reacts. Before it both asked for the volume Games (the default (askdir) path), which the rig cancelled. Both time out there (400 s), and the files on disk are the same in both runs (runs 20261210-191954-pkg-commodore and 20261210-192637-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
