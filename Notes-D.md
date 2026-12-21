@@ -1058,7 +1058,7 @@ DMS2HDItaCat/Install_DMS2HDItaCat, InstallerLG 94b9733. Both end alike with noth
 
 ### <a name="util-arc-dms2hd_pl-novice"></a>DMS2HD_PL · Novice
 
-DMS2HD_PL/Instalacja, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+DMS2HD_PL/Instalacja, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="util-arc-dms2hd_pl-average"></a>DMS2HD_PL · Average
 
