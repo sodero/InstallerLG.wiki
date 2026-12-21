@@ -500,6 +500,10 @@ gedinstaller/Install, InstallerLG 5f6137c. Both end alike with nothing installed
 
 gedinstaller/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-edit-gedinstaller-update"></a>GedInstaller · Update
+
+gedinstaller/Install, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-demo-geneticspecies_demo3-update"></a>GeneticSpecies_Demo3 · Update
 
 GeneticSpecies/Picasso96Install/InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
