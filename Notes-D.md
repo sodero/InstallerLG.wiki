@@ -4210,6 +4210,10 @@ DragonWars/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 DragonWars/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "dragon.wars.1:" in line 98.". The rig cancelled the request for volume "dragon.wars.1" in both runs.
 
+### <a name="game-patch-dragonwarshd-pretend"></a>dragonwarshd · Pretend
+
+DragonWars/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "dragon.wars.1:" in line 98.". The rig cancelled the request for volume "dragon.wars.1" in both runs.
+
 ### <a name="util-dtype-drawing_dt-update"></a>drawing_dt · Update
 
 DrawingDT53_10/Install, InstallerLG 94b9733. Both end alike with nothing installed.
