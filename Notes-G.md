@@ -1176,6 +1176,10 @@ GetIcon!/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 GetLastAlert/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-misc-getlastalert-pretend"></a>GetLastAlert · Pretend
+
+GetLastAlert/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-getmailv1-novice"></a>GetMailv1 · Novice
 
 GetMail/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "GetMail.68020.v4" in line 62.".
