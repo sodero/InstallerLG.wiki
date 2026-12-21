@@ -1044,6 +1044,10 @@ DASModPlayer/Installation/Install-DASMP, InstallerLG ce697ad. The only differenc
 
 DASModPlayer/Installation/Install-DASMP, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="mus-play-dmodp35b-pretend"></a>DMODP35b · Pretend
+
+DASModPlayer/Installation/Install-DASMP, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-arc-dms2hditacat-update"></a>DMS2HDItaCat · Update
 
 DMS2HDItaCat/Install_DMS2HDItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
