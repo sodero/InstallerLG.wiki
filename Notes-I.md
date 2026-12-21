@@ -124,6 +124,10 @@ ICFDesert_fix/Install_Patch, InstallerLG c7cbab5. Both end alike with nothing in
 
 ICFDesert_fix/Install_Patch, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="game-patch-icfdesert_fix-update"></a>ICFDesert_fix · Update
+
+ICFDesert_fix/Install_Patch, InstallerLG 9bb0b8a. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-other-ics101-novice"></a>ICS101 · Novice
 
 ICS/Install-ICS, InstallerLG 45635d4. Both end alike and leave the same results.
