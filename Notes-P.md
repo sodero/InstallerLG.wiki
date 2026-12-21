@@ -1578,6 +1578,10 @@ InstallerScript, InstallerLG d20775f. Both end alike and leave the same results.
 
 InstallerScript, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.". The rig cancelled the request for volume "OurPC" in both runs.
 
+### <a name="misc-emu-pcxdemo21-explorative"></a>pcxdemo21 · Explorative
+
+InstallerScript, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.". The rig cancelled the request for volume "OurPC" in both runs.
+
 ### <a name="game-patch-pdreamhd-novice"></a>pdreamhd · Novice
 
 PinballDreams/Install-Pinball, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
