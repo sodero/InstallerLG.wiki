@@ -1216,6 +1216,10 @@ FantasticDreamsDisk/Install_FantasticDreams, InstallerLG d20775f. Both end alike
 
 FantasticDreamsDisk/Install_FantasticDreams, InstallerLG ce697ad. The script copies into Work:FantasticDreams, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "UNIVERSAL" in line 725.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:FantasticDreams (dir ----rwed); only in B Work:FantasticDreams/Loader (dir ----rwed); only in B Work:FantasticDreams/Loader/UNIVERSAL (6600 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="gfx-edit-fantasticupdat-update"></a>FantasticUpdat · Update
+
+FantasticDreamsDisk/Install_FantasticDreams, InstallerLG e25a985. Both end alike with nothing installed. The rig cancelled the request for volume "FantasticDreamsCD" in both runs.
+
 ### <a name="fastata-4000-and-fastata-ziv-controllers-v3-1-average"></a>FastATA 4000 and FastATA ZIV Controllers v3.1 · Average
 
 FastATA-Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/DOSDrivers/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/DOSDrivers/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
