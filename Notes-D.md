@@ -4302,6 +4302,10 @@ ds101110pch/Patch, InstallerLG ce697ad. Both end alike with nothing installed. C
 
 ds101110pch/Patch, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:DrawStudio" in line 74.".
 
+### <a name="gfx-edit-ds101110-pretend"></a>ds101110 · Pretend
+
+ds101110pch/Patch, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:DrawStudio" in line 74.".
+
 ### <a name="gfx-edit-ds101111-novice"></a>ds101111 · Novice
 
 ds101111pch/Patch, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:DrawStudio" in line 74.".
