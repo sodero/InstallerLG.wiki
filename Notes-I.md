@@ -780,6 +780,10 @@ install-im, InstallerLG ce697ad. The only differences are icons for a (copyfiles
 
 install-im, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Imagemaster/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Imagemaster/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="imagemaster-rt-v1-50b-pretend"></a>ImageMaster RT v1.50b · Pretend
+
+install-im, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 303.".
+
 ### <a name="imagestudio-v2-3-0-update"></a>ImageStudio v2.3.0 · Update
 
 Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
