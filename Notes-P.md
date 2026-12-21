@@ -2462,6 +2462,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's
 
 3.0bUpdate/Install-PageStream3.0b, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-dtp-ps3b01-explorative"></a>ps3b01 · Explorative
+
+3.0bUpdate/Install-PageStream3.0b, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-dtp-ps3b2-novice"></a>ps3b2 · Novice
 
 Install-Fonts3.0b, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
