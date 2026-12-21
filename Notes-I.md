@@ -808,6 +808,10 @@ install-im, InstallerLG 4f89436. Both end alike with nothing installed. Commodor
 
 Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="imagestudio-v2-3-0-pretend"></a>ImageStudio v2.3.0 · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-conv-imagestudiopch-novice"></a>ImageStudioPch · Novice
 
 ImageStudioPch/InstallPatch, InstallerLG 4f89436. Both end alike with nothing installed.
