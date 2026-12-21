@@ -520,6 +520,10 @@ PDF_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 Pangomonium/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_pangomonium-pretend"></a>HWP_Pangomonium · Pretend
+
+Pangomonium/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_plananarama-update"></a>HWP_Plananarama · Update
 
 Plananarama/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
