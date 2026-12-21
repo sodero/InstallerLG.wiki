@@ -50,7 +50,7 @@ Install.scsi, InstallerLG ce697ad. The only differences are icons for a (copyfil
 
 ### <a name="scsi-tool-disk-v2-2b-1997-01-17-phase-5-de-de-en-explorative"></a>SCSI Tool Disk v2.2b (1997-01-17)(Phase 5)(DE)(de-en) · Explorative
 
-Install.scsi, InstallerLG 94b9733. Both end alike with nothing installed.
+Install.scsi, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="scsi-tool-disk-v2-4-average"></a>SCSI Tool Disk v2.4 · Average
 
