@@ -372,6 +372,10 @@ xmp-3.9/Install, InstallerLG 65fa058. Both end alike and leave the same results.
 
 xmp-3.9/Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="mus-play-xmp-explorative"></a>xmp · Explorative
+
+xmp-3.9/Install, InstallerLG e25a985. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-pack-xpkl2xz-novice"></a>xpkL2XZ · Novice
 
 xpkL2XZ/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
