@@ -40,6 +40,10 @@ TB4.0/Install-TB, InstallerLG ce697ad. The only differences are icons for a (cop
 
 CapturedDreamsHD/Install-CapturedDreams, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="whdload-de-demos-tbl_captureddreams-explorative"></a>TBL_CapturedDreams · Explorative
+
+CapturedDreamsHD/Install-CapturedDreams, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-asm-tbsource-novice"></a>TBSource · Novice
 
 VoiceShell/Final/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 70.".
