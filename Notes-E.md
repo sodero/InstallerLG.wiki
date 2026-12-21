@@ -852,6 +852,10 @@ Install-Edge, InstallerLG 94b9733. Both end alike with nothing installed. Commod
 
 Install-Edge, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="edge-v1-721-1994-02-01-inovatronics-pretend"></a>Edge v1.721 (1994-02-01)(Inovatronics) · Pretend
+
+Install-Edge, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-misc-elmeteritacat-update"></a>ElMeterItaCat · Update
 
 ElMeterItaCat/Install_ElMeterItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
