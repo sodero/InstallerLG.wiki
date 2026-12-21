@@ -952,6 +952,10 @@ BlastarHD/Install, InstallerLG 94b9733. Both end alike with nothing installed. C
 
 BlastarHD/Install, InstallerLG 83efb91. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="whdload-de-games-blastar-pretend"></a>Blastar · Pretend
+
+BlastarHD/Install, InstallerLG 83efb91. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="blitz-support-suite-v2-5-novice"></a>Blitz Support Suite v2.5 · Novice
 
 Install, InstallerLG e0927c1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "Blitz2:SupportSuite" in line 834.".
