@@ -1114,7 +1114,7 @@ bookcon1.4pl/Install, InstallerLG 1cb8f13. Both end alike with nothing installed
 
 ### <a name="comm-www-bookcon-novice"></a>BookCon · Novice
 
-bookcon1.4b/Language_install, InstallerLG 75ed5d2. Both end alike with nothing installed.
+bookcon1.4b/Language_install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="comm-www-bookcon-expert"></a>BookCon · Expert
 
