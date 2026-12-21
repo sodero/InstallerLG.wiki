@@ -2092,6 +2092,10 @@ funfont2.3/INSTALL, InstallerLG 3705439. Both end alike and leave the same resul
 
 funfont2.3/INSTALL, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "Amirc:" in line 33.".
 
+### <a name="comm-irc-funfont2-3-update"></a>FunFont2.3 · Update
+
+funfont2.3/INSTALL, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Amirc:" in line 33.". The rig cancelled the request for volume "Amirc" in both runs.
+
 ### <a name="game-edit-f1gp-sav-novice"></a>f1gp-sav · Novice
 
 F1GP-SaveEd/HD_Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
