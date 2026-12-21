@@ -3858,7 +3858,7 @@ compare_module/Install, InstallerLG 94b9733. Both end alike with nothing install
 
 ### <a name="comm-amiex-confscan26b-novice"></a>confscan26b · Novice
 
-ConfScan/Install-ConfScan, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Commands/BBSCmd" in line 240.".
+ConfScan/Install-ConfScan, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Commands/BBSCmd" in line 240.". The rig cancelled the request for volume "BBS" in both runs.
 
 ### <a name="comm-amiex-confscan26b-average"></a>confscan26b · Average
 
