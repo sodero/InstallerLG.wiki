@@ -3672,6 +3672,10 @@ CivHackV4/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 CivMan/Install_CivManager, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="game-patch-civman-pretend"></a>civman · Pretend
+
+CivMan/Install_CivManager, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-basic-clamiga-novice"></a>clamiga · Novice
 
 Nothing to install: a Common Lisp package without an installer script (the syntax test skips Lisp sources); it runs from where it is unpacked. Its clamiga-0.6.0/lib/quicklisp-install.lisp is a Lisp source, loaded inside clamiga to fetch Quicklisp, not an installer script. N/A (the user's decision, 2026-12-13), as clamiga 0.11.0 and amilisp.
