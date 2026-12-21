@@ -568,6 +568,10 @@ install, InstallerLG 3705439. The only differences are icons for a (copyfiles) d
 
 install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="eagleplayer-v1-52b-pretend"></a>EaglePlayer v1.52b · Pretend
+
+install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="mus-play-eagleplayer-update"></a>Eagleplayer · Update
 
 Eagleplayer_2.06/Install, InstallerLG 94b9733. Both end alike with nothing installed.
