@@ -508,6 +508,10 @@ Install-DM-HD, InstallerLG d20775f. The only differences are icons for a (copyfi
 
 Install-DM-HD, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="device-masher-system-dms-v2-03-update"></a>Device-Masher System - DMS v2.03 · Update
+
+Install DMS, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="device-masher-system-dms-v2-04-novice"></a>Device-Masher System - DMS v2.04 · Novice
 
 Both stop at the same point and leave the same results (the same 16 files and drawers, alike in both): the script runs DMS TRANSLATE, which waits in its window for Return, until the rig's timeout.
