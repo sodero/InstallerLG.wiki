@@ -1916,6 +1916,10 @@ EasyTAG-2.1.8r2/Install, InstallerLG ce697ad. Both end alike with nothing instal
 
 EasyTAG-2.1.8r2/Install, InstallerLG 94b9733. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="easytag-pretend"></a>easytag · Pretend
+
+EasyTAG-2.1.8r2/Install, InstallerLG e25a985. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-net-eb920-sanaii-novice"></a>eb920-sanaII · Novice
 
 sanaII/Install-EB920, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "EB920_SANAII:devs_i2/eb920.device" in line 147.".
