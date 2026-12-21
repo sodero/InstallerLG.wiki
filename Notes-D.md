@@ -3830,6 +3830,10 @@ Install Diavolo, InstallerLG d20775f. Both Installers stop at the same point and
 
 dice-rel-3.15/installer/Install-DICE, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the disk labeled Disk1_V3.0, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-misc-dilusr-update"></a>dilusr · Update
+
+morphos/DIL/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-cross-dis8080_os4-update"></a>dis8080_OS4 · Update
 
 dis8080/Install, InstallerLG 94b9733. Both end alike with nothing installed.
