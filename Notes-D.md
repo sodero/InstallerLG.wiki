@@ -2624,6 +2624,10 @@ dirscanner2.9pl/Install, InstallerLG 94b9733. Both end alike with nothing instal
 
 DirSize/Install_DirSize, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-cli-dirsize-pretend"></a>DirSize · Pretend
+
+DirSize/Install_DirSize, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dirwork-v2-1-update"></a>DirWork v2.1 · Update
 
 Install-DirWork, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "DirWork_2:classes/datatypes/bmp.datatype" in line 318.".
