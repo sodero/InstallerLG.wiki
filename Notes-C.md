@@ -278,7 +278,7 @@ CDDBItaCat/Install_CDDBItaCat, InstallerLG 4655a72. Both end alike with nothing 
 
 ### <a name="gfx-misc-cdg001-novice"></a>CDG001 · Novice
 
-Debug_Update/InstallPatch, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+Debug_Update/InstallPatch, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="gfx-misc-cdg001-average"></a>CDG001 · Average
 
