@@ -1724,6 +1724,10 @@ Install-FinalCalc, InstallerLG dfc324e. Both end alike with nothing installed. C
 
 Install-FinalCalc, InstallerLG 83efb91. Both end alike with nothing installed.
 
+### <a name="final-calc-v1-0-pretend"></a>Final Calc v1.0 · Pretend
+
+Install-FinalCalc, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="final-copy-ii-r1-novice"></a>Final Copy II r1 · Novice
 
 WB_1.3.3_Update/WB_1.3_Update, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
