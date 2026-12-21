@@ -344,6 +344,10 @@ ITA1004-Install/Install, InstallerLG 4f89436. Both end alike with nothing instal
 
 ITA1004-Install/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="comm-misc-ita1004config-pretend"></a>ITA1004Config · Pretend
+
+ITA1004-Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-misc-ita1004daemon-novice"></a>ITA1004Daemon · Novice
 
 ITA1004Daemon-Install/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
