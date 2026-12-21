@@ -1840,6 +1840,10 @@ CompactPlayer/Install, InstallerLG d20775f. Both finish (rc 0) but leave differe
 
 CompactPlayer/Install, InstallerLG 91b22c0. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Classes/Gadgets/string.gadget (content 4056 -> 20052 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="disk-cdrom-compact-pretend"></a>Compact · Pretend
+
+Compact/Install_COMPACT, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="util-cli-comparedirsitacat-update"></a>CompareDirsItaCat · Update
 
 CompareDirsItaCat/Install_CompareDirsItaCat, InstallerLG 145bf72. Both end alike with nothing installed.
