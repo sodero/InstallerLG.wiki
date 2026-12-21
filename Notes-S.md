@@ -862,6 +862,10 @@ SamClock2.0/Install_SamClock, InstallerLG 75ed5d2. Both finish (rc 0) but leave 
 
 SamClock2.0/Install_SamClock, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:fonts.info (2811 bytes ----rwed); only in B System:Fonts/samfont1 (dir ----rwed); only in B System:Fonts/Samfont1.font (264 bytes ----rwed); only in B System:Fonts/Samfont1.font.info (4158 bytes ----rwed); only in B System:Fonts/samfont1.info (1892 bytes ----rwed); only in B System:Fonts/samfont1/44 (14292 bytes ----rwed); only in B System:Fonts/samfont1/44.info (5814 bytes ----rwed); only in B System:Fonts/samfont2 (dir ----rwed); only in B System:Fonts/Samfont2.font (264 bytes ----rwed); only in B System:Fonts/Samfont2.font.info (4158 bytes ----rwed); and 15 more. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 22.". Cause, as at Novice: the drawer Commodore's Installer 44.10 will not create and InstallerLG creates. Counted as PASS: InstallerLG creates a drawer that Commodore's Installer won't (the user's decision of 2026-12-07; set by the user 2026-12-14). Carried to Expert by the rule of issue #104 (same files, same cause; _lg_fix_'s review, 2026-12-20).
 
+### <a name="mus-midi-samx26-explorative"></a>SamX26 · Explorative
+
+Sample-X/Install_Sample-X, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-edit-samplee-novice"></a>SampleE · Novice
 
 SampleE_V4.08/Install/Install_SampleE, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
