@@ -3550,6 +3550,10 @@ clidt/Install, InstallerLG d20775f. Both finish (rc 0) but leave different resul
 
 clidt/Install, InstallerLG ce697ad. The script copies into Work:Datatypes, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "cli.datatype.rev" in line 142.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Datatypes (dir ----rwed); only in B Work:Datatypes/cli.datatype (2648 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-dtype-clidt_39-4-update"></a>clidt_39.4 · Update
+
+clidt/Install, InstallerLG 94b9733. The differences are the ones of the Expert cell, the same files the same way, with Commodore's log ending "COPYFILES: Couldn't copy file "cli.datatype.rev" in line 142." there too, and that cell is PASS by the user's decision (see its note): only in B System:Classes/DataTypes/cli.datatype (2648 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-dopus-clipboard-novice"></a>clipboard · Novice
 
 Clipboard/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "clipboard.module" in line 149.".
