@@ -3024,6 +3024,10 @@ FontForge-20120731-b/Install, InstallerLG ce697ad. Both end alike with nothing i
 
 FontForge-20120731-b/Install, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="fontforge-pretend"></a>fontforge · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-sys-format171-update"></a>format171 · Update
 
 Format/Install_Format, InstallerLG dfc324e. Both end alike with nothing installed.
