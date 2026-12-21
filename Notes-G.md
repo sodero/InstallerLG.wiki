@@ -1112,6 +1112,10 @@ GolDICE/Install, InstallerLG 470259d. Both end alike with nothing installed.
 
 GolDICE/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-c-goldice-update"></a>GolDICE · Update
+
+GolDICE/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="text-edit-golddock-novice"></a>GoldDock · Novice
 
 GoldDock/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
