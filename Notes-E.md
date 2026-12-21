@@ -1584,6 +1584,10 @@ Both stop at the same point and leave the same results (nothing installed): as i
 
 Eucalyptus/Install_Eucalyptus, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-mail-eucalyptus-pretend"></a>Eucalyptus · Pretend
+
+Eucalyptus/Install_Eucalyptus, InstallerLG 83efb91. Both end alike with nothing installed.
+
 ### <a name="util-misc-euraconfigu22-update"></a>EuraConfigU22 · Update
 
 EuraConfig/Update, InstallerLG 94b9733. Both end alike with nothing installed.
