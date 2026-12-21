@@ -144,6 +144,10 @@ GCBAdresse/Install_GCBAdresse, InstallerLG eb6cb8d. Both end alike with nothing 
 
 GCBDruck/Install_GCBDruck, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="text-print-gcbdruckv1-00-pretend"></a>GCBDruckV1.00 · Pretend
+
+GCBDruck/Install_GCBDruck, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-gcbnotizv4-00-update"></a>GCBNotizV4.00 · Update
 
 GCBNotiz/Install_GCBNotiz, InstallerLG dfc324e. Both end alike with nothing installed.
