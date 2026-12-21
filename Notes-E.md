@@ -2184,6 +2184,10 @@ Event!/Install Event!, InstallerLG ce697ad. Commodore's log ends with "CONFIRM: 
 
 Event!/Install Event!, InstallerLG 94b9733. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 326.": line 326 has (confirm average), and average is a variable the script never sets. Commodore's Installer 44.10 stops there; InstallerLG takes it as empty and installs (only in B System:Locale/Catalogs/dansk (dir ----rwed); only in B System:Locale/Catalogs/dansk/event!.catalog (2880 bytes ----rwed); only in B System:Locale/Catalogs/deutsch (dir ----rwed); only in B System:Locale/Catalogs/deutsch/event!.catalog (3102 bytes ----rwed); only in B System:Utilities/guides (dir ----rwed); only in B System:Utilities/guides.info (2811 bytes ----rwed); only in B System:Utilities/guides/Event!.guide (80229 bytes ----rwed); only in B System:Utilities/guides/Event!.guide.info (517 bytes ----rwed); changed System:WBStartup/Event!.info (content 571 -> 587 bytes)). PASS under the unset-variable rule (the user, 2026-12-08, 12 and 13; issue #111).
 
+### <a name="dev-e-evo-update"></a>evo · Update
+
+E-VO_Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:EVO/Modules/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:EVO/Modules/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-bbs-ex121kdemo-novice"></a>ex121kdemo · Novice
 
 Work:EXCELBBS/SystemData differs in content (same size). Two runs of Commodore's Installer differ the same way: a program the script runs writes it, not the Installer.
