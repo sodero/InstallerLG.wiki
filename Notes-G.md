@@ -1064,6 +1064,10 @@ GeoWorld_Upd03/Install_V1.04_English, InstallerLG ce697ad. Both end alike with n
 
 GeoWorld_Upd03/Install_V1.04_English, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="misc-edu-geoworld-upd03-pretend"></a>Geoworld-Upd03 · Pretend
+
+GeoWorld_Upd03/Install_V1.04_English, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="text-misc-german-novice"></a>German · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
