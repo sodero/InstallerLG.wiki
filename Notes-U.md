@@ -508,6 +508,10 @@ Upl/Upl_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Com
 
 Upl/Upl_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 49.".
 
+### <a name="util-wb-urouhack17-explorative"></a>urouhack17 · Explorative
+
+UrouHack/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-usered13-novice"></a>usered13 · Novice
 
 User-Editor/INSTALL, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 28: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
