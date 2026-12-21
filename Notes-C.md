@@ -3020,6 +3020,10 @@ CycasDemo1.78_Install/Install_English, InstallerLG 94b9733. Both end alike with 
 
 CycasDemo1.78_Install/Install_English, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-fido-cyclone125c-update"></a>Cyclone125c · Update
+
+Cyclone_125/Install_125_020, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-m2-cyclonebinv094-novice"></a>CycloneBinV094 · Novice
 
 cyclonepack/Install_Cyclone, InstallerLG 0092bb1. Both end alike and leave the same results.
