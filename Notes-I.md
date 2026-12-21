@@ -1060,6 +1060,10 @@ Install, InstallerLG b69c34a. Both end alike with nothing installed.
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="archives-arosworld-org-share-utility-workbench-installerlg-i386-aros-update"></a>installerlg.i386-aros · Update
+
+Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="archives-arosworld-org-share-utility-workbench-installerlg-i386-aros-pretend"></a>installerlg.i386-aros · Pretend
 
 Install, InstallerLG b69c34a. Both end alike with nothing installed.
