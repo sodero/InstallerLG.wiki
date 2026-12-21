@@ -1208,6 +1208,10 @@ Grunch/Grunch.install, InstallerLG d20775f. Commodore's Installer fails with a S
 
 GuardAmy_PL/GuardAmy_PL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-www-guardamy_pl-update"></a>GuardAmy_PL · Update
+
+GuardAmy_PL/GuardAmy_PL, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="text-hyper-guidetotex-novice"></a>GuideToTeX · Novice
 
 GuideToTeX/Install/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "Can't open file "TEX:config/GuideToDVI.config" in line 522.".
