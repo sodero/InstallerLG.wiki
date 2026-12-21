@@ -100,6 +100,10 @@ UMS/UMS-Install, InstallerLG d20775f. Both end alike and leave the same results.
 
 UMS/UMS-Install, InstallerLG ce697ad. Both end alike and leave the same results. The rig cancelled the request for volume "AmiTCP" in Commodore's run.
 
+### <a name="comm-ums-ums11_6_beta-explorative"></a>UMS11_6_beta · Explorative
+
+UMS/UMS-Install, InstallerLG 94b9733. Both end alike and leave the same results. The rig cancelled the request for volume "AmiTCP" in Commodore's run.
+
 ### <a name="comm-ums-ums11_9_beta-novice"></a>UMS11_9_beta · Novice
 
 UMS/UMS-Install, InstallerLG 994aa38. Both end alike and leave the same results.
