@@ -424,6 +424,10 @@ Identify/Install-E, InstallerLG c7cbab5. The only differences are icons for a (c
 
 Identify/Install-E, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Catalogs/.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Locale/Catalogs.info (2811 bytes ----rwed); only in A System:Locale/Catalogs/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-libs-identifyusr-update"></a>IdentifyUsr · Update
+
+Identify/Install-E, InstallerLG 9bb0b8a. The only differences are drawer icons InstallerLG gives (only in B System:Locale/Catalogs.info (2811 bytes ----rwed)). The Update base install, Commodore's first run, named each as its (copyfiles) destination was written, a file named .info (System:Locale/Catalogs/.info), which both runs keep alike; InstallerLG gives the drawer itself its icon as well. Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-irc-ilona-average"></a>Ilona · Average
 
 Ilona/Install_Ilona, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
