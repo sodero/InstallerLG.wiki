@@ -3616,6 +3616,10 @@ Index_Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Installation, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="driver-video-cgxmode-frcat-pretend"></a>cgxmode-frcat · Pretend
+
+Installation, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="driver-video-cgxv42_r1-novice"></a>cgxv42_r1 · Novice
 
 Both stop at the same point with nothing installed. The update asks for the CyberGraphX V4 CD with (askdisk), which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press (Skip would go past a request 43.3 has no way past). Both wait there until the run times out (100 s).
