@@ -1736,6 +1736,10 @@ GhostScript_Installer/Install, InstallerLG de3896e. Both finish (rc 0) but leave
 
 gifcomposer_0.10/GIFComposer.install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="gfx-conv-gifcomp010-pretend"></a>gifcomp010 · Pretend
+
+gifcomposer_0.10/GIFComposer.install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="gimp-beautify-novice"></a>gimp-beautify · Novice
 
 Gimp-2.6.11-beautify-0.5.3/Install, InstallerLG 43e727d. Both end alike with nothing installed.
