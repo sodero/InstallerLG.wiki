@@ -1616,6 +1616,10 @@ EuraTools/Install, InstallerLG d20775f. The only differences are icons for a (co
 
 EuraTools/Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:EuraTools/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:EuraTools/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-misc-euratools-pretend"></a>EuraTools · Pretend
+
+EuraTools/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="euro-uebersetzer-v1-2-update"></a>Euro Uebersetzer v1.2 · Update
 
 InstallHD, InstallerLG 94b9733. Both end alike with nothing installed.
