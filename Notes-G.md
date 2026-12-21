@@ -1580,6 +1580,10 @@ glib-2.30.1/Install-OS4, InstallerLG f42facb. Both end alike with nothing instal
 
 glib-2.30.1/Install-OS4, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.". The rig cancelled the request for volume "SObjs" in both runs.
 
+### <a name="comm-fido-gms_10-update"></a>gms_10 · Update
+
+GMS/Install/Install GMS, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="dev-misc-gms_dev-novice"></a>gms_dev · Novice
 
 GMSDev/Install_English, InstallerLG 0092bb1. Both end alike with nothing installed.
