@@ -2014,6 +2014,10 @@ Install-TuneUp3, InstallerLG 94b9733. Both end alike with nothing installed. Com
 
 3.3a/Install-3.3a, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "PageStream3", volume "SoftLogik" and volume "softlogik" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-dtp-pgs33a_33-explorative"></a>pgs33a_33 · Explorative
+
+3.3a/Install-3.3a, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "PageStream3", volume "SoftLogik" and volume "softlogik" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-dtp-pgs3af-novice"></a>pgs3af · Novice
 
 3.0fupdate/Install-PageStream3.0f, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
