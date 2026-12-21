@@ -1060,6 +1060,10 @@ ghostscrgui1.20pl/Instalacja, InstallerLG ce697ad. The script copies into System
 
 ghostscrgui1.20pl/Instalacja, InstallerLG dfc324e. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "GhostscriptGUI.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/GhostscriptGUI.catalog (1088 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="gigamem-v3-0-update"></a>GigaMem v3.0 · Update
+
+Install-GigaMem, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-wb-globaltrash-novice"></a>GlobalTrash · Novice
 
 GlobalTrash/InstallGlobalTrash, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/GlobalTrash.info (protection ----rw-d -> ----rwed). Cause: at the default prefs path the script deletes the tool type PREFERENCES (lines 1105-1108), and the icon has none (only "(PREFERENCES=SYS:Prefs/GlobalTrashPrefs)", in parentheses). Commodore's Installer 43.3 writes the icon back although nothing changed, and the new file loses its e bit; InstallerLG leaves the icon as it was copied. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
