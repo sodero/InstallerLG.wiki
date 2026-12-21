@@ -2680,6 +2680,10 @@ InstallOpus, InstallerLG 94b9733. Both end alike with nothing installed. Commodo
 
 InstallOpus, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="directory-opus-v5-11-pretend"></a>Directory Opus v5.11 · Pretend
+
+InstallOpus, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:Opus5/wbstartup/Opus5_Startup" in line 157.".
+
 ### <a name="directory-opus-v5-5-1996-gp-software-novice"></a>Directory Opus v5.5 (1996)(GP Software) · Novice
 
 InstallOpus, InstallerLG e0927c1. Both end alike with nothing installed.
