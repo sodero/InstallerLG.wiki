@@ -2348,6 +2348,10 @@ INSTALL, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's
 
 fat95/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="fat95-v20261127-os3-update"></a>fat95.v20261127.OS3 · Update
+
+fat95/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="disk-misc-fat95-v20261218-update"></a>fat95.v20261218 · Update
 
 fat95/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
