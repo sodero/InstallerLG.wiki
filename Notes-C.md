@@ -3900,6 +3900,10 @@ cp4_update/Uninstall, InstallerLG ce697ad. Both end alike with nothing installed
 
 cp4_update/Uninstall, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="misc-emu-cp4_update-pretend"></a>cp4_update · Pretend
+
+cp4_update/Uninstall, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-cp6-novice"></a>cp6 · Novice
 
 install.tis, InstallerLG 7c4dce4. Both end alike with nothing installed.
