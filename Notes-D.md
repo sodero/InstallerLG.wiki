@@ -1824,6 +1824,10 @@ Deverb1.0/InstallDeverb, InstallerLG ce697ad. The only differences are icons for
 
 Deverb1.0/InstallDeverb, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Deverb10.doc" in line 33.". The rig cancelled the request for volume "Docs" in both runs.
 
+### <a name="game-misc-diamondcave2_9-update"></a>DiamondCave2_9 · Update
+
+Game2.9/InstallGame, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="game-misc-diamondcavesii-novice"></a>DiamondCavesII · Novice
 
 Update, InstallerLG 75ed5d2. Both end alike with nothing installed.
