@@ -1832,6 +1832,10 @@ ColourSetter/Install_ColourSetter, InstallerLG d20775f. Both end alike with noth
 
 ColourSetter/Install_ColourSetter, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "ColourSetter" in line 36.".
 
+### <a name="util-wb-coloursetter-pretend"></a>ColourSetter · Pretend
+
+ColourSetter/Install_ColourSetter, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="mus-play-comtracker1_1-update"></a>ComTracker1_1 · Update
 
 ComTracker/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
