@@ -252,6 +252,10 @@ xad_xfd/Install, InstallerLG d20775f. Both end alike with nothing installed. Com
 
 xad_xfd/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-arc-xad_xfd-explorative"></a>xad_xfd · Explorative
+
+xad_xfd/Install, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-arc-xad_xz-novice"></a>xad_xz · Novice
 
 xad_xz/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
