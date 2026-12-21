@@ -174,7 +174,7 @@ jst_dev/Install-Script, InstallerLG 1cb8f13. The Explorative seed answered a dra
 
 ### <a name="game-patch-jst_hdinstalls-novice"></a>jst_hdinstalls · Novice
 
-installers/Millenium/WarlockAvenger/Install-WarlockAvenger, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+installers/Millenium/WarlockAvenger/Install-WarlockAvenger, InstallerLG 9bb0b8a. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="game-patch-jst_hdinstalls-average"></a>jst_hdinstalls · Average
 
