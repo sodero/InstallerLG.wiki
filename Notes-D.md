@@ -1948,6 +1948,10 @@ De-Archiveur1.0/Install.script, InstallerLG 94b9733. Both end alike with nothing
 
 DeBox_DT/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-dtype-debox_dt40-2-pretend"></a>DeBox_DT40.2 · Pretend
+
+DeBox_DT/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-debug-debuglib-1-0-novice"></a>DebugLib-1.0 · Novice
 
 Install DebugLib, InstallerLG d4ad6bc. Both end alike and leave the same results.
