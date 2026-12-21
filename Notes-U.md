@@ -244,6 +244,10 @@ UmutTarlalari Install/Install, InstallerLG d20775f. Both end alike with nothing 
 
 UmutTarlalari Install/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-patch-umuttarlalari-explorative"></a>UmutTarlalari · Explorative
+
+UmutTarlalari Install/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-wb-upbr-novice"></a>UpBR · Novice
 
 UpBR 1.6/Instalar Upgrade Brasil, InstallerLG 75ed5d2. Both end alike with nothing installed.
