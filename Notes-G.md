@@ -228,6 +228,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 GEMImageDT/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-dtype-gemimagedt-pretend"></a>GEMImageDT · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="dev-gui-gi1_led_ic-update"></a>GI1_led_ic · Update
 
 BOOPSI/GI1/Install, InstallerLG dfc324e. Both end alike with nothing installed.
