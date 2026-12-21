@@ -3052,6 +3052,10 @@ DisplayBeep/Install/Install_DisplayBeep, InstallerLG ce697ad. The script copies 
 
 DisplayBeep/Install/Install_DisplayBeep, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-cli-displaybeeeep-pretend"></a>DisplayBeeeep · Pretend
+
+DisplayBeep/Install/Install_DisplayBeep, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="distant-suns-v4-2-novice"></a>Distant Suns v4.2 · Novice
 
 Install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: it sets @default-dest to "" and repeats (askdir (default @default-dest)) while the answer is "", so every Proceed gives "" and the question comes back (seven times on each side). Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
