@@ -3674,6 +3674,10 @@ DEU/Install_DEU, InstallerLG d20775f. Both end alike with nothing installed. Com
 
 DEU/Install_DEU, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-shoot-deu-update"></a>deu · Update
+
+DEU/Install_DEU, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="disk-misc-dev-hdl37-2-explorative"></a>dev-hdl37.2 · Explorative
 
 device-handler/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "l/device-handler.040" in line 179.".
