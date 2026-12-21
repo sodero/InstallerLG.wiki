@@ -962,6 +962,10 @@ InstallPicasso96, InstallerLG dfc324e. Both run the whole script; the only diffe
 
 InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="picasso96-2_1-e-update"></a>Picasso96-2_1.e · Update
+
+picasso96install/InstallPicasso96, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="driver-video-picasso96_1-25-novice"></a>Picasso96_1.25 · Novice
 
 Picasso96Install/InstallPicasso96, InstallerLG 9bb0b8a. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
