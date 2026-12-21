@@ -3256,6 +3256,10 @@ FPC-3.2.2/fpc_install, InstallerLG dfc324e. Both end alike with nothing installe
 
 FPCInstall/fpc_install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="fpc-install-3-2-m68k_320-pretend"></a>fpc-install.3.2.m68k_320 · Pretend
+
+FPCInstall/fpc_install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="fpc-install-3-2-ppc-ami_320-update"></a>fpc-install.3.2.ppc-ami_320 · Update
 
 FPCInstall/fpc_install, InstallerLG dfc324e. Both end alike with nothing installed.
