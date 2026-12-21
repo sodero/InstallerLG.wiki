@@ -1012,6 +1012,10 @@ InfoID/Install_InfoID, InstallerLG d108431. Both end alike with nothing installe
 
 InfoID/Install_InfoID, InstallerLG 1cb8f13. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "InfoID" in line 17.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/InfoID (6448 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="os4depot-net-share-utility-misc-installerlg-novice"></a>installerlg · Novice
+
+Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="iodbc-novice"></a>iodbc · Novice
 
 iODBC/Install, InstallerLG 43e727d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "libiodbc.so" in line 67.".
