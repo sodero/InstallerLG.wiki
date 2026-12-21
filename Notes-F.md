@@ -2228,6 +2228,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 FlashMandelNG_OS4/ARexx/AWNP/Install-AWNPipe, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="gfx-fract-flashmandelng_os4-pretend"></a>FlashMandelNG_OS4 · Pretend
+
+FlashMandelNG_OS4/ARexx/AWNP/Install-AWNPipe, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="flashmandelng_os4_5-3-30-dec-2024-update"></a>FlashMandelNG_OS4_5.3-30-dec-2024 · Update
 
 FlashMandelNG_OS4/ARexx/AWNP/Install-AWNPipe, InstallerLG 63f3e10. Both end alike with nothing installed.
