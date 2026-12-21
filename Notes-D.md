@@ -2596,6 +2596,10 @@ DiskFull/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DiskLabel/Installieren, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":DiskLabel/DiskLabel" in line 44.".
 
+### <a name="text-print-disklabelv1-9-update"></a>DiskLabelV1.9 · Update
+
+DiskLabel/Installieren, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-crypt-diskprot12-average"></a>DiskProt12 · Average
 
 DiskProtection/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
