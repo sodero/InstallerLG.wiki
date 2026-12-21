@@ -2168,6 +2168,10 @@ Instalacja na dysk twardy/HD_Install, InstallerLG d20775f. The only differences 
 
 Instalacja na dysk twardy/HD_Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="firma-v6-1e-pretend"></a>Firma v6.1E · Pretend
+
+Instalacja na dysk twardy/HD_Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-fitz-update"></a>Fitz · Update
 
 Fitz/Install Fitz, InstallerLG 63f3e10. Both end alike with nothing installed.
