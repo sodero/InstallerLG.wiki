@@ -3348,6 +3348,10 @@ Install_DosControl, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 Install_DosControl, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-dir-doscontrol60-pretend"></a>DosControl60 · Pretend
+
+Install_DosControl, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "t:DC_DIR_6.0" in line 4.".
+
 ### <a name="util-boot-doswedge213-update"></a>DosWedge213 · Update
 
 DosWedge/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
