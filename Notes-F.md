@@ -1216,6 +1216,10 @@ FTPMount-1.0/Install, InstallerLG d20775f. The only differences are icons for a 
 
 FTPMount-1.0/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-tcp-ftpmount-1-0-pretend"></a>FTPMount-1.0 · Pretend
+
+FTPMount-1.0/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-misc-ftransd_2-1a-novice"></a>FTransD_2.1a · Novice
 
 FTransD_2.1a/Install-FTrans, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
