@@ -1960,6 +1960,10 @@ INSTALL, InstallerLG 3705439. Both end alike and leave the same results.
 
 INSTALL, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FAME_Install:bin/Server" in line 644.".
 
+### <a name="disk-misc-fat95-v20261218-update"></a>fat95.v20261218 · Update
+
+fat95/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="disk-misc-fat95-v20261218-pretend"></a>fat95.v20261218 · Pretend
 
 fat95/Install, InstallerLG b69c34a. Both end alike with nothing installed.
