@@ -2112,6 +2112,10 @@ DelfInit/Install, InstallerLG 94b9733. The script copies into System:C/Delfina, 
 
 DelfInit/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="driver-audio-delftweak-pretend"></a>DelfTweak · Pretend
+
+DelfTweak/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dopus-deliplay1-1-novice"></a>DeliPlay1.1 · Novice
 
 deliplaymodule/Module-Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:" in line 30.".
