@@ -1072,6 +1072,10 @@ Install-GigaMem, InstallerLG dfc324e. Both end alike with nothing installed.
 
 GitFetch/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="comm-tcp-gitfetchitacat-update"></a>GitFetchItaCat · Update
+
+GitFetchItaCat/Install_GitFetchItaCat, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-wb-globaltrash-novice"></a>GlobalTrash · Novice
 
 GlobalTrash/InstallGlobalTrash, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/GlobalTrash.info (protection ----rw-d -> ----rwed). Cause: at the default prefs path the script deletes the tool type PREFERENCES (lines 1105-1108), and the icon has none (only "(PREFERENCES=SYS:Prefs/GlobalTrashPrefs)", in parentheses). Commodore's Installer 43.3 writes the icon back although nothing changed, and the new file loses its e bit; InstallerLG leaves the icon as it was copied. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
