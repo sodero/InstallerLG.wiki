@@ -832,6 +832,10 @@ GeoWorld-Update2/Install, InstallerLG ce697ad. The script copies into Work:Explo
 
 GeoWorld-Update2/Install, InstallerLG dfc324e. The script copies into Work:GeoWorld, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "SZ_Bevoelkerung" in line 84.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:GeoWorld (dir ----rwed); only in B Work:GeoWorld/LInfo (dir ----rwed); only in B Work:GeoWorld/LInfo/SZ_Bevoelkerung (466 bytes ----rwed); only in B Work:GeoWorld/LInfo/SZ_Natur (2147 bytes ----rwed); only in B Work:GeoWorld/LInfo/SZ_Politik (819 bytes ----rwed); only in B Work:GeoWorld/LInfo/SZ_Sonstiges (3 bytes ----rwed); only in B Work:GeoWorld/SInfo (dir ----rwed); only in B Work:GeoWorld/SInfo/SZ_Wirtschaft (3379 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="misc-edu-geoworld-upd02-pretend"></a>GeoWorld-Upd02 · Pretend
+
+GeoWorld-Update2/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="misc-edu-geoworld-upd04-novice"></a>GeoWorld-Upd04 · Novice
 
 GeoWorld_Update/Install_V1.05, InstallerLG 0092bb1. Both end alike with nothing installed.
