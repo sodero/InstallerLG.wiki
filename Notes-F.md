@@ -308,6 +308,10 @@ Install-FKM, InstallerLG 63f3e10. Both end alike with nothing installed. Commodo
 
 FLeagues/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="biz-dbase-fleagues-pretend"></a>FLeagues · Pretend
+
+FLeagues/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="driver-video-fmdrivervhi-average"></a>FMdriverVHI · Average
 
 FMdriverVHI/Install Software, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
