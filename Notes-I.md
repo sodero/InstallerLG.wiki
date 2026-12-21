@@ -316,6 +316,10 @@ ITA1004Daemon-Install/Install, InstallerLG 9bb0b8a. Both end alike with nothing 
 
 imperium terranum/Install_IT2, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="comm-www-ibiza-update"></a>Ibiza · Update
+
+Ibiza/Install/English, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="text-misc-icelandic-novice"></a>Icelandic · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
