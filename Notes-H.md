@@ -140,6 +140,10 @@ HP-Cheat, InstallerLG dfc324e. Both end alike with nothing installed. Commodore'
 
 hp_control_italiano/INSTALLA, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="game-edit-hqmm-update"></a>HQMM · Update
+
+HQMM/Install_with_Installer, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff999-hqmm-novice"></a>HQMM-ff999 · Novice
 
 HQMM/Install_with_Installer, InstallerLG 43e727d. Both end alike and leave the same results.
