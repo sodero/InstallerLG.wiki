@@ -2600,6 +2600,10 @@ FullPalette/Install, InstallerLG ce697ad. The only differences are icons for a (
 
 FullPalette/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="util-wb-fullpalette22-pretend"></a>FullPalette22 · Pretend
+
+FullPalette/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-wb-fullpalettehu-novice"></a>FullPaletteHU · Novice
 
 FullPalette/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FPPrefs" in line 241.".
