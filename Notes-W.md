@@ -636,6 +636,10 @@ WRITE/WRITE.install, InstallerLG d20775f. Commodore's Installer ran the script w
 
 WRITE/WRITE.install, InstallerLG ce697ad. Commodore's Installer ran the script with line 6: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="text-edit-write_4-144-explorative"></a>write_4.144 · Explorative
+
+WRITE/WRITE.install, InstallerLG 94b9733. Commodore's Installer ran the script with line 6: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
+
 ### <a name="mus-play-wsr_tnplug-novice"></a>wsr_tnplug · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
