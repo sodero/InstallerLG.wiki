@@ -2920,7 +2920,7 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's
 
 ### <a name="util-boot-starter-explorative"></a>starter · Explorative
 
-Starter/Installation, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/Starter (8348 bytes ----rwed).
+Starter/Installation, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/Starter (8348 bytes ----rwed). Cause: the script copies c/Starter to C: with (copylib); the program has no version string, and C: has no Starter yet. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
 ### <a name="util-boot-startmem-novice"></a>startmem · Novice
 
