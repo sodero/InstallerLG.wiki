@@ -492,6 +492,10 @@ Install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
 Install, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="util-sys-installerlg-m68k-amiga-novice"></a>InstallerLG.m68k-amiga · Novice
+
+Install, InstallerLG e25a985. Both end alike with nothing installed.
+
 ### <a name="util-sys-installerlg-m68kamigaos-novice"></a>InstallerLG.m68kamigaos · Novice
 
 Install, InstallerLG 7373e1d. Both end alike with nothing installed.
