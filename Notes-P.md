@@ -1168,7 +1168,7 @@ PowerPlayer/Install-PowerPlayer, InstallerLG 91b22c0. The script copies into Wor
 
 ### <a name="text-hyper-powerguide-upd-novice"></a>PowerGuide-Upd · Novice
 
-PowerGuide/AMINET15, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PowerGuide" in line 27.".
+PowerGuide/AMINET15, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PowerGuide" in line 27.". The rig cancelled the request for volume "AMINET15" in both runs.
 
 ### <a name="text-hyper-powerguide-upd-average"></a>PowerGuide-Upd · Average
 
