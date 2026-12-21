@@ -140,6 +140,10 @@ EGS-Install, InstallerLG ce697ad. Commodore's Installer ran the script with line
 
 EGS-Install, InstallerLG 94b9733. Commodore's Installer ran the script with line 341: (set @user-level 2) -> (user 2); line 535: (set @user-level olduserlevel) -> (user olduserlevel), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:bin/PAL" in line 585.".
 
+### <a name="egs-imagefx-pretend"></a>EGS-ImageFX · Pretend
+
+Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="driver-video-egsa2410classi-novice"></a>EGSA2410Classi · Novice
 
 A2410Driver/Install/Install_EGSA2410, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed pkg:A2410Driver/Install/EGSA2410Prefs (content 26528 -> 16384 bytes; comment "" -> "EGS-Icon"). Commodore's log ends with "COPYFILES: Couldn't copy file "EGSA2410Driver" in line 53.". Cause: EGS: does not exist, so (expandpath "egs:startup") gives "" and the destinations are the script's own drawer: line 53 copies EGSA2410Driver onto itself. Commodore's Installer 43.3 stops there; InstallerLG leaves the file intact and goes on, so its later copy of EGS-Icons/EGSA2410Prefs into the same drawer replaces EGSA2410Prefs. InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08). Counted as PASS (the user's decision, 2026-12-12).
