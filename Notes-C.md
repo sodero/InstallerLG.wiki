@@ -3262,6 +3262,10 @@ CBMConvert/Install, InstallerLG ce697ad. The differences are the ones of the Nov
 
 CBMConvert/Install, InstallerLG 94b9733. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "TACKON: String argument expected in line 29." there too, and that cell is PASS by the user's decision (see its note): only in B System:C/cbmconvert (61376 bytes ----rwed); only in B System:C/disk2zip (9972 bytes ----rwed); only in B System:C/zip2disk (9348 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-misc-cd2guidev0-3-update"></a>cd2guidev0.3 · Update
+
+cd2guide/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dopus-cdda_mpeg_op5-novice"></a>cdda_mpeg_op5 · Novice
 
 cdda_mpeg_op5/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
