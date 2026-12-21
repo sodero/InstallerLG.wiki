@@ -488,13 +488,13 @@ Part 4 of 4, Install/RTGmaster/Install_Rtgmaster: PASS. Install/RTGmaster/Instal
 
 This package has several install scripts and none is the main one: each of its 4 scripts runs on its own (the user, 2026-12-12): Install/AHI/Install AHI, Install/MUI/Install-MUI, Install/Picasso96/InstallPicasso96, Install/RTGmaster/Install_Rtgmaster. The cell is PASS only when every one is PASS.
 
-Part 1 of 4, Install/AHI/Install AHI: PASS. Install/AHI/Install AHI, InstallerLG dfc324e. Both end alike with nothing installed.
+Part 1 of 4, Install/AHI/Install AHI: PASS. Install/AHI/Install AHI, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
-Part 2 of 4, Install/MUI/Install-MUI: PASS. Install/MUI/Install-MUI, InstallerLG dfc324e. Both end alike with nothing installed.
+Part 2 of 4, Install/MUI/Install-MUI: PASS. Install/MUI/Install-MUI, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
-Part 3 of 4, Install/Picasso96/InstallPicasso96: PASS. Install/Picasso96/InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
+Part 3 of 4, Install/Picasso96/InstallPicasso96: PASS. Install/Picasso96/InstallPicasso96, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
-Part 4 of 4, Install/RTGmaster/Install_Rtgmaster: PASS. Install/RTGmaster/Install_Rtgmaster, InstallerLG dfc324e. Both end alike with nothing installed.
+Part 4 of 4, Install/RTGmaster/Install_Rtgmaster: PASS. Install/RTGmaster/Install_Rtgmaster, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 ### <a name="text-dtp-gs510-install-novice"></a>GS510-Install · Novice
 
