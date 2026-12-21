@@ -1608,6 +1608,10 @@ Install_GUI4Doom_MUI_PL, InstallerLG eb6cb8d. Both end alike with nothing instal
 
 GuideMission/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="text-hyper-guidemission-pretend"></a>GuideMission · Pretend
+
+GuideMission/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="text-hyper-guidetotex-novice"></a>GuideToTeX · Novice
 
 GuideToTeX/Install/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "Can't open file "TEX:config/GuideToDVI.config" in line 522.".
