@@ -2696,6 +2696,10 @@ Event!/Install Event!, InstallerLG 63f3e10. Both end alike with nothing installe
 
 E-VO_Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:EVO/Modules/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:EVO/Modules/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="dev-e-evo-pretend"></a>evo · Pretend
+
+E-VO_Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-ex121kdemo-novice"></a>ex121kdemo · Novice
 
 Work:EXCELBBS/SystemData differs in content (same size). Two runs of Commodore's Installer differ the same way: a program the script runs writes it, not the Installer.
