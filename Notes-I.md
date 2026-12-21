@@ -336,6 +336,10 @@ ST/Install_ST, InstallerLG 4f89436. Both end alike with nothing installed. Commo
 
 ITA1004-Install/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="comm-misc-ita1004cfg-pretend"></a>ITA1004Cfg · Pretend
+
+ITA1004-Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-misc-ita1004config-update"></a>ITA1004Config · Update
 
 ITA1004-Install/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
