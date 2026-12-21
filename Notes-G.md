@@ -232,13 +232,13 @@ Part 4 of 4, Install/RTGmaster/Install_Rtgmaster: PASS. Both end alike and leave
 
 This package has several install scripts and none is the main one: each of its 4 scripts runs on its own (the user, 2026-12-12): Install/AHI/Install AHI, Install/MUI/Install-MUI, Install/Picasso96/InstallPicasso96, Install/RTGmaster/Install_Rtgmaster. The cell is PASS only when every one is PASS.
 
-Part 1 of 4, Install/AHI/Install AHI: FAIL. Install/AHI/Install AHI, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore/Catalogs (dir ----rwed); only in B System:Explore/Catalogs/Svenska (dir ----rwed); only in B System:Explore/Catalogs/Svenska/ahi.catalog (732 bytes ----rwed); only in B System:Explore/Catalogs/Svenska/ahiprefs.catalog (1490 bytes ----rwed); only in B Work:AudioModes/FILESAVE (580 bytes ----rwed); only in B Work:AudioModes/PAULA (2136 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "filesave.audio" in line 1376.". Cause: issue #165, as DOSBox_RTG_074012 and GeneticSpecies_Demo4 at this level (the same AHI installer): the driver's (copylib) into a destination that is a file stops Commodore's Installer 44.10, while InstallerLG copies nothing, says nothing and goes on (the catalogs in a drawer 44.10 cannot make follow). Fixed by PR #173 (tested 2026-12-20); FAIL until it is merged and the row runs again.
+Part 1 of 4, Install/AHI/Install AHI: PASS. Install/AHI/Install AHI, InstallerLG dfc324e. Both end alike with nothing installed.
 
-Part 2 of 4, Install/MUI/Install-MUI: Unknown. Not judged: Commodore's Installer: TIMEOUT pkg-commodore after 200s: Rig:run did not finish (last screen: screens/timeout.png).
+Part 2 of 4, Install/MUI/Install-MUI: PASS. Install/MUI/Install-MUI, InstallerLG dfc324e. Both end alike with nothing installed.
 
-Part 3 of 4, Install/Picasso96/InstallPicasso96: Unknown. Not judged: Commodore's Installer: TIMEOUT pkg-commodore after 200s: Rig:run did not finish (last screen: screens/timeout.png).
+Part 3 of 4, Install/Picasso96/InstallPicasso96: PASS. Both end alike and leave the same results.
 
-Part 4 of 4, Install/RTGmaster/Install_Rtgmaster: PASS. Install/RTGmaster/Install_Rtgmaster, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+Part 4 of 4, Install/RTGmaster/Install_Rtgmaster: PASS. Both end alike and leave the same results.
 
 ### <a name="text-dtp-gs510-install-novice"></a>GS510-Install · Novice
 
