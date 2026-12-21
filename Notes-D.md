@@ -1240,6 +1240,10 @@ opus56sv/Installera, InstallerLG d20775f. Both end alike with nothing installed.
 
 opus56sv/Installera, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-dopus56sv-update"></a>DOpus56SV · Update
+
+opus56sv/Installera, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dopus-dopuspatch6265-novice"></a>DOpusPatch6265 · Novice
 
 pch565/Opus_Patch562-565, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 136.".
