@@ -1528,6 +1528,10 @@ Gimp-2.6.11-plugin-pack/Install, InstallerLG d130bf7. Both end alike with nothin
 
 Gimp-2.6.11-plugin-pack/Install, InstallerLG 1ba562e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gimp-plugin-pack-update"></a>gimp-plugin-pack · Update
+
+Gimp-2.6.11-plugin-pack/Install, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="git_installer-novice"></a>git_installer · Novice
 
 Git_Installer/Install-Git, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
