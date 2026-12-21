@@ -4498,6 +4498,10 @@ DSP3210/Install-DSP3210, InstallerLG 94b9733. Both end alike with nothing instal
 
 DT2IFF1.0/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="gfx-conv-dt2iff-pretend"></a>dt2iff · Pretend
+
+DT2IFF1.0/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-dtr-d05-novice"></a>dtr-d05 · Novice
 
 Dtr!Drop/Install_Dtr!Drop, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Doors:Desaster/Dtr!Drop" in line 44.".
