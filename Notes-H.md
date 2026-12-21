@@ -648,6 +648,10 @@ hTeX/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 hURL/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_hurl-pretend"></a>HWP_hURL · Pretend
+
+hURL/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="hwp_hurl_10-update"></a>HWP_hURL_10 · Update
 
 hURL/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
