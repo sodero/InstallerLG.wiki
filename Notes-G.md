@@ -714,7 +714,7 @@ GeneticSpecies/Picasso96Install/InstallPicasso96, InstallerLG dfc324e. Both end 
 
 ### <a name="game-demo-geneticspecies_demo3-pretend"></a>GeneticSpecies_Demo3 · Pretend
 
-GeneticSpecies/Picasso96Install/InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
+GeneticSpecies/Picasso96Install/InstallPicasso96, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 ### <a name="game-demo-geneticspecies_demo4-novice"></a>GeneticSpecies_Demo4 · Novice
 
