@@ -4278,6 +4278,10 @@ Install_DRing, InstallerLG ce697ad. Both end alike and leave the same results. C
 
 Install_DRing, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "dring" in line 48.". The rig cancelled the request for volume "Mail" in both runs.
 
+### <a name="comm-misc-dring-pretend"></a>dring · Pretend
+
+Install_DRing, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-ds101110-novice"></a>ds101110 · Novice
 
 ds101110pch/Patch, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:DrawStudio" in line 74.".
