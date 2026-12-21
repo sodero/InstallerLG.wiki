@@ -40,6 +40,10 @@ HDEnv/Install-HDEnv, InstallerLG d130bf7. Both finish (rc 0). The one difference
 
 HDEnv/Install-HDEnv, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="mus-misc-hdfreq38_092-update"></a>HDFreQ38_092 · Update
+
+HD_Freq/English, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="mus-edit-hd-rec-novice"></a>HD-Rec · Novice
 
 HD-Rec_Install/HD-Rec.Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the Software Failure of Tools/RecoverEBit (error 8000000B), a program the script runs, which crashes in both runs. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-175558-pkg-commodore and 20261210-175801-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
