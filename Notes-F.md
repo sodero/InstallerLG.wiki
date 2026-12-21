@@ -2876,6 +2876,10 @@ FDA_Demo/Install_FDA, InstallerLG dfc324e. The only differences are icons for a 
 
 filesysbox/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-libs-filesysbox-i386-aros-pretend"></a>filesysbox.i386-aros · Pretend
+
+filesysbox/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-libs-filesysbox-m68k-amigaos-update"></a>filesysbox.m68k-amigaos · Update
 
 filesysbox/Install, InstallerLG dfc324e. Both end alike with nothing installed.
