@@ -292,6 +292,10 @@ Companion_Release/InstallMe, InstallerLG d20775f. Both end alike with nothing in
 
 Companion_Release/InstallMe, InstallerLG c4cd559. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmigaScreen.gio" in line 128.". The rig cancelled the request for volume "Photogenics" in both runs.
 
+### <a name="gfx-edit-pgs_comp-explorative"></a>PGS_Comp · Explorative
+
+Companion_Release/InstallMe, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="comm-amiex-plog-novice"></a>PLog · Novice
 
 PLog/AmiTCP-Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PLogStart" in line 47.".
