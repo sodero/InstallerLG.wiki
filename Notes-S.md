@@ -1758,6 +1758,10 @@ StarAm Plan/Installieren, InstallerLG d20775f. Both end alike with nothing insta
 
 StarAm Plan/Installieren, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="biz-spread-staram_plan881-explorative"></a>StarAm_Plan881 · Explorative
+
+StarAm Plan/Installieren, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="biz-spread-staram_plan-expert"></a>StarAm_Plan · Expert
 
 StarAm Plan/Installieren, InstallerLG ce697ad. Both end alike with nothing installed.
