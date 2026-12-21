@@ -496,6 +496,10 @@ OggTheora_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing insta
 
 OggVorbis_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_oggvorbis-pretend"></a>HWP_OggVorbis · Pretend
+
+OggVorbis_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_pcx-update"></a>HWP_PCX · Update
 
 PCX_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
