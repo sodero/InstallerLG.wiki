@@ -452,6 +452,10 @@ EZP@gerNG_CE-1.7/Install-EZP@gerNG, InstallerLG 94b9733. Both end alike with not
 
 EZPager/install-EZPager, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-misc-ezpager-pretend"></a>EZPager · Pretend
+
+EZPager/install-EZPager, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="dev-e-ezpatch-novice"></a>EZPatch · Novice
 
 EZPatch/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "EModules:" in line 16.".
