@@ -440,6 +440,10 @@ DefBrowser/Install-DefBrowser, InstallerLG 94b9733. Both end alike with nothing 
 
 DefBrowser/Install-DefBrowser, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="delitracker-v2-0-update"></a>Delitracker v2.0 · Update
+
+Install-DT_II, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="deluxe-music-ii-v2-0-average"></a>Deluxe Music II v2.0 · Average
 
 Install-DeluxeMusic, InstallerLG 3705439. Both end alike with nothing installed.
