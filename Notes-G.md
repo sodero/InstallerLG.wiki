@@ -1816,6 +1816,10 @@ Gimp-2.6.11-filter-plugins-1/Install, InstallerLG ce697ad. Both end alike with n
 
 Gimp-2.6.11-filter-plugins-1/Install, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gimp-filters-1-pretend"></a>gimp-filters-1 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="gimp-filters-2-novice"></a>gimp-filters-2 · Novice
 
 Gimp-2.6.11-filter-plugins-2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
