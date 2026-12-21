@@ -1652,6 +1652,10 @@ FileIDItaCat/Install_FileIDItaCat, InstallerLG 63f3e10. Both end alike with noth
 
 FileIDItaCat/Install_FileIDItaCat, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-dir-filequest10-pretend"></a>FileQuest10 · Pretend
+
+FileQuest10/Install_English, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-time-filofaxpro_v15-novice"></a>FiloFaxPro_v15 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:FiloFax/FiloCheck.info (content 1206 -> 1206 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:WBStartup/FiloCheck.info (content 1206 -> 1206 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
