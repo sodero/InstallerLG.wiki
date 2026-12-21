@@ -1214,6 +1214,10 @@ HLink2/Install_HLink, InstallerLG c7cbab5. The only differences are icons for a 
 
 HLink2/Install_HLink, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-cli-hlink2-update"></a>hlink2 · Update
+
+HLink2/Install_HLink, InstallerLG eb6cb8d. Both end alike and leave the same results. The rig cancelled the request for volume "Pub" and volume "Temp" in both runs.
+
 ### <a name="util-misc-hmrpatch-average"></a>hmrpatch · Average
 
 Homer v1.5P/Install, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Homer/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Homer/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
