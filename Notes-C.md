@@ -3684,6 +3684,10 @@ compare_module/Install, InstallerLG d20775f. Both end alike with nothing install
 
 compare_module/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-compare_module-update"></a>compare_module · Update
+
+compare_module/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-amiex-confscan26b-novice"></a>confscan26b · Novice
 
 ConfScan/Install-ConfScan, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Commands/BBSCmd" in line 240.".
