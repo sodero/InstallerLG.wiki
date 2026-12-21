@@ -2052,6 +2052,10 @@ Install, InstallerLG d20775f. Commodore's Installer ran the script with line 470
 
 Install, InstallerLG ce697ad. Commodore's Installer ran the script with line 470: (set @user-level 0) -> (user 0), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="crossdos-6-professional-v6-03-update"></a>CrossDOS 6 Professional v6.03 · Update
+
+Install, InstallerLG 91b22c0. Commodore's Installer ran the script with line 470: (set @user-level 0) -> (user 0), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="crossdos-6-professional-v6-06-novice"></a>CrossDOS 6 Professional v6.06 · Novice
 
 Install, InstallerLG e0927c1. Commodore's Installer ran the script with line 482: (set @user-level 0) -> (user 0), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
