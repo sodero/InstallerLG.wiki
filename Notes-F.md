@@ -2976,6 +2976,10 @@ flic_dt/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="mus-misc-flite_device-pretend"></a>flite_device · Pretend
+
+Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="misc-misc-flm232-update"></a>flm232 · Update
 
 FLM2.32/Install-FLM, InstallerLG dfc324e. Both end alike with nothing installed.
