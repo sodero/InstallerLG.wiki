@@ -1168,6 +1168,10 @@ GetIcon!/Install, InstallerLG ce697ad. The only differences are icons for a (cop
 
 GetIcon!/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-wb-geticon-pretend"></a>GetIcon · Pretend
+
+GetIcon!/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="util-misc-getlastalert-update"></a>GetLastAlert · Update
 
 GetLastAlert/Install, InstallerLG dfc324e. Both end alike with nothing installed.
