@@ -80,6 +80,10 @@ SnowPlants/Install, InstallerLG d20775f. Both end alike and leave the same resul
 
 GCBNotiz/Install_GCBNotiz, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-time-gcbplaner400-update"></a>GCBPlaner400 · Update
+
+GCBPlaner/Install_GCBPlaner, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="comm-mail-gdmail_1-4-novice"></a>GDMail_1.4 · Novice
 
 gdmail/Install, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "UULib:Icons" in line 231.".
