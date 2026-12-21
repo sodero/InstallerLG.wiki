@@ -452,6 +452,10 @@ VS/InstallVS, InstallerLG d20775f. The only differences are icons for a (copyfil
 
 VS/InstallVS, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="virusscanner-v2-4-explorative"></a>VirusScanner v2.4 · Explorative
+
+VS/InstallVS, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/removelink.library (10284 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed).
+
 ### <a name="util-virus-virus_checkerp-novice"></a>Virus_CheckerP · Novice
 
 virus_checkeriipl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "VCPrefs.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/VCPrefs.catalog (3828 bytes ----rwed); only in B System:Locale/Catalogs/Polski/Virus_CheckerII.catalog (10708 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
