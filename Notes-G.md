@@ -392,6 +392,10 @@ GPDial/Install.GPDial, InstallerLG d20775f. The only differences are icons for a
 
 GPDial/Install.GPDial, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Replace.doc" in line 212.".
 
+### <a name="comm-tcp-gpdialv1-0-pretend"></a>GPDialv1.0 · Pretend
+
+GPDial/Install.GPDial, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="gpfax-v2-01-novice"></a>GPFax v2.01 · Novice
 
 Install-GPFax, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the script repeats its modem setup until it has a fax class. At Novice its questions take their defaults, which choose an automatic check by a program from the package that asks the modem; the rig has no modem, so no fax class comes back and the setup never ends: Commodore's Installer 44.10 shows "Working on installation..." at 0%, InstallerLG still its welcome page, where Proceed no longer reacts, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
