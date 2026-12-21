@@ -2220,6 +2220,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Detris3/Detris-Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="game-wb-detris-pretend"></a>Detris · Pretend
+
+Detris3/Detris-Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-misc-devinfositacat-update"></a>DevInfosItaCat · Update
 
 DevInfosItaCat/Install_DevInfosItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
