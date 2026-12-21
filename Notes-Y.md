@@ -76,6 +76,10 @@ YAM 2.9p1/Install/Install-YAM, InstallerLG d20775f. The only differences are ico
 
 YAM 2.9p1/Install/Install-YAM, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-yam-yam29p1-amigaos4-explorative"></a>YAM29p1-AmigaOS4 · Explorative
+
+YAM 2.9p1/Install/Install-YAM, InstallerLG e25a985. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-yam-yam29p1-morphos-average"></a>YAM29p1-MorphOS · Average
 
 YAM 2.9p1/Install/Install-YAM, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
