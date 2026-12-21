@@ -2248,6 +2248,10 @@ EdgeSnap/Install.script, InstallerLG 94b9733. Both end alike with nothing instal
 
 EdgeSnap/Install.script, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-cdity-edgesnap-m68k-amigaos-pretend"></a>edgesnap.m68k-amigaos · Pretend
+
+EdgeSnap/Install, InstallerLG b69c34a. Both end alike with nothing installed.
+
 ### <a name="edgesnap-m68k-amigaos-0-53beta-update"></a>edgesnap.m68k-amigaos.0.53beta · Update
 
 EdgeSnap/Install, InstallerLG 94b9733. Both end alike with nothing installed.
