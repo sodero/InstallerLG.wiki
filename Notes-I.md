@@ -1020,6 +1020,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="archives-arosworld-org-share-utility-workbench-installerlg-x86_64-aros-v11-novice"></a>installerlg.x86_64-aros-v11 · Novice
+
+Install, InstallerLG 1770b9a. Both end alike with nothing installed.
+
 ### <a name="iodbc-novice"></a>iodbc · Novice
 
 iODBC/Install, InstallerLG 43e727d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "libiodbc.so" in line 67.".
