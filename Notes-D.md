@@ -3754,6 +3754,10 @@ dfadt/Install-DFADT, InstallerLG d20775f. Both end alike and leave the same resu
 
 dfadt/Install-DFADT, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "all_includes.h" in line 82.". The rig cancelled the request for volume "sc" in both runs.
 
+### <a name="util-dtype-dfadt-391-update"></a>dfadt-391 · Update
+
+dfadt/Install-DFADT, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "all_includes.h" in line 82.". The rig cancelled the request for volume "sc" in both runs.
+
 ### <a name="comm-maxs-dfbv13-novice"></a>dfbv13 · Novice
 
 dfb/install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 131.".
