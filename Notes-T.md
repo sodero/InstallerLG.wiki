@@ -1090,6 +1090,10 @@ TaskBar/install_TaskBar6, InstallerLG d20775f. The only differences are icons fo
 
 TaskBar/install_TaskBar6, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info; System:WBStartup/.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed); only in A System:WBStartup/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-wb-taskba62-explorative"></a>taskba62 · Explorative
+
+TaskBar/install_TaskBar6, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "TaskBar" in line 49.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:C/WBRun (1012 bytes ----rwed); only in B System:Explore.info (2811 bytes ----rwed); only in B System:Explore/TaskBar.guide (28096 bytes ----rwed); only in B System:Explore/TaskBar.guide.info (469 bytes ----rwed); only in B System:Explore/Tellscreens (5012 bytes ----rwed); only in B System:Explore/Tellscreens.info (860 bytes ----rwed); only in B System:Libs/parm.library (24592 bytes ----rwed); only in B System:Prefs/Env-Archive/TaskBar4.prefs (1922 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); and 4 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="comm-bbs-teamail12pr-novice"></a>teamail12pr · Novice
 
 TeaMail/tea_install, InstallerLG d4ad6bc. Both end alike with nothing installed.
