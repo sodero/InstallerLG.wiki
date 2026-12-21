@@ -1342,6 +1342,10 @@ SimCity Install/Install, InstallerLG e25a985. Both end alike with nothing instal
 
 SimCity Install/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="whdload-de-games-simcity-expert"></a>SimCity · Expert
+
+SimCity Install/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="whdload-de-games-simcity-explorative"></a>SimCity · Explorative
 
 SimCity Install/Install, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
