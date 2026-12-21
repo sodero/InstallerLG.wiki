@@ -432,6 +432,10 @@ JPEG2000_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing instal
 
 MP3Enc/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_mp3enc-pretend"></a>HWP_MP3Enc · Pretend
+
+MP3Enc/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_muiroyale-update"></a>HWP_MUIRoyale · Update
 
 MUIRoyale/Install, InstallerLG dfc324e. Both end alike with nothing installed.
