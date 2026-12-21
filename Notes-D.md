@@ -2880,6 +2880,10 @@ DiskLabel/Installieren, InstallerLG 94b9733. Both end alike with nothing install
 
 DiskLibrarian.install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disk-misc-disklibrarian-pretend"></a>DiskLibrarian · Pretend
+
+DiskLibrarian.install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="diskmagic-v1-0-update"></a>DiskMAGIC v1.0 · Update
 
 Install-DiskMAGICHD, InstallerLG 94b9733. Both end alike with nothing installed.
