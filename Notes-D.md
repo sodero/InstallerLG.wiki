@@ -896,6 +896,10 @@ DiffMaster/Install, InstallerLG ce697ad. The only differences are icons for a (c
 
 DiffMaster/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="diffmaster-os3-1-2-pretend"></a>DiffMaster.OS3.1.2 · Pretend
+
+DiffMaster/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="misc-edu-digiochmann09-novice"></a>DIGIOchmann09 · Novice
 
 OchmannInstall/Install DIGIOchmann, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
