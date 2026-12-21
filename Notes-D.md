@@ -436,6 +436,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DefBrowser/Install-DefBrowser, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="defbrowser-os3-1-3-update"></a>DefBrowser.OS3.1.3 · Update
+
+DefBrowser/Install-DefBrowser, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="deluxe-music-ii-v2-0-average"></a>Deluxe Music II v2.0 · Average
 
 Install-DeluxeMusic, InstallerLG 3705439. Both end alike with nothing installed.
