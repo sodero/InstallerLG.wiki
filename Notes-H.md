@@ -512,6 +512,10 @@ PCX_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 PDF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_pdf-pretend"></a>HWP_PDF · Pretend
+
+PDF_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_pangomonium-update"></a>HWP_Pangomonium · Update
 
 Pangomonium/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
