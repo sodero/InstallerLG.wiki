@@ -68,7 +68,7 @@
 | Vim_8.1-ppc-morphos_812146 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | Vim_8.1-ppc-morphos_81401 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | Vim_8.1-ppc-morphos_81490 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
-| Vim_8.1-ppc-morphos_81527 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
+| Vim_8.1-ppc-morphos_81527 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
 | Vim_8.1-ppc-morphos_81662 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | Vim_8.1-ppc-morphos_81932 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown | Unknown |
 | [Vim_8.2-i386-aros](http://aminet.net/text/edit/Vim_8.2-i386-aros.lha) | Unknown | Unknown | PASS<br><sub>2020-05-23</sub> | Unknown | Unknown | Unknown | Unknown | Unknown |
