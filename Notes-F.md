@@ -2924,6 +2924,10 @@ FreeDBMOS/Install, InstallerLG dfc324e. Both end alike with nothing installed. C
 
 FreeDB/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-libs-freetype2_lib-update"></a>freetype2_lib · Update
+
+freetype2/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="dev-e-frumsplugs11-novice"></a>frumSPlugs11 · Novice
 
 frumSPlugs/Install frumSPlugs, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "EModules:Plugins" in line 45.".
