@@ -720,6 +720,10 @@ InstallOpus/InstallOpus, InstallerLG d108431. Both end alike with nothing instal
 
 InstallOpus/InstallOpus, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="install-pgp5-update"></a>Install-PGP5 · Update
+
+Install-PGP5/Install-PGP5.0-i, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-boot-install-scsi-v43-45-novice"></a>Install-SCSI-v43.45 · Novice
 
 Licenses/GPatch/ExampleScripts/UpdateMyProgram.installer, InstallerLG de3896e. Both end alike with nothing installed.
