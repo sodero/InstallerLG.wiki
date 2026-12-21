@@ -120,6 +120,10 @@ XSearch/Install_XSearch, InstallerLG d20775f. Both end alike with nothing instal
 
 XSearch/Install_XSearch, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:English/XSearch" in line 73.".
 
+### <a name="ftp-funet-fi-pub-amiga-fish-701-800-ff724-xsearch-explorative"></a>XSearch-ff724 · Explorative
+
+XSearch/Install_XSearch, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:Explore Dir/Deutsch/XSearch" in line 87.".
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff806-xsearch-novice"></a>XSearch-ff806 · Novice
 
 XSearch/Install_XSearch, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:English/XSearch" in line 73.".
