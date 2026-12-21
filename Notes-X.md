@@ -340,6 +340,10 @@ xCHM-1.23/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 xCHM-1.23/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="xchm-explorative"></a>xchm · Explorative
+
+xCHM-1.23/Install, InstallerLG 83efb91. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-xeno-xfile-novice"></a>xfile · Novice
 
 xfile/Install-XFile, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "XFile" in line 78.".
