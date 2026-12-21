@@ -1348,6 +1348,10 @@ HBBS_Upgrade/Installer_Script, InstallerLG 9bb0b8a. Commodore's Installer ran th
 
 Install-Hydrocis-English, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="game-think-hydrocis19-pretend"></a>Hydrocis19 · Pretend
+
+Install-Hydrocis-English, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="hypercache-v2-0-update"></a>HyperCache v2.0 · Update
 
 Install_HyperCache, InstallerLG eb6cb8d. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
