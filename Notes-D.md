@@ -2984,6 +2984,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disksalv-v2-rev11-31-pretend"></a>DiskSalv v2 rev11.31 · Pretend
+
+Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff891-disksalv2-update"></a>DiskSalv2-ff891 · Update
 
 DiskSalv2/Install, InstallerLG 94b9733. Both end alike with nothing installed.
