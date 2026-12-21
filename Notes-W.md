@@ -100,6 +100,10 @@ WWWworkbenchAW_2.1/Install-WWWWorkbench, InstallerLG ddd9643. Both end alike wit
 
 WWWworkbenchAW_2.1/Install-WWWWorkbench, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-www-wwwworkbenchaw-explorative"></a>WWWworkbenchAW · Explorative
+
+WWWworkbenchAW_2.1/Install-WWWWorkbench, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-wb-wangipad-novice"></a>WangiPad · Novice
 
 WangiPad/Install_WangiPad, InstallerLG 7f58a2b. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/WangiPad.info (content 1065 -> 1065 bytes). Cause: the order of the last two tool types. Commodore's Installer 43.3 applies the (settooltype)s of one (tooltype) last first, InstallerLG in script order: A ends with PREF=SYS:Prefs/WangiPrefs, DONOTWAIT, B with DONOTWAIT, PREF=SYS:Prefs/WangiPrefs. Counted as PASS (the user's decision, 2026-12-12).
