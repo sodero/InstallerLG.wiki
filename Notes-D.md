@@ -3786,6 +3786,10 @@ dRE!tOP_PUB/Install/INSTALL_DRETOP, InstallerLG ce697ad. Both finish (rc 0) but 
 
 dRE!tOP_PUB/Install/INSTALL_DRETOP, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "FAME:MODULES/UTILS" in line 116.". The rig cancelled the request for volume "FAME" in both runs.
 
+### <a name="comm-bbs-d_top10-pretend"></a>d_top10 · Pretend
+
+dRE!tOP_PUB/Install/INSTALL_DRETOP, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-d_who120-novice"></a>d_who120 · Novice
 
 dRE!NEW_PUB/Install/who.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!WhO" in line 105.".
