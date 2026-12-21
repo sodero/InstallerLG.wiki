@@ -196,6 +196,10 @@ mt-program/Install, InstallerLG d20775f. Both end alike with nothing installed. 
 
 mt-program/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MT-Program:Fonts/" in line 16.". The rig cancelled the request for volume "MT-Program" in both runs.
 
+### <a name="game-think-fbn-soii-update"></a>FBN-SoII · Update
+
+mt-program/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MT-Program:Fonts/" in line 16.". The rig cancelled the request for volume "MT-Program" in both runs.
+
 ### <a name="comm-misc-fenstarter-novice"></a>FENStarter · Novice
 
 AmiTCP-4.0/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
