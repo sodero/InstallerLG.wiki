@@ -2512,6 +2512,10 @@ FixZappo/Install, InstallerLG d20775f. The only differences are icons for a (cop
 
 FixZappo/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="disk-cdrom-fixzappo-update"></a>fixzappo · Update
+
+FixZappo/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="game-role-flare_os4_0_19-novice"></a>flare_os4_0_19 · Novice
 
 flare-0.19/Install, InstallerLG de3896e. Both end alike with nothing installed.
