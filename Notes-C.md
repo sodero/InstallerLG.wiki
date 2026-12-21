@@ -3488,6 +3488,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 cdplayer_lib/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-libs-cdplayer_lib_ahi-pretend"></a>cdplayer_lib_ahi · Pretend
+
+cdplayer_lib/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-dtype-cdt_39-15-novice"></a>cdt_39.15 · Novice
 
 cdt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "c.datatype.rev" in line 146.".
