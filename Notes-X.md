@@ -460,6 +460,10 @@ XSane-0.999r2/Install, InstallerLG d20775f. Both end alike with nothing installe
 
 XSane-0.999r2/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="xsane-explorative"></a>xsane · Explorative
+
+XSane-0.999r2/Install, InstallerLG b69c34a. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-data-xtr-adf-novice"></a>xtr-adf · Novice
 
 xtr-adf/Install_Tracks, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
