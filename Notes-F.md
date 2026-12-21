@@ -2648,6 +2648,10 @@ funfont2.3/INSTALL, InstallerLG 63f3e10. Both end alike with nothing installed. 
 
 InstallerScript, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="fusion-v3-1-pretend"></a>Fusion v3.1 · Pretend
+
+InstallerScript, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="fusion-v3-2-update"></a>Fusion v3.2 · Update
 
 InstallerScript, InstallerLG 63f3e10. Both end alike with nothing installed.
