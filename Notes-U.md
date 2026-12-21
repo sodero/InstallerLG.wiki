@@ -412,6 +412,10 @@ UFRaw-0.22/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 UFRaw-0.22/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="ufraw-explorative"></a>ufraw · Explorative
+
+UFRaw-0.22/Install, InstallerLG 94b9733. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="uget-novice"></a>uget · Novice
 
 uGet-1.8.2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
