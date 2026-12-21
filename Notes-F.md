@@ -1556,6 +1556,10 @@ Install DXSF, InstallerLG dfc324e. Both end alike with nothing installed.
 
 Install DXSF, InstallerLG e25a985. Both end alike with nothing installed.
 
+### <a name="fast-deluxe-stripper-v4-7-pretend"></a>Fast Deluxe Stripper v4.7 · Pretend
+
+Install DXSF, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="fast-deluxe-stripper-v5-0-update"></a>Fast Deluxe Stripper v5.0 · Update
 
 Install DXSF, InstallerLG e25a985. Both end alike with nothing installed.
