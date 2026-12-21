@@ -832,6 +832,10 @@ DM_AmIRC/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DM_DOpus4/Install, InstallerLG ce697ad. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Explore New/Sub/Docs" in line 74.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/Docs (dir ----rwed); only in B Work:Explore New/Sub/Docs.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/Docs/english (dir ----rwed); only in B Work:Explore New/Sub/Docs/english/ATO.readme (420 bytes ----rwed); only in B Work:Explore New/Sub/Docs/english/ATO.readme.info (1478 bytes ----rwed); only in B Work:Explore New/Sub/Docs/english/DOpus4.module.readme (1237 bytes ----rwed); only in B Work:Explore New/Sub/Docs/english/DOpus4.module.readme.info (2548 bytes ----rwed); only in B Work:Explore New/Sub/Docs/polski (dir ----rwed); and 5 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-cdity-dm_dopus4-update"></a>DM_DOpus4 · Update
+
+DM_DOpus4/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-cdity-dm_minmax-novice"></a>DM_MinMax · Novice
 
 DM_MinMax/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
