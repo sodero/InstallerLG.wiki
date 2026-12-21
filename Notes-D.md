@@ -3400,6 +3400,10 @@ D64/Install, InstallerLG d20775f. The differences are the ones of the Novice cel
 
 D64/Install, InstallerLG ce697ad. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "TACKON: String argument expected in line 29." there too, and that cell is PASS by the user's decision (see its note): only in B Work:Explore Dir/d64 (10872 bytes ----rwed). The Explorative seed's drawer Work:Explore Dir (Rig:explore.txt) stands for System:C there (issue #134). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-conv-d64-i386-aros-update"></a>d64.i386-aros · Update
+
+D64/Install, InstallerLG 94b9733. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "TACKON: String argument expected in line 29." there too, and that cell is PASS by the user's decision (see its note): only in B System:C/d64 (10872 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="comm-bbs-dcn_lv10-novice"></a>dCN_LV10 · Novice
 
 Install dCN!ViewLog v1.o, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
