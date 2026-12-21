@@ -40,6 +40,10 @@ DAPlayerItaCat/Install_DAPlayerItaCat, InstallerLG 94b9733. Both end alike with 
 
 Install_DigitalAlmanac/Installation/Install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:Install_DigitalAlmanac/Installation/Hale-Bopp-Fix (1832 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/Hale-Bopp-Fix.info (3678 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/Hale-Bopp-Flight (1832 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/Hale-Bopp-Flight.info (3678 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/LunarEclipse1997 (1824 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/LunarEclipse1997.info (3678 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/ngcnames.data (965 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/orbit.data (519 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/place.data (6631 bytes ----rwed); only in B pkg:Install_DigitalAlmanac/Installation/SolarEclipse1999 (1824 bytes ----rwed); and 3 more. Commodore's log ends with "DEST: String argument expected in line 360.". Cause: the Explorative seed's options skip the part that sets the destination drawers (they are set only with the program itself), so the next copies have an unset (dest). Commodore's Installer 44.10 stops at the first (line 360); InstallerLG takes it as empty and copies the projects and the rest into the current drawer, the package's own Installation drawer (the "pkg:" files above). Counted as PASS: InstallerLG goes on past the unset value, as the unset-variable rule has it, here into the current drawer (the user's decision on issue #168, 2026-12-20).
 
+### <a name="misc-sci-dalmanac_exe-update"></a>DAlmanac_Exe · Update
+
+Install_DigitalAlmanac/Installation/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="driver-input-dcekeyfix-average"></a>DCEKeyFix · Average
 
 README isn't shown. Only images are supported by (showmedia)
