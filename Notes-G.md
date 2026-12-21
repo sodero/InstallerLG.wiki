@@ -2359,3 +2359,7 @@ GadUtil/Install_User, InstallerLG 9bb0b8a. Both end alike with nothing installed
 ### <a name="util-arc-gzrt-i386-aros-update"></a>gzrt.i386-aros · Update
 
 GZrecover/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
+### <a name="util-arc-gzrt-i386-aros-pretend"></a>gzrt.i386-aros · Pretend
+
+GZrecover/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
