@@ -1908,6 +1908,10 @@ DeliTracker_II/Install-DT_II, InstallerLG d20775f. Both end alike with nothing i
 
 DeliTracker_II/Install-DT_II, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="mus-play-delitracker232-update"></a>DeliTracker232 · Update
+
+DeliTracker_II/Install-DT_II, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="deluxe-music-2-average"></a>Deluxe Music 2 · Average
 
 Full version. The Aminet archive lacks an installer
