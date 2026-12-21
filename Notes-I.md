@@ -348,6 +348,10 @@ Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. The rig can
 
 IcoDT/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-wb-iconadder-update"></a>IconAdder · Update
+
+IconAdder/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-misc-iconcopier-explorative"></a>IconCopier · Explorative
 
 IconCopier/Install, InstallerLG 1cb8f13. The script copies into System:Locale/Catalogs/magyar, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "iconcopier.catalog" in line 387.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/gtlayout.library (105964 bytes ----rwed); only in B System:Libs/screennotify.library (2608 bytes ----rwed); only in B System:Locale/Catalogs/magyar (dir ----rwed); only in B System:Locale/Catalogs/magyar/iconcopier.catalog (3964 bytes ----rwed); only in B Work:Explore Dir/IconCopier_Blank.cd (11190 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
