@@ -2148,6 +2148,10 @@ FinderV3/Install, InstallerLG ce697ad. The only differences are icons for a (cop
 
 FinderV3/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="util-wb-finderv3-pretend"></a>FinderV3 · Pretend
+
+FinderV3/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="firma-v6-1e-average"></a>Firma v6.1E · Average
 
 Instalacja na dysk twardy/HD_Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
