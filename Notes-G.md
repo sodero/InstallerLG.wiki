@@ -1712,6 +1712,10 @@ gs2000AGAfix/Install Patch, InstallerLG dfc324e. Both end alike with nothing ins
 
 GTBTranslator.install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="comm-www-guardamy-update"></a>guardamy · Update
+
+GuardAmy/InstallEng, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="dev-gui-guicreator20-explorative"></a>guicreator20 · Explorative
 
 GUICreator2.0/Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "MCPP:" in line 116.". The rig cancelled the request for volume "MCPP" in both runs.
