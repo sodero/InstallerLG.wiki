@@ -668,6 +668,10 @@ HitPuzzle/HitPuzzle_Installer, InstallerLG eb6cb8d. Both end alike with nothing 
 
 hitpuzzle/HitPuzzle_Installer, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="game-think-hittiles2se-update"></a>HitTiles2SE · Update
+
+hittiles2se/HitTiles2SE_Installer, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hollywoodplayer-novice"></a>HollywoodPlayer · Novice
 
 Both stop at the same point and leave the same results (1 change, alike in both): at its end the script starts the Hollywood Player on its sample presentation, whose "Hollywood Startup" window (Run, Cancel) waits under both Installers, until the rig's timeout.
