@@ -1406,7 +1406,7 @@ ANSIshell/Install, InstallerLG 236e30a. Both end alike with nothing installed. C
 
 ### <a name="comm-misc-ansishll-pretend"></a>ANSIshll · Pretend
 
-ANSIshell/Install, InstallerLG 7128ffa. Both end alike with nothing installed.
+ANSIshell/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-dtype-aom_raw_dt40-2-update"></a>AOM_Raw_dt40.2 · Update
 
