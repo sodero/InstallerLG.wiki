@@ -1068,6 +1068,10 @@ GloomTrainer/GloomTrainer/Install_GloomTrainer, InstallerLG dfc324e. Both end al
 
 GMPGUI/Install-GMPGUI, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="game-board-gnuchessbin-update"></a>GnuChessBin · Update
+
+gnuchess-4.0.pl75/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="dev-c-goldice-novice"></a>GolDICE · Novice
 
 GolDICE/Install, InstallerLG 2e47acd. Both end alike with nothing installed.
