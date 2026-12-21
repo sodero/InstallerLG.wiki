@@ -3774,7 +3774,7 @@ InstallCNet_Dist, InstallerLG 94b9733. Both end alike with nothing installed. Th
 
 ### <a name="comm-cnet-cnmp_10b-novice"></a>cnmp_10b · Novice
 
-CNMP/install_cnmp, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "cnmp.o" in line 31.".
+CNMP/install_cnmp, InstallerLG 9bb0b8a. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "cnmp.o" in line 31.". The rig cancelled the request for volume "lib" in both runs.
 
 ### <a name="comm-cnet-cnmp_10b-expert"></a>cnmp_10b · Expert
 
