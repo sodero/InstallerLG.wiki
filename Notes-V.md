@@ -196,6 +196,10 @@ Install_Vertex_Demo, InstallerLG 94b9733. The only differences are icons for a (
 
 ViNCEd/Install/Install_VNC, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-shell-vincupdate-explorative"></a>ViNCUpdate · Explorative
+
+ViNCUpdate/Install/Install_VNC, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="video-toaster-v4-04-novice"></a>Video Toaster v4.04 · Novice
 
 Install_VT_4.04, InstallerLG 75ed5d2. Both end alike and leave the same results.
