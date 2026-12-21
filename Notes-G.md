@@ -1236,6 +1236,10 @@ GuideToTeX/Install/Install, InstallerLG 5f6137c. The only differences are icons 
 
 GuideToTeX/Install/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="text-hyper-guidetotex-update"></a>GuideToTeX · Update
+
+GuideToTeX/Install/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Can't open file "TEX:config/GuideToDVI.config" in line 522.". The rig cancelled the request for volume "TEX" in both runs.
+
 ### <a name="driver-other-gagedrv_demo-novice"></a>gagedrv_demo · Novice
 
 Install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "gage_xxx.doc" in line 95.".
