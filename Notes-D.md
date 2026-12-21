@@ -3568,6 +3568,10 @@ DWaRFx-TNG/InstallDFX, InstallerLG ce697ad. Both end alike and leave the same re
 
 DWaRFx-TNG/InstallDFX, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DWaRFx.Guide" in line 127.". The rig cancelled the request for volume "AmIRC" in both runs.
 
+### <a name="comm-irc-dwarfxnw-pretend"></a>DwarfxNW · Pretend
+
+DWaRFx-TNG/InstallDFX, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "AmIRC:" in line 315.". The rig cancelled the request for volume "AmIRC" in both runs.
+
 ### <a name="comm-tcp-dwarfx-novice"></a>Dwarfx · Novice
 
 DWaRFx-TNG/InstallDFX, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DWaRFx.Guide" in line 126.".
