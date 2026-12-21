@@ -472,6 +472,10 @@ TIFF_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 VectorGfx_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_vectorgfx-pretend"></a>HWP_VectorGfx · Pretend
+
+VectorGfx_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="hwp_vectorgfx_12-update"></a>HWP_VectorGfx_12 · Update
 
 Vectorgraphics_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
