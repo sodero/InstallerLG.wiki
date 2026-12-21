@@ -404,6 +404,10 @@ GPDial/Install.GPDial, InstallerLG dfc324e. Both end alike with nothing installe
 
 Install-GPFax, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the script repeats its modem setup until it has a fax class. At Novice its questions take their defaults, which choose an automatic check by a program from the package that asks the modem; the rig has no modem, so no fax class comes back and the setup never ends: Commodore's Installer 44.10 shows "Working on installation..." at 0%, InstallerLG still its welcome page, where Proceed no longer reacts, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="gpfax-v2-01-pretend"></a>GPFax v2.01 · Pretend
+
+Install-GPFax, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "DEFAULT: String argument expected in line 260.".
+
 ### <a name="game-actio-gs-fullgame01-novice"></a>GS-FullGame01 · Novice
 
 This package has several install scripts and none is the main one: each of its 4 scripts runs on its own (the user, 2026-12-12): Install/AHI/Install AHI, Install/MUI/Install-MUI, Install/Picasso96/InstallPicasso96, Install/RTGmaster/Install_Rtgmaster. The cell is PASS only when every one is PASS.
