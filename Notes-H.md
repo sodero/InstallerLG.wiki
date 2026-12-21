@@ -364,6 +364,10 @@ Pangomonium/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 Plananarama/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_polybios-update"></a>HWP_Polybios · Update
+
+Polybios/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_tiff-update"></a>HWP_TIFF · Update
 
 TIFF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
