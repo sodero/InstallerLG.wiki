@@ -1280,6 +1280,10 @@ Euro-Update/Euro-Install, InstallerLG ce697ad. The script copies into System:Exp
 
 Euro-Update/Euro-Install, InstallerLG 94b9733. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): System:Fonts/courier.font (content 1304 -> 1304 bytes; known: the same font sizes in another order); System:Fonts/diamond.font (content 524 -> 524 bytes; known: the same font sizes in another order); System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); System:Fonts/emerald.font (content 524 -> 524 bytes; known: the same font sizes in another order); System:Fonts/garnet.font (content 524 -> 524 bytes; known: the same font sizes in another order); System:Fonts/helvetica.font (content 1564 -> 1564 bytes; known: the same font sizes in another order); System:Fonts/opal.font (content 524 -> 524 bytes; known: the same font sizes in another order); System:Fonts/ruby.font (content 784 -> 784 bytes; known: the same font sizes in another order); System:Fonts/sapphire.font (content 524 -> 524 bytes; known: the same font sizes in another order); System:Fonts/times.font (content 1304 -> 1304 bytes; known: the same font sizes in another order).
 
+### <a name="mus-midi-euterpedeutsch-update"></a>EuterpeDeutsch · Update
+
+Euterpe_Installation/install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rig:pkg/Euterpe_Installation/Euterpe" in line 588.".
+
 ### <a name="util-cdity-exchangev200-novice"></a>ExChangeV200 · Novice
 
 Install-Exchange, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Install/ExChange" in line 72.".
