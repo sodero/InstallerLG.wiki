@@ -1688,6 +1688,10 @@ Install DebugLib, InstallerLG 3705439. Both end alike and leave the same results
 
 Install DebugLib, InstallerLG d20775f. Both end alike and leave the same results.
 
+### <a name="dev-debug-debuglib-1-0-update"></a>DebugLib-1.0 · Update
+
+Install DebugLib, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for volume "INCLUDE" and volume "LIB" in Commodore's run; for volume "INCLUDE" in InstallerLG's run.
+
 ### <a name="comm-ums-decode_intui-novice"></a>Decode_intui · Novice
 
 Decode_Intui/InstallerScript, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Decode.intui" in line 74.".
