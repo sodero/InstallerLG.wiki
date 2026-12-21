@@ -400,6 +400,10 @@ SVG_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 SVGImage_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_soundfx-update"></a>HWP_SoundFX · Update
+
+SoundFX_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_tiff-update"></a>HWP_TIFF · Update
 
 TIFF_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
