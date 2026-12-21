@@ -1910,6 +1910,10 @@ stopmenuinstall/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave diffe
 
 stopmenuinstall/Install, InstallerLG 94b9733. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Libs/newicon.library (content 4756 -> 3588 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-misc-stopper1_0-explorative"></a>Stopper1_0 · Explorative
+
+stopper/Install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Fonts/XenPL.font (784 bytes ----rwed).
+
 ### <a name="storm-c-v1-0-novice"></a>Storm C v1.0 · Novice
 
 StormC Install-Script, InstallerLG d20775f. Both Installers stop at the same point and leave the disk as it was: the script raises the user level and asks with (askdir) for the drawer to install into, offering a default drawer that does not exist; it answers that with a message that the choice is not a valid drawer and asks again. The rig takes the default each time, so both Installers go round this loop until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
