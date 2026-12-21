@@ -566,7 +566,7 @@ InstallerLG-0.1.0-alpha.50/dist/InstallerLG installer, InstallerLG 1cb8f13. Both
 
 ### <a name="util-sys-installerlg-x86_64-aros-novice"></a>InstallerLG.x86_64-aros · Novice
 
-Install, InstallerLG 7373e1d. Both end alike with nothing installed.
+Install, InstallerLG e25a985. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-x86_64-aros-average"></a>InstallerLG.x86_64-aros · Average
 
