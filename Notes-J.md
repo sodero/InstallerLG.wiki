@@ -110,7 +110,7 @@ janimator1.0pl/Install, InstallerLG 1cb8f13. The script copies into System:Local
 
 ### <a name="jamiga-novice"></a>jamiga · Novice
 
-Install, InstallerLG 43e727d. Both end alike with nothing installed.
+Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 ### <a name="jamiga-average"></a>jamiga · Average
 
