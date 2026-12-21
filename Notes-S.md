@@ -2826,6 +2826,10 @@ Squirrel_1.05-1.07/SquirrelUpdate_1.05-1.07, InstallerLG d20775f. Both end alike
 
 Squirrel_1.05-1.07/SquirrelUpdate_1.05-1.07, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="driver-media-sq105107-explorative"></a>sq105107 · Explorative
+
+Squirrel_1.05-1.07/SquirrelUpdate_1.05-1.07, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-misc-ssutils-novice"></a>ssutils · Novice
 
 Spidersoft_Utilities/Install_Utils, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Spidersoft_Utilities:" in line 39.".
