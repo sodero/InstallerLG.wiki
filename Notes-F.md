@@ -3072,6 +3072,10 @@ foundation_patch/Foundation AmigaOS4 Patch Installer, InstallerLG ce697ad. Both 
 
 foundation_patch/Foundation AmigaOS4 Patch Installer, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="foundation_patch-pretend"></a>foundation_patch · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-dtype-fphsn_dt40-1-update"></a>fpHSN_dt40.1 · Update
 
 HSN_DT/Install, InstallerLG dfc324e. Both end alike with nothing installed.

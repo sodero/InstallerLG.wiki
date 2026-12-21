@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-21 18:30</title>
-<desc id="d">Novice: 4,824 PASS, 0 FAIL, 17 N/A, 265 Unknown. Average: 4,559 PASS, 0 FAIL, 15 N/A, 532 Unknown. Expert: 4,427 PASS, 0 FAIL, 15 N/A, 664 Unknown. Explorative: 4,444 PASS, 0 FAIL, 0 N/A, 662 Unknown. Update: 1,823 PASS, 1 FAIL, 0 N/A, 3,282 Unknown. Pretend: 1,727 PASS, 1 FAIL, 20 N/A, 3,358 Unknown. 124 tests/h (down from 132), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-21 18:29.</desc>
+<desc id="d">Novice: 4,824 PASS, 0 FAIL, 17 N/A, 265 Unknown. Average: 4,559 PASS, 0 FAIL, 15 N/A, 532 Unknown. Expert: 4,427 PASS, 0 FAIL, 15 N/A, 664 Unknown. Explorative: 4,444 PASS, 0 FAIL, 0 N/A, 662 Unknown. Update: 1,823 PASS, 1 FAIL, 0 N/A, 3,282 Unknown. Pretend: 1,727 PASS, 1 FAIL, 21 N/A, 3,357 Unknown. 124 tests/h (down from 132), success rate 99.9% (down from 99.9%), 1 hour to 2026-12-21 18:29.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -95,6 +95,6 @@
 <text x="241.9" y="358.5" font-size="12" font-weight="600" class="num on-UNKNOWN">66%</text>
 <text x="520" y="358.5" font-size="13" text-anchor="end" class="num ink">1,727</text>
 <text x="593" y="358.5" font-size="13" text-anchor="end" class="num ink">1</text>
-<text x="663" y="358.5" font-size="13" text-anchor="end" class="num ink">20</text>
-<text x="760" y="358.5" font-size="13" text-anchor="end" class="num ink">3,358</text>
+<text x="663" y="358.5" font-size="13" text-anchor="end" class="num ink">21</text>
+<text x="760" y="358.5" font-size="13" text-anchor="end" class="num ink">3,357</text>
 </svg>
