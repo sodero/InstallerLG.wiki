@@ -40,6 +40,10 @@ GALer21/Install, InstallerLG d20775f. The only differences are icons for a (copy
 
 GALer21/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="driver-other-galer21-pretend"></a>GALer21 · Pretend
+
+GALer21/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-blank-gbcookie-novice"></a>GBCookie · Novice
 
 Cookie/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
