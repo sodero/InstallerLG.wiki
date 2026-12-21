@@ -4046,6 +4046,10 @@ diskimage_device/Install, InstallerLG 94b9733. Both end alike with nothing insta
 
 fdi_plugin/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="disk-misc-diskimage_fdi-pretend"></a>diskimage_fdi · Pretend
+
+fdi_plugin/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-cli-diskusage-i386-aros-update"></a>diskusage.i386-aros · Update
 
 DiskUsage/Install, InstallerLG 94b9733. Both end alike with nothing installed.
