@@ -712,6 +712,10 @@ Homer/Install, InstallerLG d108431. The only differences are icons for a (copyfi
 
 Homer/Install, InstallerLG 15147af. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Explore Dir/Homer/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Explore Dir/Homer/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-wb-homer15-update"></a>Homer15 · Update
+
+Homer/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="humanoid-v1-0-novice"></a>Humanoid v1.0 · Novice
 
 Install-HUMANOID, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for its eighth disk, which the package does not include (the rig has the set's other disks); Commodore's asks again after every Proceed, InstallerLG's request waits, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
