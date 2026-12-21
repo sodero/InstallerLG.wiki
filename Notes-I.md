@@ -792,6 +792,10 @@ install-im, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles
 
 install-im, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 303.".
 
+### <a name="imagemaster-v9-20-pretend"></a>ImageMaster v9.20 · Pretend
+
+install-im, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 227.".
+
 ### <a name="imagestudio-v2-3-0-update"></a>ImageStudio v2.3.0 · Update
 
 Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
