@@ -1512,6 +1512,10 @@ Install, InstallerLG 1cb8f13. Both finish (rc 0) but leave different results (A:
 
 Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 107.". The rig cancelled the request for volume "prometheus" in both runs.
 
+### <a name="comm-bbs-hardchecker1_8-pretend"></a>hardchecker1_8 · Pretend
+
+Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Run Program: "InstallCommand BN=HardEditor A="prometheus:extern/harded $PO P" SC=5 Kommentar="Online Konfig-Editor fuer den HardChecker" SB B T=2 G=SYSOP"".
+
 ### <a name="comm-bbs-hardchecker-novice"></a>hardchecker · Novice
 
 update, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 40.".
