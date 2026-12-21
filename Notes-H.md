@@ -1380,6 +1380,10 @@ html-php/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 HTML-TEXT/Installv1.8, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-gui-html_gadget-update"></a>html_gadget · Update
+
+html_gadget/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="util-dtype-html_hdtc-novice"></a>html_hdtc · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
