@@ -3000,6 +3000,10 @@ Install_DosControl, InstallerLG d20775f. Both finish (rc 0) but leave different 
 
 Install_DosControl, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DF0:c" in line 46.". The rig cancelled the request for a volume in both runs.
 
+### <a name="doscontrol-v5-2-update"></a>DosControl v5.2 · Update
+
+Install_DosControl, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/KD_Freq.library (48332 bytes ----rwed).
+
 ### <a name="doscontrol-v6-0m-novice"></a>DosControl v6.0m · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:DosControl.info (content 661 -> 661 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
