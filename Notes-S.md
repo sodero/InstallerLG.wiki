@@ -2198,6 +2198,10 @@ Install-Studio, InstallerLG d20775f. Both Installers stop at the same point (22%
 
 Install-Studio, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing the program and its printer driver, the script starts the system's printer preferences, which wait for their user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="studio-v1-15-explorative"></a>Studio v1.15 · Explorative
+
+Install-Studio, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="driver-print-studioup213-ii-novice"></a>StudioUp213-II · Novice
 
 StudioV2.13_Part_II/Install-StudioUpdate, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StudioDisk_1:lx" in line 332.".
