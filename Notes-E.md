@@ -1552,6 +1552,10 @@ EqEd/Install EqEd, InstallerLG d20775f. Both end alike and leave the same result
 
 EqEd/Install EqEd, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Utopia-Regular" in line 139.". The rig cancelled the request for volume "PSFonts" in both runs.
 
+### <a name="misc-math-eqed-pretend"></a>EqEd · Pretend
+
+EqEd/Install EqEd, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="text-misc-espanol-update"></a>Espanol · Update
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
