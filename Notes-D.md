@@ -4054,6 +4054,10 @@ dfb/install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Install Diavolo, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script runs Format on DF0: to make an emergency floppy, which the rig does not have, and tries again in its (until) loop; both show "Formatting disk..." each time round. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="disk-bakup-diavolo-pretend"></a>diavolo · Pretend
+
+Install Diavolo, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="dev-c-dice-3-15-novice"></a>dice-3.15 · Novice
 
 dice-rel-3.15/installer/Install-DICE, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the disk labeled Disk1_V3.0, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
