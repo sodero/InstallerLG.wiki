@@ -344,6 +344,10 @@ EVBerrugueteLanguages/InstallLanguages, InstallerLG 94b9733. Both end alike with
 
 EVButtons/InstallButtons, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="gfx-show-evgoya-update"></a>EVGoya · Update
+
+EVGoya/Instalador, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="gfx-show-evskullflags-update"></a>EVSkullflags · Update
 
 EVSkullflags/InstallEVFlags, InstallerLG 94b9733. Both end alike with nothing installed.
