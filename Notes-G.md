@@ -2256,6 +2256,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 GTBTranslator.install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-misc-gtbtranslatorppc-pretend"></a>gtbtranslatorppc · Pretend
+
+GTBTranslator.install, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="comm-www-guardamy-update"></a>guardamy · Update
 
 GuardAmy/InstallEng, InstallerLG dfc324e. Both end alike with nothing installed.
