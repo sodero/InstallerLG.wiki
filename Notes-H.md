@@ -852,6 +852,10 @@ HBBS_Upgrade/Installer_Script, InstallerLG c4cd559. Commodore's Installer ran th
 
 HBBS_Upgrade/Installer_Script, InstallerLG f42facb. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "HBBS" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-bbs-hydrabbsu2-update"></a>HydraBBSu2 · Update
+
+HBBS_Upgrade/Installer_Script, InstallerLG eb6cb8d. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "HBBS" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-bbs-hydrabbsu3-novice"></a>HydraBBSu3 · Novice
 
 HBBS_Upgrade/Installer_Script, InstallerLG e90b872. Commodore's Installer ran the script with line 39: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
