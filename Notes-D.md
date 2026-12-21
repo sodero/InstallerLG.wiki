@@ -4308,7 +4308,7 @@ DragonWars/Install, InstallerLG 94b9733. Both end alike with nothing installed. 
 
 ### <a name="util-dtype-drawing_dt-update"></a>drawing_dt · Update
 
-DrawingDT53_10/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+DrawingDT53_10/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-dtype-drawing_dt-pretend"></a>drawing_dt · Pretend
 
