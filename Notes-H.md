@@ -1968,6 +1968,10 @@ httpproxy/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. C
 
 hubbub/Install-OS4, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="util-libs-hubbub-pretend"></a>hubbub · Pretend
+
+hubbub/Install-OS4, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-cross-hypass10-novice"></a>hypass10 · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
