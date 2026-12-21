@@ -484,6 +484,10 @@ IconLink/Install_IconLink, InstallerLG 9bb0b8a. Both end alike with nothing inst
 
 IconLink/Install_IconLink, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-wb-iconmanager-pretend"></a>IconManager · Pretend
+
+IconManager/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-iconmaster-update"></a>IconMaster · Update
 
 IconMaster/Install/InstallScript, InstallerLG 9bb0b8a. Both end alike with nothing installed.
