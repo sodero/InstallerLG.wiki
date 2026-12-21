@@ -1532,6 +1532,10 @@ update, InstallerLG d108431. Both end alike with nothing installed. Commodore's 
 
 update, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 40.". The rig cancelled the request for volume "prometheus" in both runs.
 
+### <a name="comm-bbs-hardchecker-pretend"></a>hardchecker · Pretend
+
+update, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-boot-hboot201-update"></a>hboot201 · Update
 
 hboot/HBootv2_Public/Install_HBoot, InstallerLG eb6cb8d. Both end alike with nothing installed.
