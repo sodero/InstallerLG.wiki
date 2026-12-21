@@ -752,6 +752,10 @@ Install-ImageFX, InstallerLG 4f89436. Both end alike with nothing installed. Com
 
 Install-ImageFX, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for its second disk, which the package does not include; Commodore's asks again after every Proceed, InstallerLG's request waits, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="imagefx-v2-0-1758-pretend"></a>ImageFX v2.0.1758 · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:Browser.info" in line 505.".
+
 ### <a name="imagemaster-rt-v1-50b-novice"></a>ImageMaster RT v1.50b · Novice
 
 install-im, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Imagemaster/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Imagemaster/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
