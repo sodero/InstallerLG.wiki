@@ -2664,6 +2664,10 @@ FontForge-20120731-b/Install, InstallerLG ce697ad. Both end alike with nothing i
 
 FontForge-20120731-b/Install, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-sys-format171-update"></a>format171 · Update
+
+Format/Install_Format, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="foundation_patch-novice"></a>foundation_patch · Novice
 
 foundation_patch/Foundation AmigaOS4 Patch Installer, InstallerLG 43e727d. Both end alike with nothing installed.
