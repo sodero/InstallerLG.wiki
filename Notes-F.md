@@ -428,6 +428,10 @@ BFAv2.0/Mod.install, InstallerLG ce697ad. The script copies into Work:Data, a dr
 
 BFAv2.0/Mod.install, InstallerLG 94b9733. The script copies into Work:Data, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/BFA.fsc (2410 bytes ----rwed); only in B Work:Data/missions/Bfap1.fsm (24850 bytes ----rwed); only in B Work:Data/missions/Bfap2.fsm (32014 bytes ----rwed); only in B Work:Data/missions/BFAP3.fsm (33303 bytes ----rwed); only in B Work:Data/missions/BFAP4.fsm (32481 bytes ----rwed); only in B Work:Data/missions/Bfap5.fsm (32101 bytes ----rwed); only in B Work:Data/missions/BFAP6.fsm (36978 bytes ----rwed); only in B Work:Data/missions/BFAP7.fsm (32274 bytes ----rwed); and 4 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="game-data-fs_bfav2-0-pretend"></a>FS_BFAv2.0 · Pretend
+
+BFAv2.0/Mod.install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="game-data-fs_bforsol-novice"></a>FS_BForSol · Novice
 
 BattleForSol/Mod.install, InstallerLG 5ceeee5. The script copies into Work:Data, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Data/" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Data (dir ----rwed); only in B Work:Data/missions (dir ----rwed); only in B Work:Data/missions/BattleForSol.fsm (42492 bytes ----rwed); only in B Work:Mod_Docs (dir ----rwed); only in B Work:Mod_Docs/BattleForSol.guide (1688 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
