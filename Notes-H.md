@@ -1642,6 +1642,10 @@ HivelyPlay/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 HivelyReplayer/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="mus-play-hivelyreplay-i386-aros-pretend"></a>hivelyreplay.i386-aros · Pretend
+
+HivelyReplayer/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="util-cli-hlink2-average"></a>hlink2 · Average
 
 HLink2/Install_HLink, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
