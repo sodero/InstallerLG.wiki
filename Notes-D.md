@@ -972,6 +972,10 @@ DITOdev/Install_Includes, InstallerLG d20775f. Both end alike with nothing insta
 
 DITOdev/Install_Includes, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "Include:" in line 26.". The rig cancelled the request for volume "Include" in both runs.
 
+### <a name="misc-edu-ditodev-pretend"></a>DITOdev · Pretend
+
+DITOdev/Install_Includes, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="comm-dlg-dlg1_27-novice"></a>DLG1_27 · Novice
 
 DLG_1_27/Install_DLG, InstallerLG 7c4dce4. Both end alike with nothing installed.
