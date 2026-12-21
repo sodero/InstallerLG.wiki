@@ -2210,7 +2210,7 @@ bbsdemo/Install_BBS, InstallerLG ce697ad. The only differences are icons for a (
 
 ### <a name="comm-bbs-ex121kdemo-update"></a>ex121kdemo · Update
 
-bbsdemo/Install_BBS, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:EXCELBBS/SystemData (content 2986 -> 2986 bytes).
+bbsdemo/Install_BBS, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:EXCELBBS/SystemData (content 2986 -> 2986 bytes). Cause, as at Novice: Work:EXCELBBS/SystemData is written by a program the script runs, and two runs of Commodore's Installer differ in it the same way. Counted as PASS: files written by a program the script runs (the user's decision, 2026-12-09).
 
 ### <a name="disk-misc-exec-hdl37-1-explorative"></a>exec-hdl37.1 · Explorative
 
