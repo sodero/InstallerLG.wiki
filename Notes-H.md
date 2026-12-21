@@ -186,7 +186,7 @@ HSMathLibs_040/HSML-Installer, InstallerLG dfc324e. On the tree the base install
 
 ### <a name="util-libs-hsmathlibs_060-update"></a>HSMathLibs_060 · Update
 
-HSMathLibs_060/HSML-Installer, InstallerLG dfc324e. Commodore's Installer 44.10 finishes (rc 0); InstallerLG ends with Amiga rc 20.
+HSMathLibs_060/HSML-Installer, InstallerLG dfc324e. On the tree the base install left, whose math libraries need an FPU the test machine (a 68030) lacks, neither Installer starts: Commodore's Installer 44.10 shows "Can't open needed libraries." and exits with rc 0 (which the rig first took for a finished run), InstallerLG prints "mathieeedoubbas.library failed to open" and exits with rc 20; neither runs the script or changes the disk. PASS: both stop at the same point (the user, 2026-12-13) (issue #119). See issue #215.
 
 ### <a name="util-libs-hsmathlibs_881-update"></a>HSMathLibs_881 · Update
 
