@@ -3436,6 +3436,10 @@ DrawerGenie/InstallDrawerGenie, InstallerLG 94b9733. Both end alike with nothing
 
 DropBox-Handler/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-net-dropbox-handler-pretend"></a>DropBox-Handler · Pretend
+
+DropBox-Handler/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-wb-dropit-novice"></a>DropIt · Novice
 
 DropIt!/Install.installer, InstallerLG 7c4dce4. Both end alike and leave the same results.
