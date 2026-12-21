@@ -1568,6 +1568,10 @@ Greed/Install Greed, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Greed/Install Greed, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-cnet-greed2_1-pretend"></a>Greed2_1 · Pretend
+
+Greed/Install Greed, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-misc-grunch-novice"></a>Grunch · Novice
 
 Grunch/Grunch.install, InstallerLG d20775f. Commodore's Installer fails with a Software Failure (error #80000005 in System:C/Installer) while showing the script's (askchoice) of installation mode, so its run never ends. InstallerLG shows the same page, takes Install and the script's default drawer System: (the script sets the expert user level itself), and installs System:Grunch: the 68k binary as Grunch with its icon and a Grunch_WBStartup icon, the catalogs, database, help, examples and prefs, leaving out the installer files and the Bin drawer as the script asks, then shows its closing message. PASS under the rule for a Commodore hang where InstallerLG's result is plausible (the user, 2026-12-10).
