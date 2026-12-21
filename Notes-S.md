@@ -2654,6 +2654,10 @@ SN_AutoUL/Install_AutoUL, InstallerLG 65fa058. Both end alike with nothing insta
 
 SN_AutoUL/Install_AutoUL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_AutoUL" in line 24.". The rig cancelled the request for volume "PFiles" in both runs.
 
+### <a name="comm-cnet-sn_aul11-explorative"></a>sn_aul11 · Explorative
+
+SN_AutoUL/Install_AutoUL, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "UL" in line 31.". The rig cancelled the request for volume "SysText" in both runs.
+
 ### <a name="comm-cnet-sn_nut23-novice"></a>sn_nut23 · Novice
 
 SN_NUTrack/Install_NUserTrack, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_NUserTrack" in line 23.".
