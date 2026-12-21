@@ -1568,6 +1568,10 @@ Clipper_AWNP/Install-Clipper, InstallerLG 4655a72. Both end alike with nothing i
 
 Clipper_AWNP/Install-Clipper, InstallerLG 91b22c0. Both end alike with nothing installed. The rig cancelled the request for volume "awnpipe" in Commodore's run.
 
+### <a name="game-patch-clownomaniahd-pretend"></a>ClownOManiaHD · Pretend
+
+clown-o-maniahd/Install, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-cli-cmpdirs-update"></a>CmpDirs · Update
 
 CmpDirs/Install_CmpDirs, InstallerLG 4655a72. Both end alike with nothing installed.
