@@ -3880,6 +3880,10 @@ install_HD, InstallerLG d20775f. Both finish (rc 0) but leave different results 
 
 install_HD, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Cybergames/Clipboards (dir ----rwed); only in B System:Cybergames/ENV (dir ----rwed); only in B System:Cybergames/ENV/CDDA.info (2809 bytes ----rwed); only in B System:Cybergames/ENV/deficons.prefs (3164 bytes ----rwed); only in B System:Cybergames/ENV/Kickstart (5 bytes ----rwed); only in B System:Cybergames/ENV/Language (7 bytes ----rwed); only in B System:Cybergames/ENV/mui (dir ----rwed); only in B System:Cybergames/ENV/mui/VIM.1.prefs (54 bytes ----rw-d); only in B System:Cybergames/ENV/Picasso96 (dir ----rwed); only in B System:Cybergames/ENV/Picasso96/AmigaVideo (5 bytes ----rwed); and 95 more. Commodore's log ends with "COPYFILES: Couldn't copy file "install.log" in line 62.". Cause, as at Novice and Expert: at the (askdir)'s default the script copies all of RAM:, and Commodore's Installer 44.10 stops at its own RAM:install.log; InstallerLG copies it. The Expert run of 2026-12-19 left the same 105 differences (compared in full) with the same error. Counted as PASS by the user's decision at Novice, carried to Update by the rule of issue #104.
 
+### <a name="game-misc-cyberg12-pretend"></a>cyberg12 · Pretend
+
+install_HD, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="driver-video-cybergl3912usr-update"></a>cybergl3912usr · Update
 
 CyberGL/Install_CyberGL, InstallerLG 94b9733. Both end alike with nothing installed.
