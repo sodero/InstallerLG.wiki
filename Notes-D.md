@@ -20,6 +20,10 @@ INSTALL, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's
 
 INSTALL, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "BBS" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="d-access-v2-0-pretend"></a>D-Access v2.0 · Pretend
+
+INSTALL, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "BBS" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-sci-da3demo-update"></a>DA3Demo · Update
 
 DA3Demo/Installation/Install, InstallerLG 94b9733. Both end alike with nothing installed.
