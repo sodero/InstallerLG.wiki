@@ -2928,6 +2928,10 @@ FixZappo/Install, InstallerLG ce697ad. The only differences are icons for a (cop
 
 FixZappo/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-fixzappo-pretend"></a>fixzappo · Pretend
+
+FixZappo/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="game-role-flare_os4_0_19-novice"></a>flare_os4_0_19 · Novice
 
 flare-0.19/Install, InstallerLG de3896e. Both end alike with nothing installed.
