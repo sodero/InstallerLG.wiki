@@ -288,6 +288,10 @@ firdesigner/FIRDesigner.install, InstallerLG d20775f. The only differences are i
 
 firdesigner/FIRDesigner.install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="misc-sci-firdesign2-pretend"></a>FIRDesign2 · Pretend
+
+firdesigner/FIRDesigner.install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="biz-misc-fkm302_demo-explorative"></a>FKM302_Demo · Explorative
 
 Install-FKM, InstallerLG ce697ad. Both end alike with nothing installed.
