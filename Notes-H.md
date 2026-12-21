@@ -352,6 +352,10 @@ FLIC_Plugin/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 FLICAnim_Plugin/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_flicanim-pretend"></a>HWP_FLICAnim · Pretend
+
+FLICAnim_Plugin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_glgalore-update"></a>HWP_GLGalore · Update
 
 GLGalore/Install, InstallerLG dfc324e. Both end alike with nothing installed.
