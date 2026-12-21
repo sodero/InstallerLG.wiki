@@ -392,6 +392,10 @@ LumiAMP/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Com
 
 LumiBMP/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="util-dtype-lumidtprefs-update"></a>LumiDTPrefs · Update
+
+LumiDTPrefs/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-lumiftp-novice"></a>LumiFTP · Novice
 
 LumiFTP/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
