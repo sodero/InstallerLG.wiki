@@ -768,6 +768,10 @@ Headquarters/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed
 
 Heddley/Install-Heddley, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="text-hyper-heddley11-pretend"></a>Heddley11 · Pretend
+
+Heddley/Install-Heddley, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="comm-irc-henry-update"></a>Henry · Update
 
 Henry/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
