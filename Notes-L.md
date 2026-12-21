@@ -476,6 +476,10 @@ Lupa-1.1.13/Install, InstallerLG d20775f. Both finish (rc 0) but leave different
 
 Lupa-1.1.13/Install, InstallerLG d108431. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:WBStartup/Lupa.vol/Lupa-7CD67D76.idx (content 252 -> 252 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.idx (content 1236 -> 1340 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.sdx (content 27720 -> 27896 bytes); changed System:WBStartup/Lupa.vol/Share-DCEBBB18.idx (content 252 -> 252 bytes); changed System:WBStartup/Lupa.vol/System-0031986A.idx (content 41728 -> 41728 bytes); changed System:WBStartup/Lupa.vol/Work-AE3498C8.idx (content 104668 -> 104668 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-cdity-lupa-pretend"></a>Lupa · Pretend
+
+Lupa-1.1.13/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="lupa-os3-1-1-10-novice"></a>Lupa.OS3.1.1.10 · Novice
 
 Lupa-1.1.10/Install, InstallerLG 7373e1d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:WBStartup/Lupa.vol/Lupa-7CD67D76.idx (content 252 -> 252 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.idx (content 1124 -> 1228 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.sdx (content 25892 -> 26404 bytes); changed System:WBStartup/Lupa.vol/Share-DCEBBB18.idx (content 104860 -> 104860 bytes); changed System:WBStartup/Lupa.vol/System-0031986A.idx (content 41728 -> 41728 bytes); changed System:WBStartup/Lupa.vol/Work-AE3498C8.idx (content 104668 -> 104668 bytes). Cause: the only differences are Lupa's own files in SYS:WBStartup/Lupa.vol (its indexes), which Lupa writes while it runs (the script installs it into SYS:WBStartup), not files the script installs, so not a difference between the installers. Counted as PASS, as Lupa 1.1.12 (the user's decisions, 2026-12-09 and 2026-12-13).
