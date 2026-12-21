@@ -1688,6 +1688,10 @@ GUIFront/Install/Workbench2.1+/Install.Installer, InstallerLG ce697ad. The only 
 
 GUIFront/Install/Workbench2.1+/Install.Installer, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-gui-gfront12-pretend"></a>gfront12 · Pretend
+
+GUIFront/Install/Workbench2.1+/Install.Installer, InstallerLG eb6cb8d. Both end alike with nothing installed.
+
 ### <a name="gfxbench2d-novice"></a>gfxbench2d · Novice
 
 GfxBench2D/Install GfxBench2D, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
