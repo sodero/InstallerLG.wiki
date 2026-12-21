@@ -2760,6 +2760,10 @@ exfatfs-53.15/Install, InstallerLG ce697ad. The script copies into System:Docume
 
 exfatfs-53.15/Install, InstallerLG 94b9733. The script copies into System:Documentation, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "exfatfs_relnotes" in line 17.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Documentation (dir ----rwed); only in B System:Documentation/ReleaseNotes (dir ----rwed); only in B System:Documentation/ReleaseNotes/exfatfs_relnotes (2656 bytes ----rw-d)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="disk-misc-exfatfs-pretend"></a>exfatfs · Pretend
+
+exfatfs-53.15/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+
 ### <a name="exodus_patch-novice"></a>exodus_patch · Novice
 
 exodus_patch/Exodus_AmigaOS4_Patch_Installer, InstallerLG 43e727d. Both end alike with nothing installed.
