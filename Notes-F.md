@@ -1288,6 +1288,10 @@ Fiasco_2.22/Install/Install, InstallerLG d20775f. Both Installers stop at the sa
 
 Fiasco_2.22/Install/Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "classes:gadgets" in line 579.". The rig cancelled the request for volume "classes" in both runs.
 
+### <a name="util-conv-fileconv-update"></a>FileConv · Update
+
+FileConv/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "FileConv" in line 44.".
+
 ### <a name="util-time-filofaxpro_v15-novice"></a>FiloFaxPro_v15 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:FiloFax/FiloCheck.info (content 1206 -> 1206 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:WBStartup/FiloCheck.info (content 1206 -> 1206 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
