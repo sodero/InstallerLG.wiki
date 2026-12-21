@@ -2540,6 +2540,10 @@ FriendSh3ep1.0.1/Install, InstallerLG dfc324e. Both end alike with nothing insta
 
 FriendSh3ep1.1.337/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="comm-net-friendsh3ep1-1-337-pretend"></a>FriendSh3ep1.1.337 · Pretend
+
+FriendSh3ep1.1.337/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="comm-net-friendsh3ep1-1-338-update"></a>FriendSh3ep1.1.338 · Update
 
 FriendSh3ep1.1.338/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
