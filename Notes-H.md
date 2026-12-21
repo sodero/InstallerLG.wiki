@@ -732,6 +732,10 @@ HunOpus/Install-HunOpus, InstallerLG c7cbab5. Both end alike with nothing instal
 
 HunOpus/Install-HunOpus, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "HUNO-" in line 41.".
 
+### <a name="util-dopus-hunopus-update"></a>HunOpus · Update
+
+HunOpus/Install-HunOpus, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "HUNO-" in line 41.". The rig cancelled the request for volume "DOPUS5" in both runs.
+
 ### <a name="util-dir-huntngather-average"></a>HuntnGather · Average
 
 HuntnGather/Install, InstallerLG c7cbab5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
