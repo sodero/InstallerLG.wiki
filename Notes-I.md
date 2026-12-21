@@ -566,7 +566,7 @@ Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-ppc-morphos-expert"></a>InstallerLG.ppc-morphos · Expert
 
-Install, InstallerLG d108431. Both end alike with nothing installed.
+Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-ppc-morphos-update"></a>InstallerLG.ppc-morphos · Update
 
