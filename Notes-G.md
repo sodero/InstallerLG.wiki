@@ -480,6 +480,10 @@ gedeiffel/Install, InstallerLG 5e77b27. Both end alike with nothing installed.
 
 gedeiffel/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-edit-gedeiffel-update"></a>GedEiffel · Update
+
+gedeiffel/Install, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-edit-gedinstaller-novice"></a>GedInstaller · Novice
 
 gedinstaller/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
