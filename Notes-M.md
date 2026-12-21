@@ -2482,6 +2482,10 @@ mui36loc/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 mui36loc/Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="dev-mui-mui36loc-update"></a>mui36loc · Update
+
+mui36loc/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-libs-mui36loc-novice"></a>mui36loc · Novice
 
 mui36loc/Install, InstallerLG ddd9643. Both end alike with nothing installed.
