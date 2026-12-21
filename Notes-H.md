@@ -36,6 +36,10 @@ HDEnv/Install-HDEnv, InstallerLG c7cbab5. The one difference: only in B System:E
 
 HDEnv/Install-HDEnv, InstallerLG d130bf7. Both finish (rc 0). The one difference: only in B System:Env/mui/INSTALLERLG.1.prefs (90 bytes), InstallerLG's MUI settings file, which shows up in System:Env because the script moves ENV: to the disk; Commodore's log ends with "Interpreter: Executing non-function in line 135." (the script's (newnam) typo). The same difference as at Average, which the user counted as PASS (issue #103). PASS under the rule that carries such a result to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-boot-hdenv14-update"></a>HDEnv14 · Update
+
+HDEnv/Install-HDEnv, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="mus-edit-hd-rec-novice"></a>HD-Rec · Novice
 
 HD-Rec_Install/HD-Rec.Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the Software Failure of Tools/RecoverEBit (error 8000000B), a program the script runs, which crashes in both runs. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-175558-pkg-commodore and 20261210-175801-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
