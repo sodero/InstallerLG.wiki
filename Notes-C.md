@@ -3168,6 +3168,10 @@ Install-CED, InstallerLG 3705439. The only differences are icons for a (copyfile
 
 Install-CED, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Prefs/Env-Archive/CED/.info; ENV:CED/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/CED/.info (2811 bytes ----rwed); only in A ENV:CED/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="cygnused-professional-v4-2-1997-asdg-hd-pretend"></a>CygnusEd Professional v4.2 1997 ASDG HD · Pretend
+
+Install-CED, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for volume "CEDINSTALL" in both runs.
+
 ### <a name="text-edit-cygnused_4_upd-novice"></a>CygnusEd_4_Upd · Novice
 
 CygnusEd_Pro_4_Update/Update_CygnusEd_Pro_4, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at NOVICE the update script's (askdir) for the drawer of an installed CygnusEd takes its default, finds no CED there and asks again in an endless (while) loop, its (message) saying so not being shown at NOVICE; Commodore's shows "Working on installation...", InstallerLG's welcome page stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
