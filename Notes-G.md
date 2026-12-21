@@ -136,6 +136,10 @@ ged-phrasecomp/Install, InstallerLG c1dbe55. Both end alike with nothing install
 
 ged-phrasecomp/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PhraseCompletion" in line 93.".
 
+### <a name="text-edit-ged-phrcmp1-4-update"></a>GED-PhrCmp1.4 · Update
+
+ged-phrasecomp/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PhraseCompletion" in line 93.". The rig cancelled the request for volume "GoldED" in both runs.
+
 ### <a name="text-edit-ged_hexedit-novice"></a>GED_Hexedit · Novice
 
 envHEX15/install, InstallerLG 7c4dce4. Both end alike with nothing installed.
