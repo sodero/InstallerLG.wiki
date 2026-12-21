@@ -432,7 +432,7 @@ nlw_source/NL_Merge, InstallerLG d20775f. Both Installers stop at the same point
 
 ### <a name="util-misc-nlwinner-novice"></a>nlwinner · Novice
 
-NL_Winner/NL_Extras/NL_Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NL_Winner:" in line 22.".
+NL_Winner/NL_Extras/NL_Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NL_Winner:" in line 22.". The rig cancelled the request for volume "NL_Winner" in both runs.
 
 ### <a name="util-misc-nlwinner-average"></a>nlwinner · Average
 
