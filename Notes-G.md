@@ -1172,6 +1172,10 @@ GrabURL/GrabURL_Install, InstallerLG d130bf7. The only differences are icons for
 
 GrabURL/GrabURL_Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-www-graburl-update"></a>GrabURL · Update
+
+GrabURL/GrabURL_Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="comm-cnet-greed2_1-novice"></a>Greed2_1 · Novice
 
 Greed/Install Greed, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
