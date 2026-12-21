@@ -1714,6 +1714,10 @@ SrpskiWB/InstallSrpskiWB, InstallerLG ce697ad. Both finish (rc 0) but leave diff
 
 SrpskiWB/InstallSrpskiWB, InstallerLG 94b9733. The differences are the ones of the Expert cell, the same files the same way, with Commodore's log ending "COPYFILES: Tried to create drawer over file "GB" in line 192." there too, and that cell is PASS by the user's decision (see its note): only in A System:Storage/Keymaps/USA (dir ----rwed); only in A System:Storage/Keymaps/USA/New (dir ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U (1588 bytes ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U_8859-2 (1596 bytes ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U_CP1250 (1596 bytes ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U_CP852 (1596 bytes ----rwed); only in A System:Storage/Keymaps/USA/Old (dir ----rwed); only in A System:Storage/Keymaps/USA/Old/srpski_U (1588 bytes ----rwed); only in A System:Storage/Keymaps/USA/Old/srpski_U_8859-2 (1632 bytes ----rwed); only in A System:Storage/Keymaps/USA/Old/srpski_U_CP1250 (1596 bytes ----rwed); and 1 more. PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-boot-stackattack-explorative"></a>StackAttack · Explorative
+
+StackAttack/Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="star-driver-disk-novice"></a>Star Driver Disk · Novice
 
 Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing the printer driver and its settings, the script starts the system's printer preferences, which wait for their user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
