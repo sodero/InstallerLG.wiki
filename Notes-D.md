@@ -1052,6 +1052,10 @@ DASModPlayer/Installation/Install-DASMP, InstallerLG 94b9733. Both end alike wit
 
 DMS2HDItaCat/Install_DMS2HDItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-arc-dms2hditacat-pretend"></a>DMS2HDItaCat · Pretend
+
+DMS2HDItaCat/Install_DMS2HDItaCat, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="util-arc-dms2hd_pl-novice"></a>DMS2HD_PL · Novice
 
 DMS2HD_PL/Instalacja, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
