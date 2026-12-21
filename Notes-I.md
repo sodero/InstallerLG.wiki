@@ -1806,6 +1806,10 @@ IR-Master333/Install, InstallerLG 4f89436. Both end alike with nothing installed
 
 IR-Slave200/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-rexx-isomount-update"></a>isomount · Update
+
+Isomount33/Installsoftware, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Prefs/Env-Archive/sys.info (2811 bytes ----rwed); only in B ENV:sys.info (2811 bytes ----rwed).
+
 ### <a name="util-misc-itacats-novice"></a>itacats · Novice
 
 Installa ItaCats, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "CT:" in line 135.".
