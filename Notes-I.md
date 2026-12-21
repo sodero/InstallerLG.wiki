@@ -1560,7 +1560,7 @@ IcoDT/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commo
 
 ### <a name="util-libs-iconv_os4-novice"></a>iconv_os4 · Novice
 
-iconv-shared-lib/Install-OS4, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
+iconv-shared-lib/Install-OS4, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.". The rig cancelled the request for volume "SObjs" in both runs.
 
 ### <a name="util-libs-iconv_os4-average"></a>iconv_os4 · Average
 
