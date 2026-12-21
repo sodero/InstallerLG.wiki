@@ -1280,6 +1280,10 @@ Filter1.5/Install Filter, InstallerLG d20775f. Both end alike with nothing insta
 
 Filter1.5/Install Filter, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:Explore New/Sub/Filter/Filter.info (content 3443 -> 3447 bytes). The rig cancelled the request for volume "UUMail" and volume "HOME" in Commodore's run. Cause: issue #118. Line 64's (askfile) default "HOME:Mail" becomes "HOME:" in Commodore's Installer 44.10 (its log: Ask File: Result was "HOME:"); InstallerLG returns it as given. The value goes into the icon's DEFAULT tool type (line 98), hence the 4 bytes ("Mail"). The rig cancelled the requests for the missing volumes HOME: and UUMail: in Commodore's run. PASS under the rule of issue #118: 44.10's (askfile) splitting a default (the user, 2026-12-19: "PASS. This 44.10 quirk is so quirky i'd consider it a bug.").
 
+### <a name="comm-mail-filter-update"></a>Filter · Update
+
+Filter1.5/Install Filter, InstallerLG 83efb91. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:Filter" in line 15.". The rig cancelled the request for volume "AmiTCP" in both runs.
+
 ### <a name="final-calc-19xx-cr-trini-disk-1-of-4-novice"></a>Final Calc 19xx - cr Trini Disk 1 of 4 · Novice
 
 Install-FinalCalc, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
