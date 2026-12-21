@@ -1750,6 +1750,10 @@ IFX20to21a_Patch/Install_2.1a, InstallerLG d20775f. Both Installers stop at the 
 
 ipp_dev_r1/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Devs/ipp.device (253028 bytes ----rwed). Cause: (copylib) of Devs/ipp.device to DEVS: (line 8), an AmigaOS 4 file (PowerPC ELF) without a "$VER: " string. Commodore's Installer 43.3, AmigaOS 3 only, can't read its version, counts it as 0 and so installs nothing where no ipp.device is; InstallerLG reads the version from the file's RomTag and installs it. InstallerLG reads the versions of AmigaOS 4, AROS and MorphOS files on purpose (decision 2026-12-07). Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="driver-other-ircom-update"></a>ircom · Update
+
+IRCom/IRCom.install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mail-iris-average"></a>iris · Average
 
 Iris/Install-Iris, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
