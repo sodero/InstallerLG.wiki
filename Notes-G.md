@@ -112,6 +112,10 @@ SnowPlants/Install, InstallerLG d20775f. Both end alike and leave the same resul
 
 SnowPlants/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-blank-gbsnwplt-pretend"></a>GBSnwplt · Pretend
+
+SnowPlants/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="util-blank-gblanker36-update"></a>GBlanker36 · Update
 
 GBlanker/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
