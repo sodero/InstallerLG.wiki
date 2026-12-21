@@ -3720,6 +3720,10 @@ Install FinalWriter-030, InstallerLG dfc324e. Both end alike with nothing instal
 
 fxPAINT_Demo/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="gfx-edit-fxpaint10demo-pretend"></a>fxPAINT10Demo · Pretend
+
+fxPAINT_Demo/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-fxpaint_fr-update"></a>fxPAINT_FR · Update
 
 fxPAINT_FR/Install_Catalog, InstallerLG dfc324e. Both end alike with nothing installed.
