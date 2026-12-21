@@ -448,6 +448,10 @@ MP3Enc/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 MUIRoyale/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_muiroyale-pretend"></a>HWP_MUIRoyale · Pretend
+
+MUIRoyale/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_malibu-update"></a>HWP_Malibu · Update
 
 Malibu/Install, InstallerLG dfc324e. Both end alike with nothing installed.
