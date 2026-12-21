@@ -992,6 +992,10 @@ Install-Hydrocis-English, InstallerLG eb6cb8d. Both end alike with nothing insta
 
 Install_HyperCache, InstallerLG eb6cb8d. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
+### <a name="util-cdity-hyperhelp-update"></a>HyperHelp · Update
+
+HyperHelp/HyperInstall, InstallerLG eb6cb8d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "exe.lst" in line 117.".
+
 ### <a name="h2_extramaps-novice"></a>h2_extramaps · Novice
 
 installer data/Maps Installer, InstallerLG 43e727d. Both end alike with nothing installed.
