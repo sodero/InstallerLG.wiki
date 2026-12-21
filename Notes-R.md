@@ -406,6 +406,10 @@ RevCo/Install_RevCo, InstallerLG ce697ad. Both end alike and leave the same resu
 
 Rexecute_install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script installs everything and, as its last step, starts the manual viewer in the background; the viewer's window covers the screen and waits for its user, with the Installer's window behind it (Commodore's run shows its closing message just before the viewer opens). Both time out there. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="rexecute-explorative"></a>Rexecute · Explorative
+
+Rexecute_install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/rexxapp.library (1596 bytes ----rwed).
+
 ### <a name="util-rexx-rexxlocaldates-average"></a>RexxLocalDates · Average
 
 RexxLocalDates/Install-RexxLocalDates, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
