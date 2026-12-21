@@ -1828,6 +1828,10 @@ hsc/hsc-Tschak, InstallerLG 1cb8f13. The differences are the ones of the Novice 
 
 hsc/hsc-Tschak, InstallerLG eb6cb8d. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed Work:hsc.project (content 188 -> 188 bytes); changed Work:Makefile (content 805 -> 805 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="text-hyper-hsc-pretend"></a>hsc · Pretend
+
+hsc/hsc-Tschak, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-bbs-hsdisk1-novice"></a>hsdisk1 · Novice
 
 InstallerScript, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 35.".
