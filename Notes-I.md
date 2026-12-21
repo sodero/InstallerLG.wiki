@@ -224,6 +224,10 @@ iicopier2.0pl/Install, InstallerLG 1cb8f13. The script copies into System:Locale
 
 iicopier2.0pl/Install, InstallerLG 9bb0b8a. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "IconImageCopier.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/IconImageCopier.catalog (2152 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-wb-iicopier2-0pl-pretend"></a>IICopier2.0PL · Pretend
+
+iicopier2.0pl/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-misc-imake099c-update"></a>IMake099c · Update
 
 IMake_0.99/Install_IMake, InstallerLG 9bb0b8a. Both end alike with nothing installed.
