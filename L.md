@@ -83,7 +83,7 @@
 | LumiGram_OS4.0.3 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | PASS<sup>[*](Notes-L#lumigram_os4-0-3-explorative)</sup><br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown |
 | LumiGram_OS4.0.4 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-19</sub> | PASS<sup>[*](Notes-L#lumigram_os4-0-4-explorative)</sup><br><sub>2026-12-20</sub> | Unknown | Unknown | Unknown |
 | [LumiILBM](http://aminet.net/util/dtype/LumiILBM.lha) | PASS<br><sub>2026-12-21</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | 47.2 |
-| [LumiJPEG](http://aminet.net/util/dtype/LumiJPEG.lha) | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | 47.2 |
+| [LumiJPEG](http://aminet.net/util/dtype/LumiJPEG.lha) | PASS<br><sub>2026-12-21</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | 47.2 |
 | [LumiJXL](http://aminet.net/util/dtype/LumiJXL.lha) | PASS<br><sub>2026-12-21</sub> | Unknown<sup>[*](Notes-L#util-dtype-lumijxl-novice)</sup> | Unknown<sup>[*](Notes-L#util-dtype-lumijxl-average)</sup> | Unknown<sup>[*](Notes-L#util-dtype-lumijxl-expert)</sup> | Unknown<sup>[*](Notes-L#util-dtype-lumijxl-explorative)</sup> | Unknown | Unknown | 47.2 |
 | [LumiPCX](http://aminet.net/util/dtype/LumiPCX.lha) | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | 47.2 |
 | [LumiPNG](http://aminet.net/util/dtype/LumiPNG.lha) | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | 47.2 |
