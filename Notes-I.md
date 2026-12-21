@@ -244,6 +244,10 @@ Goodies/NSDPatch/Install, InstallerLG 1cb8f13. Both end alike with nothing insta
 
 Goodies/NSDPatch/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="driver-other-ioblixusr-pretend"></a>IOBlixUsr · Pretend
+
+Goodies/NSDPatch/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-iopeditor-novice"></a>IOPEditor · Novice
 
 HDInstall, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
