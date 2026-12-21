@@ -1908,6 +1908,10 @@ Config_CP4.x, InstallerLG 91b22c0. Both end alike with nothing installed. The ri
 
 InstallCL, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with ";END Connectline".
 
+### <a name="comm-bbs-connectline-pretend"></a>ConnectLine · Pretend
+
+InstallCL, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with ";END Connectline".
+
 ### <a name="comm-misc-connect-novice"></a>Connect · Novice
 
 Connect/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
