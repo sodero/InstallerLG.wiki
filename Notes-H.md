@@ -636,6 +636,10 @@ ZIP/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 hTeX/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="dev-hwood-hwp_htex-pretend"></a>HWP_hTeX · Pretend
+
+hTeX/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-hwp_hurl-update"></a>HWP_hURL · Update
 
 hURL/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
