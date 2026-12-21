@@ -256,6 +256,10 @@ mt-program/Install, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 mt-program/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MT-Program:Fonts/" in line 16.". The rig cancelled the request for volume "MT-Program" in both runs.
 
+### <a name="game-think-fbn-soii-pretend"></a>FBN-SoII · Pretend
+
+mt-program/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MT-Program:Fonts/" in line 16.". The rig cancelled the request for volume "MT-Program" in both runs.
+
 ### <a name="game-misc-fbusiness-update"></a>FBusiness · Update
 
 FootballBusiness/InstallFBusiness, InstallerLG 94b9733. Both end alike with nothing installed.
