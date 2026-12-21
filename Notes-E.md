@@ -1624,6 +1624,10 @@ EuraTools/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 InstallHD, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="euro-uebersetzer-v1-2-pretend"></a>Euro Uebersetzer v1.2 · Pretend
+
+InstallHD, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="misc-os-euro-update-novice"></a>Euro-Update · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/courier.font (content 1304 -> 1304 bytes; known: the same font sizes in another order); changed System:Fonts/diamond.font (content 524 -> 524 bytes; known: the same font sizes in another order); changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); changed System:Fonts/emerald.font (content 524 -> 524 bytes; known: the same font sizes in another order); changed System:Fonts/garnet.font (content 524 -> 524 bytes; known: the same font sizes in another order); changed System:Fonts/helvetica.font (content 1564 -> 1564 bytes; known: the same font sizes in another order); changed System:Fonts/opal.font (content 524 -> 524 bytes; known: the same font sizes in another order); changed System:Fonts/ruby.font (content 784 -> 784 bytes; known: the same font sizes in another order); changed System:Fonts/sapphire.font (content 524 -> 524 bytes; known: the same font sizes in another order); changed System:Fonts/times.font (content 1304 -> 1304 bytes; known: the same font sizes in another order).
