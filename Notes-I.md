@@ -546,7 +546,7 @@ Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-ppc-amigaos-expert"></a>InstallerLG.ppc-amigaos · Expert
 
-Install, InstallerLG d108431. Both end alike with nothing installed.
+Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-ppc-amigaos-update"></a>InstallerLG.ppc-amigaos · Update
 
