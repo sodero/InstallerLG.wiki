@@ -592,6 +592,10 @@ Install, InstallerLG c7cbab5. Both end alike with nothing installed.
 
 Install, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="util-sys-installerlg-x86_64-aros-pretend"></a>InstallerLG.x86_64-aros · Pretend
+
+Install, InstallerLG b69c34a. Both end alike with nothing installed.
+
 ### <a name="util-sys-installerng-novice"></a>InstallerNG · Novice
 
 This package has several install scripts and none is the main one: each of its 7 scripts runs on its own (the user, 2026-12-12): InstallerNG/examples/descent.installer, InstallerNG/examples/functionplugin.installer, InstallerNG/examples/iconpos.installer, InstallerNG/examples/math.installer, InstallerNG/examples/properties.installer, InstallerNG/examples/stringformat.installer, InstallerNG/examples/sysinfo.installer. The cell is PASS only when every one is PASS.
