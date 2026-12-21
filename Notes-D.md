@@ -4006,6 +4006,10 @@ dis8080/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 dis8080/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="dev-cross-dis8080_os4-pretend"></a>dis8080_OS4 · Pretend
+
+dis8080/Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-discus-update"></a>discus · Update
 
 Discus/Install_Discus, InstallerLG 94b9733. Both end alike with nothing installed.
