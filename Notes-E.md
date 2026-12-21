@@ -828,6 +828,10 @@ EasyRexx/Install/Install, InstallerLG 94b9733. Both end alike with nothing insta
 
 EdSpell/Install/EdSpell_Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="text-edit-edspellv1-0-pretend"></a>EdSpellV1.0 · Pretend
+
+EdSpell/Install/EdSpell_Install, InstallerLG 94b9733. Both end alike with nothing installed.
+
 ### <a name="edge-v1-704-update"></a>Edge v1.704 · Update
 
 Install-Edge, InstallerLG 94b9733. Both end alike with nothing installed.
