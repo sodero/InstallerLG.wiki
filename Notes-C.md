@@ -2492,6 +2492,10 @@ Patcher, InstallerLG d20775f. Both Installers stop at the same point and leave t
 
 Patcher, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the update script asks with (askdisk) for the CrossMAC: product disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. Before that, Commodore's (getversion) of a file on CrossMAC: brings up the system's request to insert that volume (cancelled by the driver); InstallerLG's does not. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-crypt-crypt-o-mat-update"></a>Crypt-O-Mat · Update
+
+Crypt-O-Mat/Install-Crypt-O-Mat_ENG, InstallerLG 91b22c0. Both end alike with nothing installed.
+
 ### <a name="dev-hwood-cubicide_hw100-novice"></a>CubicIDE_HW100 · Novice
 
 hw4cubic/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
