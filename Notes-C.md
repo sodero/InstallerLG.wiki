@@ -2640,6 +2640,10 @@ hw4cubic/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 hw4cubic/Install, InstallerLG ce697ad. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="dev-hwood-cubicide_hw91-update"></a>CubicIDE_HW91 · Update
+
+hw4cubic/Install, InstallerLG 91b22c0. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dopus-cutnpaste34-novice"></a>CutNPaste34 · Novice
 
 CutNPaste/Install Cut'n'Paste, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
