@@ -664,6 +664,10 @@ Install-DeluxePaintV, InstallerLG d20775f. Both end alike and leave the same res
 
 Install-DeluxePaintV, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for volume "DPaintV_Extras" in both runs.
 
+### <a name="deluxe-paint-v-v5-0-pretend"></a>Deluxe Paint V v5.0 · Pretend
+
+Install-DeluxePaintV, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for volume "DPaintV_Extras" in both runs.
+
 ### <a name="deluxe-paint-v-v5-2-update"></a>Deluxe Paint V v5.2 · Update
 
 Install-DeluxePaintV, InstallerLG 94b9733. Both end alike with nothing installed.
