@@ -2710,6 +2710,10 @@ socklink/socklink_install, InstallerLG d20775f. Both end alike with nothing inst
 
 socklink/socklink_install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:bin" in line 53.". The rig cancelled the request for volume "AmiTCP" in both runs.
 
+### <a name="comm-tcp-socklink100-explorative"></a>socklink100 · Explorative
+
+socklink/socklink_install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Too few arguments in line 78.". The rig cancelled the request for volume "AmiTCP" in Commodore's run.
+
 ### <a name="comm-tcp-socksproxy-novice"></a>socksproxy · Novice
 
 SOCKS Proxy/Install SOCKS Proxy, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
