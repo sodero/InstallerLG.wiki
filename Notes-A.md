@@ -1384,6 +1384,10 @@ ANSI-Draw/HD-Install, InstallerLG 43e727d. Both end alike with nothing installed
 
 ANSI-Draw/HD-Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-edit-ansi-draw_v097-explorative"></a>ANSI-Draw_v097 · Explorative
+
+ANSI-Draw/HD-Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-edit-ansi-draw_v097-update"></a>ANSI-Draw_v097 · Update
 
 ANSI-Draw/HD-Install, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
