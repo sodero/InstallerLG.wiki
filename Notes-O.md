@@ -116,6 +116,10 @@ ObjectView/InstallOV, InstallerLG 4f89436. Both end alike with nothing installed
 
 ObjectView/InstallOV, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-data-oboyworms-pretend"></a>OboyWorms · Pretend
+
+OboyWorms/OboyWorms.Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-obtainpens-update"></a>ObtainPens · Update
 
 ObtainPens/Install, InstallerLG 4f89436. Both end alike with nothing installed.
