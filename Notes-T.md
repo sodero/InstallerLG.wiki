@@ -40,6 +40,10 @@ Install_TAFileTagger, InstallerLG ce697ad. Both end alike with nothing installed
 
 Install_TAFileTagger, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "TAFileTagger" in line 101.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/bin (dir ----rwed); only in B Work:Explore New/Sub/bin/FileCfg2Txt (8456 bytes ----rwed); only in B Work:Explore New/Sub/bin/TAAreaExclude (28300 bytes ----rwed); only in B Work:Explore New/Sub/bin/TAFileTagger (194676 bytes ----rwed); only in B Work:Explore New/Sub/bin/TaggerCfgWrite.info (382 bytes ----rwed); only in B Work:Explore New/Sub/bin/UpdateExcl (11080 bytes ----rwed); only in B Work:Explore New/Sub/Bulletins (dir ----rwed); only in B Work:Explore New/Sub/Bulletins/Tagger.hlp (5181 bytes ----rwed); and 32 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-bbs-tafiletagger-update"></a>TAFileTagger · Update
+
+Install_TAFileTagger, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TAFileTagger" in line 101.". The rig cancelled the request for volume "BBS" in both runs.
+
 ### <a name="biz-dbase-tb4-0-expert"></a>TB4.0 · Expert
 
 TB4.0/Install-TB, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
