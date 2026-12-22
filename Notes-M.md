@@ -2484,6 +2484,10 @@ MediaPoint_Install, InstallerLG 4655a72. The only differences are icons for a (c
 
 MediaPoint_Install, InstallerLG 4f89436. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="mediapoint-v3-5-pretend"></a>MediaPoint v3.5 · Pretend
+
+MediaPoint_Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Ram:Temp" in line 131.".
+
 ### <a name="mediapoint-v3-5-1993-mediapoint-international-disk-1-of-6-hd-update"></a>MediaPoint v3.5 1993 MediaPoint International Disk 1 of 6 HD · Update
 
 MediaPoint_Install, InstallerLG 4f89436. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
