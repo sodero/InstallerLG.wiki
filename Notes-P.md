@@ -496,6 +496,10 @@ PManager_Install/Install, InstallerLG 4f89436. Both end alike with nothing insta
 
 PNG-BoxEL/Install_PNG-Box, InstallerLG 91b22c0. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Help.info" in line 28.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/Help (dir ----rwed); only in B Work:Explore New/Sub/Help.info (1233 bytes ----rwed); only in B Work:Explore New/Sub/Help/deutsch (dir ----rwed); only in B Work:Explore New/Sub/Help/deutsch.info (1233 bytes ----rwed); only in B Work:Explore New/Sub/Help/deutsch/Commercial_1 (10967 bytes ----rwed); only in B Work:Explore New/Sub/Help/deutsch/Discount (6160 bytes ----rwed); only in B Work:Explore New/Sub/Help/deutsch/Discount.info (883 bytes ----rwed); only in B Work:Explore New/Sub/Help/deutsch/PNG-Box.guide (18371 bytes ----rwed); and 25 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="gfx-conv-png-box-update"></a>PNG-Box · Update
+
+PNG-BoxEL/Install_PNG-Box, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-ppaint-pp71b_68020-novice"></a>PP71B_68020 · Novice
 
 PP71B_68020/Install, InstallerLG 994aa38. Both end alike with nothing installed.
