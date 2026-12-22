@@ -1694,6 +1694,10 @@ Commodore's Installer 44.10 refuses the script, "parameter outside of statement"
 
 PowerWB/PowerWB/install, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="util-wb-powerwb-update"></a>PowerWB · Update
+
+PowerWB/PowerWB/install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-powerweb-novice"></a>PowerWEB · Novice
 
 PowerWEB/Install_PowerWEB, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PowerWEB" in line 87.".
