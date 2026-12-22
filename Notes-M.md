@@ -512,6 +512,10 @@ MCC_Time/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed
 
 MCC_TipOfDay/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_tipofday-pretend"></a>MCC_TipOfDay · Pretend
+
+MCC_TipOfDay/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_transferan-update"></a>MCC_TransferAn · Update
 
 mcc_transferanim/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
