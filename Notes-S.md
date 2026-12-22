@@ -4544,6 +4544,10 @@ SViewII/Install_SViewII, InstallerLG a4205c5. The differences are the ones of th
 
 SViewII/SuperViewLibrary/SQ-Operators/Install_SQOp, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="gfx-misc-svii-6-pretend"></a>SvII-6 · Pretend
+
+SViewII/SuperViewLibrary/SQ-Operators/Install_SQOp, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-svii-ux-average"></a>SvII-UX · Average
 
 UXFormats/Install_UXFormats, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:UXFormats/svobjects (dir ----rwed); only in B pkg:UXFormats/svobjects/UtahRLE.svobject (24392 bytes ----rwed). Commodore's log ends with "DEST: String argument expected in line 47.". Cause: lines 42-50 copy to #svlibdir, which is never set (the script sets svlibdir, without the #); Commodore's Installer 44.10 stops there, InstallerLG takes it as empty and copies to the current drawer. Counted as PASS: the unset-variable rule (2026-12-12; the user, 2026-12-16) (issue #119).
