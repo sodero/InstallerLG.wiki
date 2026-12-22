@@ -3782,7 +3782,7 @@ markdown_dt/Install-markdown_dt, InstallerLG b69c34a. Both end alike with nothin
 
 ### <a name="util-dtype-markdown_dt-update"></a>markdown_dt · Update
 
-markdown_dt/Install-markdown_dt, InstallerLG 63f3e10. Both end alike with nothing installed.
+markdown_dt/Install-markdown_dt, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-dtype-markdown_dt-pretend"></a>markdown_dt · Pretend
 
