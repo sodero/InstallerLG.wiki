@@ -716,6 +716,10 @@ UFRaw-0.22/Install, InstallerLG 94b9733. Both end alike with nothing installed. 
 
 UFRaw-0.22/Install, InstallerLG a4205c5. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="ufraw-pretend"></a>ufraw · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="uget-novice"></a>uget · Novice
 
 uGet-1.8.2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
