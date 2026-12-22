@@ -428,6 +428,10 @@ CompanionUpd/Update_Companion, InstallerLG c4cd559. Both end alike with nothing 
 
 CompanionUpd/Update_Companion, InstallerLG 91b22c0. The script copies into System:Explore/data, which the rig does not have. Commodore's Installer 44.10 neither creates nor copies into them, with no error, and ends; InstallerLG creates them and installs there. Those drawers and what is in them are all that differ (only in B System:Explore/data (dir ----rwed); only in B System:Explore/data/gio (dir ----rwed); only in B System:Explore/data/gio/Mask.gio (1744 bytes ----rwed); only in B System:Explore/data/help (dir ----rwed); only in B System:Explore/data/help/fileformats.HTM (4102 bytes ----rwed); only in B System:Explore/data/help/fileformats_M.HTM (1094 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07, which holds when Commodore's says nothing too: AF-ArTKanoidSkin, 2026-12-14).
 
+### <a name="gfx-edit-pgs_compupd-update"></a>PGS_CompUpd · Update
+
+CompanionUpd/Update_Companion, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "Photogenics" in both runs.
+
 ### <a name="gfx-edit-pgs_comp-novice"></a>PGS_Comp · Novice
 
 Companion_Release/InstallMe, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmigaScreen.gio" in line 128.".
