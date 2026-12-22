@@ -3746,7 +3746,7 @@ SViewII/Install_SViewII, InstallerLG 94b9733. The Explorative seed answered a dr
 
 ### <a name="gfx-misc-svii-1-update"></a>SvII-1 · Update
 
-SViewII/Install_SViewII, InstallerLG c065813. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d).
+SViewII/Install_SViewII, InstallerLG c065813. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d). Cause, as at the other levels: ENV:mui/INSTALLERLG.2.prefs holds the MUI settings, in RAM, of the second InstallerLG the script starts with (run) for its libraries (here the nested Commodore Installer's default log, already on the tree the base install left, is the same on both sides). Counted as PASS: log files need not match (the user, 2026-12-12, 2026-12-14) (issue #119).
 
 ### <a name="gfx-misc-svii-ux-average"></a>SvII-UX · Average
 
