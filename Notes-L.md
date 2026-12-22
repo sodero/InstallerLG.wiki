@@ -766,7 +766,7 @@ LumiWeather/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-dtype-lumiwebp-update"></a>LumiWebP · Update
 
-LumiWebP/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+LumiWebP/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-arc-lumizip-novice"></a>LumiZip · Novice
 
