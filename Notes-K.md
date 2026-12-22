@@ -228,6 +228,10 @@ Kuang Eleven 3/Install Kuang Eleven, InstallerLG d108431. Both end alike with no
 
 Kuang Eleven 3/Install Kuang Eleven, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="comm-irc-kuangeleven3gm-update"></a>KuangEleven3Gm · Update
+
+Kuang Eleven 3/Install Kuang Eleven, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cdity-kcx25a_ok-novice"></a>kcx25a_ok · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Utilities/KCXPrinter.info (content 986 -> 982 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
