@@ -998,6 +998,10 @@ ReqTools/RexxReqTools/Install, InstallerLG 94b9733. Both end alike with nothing 
 
 ReqTools/RexxReqTools/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-libs-reqtoolsusr-pretend"></a>ReqToolsUsr · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="comm-fido-requestor-update"></a>Requestor · Update
 
 requestor/install/workbench_2.1+/install requestor, InstallerLG 4f89436. Both end alike with nothing installed.
