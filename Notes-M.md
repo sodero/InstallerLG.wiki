@@ -1984,6 +1984,10 @@ MathX_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing insta
 
 MathInstall/Install_Mathador, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-math-mathadorv1-1-pretend"></a>MathadorV1.1 · Pretend
+
+MathInstall/Install_Mathador, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-blank-matrixstorm-novice"></a>MatrixStorm · Novice
 
 MatrixStorm/Install-MatrixStorm, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
