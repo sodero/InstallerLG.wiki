@@ -1064,6 +1064,10 @@ vbcc_bin_powerup/Install, InstallerLG ce697ad. Both end alike with nothing insta
 
 vbcc_bin_powerup/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="vbcc_bin_powerup_09f-update"></a>vbcc_bin_powerup_09f · Update
+
+vbcc_bin_powerup/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="vbcc_bin_powerup_09g-novice"></a>vbcc_bin_powerup_09g · Novice
 
 vbcc_bin_powerup/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
