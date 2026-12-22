@@ -1096,6 +1096,10 @@ Install-MRBackup, InstallerLG d20775f. Both Installers stop at the same point an
 
 Install-MRBackup, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:MRBackup/.info (142 bytes ----rwed). Not counted, known differences (the user, 2026-12-08): System:MRBackup.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). Cause: line 144 copies (pattern "#?.info") from the root of the install disk, where the archive has a 142-byte file named just ".info". Commodore's Installer 43.3 copies it with a (pattern), though it skips such a file when it copies a drawer; InstallerLG never copies it. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
 
+### <a name="disk-bakup-mrbackup221dis-pretend"></a>MRBackup221Dis · Pretend
+
+Install-MRBackup, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cdity-mrq-novice"></a>MRQ · Novice
 
 MRQ/Install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 411: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
