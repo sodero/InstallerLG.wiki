@@ -164,6 +164,10 @@ MCC_BetterBalance/MCC-Install, InstallerLG 1cb8f13. Both end alike with nothing 
 
 MCC_BetterBalance/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_bwin-update"></a>MCC_BWin · Update
+
+MCC_BWin/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_calendarmos-novice"></a>MCC_CalendarMOS · Novice
 
 MCC_Calendar/Install, InstallerLG 75ed5d2. The script copies into System:Classes/MUI, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Calendar.mcc" in line 33.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Classes/MUI (dir ----rwed); only in B System:Classes/MUI/Calendar.mcc (49388 bytes ----rwed); only in B System:Classes/MUI/Calendar.mcp (31248 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
