@@ -1872,6 +1872,10 @@ MajorBank/Install_MajorBank, InstallerLG 4655a72. Commodore's Installer ran the 
 
 MajorBank/Install_MajorBank, InstallerLG 4f89436. Commodore's Installer ran the script with line 417: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Classes/Gadgets/string.gadget (content 4752 -> 20052 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="biz-misc-majorbank-pretend"></a>MajorBank · Pretend
+
+MajorBank/Install_MajorBank, InstallerLG 4f89436. Commodore's Installer ran the script with line 417: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-misc-majordome_20-average"></a>Majordome_20 · Average
 
 Majordome/Install/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Classes/Gadgets/.info; System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Classes/gadgets.info (2811 bytes ----rwed); only in A System:Classes/Gadgets/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
