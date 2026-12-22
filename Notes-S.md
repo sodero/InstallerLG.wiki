@@ -4736,6 +4736,10 @@ programy/SystemReset/InstallEng, InstallerLG 94b9733. The only differences are i
 
 programy/SystemReset/InstallEng, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-wb-systemreset-pretend"></a>SystemReset · Pretend
+
+programy/SystemReset/InstallEng, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-wb-systemsettings-update"></a>SystemSettings · Update
 
 SystemSettings/SystemSettings.install, InstallerLG c065813. Both end alike with nothing installed.
