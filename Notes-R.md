@@ -1750,6 +1750,10 @@ RunArgs/Install, InstallerLG 94b9733. The differences are the ones of the Averag
 
 RunArgs/Install, InstallerLG 4f89436. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Libs/wbstart.library (1760 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-wb-runargs-pretend"></a>runargs · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="runicon-update"></a>runicon · Update
 
 RunIcon/Install, InstallerLG 4f89436. Both end alike with nothing installed.
