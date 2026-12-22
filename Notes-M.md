@@ -2884,6 +2884,10 @@ MiamiItaliano_Install/Install_Italiano, InstallerLG 4655a72. Both end alike with
 
 MiamiItaliano_Install/Install_Italiano, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-tcp-miami32b-ita-pretend"></a>Miami32b-ita · Pretend
+
+MiamiItaliano_Install/Install_Italiano, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-tcp-miami32b-ned-novice"></a>Miami32b-ned · Novice
 
 MiamiNederlands_Install/Install_Nederlands, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
