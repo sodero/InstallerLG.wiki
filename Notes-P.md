@@ -2966,6 +2966,10 @@ Parent/Install, InstallerLG ce697ad. Both end alike with nothing installed. Comm
 
 Parent/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "parent.module" in line 149.". The rig cancelled the request for volume "DOpus5" in both runs.
 
+### <a name="util-dopus-parent-pretend"></a>parent · Pretend
+
+Parent/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "DOpus5" in both runs.
+
 ### <a name="util-libs-parserutils-update"></a>parserutils · Update
 
 parserutils/Install-OS4, InstallerLG 4f89436. Both end alike with nothing installed.
