@@ -1046,6 +1046,10 @@ raystorm_2.22/Patch, InstallerLG 94b9733. Both end alike with nothing installed.
 
 raystorm_2.22/Patch, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "t:raystorm.library" in line 117.".
 
+### <a name="gfx-3d-raystorm_ppc-update"></a>raystorm_ppc · Update
+
+Install_RayStorm, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-rc-ftpd-update"></a>rc-ftpd · Update
 
 RCFTPd/Install, InstallerLG 4f89436. Both end alike with nothing installed.
