@@ -1580,6 +1580,10 @@ LUnZip/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Lzd/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-arc-lzd-1-2-i386-aros-pretend"></a>lzd-1.2.i386-aros · Pretend
+
+Lzd/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-pack-lzip-1-22-i386-aros-update"></a>lzip-1.22.i386-aros · Update
 
 LZip/Install, InstallerLG 4f89436. Both end alike with nothing installed.
