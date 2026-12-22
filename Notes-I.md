@@ -1734,6 +1734,10 @@ Istar/Install_Istar, InstallerLG 1cb8f13. Commodore's log ends with "CONFIRM: In
 
 Istar/Install_Istar, InstallerLG 4f89436. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 52.": line 52 has (confirm expert), and expert is a variable the script never sets. Commodore's Installer 44.10 stops there; InstallerLG takes it as empty and installs (only in B System:Libs/iff.library (3160 bytes ----rwed); changed System:S/user-startup (content 896 -> 975 bytes); only in B Work:Istar/_svl.html (194 bytes ----rwed); only in B Work:Istar/Docs (dir ----rwed); only in B Work:Istar/Docs.info (2811 bytes ----rwed); only in B Work:Istar/Docs/bugs.html (27571 bytes ----rwed); only in B Work:Istar/Docs/driving.html (31052 bytes ----rwed); only in B Work:Istar/Docs/dyndocs.html (7180 bytes ----rwed); only in B Work:Istar/Docs/history.html (48927 bytes ----rwed); only in B Work:Istar/Docs/index.html (5519 bytes ----rwed); and 76 more). PASS under the unset-variable rule (the user, 2026-12-08, 12 and 13; issue #111).
 
+### <a name="dev-misc-istar-pretend"></a>Istar · Pretend
+
+Istar/Install_Istar, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 52.".
+
 ### <a name="util-misc-ital25a-update"></a>Ital25a · Update
 
 Ital25a/Arexx/Alessandro_Ponzio/Install-Guide2Ital, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":libs/" in line 155.".
