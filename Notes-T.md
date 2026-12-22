@@ -1246,6 +1246,10 @@ ToolTypeEditor/Install, InstallerLG a4205c5. Both end alike with nothing install
 
 ToolsMenu_FR/Install_Catalog, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-cdity-toolsmenu_fr-pretend"></a>ToolsMenu_FR · Pretend
+
+ToolsMenu_FR/Install_Catalog, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-ambos-topgun-novice"></a>TopGun · Novice
 
 TopGun_Install/Install_TopGun, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Externe/TopGun" in line 39.".
