@@ -270,6 +270,10 @@ RalePitz/Install-HD, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ramsnap/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-wb-randomstartup-update"></a>RandomStartup · Update
+
+randomstartup/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-dtp-rashumon3demo-novice"></a>Rashumon3Demo · Novice
 
 Install_HD, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rashumon_Installer:Rashumon_Drawer" in line 47.".
