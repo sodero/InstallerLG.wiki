@@ -354,6 +354,10 @@ install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's
 
 install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="real-3d-v3-11-update"></a>Real 3D v3.11 · Update
+
+install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-bbs-reccoon-eval-novice"></a>Reccoon-Eval · Novice
 
 Install, InstallerLG 0092bb1. Both end alike and leave the same results.
