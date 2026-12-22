@@ -1850,6 +1850,10 @@ FileCheck/Install-FileCheck, InstallerLG 1cb8f13. Both end alike with nothing in
 
 FileCheck/Install-FileCheck, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "mbeigene" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-bbs-idpfc400-pretend"></a>idpfc400 · Pretend
+
+FileCheck/Install-FileCheck, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "mbeigene" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dtype-iffdt402-update"></a>iffDT402 · Update
 
 iffDT402/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Can't open file "ENV:Datatypes/iff.prefs" in line 309.".
