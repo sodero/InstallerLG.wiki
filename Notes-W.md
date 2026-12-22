@@ -408,6 +408,10 @@ Install, InstallerLG ad8c211. Both end alike with nothing installed. The rig can
 
 WindowToFront/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-cdity-wintofront19-update"></a>WinToFront19 · Update
+
+WindowToFront/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff984-windowdaemon-novice"></a>WindowDaemon-ff984 · Novice
 
 WindowDaemon/Install, InstallerLG 43e727d. Both end alike and leave the same results.
