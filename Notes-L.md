@@ -504,6 +504,10 @@ Lotto-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Loves/Install-Loves, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the script repeats its drawer and icon questions (until) an (askbool) asking "Is this OK?", with no default, says yes. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 44.10 shows "Working on installation...", InstallerLG still its welcome page, where Proceed no longer reacts, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="comm-tcp-lpritacat-update"></a>LprItaCat · Update
+
+LprItaCat/Install_LprItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-play-lumiamp-novice"></a>LumiAMP · Novice
 
 LumiAMP/Install, InstallerLG 1770b9a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
