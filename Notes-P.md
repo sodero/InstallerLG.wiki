@@ -4574,6 +4574,10 @@ ProgArgs/Install, InstallerLG ce697ad. The only differences are icons for a (cop
 
 InstallProgED/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-edit-proged24-pretend"></a>proged24 · Pretend
+
+InstallProgED/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-propoint224-novice"></a>propoint224 · Novice
 
 ProPoint/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.".
