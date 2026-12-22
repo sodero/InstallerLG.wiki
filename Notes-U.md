@@ -904,6 +904,10 @@ unipad/Install, InstallerLG 94b9733. Both end alike with nothing installed. The 
 
 unipad/Install, InstallerLG a4205c5. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="driver-input-unipad-pretend"></a>unipad · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="game-gag-univ_ag-novice"></a>univ_ag · Novice
 
 Univ_of_Agr_Install/Univ_of_Agr_Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
