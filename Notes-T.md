@@ -2562,6 +2562,10 @@ VirusWorkshop/Install VirusWorkshop, InstallerLG ad8c211. Both end alike with no
 
 TRX2X/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="misc-emu-trx2x-i386-aros-pretend"></a>trx2x.i386-aros · Pretend
+
+TRX2X/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="text-font-ts25a-novice"></a>ts25a · Novice
 
 2.5aUpdate/Install-TypeSmith2.5a, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
