@@ -132,6 +132,10 @@ Install.scsi, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Install.scsi, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="scsi-tool-disk-v2-4-pretend"></a>SCSI Tool Disk v2.4 · Pretend
+
+Install.scsi, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:amicdfs2" in line 410.".
+
 ### <a name="util-moni-scsibenchitacat-update"></a>SCSIBenchItaCat · Update
 
 SCSIBenchItaCat/Install_SCSIBenchItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
