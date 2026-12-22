@@ -4644,6 +4644,10 @@ SwazInfo/Install, InstallerLG 94b9733. The script copies into ENV:matrix, a draw
 
 SwazInfo/Install, InstallerLG 2fc85c2. The script copies into ENV:matrix, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "SwazInfoApp.info" in line 197.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Prefs/Env-Archive/matrix (dir ----rwed); only in B System:Prefs/Env-Archive/matrix/swazinfo (dir ----rwed); only in B System:Prefs/Env-Archive/matrix/swazinfo/SwazInfoApp.info (3613 bytes ----rwed); only in B System:Prefs/Env-Archive/matrix/swazinfo/SwazInfoX.info (3613 bytes ----rwed); only in B System:Prefs/Env-Archive/matrix/swazinfo/SwazInfoY.info (3613 bytes ----rwed); only in B ENV:matrix (dir ----rwed); only in B ENV:matrix/swazinfo (dir ----rwed); only in B ENV:matrix/swazinfo/SwazInfoApp.info (3613 bytes ----rwed); only in B ENV:matrix/swazinfo/SwazInfoX.info (3613 bytes ----rwed); only in B ENV:matrix/swazinfo/SwazInfoY.info (3613 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-wb-swazinfo18b-pretend"></a>SwazInfo18b · Pretend
+
+SwazInfo/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="text-misc-swedish-novice"></a>Swedish · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
