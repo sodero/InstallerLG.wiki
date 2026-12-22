@@ -2094,6 +2094,10 @@ Install TurboText 2.0, InstallerLG d20775f. Both end alike with nothing installe
 
 Install TurboText 2.0, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TurboText:Support" in line 1020.". The rig cancelled the request for volume "TurboText" in both runs.
 
+### <a name="text-edit-ttxdemo-update"></a>ttxdemo · Update
+
+Install TurboText 2.0, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="tucanstudio-amiga-os3-0-11-2-update"></a>tucanstudio-amiga.OS3.0.11.2 · Update
 
 tucanstudio/Install, InstallerLG a4205c5. Both end alike with nothing installed.
