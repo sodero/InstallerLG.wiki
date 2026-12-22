@@ -2668,6 +2668,10 @@ SkinPatch/Install, InstallerLG e9b6b94. Both end alike with nothing installed. C
 
 SkinPatch/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="skinpatch-os3-1-1-pretend"></a>SkinPatch.OS3.1.1 · Pretend
+
+SkinPatch/Install, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="skinpatch-os3-1-3-update"></a>SkinPatch.OS3.1.3 · Update
 
 SkinPatch/Install, InstallerLG c065813. Both end alike with nothing installed.
