@@ -276,6 +276,10 @@ webchat/GBInstall, InstallerLG 65fa058. Both finish (rc 0) but leave different r
 
 webchat/GBInstall, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-rexx-webchat-update"></a>WebChat · Update
+
+webchat/GBInstall, InstallerLG a5d8f6b. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "COPYFILES: Couldn't copy file "chat.html" in line 94." there too, and that cell is PASS by the user's decision (see its note): changed System:S/user-startup (content 896 -> 946 bytes); only in B Work:Mysitebackupdir (dir ----rwed); only in B Work:Mysitebackupdir/chat.html (0 bytes ----rwed). Set aside from that cell: Work:.info only in A there, a file named .info that the Update base install left on both sides here (the .info rule, the user, 2026-12-14). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="comm-tcp-webftp_demo-novice"></a>WebFTP_DEMO · Novice
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INet:WebFTP_DEMO" in line 51.".
