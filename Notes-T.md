@@ -368,6 +368,10 @@ mEGA-DLC/INSTALL, InstallerLG 94b9733. Commodore's Installer ran the script with
 
 mEGA-DLC/INSTALL, InstallerLG a4205c5. Commodore's Installer ran the script with line 19: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-bbs-trsi-mdl-pretend"></a>TRSI-MDL · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-rexx-trx-tools-expert"></a>TRX-Tools · Expert
 
 TritonRexx-Tools/Install, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/FlushTRX (2124 bytes ----rwed); only in B System:C/HandleCX (864 bytes ----rwed); only in B System:S/Break.rexx (3856 bytes ----rwed); only in B System:S/ChangeSTARTPRI.rexx (11083 bytes ----rwed); only in B System:S/Exchange.rexx (17192 bytes ----rwed); only in B System:S/PGP2GUI.rexx (24860 bytes ----rwed). Cause: line 111 is a (copyfiles) with (confirm) and an empty (prompt) but no (help); at Expert Commodore's Installer 44.10 stops there with "COPYFILES: No help text specified". InstallerLG asks, installs the ARexx scripts and goes on to copy HandleCX and FlushTRX to C:. Counted as PASS (the user's decision on issue #170, 2026-12-20, as #128).
