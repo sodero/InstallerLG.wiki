@@ -1264,7 +1264,7 @@ Install, InstallerLG 91b22c0. The only differences are icons for a (copyfiles) d
 
 ### <a name="driver-video-picasso96-update"></a>Picasso96 · Update
 
-Picasso96Install/InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
+Picasso96Install/InstallPicasso96, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="driver-video-picasso96-pretend"></a>Picasso96 · Pretend
 
