@@ -2262,6 +2262,10 @@ THOR_2.6/InstallThor, InstallerLG ad8c211. Both end alike with nothing installed
 
 Thor2mbox/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-thor-thor2mbox-pretend"></a>thor2mbox · Pretend
+
+Thor2mbox/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="util-time-timeit-i386-aros-update"></a>timeit.i386-aros · Update
 
 TimeIt/Install, InstallerLG a4205c5. Both end alike with nothing installed.
