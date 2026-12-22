@@ -2776,6 +2776,10 @@ Script contains a bug that makes MorphOS crash when using the CBM installer (44.
 
 MetalWEB4.0/Install_MetalWEB, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-www-metalweb401-pretend"></a>MetalWEB401 · Pretend
+
+MetalWEB4.0/Install_MetalWEB, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MetalWEB.4.0" in line 260.".
+
 ### <a name="comm-tcp-miami32b-cze-novice"></a>Miami32b-cze · Novice
 
 MiamiCzech_Install/Install_Czech, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
