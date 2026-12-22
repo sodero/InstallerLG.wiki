@@ -5972,6 +5972,10 @@ streamer/install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 Install, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="util-libs-streplay_lib-pretend"></a>streplay_lib · Pretend
+
+Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="text-misc-supermanppc-update"></a>supermanppc · Update
 
 SuperMAN.install, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ENV:TMACDIR" in line 253.".
