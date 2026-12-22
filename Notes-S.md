@@ -2218,6 +2218,10 @@ Sound isn't supported.
 
 SmartInfo/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SmartInfo" in line 34.".
 
+### <a name="disk-misc-smartinfo-update"></a>SmartInfo · Update
+
+SmartInfo/Install, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SmartInfo" in line 34.".
+
 ### <a name="text-edit-smartindent-novice"></a>Smartindent · Novice
 
 Smartindent/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
