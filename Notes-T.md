@@ -704,6 +704,10 @@ TaskForce/Install_TaskForce, InstallerLG a4205c5. Both end alike with nothing in
 
 TaskForce/Install_TaskForce, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-tcp-taskisms-pretend"></a>TaskiSMS · Pretend
+
+TaskiSMS_Install/Install_TaskiSMS, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-telexpress2xs-novice"></a>TelExpress2xs · Novice
 
 Install_TelExpress, InstallerLG de3896e. Commodore's Installer ran the script with line 29: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
