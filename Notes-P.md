@@ -4510,6 +4510,10 @@ ProPoint/Install, InstallerLG 4f89436. Both end alike with nothing installed. Co
 
 ProTris/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-wb-protris-pretend"></a>protris · Pretend
+
+ProTris/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-print-prt42_50-update"></a>prt42_50 · Update
 
 V42Printer/V42PrinterInstall, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
