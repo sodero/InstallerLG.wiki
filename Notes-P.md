@@ -1402,6 +1402,10 @@ InstalacjaHD, InstallerLG 4f89436. Both end alike with nothing installed.
 
 InstallPP2, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-wb-pixload-4-3a-update"></a>Pixload-4.3a · Update
+
+Pixload-4.3/Sound-DT-41/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-sci-pl_2_51-average"></a>Pl_2_51 · Average
 
 Install-Planetarium, InstallerLG ddd9643. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
