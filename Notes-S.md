@@ -2282,6 +2282,10 @@ smarty2.2/install/English.install, InstallerLG 94b9733. Both finish (rc 0) but l
 
 smarty2.2/install/English.install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="text-bfont-smilefonts-update"></a>SmileFonts · Update
+
+SmileFonts/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="game-race-snapshotf1gp-average"></a>SnapshotF1GP · Average
 
 SnapshotF1GP/Install_SnapshotF1GP, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
