@@ -88,6 +88,10 @@ VMM/InstallVMM/Install, InstallerLG ce697ad. The only differences are icons for 
 
 VMM/InstallVMM/Install, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "VMM_lib.fd" in line 652.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Explore/VMM_lib.lib (704 bytes ----rwed); only in B System:Explore/VMMStat (7856 bytes ----rwed); only in B System:Explore/VMMStat.info (1002 bytes ----rwed); only in B System:Explore/VMMUsage (12396 bytes ----rwed); only in B System:Explore/VMMUsage.info (1002 bytes ----rwed); only in B System:Explore/VMMUsageCLI (7416 bytes ----rwed); only in B System:Explore/VMMUsageCLI.info (1002 bytes ----rwed); only in B System:S/hide.vmm (56 bytes ----rwed); only in B System:S/show.vmm (56 bytes ----rwed); only in B System:S/stat_off.vmm (76 bytes ----rwed); and 5 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-misc-vmm_v3_3a-update"></a>VMM_V3_3a · Update
+
+VMM/InstallVMM/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-misc-vs122-novice"></a>VS122 · Novice
 
 Install, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 70.".
