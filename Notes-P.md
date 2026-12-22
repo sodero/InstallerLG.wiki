@@ -1898,6 +1898,10 @@ Plugged/Install_Plugged, InstallerLG 91b22c0. The only differences are icons for
 
 Plugged/Install_Plugged, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Plugged.guide" in line 53.". The rig cancelled the request for volume "AMIGAGUIDE" in both runs.
 
+### <a name="disk-cdrom-plugged-pretend"></a>Plugged · Pretend
+
+Plugged/Install_Plugged, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-plumage-update"></a>Plumage · Update
 
 Plumage/Install, InstallerLG 4f89436. Both end alike with nothing installed.
