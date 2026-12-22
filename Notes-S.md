@@ -1468,6 +1468,10 @@ Safe18.0/InstallSafe, InstallerLG 94b9733. The differences are the ones of the E
 
 Safe18.0/InstallSafe, InstallerLG 4f89436. The differences are the ones of the Expert cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:S/user-startup (content 935 -> 926 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-virus-safe-pretend"></a>Safe · Pretend
+
+Safe18.0/InstallSafe, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-time-samclock_2-0-novice"></a>SamClock_2.0 · Novice
 
 SamClock2.0/Install_SamClock, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:fonts.info (2811 bytes ----rwed); only in B System:Fonts/samfont1 (dir ----rwed); only in B System:Fonts/Samfont1.font (264 bytes ----rwed); only in B System:Fonts/Samfont1.font.info (4158 bytes ----rwed); only in B System:Fonts/samfont1.info (1892 bytes ----rwed); only in B System:Fonts/samfont1/44 (14292 bytes ----rwed); only in B System:Fonts/samfont1/44.info (5814 bytes ----rwed); only in B System:Fonts/samfont2 (dir ----rwed); only in B System:Fonts/Samfont2.font (264 bytes ----rwed); only in B System:Fonts/Samfont2.font.info (4158 bytes ----rwed); and 15 more. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 22.". Cause: line 10's (askdir) has (default "") and (disk), so at Novice the target is "", and line 18's (tackon target "SamClock") makes it "SamClock", a drawer in the package's own drawer, which doesn't exist. Commodore's Installer 44.10 does not create it and stops at line 22, the first (copyfiles) into it, with that misleading message (as SavePage and mads1_5 on 43.3, set PASS by the user 2026-12-12); InstallerLG creates it and goes on. Everything only in B, the fonts in sys:fonts and their icons (lines 60-122), comes after line 22. Counted as PASS: InstallerLG creates a drawer that Commodore's Installer won't (the user's decision of 2026-12-07; set by the user 2026-12-14).
