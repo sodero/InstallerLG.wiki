@@ -1570,6 +1570,10 @@ DWFfont_Install, InstallerLG 94b9733. Both end alike with nothing installed. Com
 
 DWFfont_Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Fonts" in line 6.".
 
+### <a name="text-bfont-tupelo_fonts-pretend"></a>Tupelo_Fonts · Pretend
+
+DWFfont_Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Fonts" in line 6.".
+
 ### <a name="turbocalc-v3-5-1995-scatztruhe-update"></a>TurboCalc v3.5 (1995)(Scatztruhe) · Update
 
 TurboCalc installieren, InstallerLG a4205c5. Both end alike with nothing installed.
