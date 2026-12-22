@@ -436,6 +436,10 @@ Install_MEDUtils, InstallerLG ddd9643. The only differences are icons for a (cop
 
 Install_MEDUtils, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-midi-midimaestro-update"></a>MIDIMaestro · Update
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mail-mimehandlerii-novice"></a>MIMEhandlerII · Novice
 
 MIMEhandlerII/MIMEhandlerII.install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "YAM" in Commodore's run.
