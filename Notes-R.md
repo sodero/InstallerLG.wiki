@@ -1226,6 +1226,10 @@ rndpic/Module-Install, InstallerLG 94b9733. Both end alike with nothing installe
 
 rndpic/Module-Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:Help/" in line 70.". The rig cancelled the request for volume "DOpus5" in both runs.
 
+### <a name="util-dopus-rndpic1-3-pretend"></a>RndPic1.3 · Pretend
+
+rndpic/Module-Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-roadshowitacat-update"></a>RoadShowItaCat · Update
 
 RoadShowItaCat/Install_RoadShowItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
