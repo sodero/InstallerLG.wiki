@@ -1052,6 +1052,10 @@ Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MPRender.020.inf" in line 468.".
 
+### <a name="gfx-edit-mpmorph4xs-pretend"></a>MPMorph4xs · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MPRender.020.inf" in line 468.".
+
 ### <a name="comm-misc-mpackmui-update"></a>MPackMUI · Update
 
 MPackMUI/Install, InstallerLG 4f89436. Both end alike with nothing installed.
