@@ -138,6 +138,10 @@ RGFX-DT35/Install, InstallerLG 94b9733. The only differences are icons for a (co
 
 RGFX-DT35/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-rgfx-dt-update"></a>RGFX-DT · Update
+
+RGFX-DT/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-ripgraf-update"></a>RIPGRAF · Update
 
 RIPgraf.install, InstallerLG 4f89436. Both end alike with nothing installed.
