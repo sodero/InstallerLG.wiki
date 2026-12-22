@@ -492,6 +492,10 @@ tango/Install_Tango, InstallerLG 94b9733. Both end alike with nothing installed.
 
 tango/Install_Tango, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Samba:Tango" in line 8.". The rig cancelled the request for volume "samba" and volume "Samba" in Commodore's run; for volume "Samba" in InstallerLG's run.
 
+### <a name="driver-input-tankmouse-update"></a>TankMouse · Update
+
+TankMouse/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="tapeworm-fs-v1-0-novice"></a>TapeWorm-FS v1.0 · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 27.".
