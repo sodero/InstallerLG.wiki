@@ -204,6 +204,10 @@ TGuestbook/Install, InstallerLG 94b9733. The script copies into Work:Explore New
 
 TGuestbook/Install, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "guestbook" in line 70.". The rig cancelled the request for volume "Apache" in both runs.
 
+### <a name="comm-tcp-tguestbook-pretend"></a>TGuestbook · Pretend
+
+TGuestbook/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-wb-the2-update"></a>THE2 · Update
 
 T.H.E%2e/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
