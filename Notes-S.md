@@ -2064,6 +2064,10 @@ Sensei/Install, InstallerLG 94b9733. The only differences are icons for a (copyf
 
 Sensei/Install, InstallerLG c065813. The only differences are drawer icons InstallerLG gives (only in B System:Storage/Sensors.info (2811 bytes ----rwed)). The Update base install, Commodore's first run, named each as its (copyfiles) destination was written, a file named .info (System:Storage/Sensors/.info), which both runs keep alike; InstallerLG gives the drawer itself its icon as well. Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="driver-other-sensei-pretend"></a>Sensei · Pretend
+
+Sensei/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="misc-sci-seqgen-update"></a>SeqGen · Update
 
 SeqGen_Dist/Install-SeqGen, InstallerLG c065813. Both end alike with nothing installed.
