@@ -712,6 +712,10 @@ mio-handler-1.0/Install, InstallerLG 1cb8f13. The only differences are icons for
 
 mio-handler-1.0/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-miohandler-pretend"></a>MIOHandler · Pretend
+
+mio-handler-1.0/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mail-ml-support-novice"></a>ML-Support · Novice
 
 ML-Support/ML-Support.install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: (while (= #H_module 0) (set #H_Module (askoptions ... (default 0)))) repeats while the answer is 0, and Novice takes the default 0 every time (Commodore's shows "Working on installation...", InstallerLG its welcome page). Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
