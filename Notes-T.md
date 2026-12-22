@@ -744,6 +744,10 @@ Textra116/Textra Installer, InstallerLG ce697ad. The only differences are icons 
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
 
+### <a name="text-edit-textra16-update"></a>Textra16 · Update
+
+Textra116/Textra Installer, InstallerLG a4205c5. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
+
 ### <a name="comm-thor-thorger2_4-novice"></a>ThorGer2_4 · Novice
 
 THORdeutsch/InstallLocales, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
