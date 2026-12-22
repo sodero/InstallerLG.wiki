@@ -1070,6 +1070,10 @@ TrainerMaker/Install, InstallerLG a4205c5. Both end alike with nothing installed
 
 TranslatorPrefsItaCat/Install_TranslatorPrefsItaCat, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="trapfax-v1-1-update"></a>TrapFAX v1.1 · Update
+
+Install_TrapFax, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-fido-traplistprefs-novice"></a>TrapListPrefs · Novice
 
 TrapListPrefs/Install_TrapListPrefs, InstallerLG 65fa058. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
