@@ -2082,6 +2082,10 @@ TeleTermExtras/Install xemrip, InstallerLG 94b9733. The Explorative seed answere
 
 TeleTermExtras/Install xemrip, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-term-teleterm11xtra-pretend"></a>teleterm11xtra · Pretend
+
+TeleTermExtras/Install xemrip, InstallerLG 033fa42. Both end alike with nothing installed.
+
 ### <a name="comm-term-teleterm22-explorative"></a>teleterm22 · Explorative
 
 TeleTerm/Install-TeleTerm, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "TeleTerm" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/xemamiga.library (3836 bytes ----rwed); only in B System:Libs/xprzmodem.library (26108 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/TeleTerm (269008 bytes ----rwed); only in B Work:Explore New/Sub/TeleTerm.info (2326 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
