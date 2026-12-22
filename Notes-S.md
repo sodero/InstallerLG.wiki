@@ -940,6 +940,10 @@ STFax/Install, InstallerLG ce697ad. The only differences are icons for a (copyfi
 
 STFax/Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-misc-stfax4demo-update"></a>STFax4Demo · Update
+
+STFax/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-misc-stfax4-novice"></a>STFax4 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/STFax.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
