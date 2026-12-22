@@ -3810,6 +3810,10 @@ mereset/Install, InstallerLG ddd9643. Commodore's Installer ran the script with 
 
 mereset/Install, InstallerLG 4655a72. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-cdity-mereset-update"></a>mereset · Update
+
+mereset/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="comm-misc-messplus-novice"></a>messplus · Novice
 
 messplus/InstallMESS+, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
