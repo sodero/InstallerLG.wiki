@@ -64,6 +64,10 @@ scsi-install, InstallerLG c065813. Both end alike with nothing installed. The ri
 
 scsi-install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="scsi-tool-disk-v1-3-1996-04-phase-5-de-pretend"></a>SCSI Tool Disk v1.3 (1996-04)(Phase 5)(DE) · Pretend
+
+scsi-install, InstallerLG c065813. Both end alike with nothing installed. The rig cancelled the request for volume "INSTSCSI" in both runs.
+
 ### <a name="scsi-tool-disk-v2-2b-1997-01-10-phase-5-de-de-en-novice"></a>SCSI Tool Disk v2.2b (1997-01-10)(Phase 5)(DE)(de-en) · Novice
 
 Install.scsi, InstallerLG 63f3e10. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:SCSI-Tools/AmiCDFS2/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:SCSI-Tools/AmiCDFS2/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
