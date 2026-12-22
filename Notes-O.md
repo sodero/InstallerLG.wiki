@@ -80,6 +80,10 @@ ObjectArchive/Install-ObjectArchive, InstallerLG 91b22c0. The only differences a
 
 ObjectArchive/Install-ObjectArchive, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-objectview210-update"></a>ObjectView210 · Update
+
+ObjectView/InstallOV, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="octamed-soundstudio-v1-00-novice"></a>OctaMED SoundStudio v1.00 · Novice
 
 Not judged: the run of 2026-12-13 17:1x started A and B from different systems (the rig's test copy of AmigaOS 3.9 was being changed); its FAIL is withdrawn and the row is queued for a rerun.
