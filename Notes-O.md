@@ -568,6 +568,10 @@ Install, InstallerLG ceb2c29. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="driver-other-openpci68k-pretend"></a>openpci68k · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-boot-ops-boot-update"></a>ops-boot · Update
 
 boops!_v1.0/BOops!_Install, InstallerLG 4f89436. Both end alike with nothing installed.
