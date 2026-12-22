@@ -1586,6 +1586,10 @@ PowerPlayer/Install-PowerPlayer, InstallerLG 91b22c0. The script copies into Wor
 
 PowerPlayer/Install-PowerPlayer, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gfx-misc-powercrawler-update"></a>PowerCrawler · Update
+
+PowerCrawler/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-hyper-powerguide-upd-novice"></a>PowerGuide-Upd · Novice
 
 PowerGuide/AMINET15, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PowerGuide" in line 27.". The rig cancelled the request for volume "AMINET15" in both runs.
