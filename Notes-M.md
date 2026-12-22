@@ -3128,6 +3128,10 @@ MiamiSSL_Install/Install_MiamiSSL, InstallerLG 4f89436. Both end alike with noth
 
 MicroBase_de/Install-MicroBase, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="biz-dbase-microbase504de-pretend"></a>MicroBase504de · Pretend
+
+MicroBase_de/Install-MicroBase, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-microbase504en-update"></a>MicroBase504en · Update
 
 MicroBase_en/Install-MicroBase, InstallerLG 4f89436. Both end alike with nothing installed.
