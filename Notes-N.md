@@ -1173,3 +1173,7 @@ amigaos3/nzbGet/Install, InstallerLG 4f89436. Both end alike with nothing instal
 ### <a name="comm-news-nzbget-morphos-update"></a>nzbGet-morphos · Update
 
 morphos/nzbGet/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
+### <a name="comm-news-nzbget-morphos-pretend"></a>nzbGet-morphos · Pretend
+
+morphos/nzbGet/Install, InstallerLG 4f89436. Both end alike with nothing installed.
