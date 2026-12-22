@@ -216,6 +216,10 @@ opusftp/Install_OpusFTP, InstallerLG ce697ad. Both end alike with nothing instal
 
 opusftp/Install_OpusFTP, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-opusftp-update"></a>OpusFTP · Update
+
+opusftp/Install_OpusFTP, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dopus-opusmpega_star-novice"></a>OpusMPEGA_Star · Novice
 
 opusmpega.startrek/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.StarTrek" in line 105.".
