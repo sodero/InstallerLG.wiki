@@ -1036,6 +1036,10 @@ libffi/Install-OS4, InstallerLG d108431. Both end alike with nothing installed. 
 
 libffi/Install-OS4, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.". The rig cancelled the request for volume "SObjs" in both runs.
 
+### <a name="dev-lib-libffi_os4-update"></a>libffi_os4 · Update
+
+libffi/Install-OS4, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.". The rig cancelled the request for volume "SObjs" in both runs.
+
 ### <a name="dev-lib-libiconv_so-novice"></a>libiconv_so · Novice
 
 libiconv-1.13.1/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 16.".
