@@ -660,6 +660,10 @@ NetInput/Install, InstallerLG 236e30a. Both end alike with nothing installed. Co
 
 NetInput/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "netinputd" in line 109.". The rig cancelled the request for volume "AmiTCP" in both runs.
 
+### <a name="comm-tcp-netinput37-3-pretend"></a>netinput37.3 · Pretend
+
+NetInput/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "AmiTCP" in both runs.
+
 ### <a name="comm-www-netsurf-novice"></a>netsurf · Novice
 
 NetSurf/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
