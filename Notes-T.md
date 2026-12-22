@@ -1494,6 +1494,10 @@ UpdateTwist2, InstallerLG a4205c5. Both end alike with nothing installed. The ri
 
 Type1Engine/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="typesmith-v1-0-update"></a>TypeSmith v1.0 · Update
+
+Install-TypeSmith, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="typesmith-v2-5-novice"></a>TypeSmith v2.5 · Novice
 
 Install-TypeSmith, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after making its drawer, the script asks with (askdisk) for its disk under another name than the one the rig's copy of the disk carries, so neither Installer finds it; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
