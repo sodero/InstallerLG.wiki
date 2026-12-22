@@ -758,6 +758,10 @@ Reminder/Install-Reminder, InstallerLG ce697ad. The differences are the ones of 
 
 RemusItaCat/Install_RemusItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-os-remusitacat-pretend"></a>RemusItaCat · Pretend
+
+RemusItaCat/Install_RemusItaCat, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="text-misc-remusitacat-update"></a>RemusItaCat · Update
 
 RemusItaCat/Install_RemusItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
