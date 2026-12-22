@@ -958,6 +958,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
 
+### <a name="personal-paint-v6-4-1995-cloanto-update"></a>Personal Paint v6.4 (1995)(Cloanto) · Update
+
+PP_Locale/InstallPPaint, InstallerLG 4f89436. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
+
 ### <a name="personal-paint-v6-4-1995-cloanto-m3-novice"></a>Personal Paint v6.4 (1995)(Cloanto)(M3) · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
