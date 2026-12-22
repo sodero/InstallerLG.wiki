@@ -512,6 +512,10 @@ PNG-BoxEL/Install_PNG-Box, InstallerLG 4f89436. Both end alike with nothing inst
 
 PNG_dt/Install-PNG, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-3d-povam040-update"></a>POVAm040 · Update
+
+POVRay3/install-POV, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "env/sys" in line 442.".
+
 ### <a name="gfx-ppaint-pp71b_68020-novice"></a>PP71B_68020 · Novice
 
 PP71B_68020/Install, InstallerLG 994aa38. Both end alike with nothing installed.
