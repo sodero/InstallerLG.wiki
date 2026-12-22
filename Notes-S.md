@@ -2936,6 +2936,10 @@ SmartInfo/Install, InstallerLG ce697ad. Both end alike with nothing installed. C
 
 SmartInfo/Install, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SmartInfo" in line 34.".
 
+### <a name="disk-misc-smartinfo-pretend"></a>SmartInfo · Pretend
+
+SmartInfo/Install, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 47.".
+
 ### <a name="util-misc-smartass_bin-update"></a>Smartass_bin · Update
 
 Smartass/Install Smartass, InstallerLG c065813. Both end alike with nothing installed.
