@@ -2142,6 +2142,10 @@ InfoID/Install_InfoID, InstallerLG 1cb8f13. The script copies into Work:Explore 
 
 InfoID/Install_InfoID, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "InfoID" in line 17.". The rig cancelled the request for volume "MEBBSNet" in both runs.
 
+### <a name="comm-mebbs-infoid100-pretend"></a>infoid100 · Pretend
+
+InfoID/Install_InfoID, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="os4depot-net-share-utility-misc-installerlg-novice"></a>installerlg · Novice
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
