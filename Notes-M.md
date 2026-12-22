@@ -1060,6 +1060,10 @@ Install MSys, InstallerLG 4f89436. Both end alike with nothing installed.
 
 MTRS/Install_MTRS, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-edit-mtrs_v2-16-pretend"></a>MTRS_V2.16 · Pretend
+
+MTRS/Install_MTRS, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-mtrechiii_1_11-explorative"></a>MTRechIII_1_11 · Explorative
 
 MT-RechnungIII/Install_MTRIII, InstallerLG 4655a72. The Explorative seed answered a drawer that does not exist, Work:Explore New/Sub (Rig:explore.txt). Commodore's Installer 44.10 cannot make it or copy into it and stops (line 315: "COPYFILES: Couldn't copy file "MTRechnungIII" in line 315."). InstallerLG makes it, installs into it and goes on with the script: changed System:Libs/wizard.library (content 224240 -> 219328 bytes); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New.info (2811 bytes ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/COPYING (17997 bytes ----rwed); only in B Work:Explore New/Sub/MT-Rechnung.wizard (357484 bytes ----rwed); only in B Work:Explore New/Sub/MT_RechnungIII.guide (350486 bytes ----rwed); only in B Work:Explore New/Sub/MT_RechnungIII.guide.info (2085 bytes ----rwed); only in B Work:Explore New/Sub/MTRechnungIII (783144 bytes ----rwed); and 358 more. PASS under the rule for a destination drawer that Commodore's Installer cannot make or copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13).
