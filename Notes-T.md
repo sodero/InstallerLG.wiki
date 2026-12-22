@@ -20,6 +20,10 @@ t1engine2.0pl/Install, InstallerLG ce697ad. The script copies into System:Locale
 
 t1engine2.0pl/Install, InstallerLG 94b9733. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "T1Manager.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/T1Manager.catalog (11198 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-libs-t1engine2-0pl-update"></a>T1Engine2.0PL · Update
+
+t1engine2.0pl/Install, InstallerLG e9b6b94. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "T1Manager.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/T1Manager.catalog (11198 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="comm-bbs-tafiletagger-novice"></a>TAFileTagger · Novice
 
 Install_TAFileTagger, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TAFileTagger" in line 101.".
