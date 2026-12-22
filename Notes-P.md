@@ -484,6 +484,10 @@ Install_Prometheus, InstallerLG c4cd559. The only differences are icons for a (c
 
 Install_Prometheus, InstallerLG 91b22c0. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Devs/.info; System:L/.info; System:Libs/.info; System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Devs/.info (2811 bytes ----rwed); only in A System:L/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-bbs-pmbs22dm-update"></a>PMBS22dm · Update
+
+Install_Prometheus, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-misc-pmu-novice"></a>PMU · Novice
 
 Install.PMU, InstallerLG 7c4dce4. Both end alike and leave the same results.
