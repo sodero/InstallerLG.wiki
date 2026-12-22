@@ -1176,6 +1176,10 @@ InstallerLG installer, InstallerLG 4f89436. Both end alike with nothing installe
 
 InstallerLG installer, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="installerlg-i386-aros_010-alpha-pretend"></a>InstallerLG.i386-aros_010-alpha · Pretend
+
+InstallerLG installer, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="installerlg-i386-aros_010_alpha_20180928-pretend"></a>InstallerLG.i386-aros_010_alpha_20180928 · Pretend
 
 InstallerLG installer, InstallerLG 63f3e10. Both end alike with nothing installed.
