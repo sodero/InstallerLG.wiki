@@ -1116,6 +1116,10 @@ Install-PageStream3, InstallerLG 91b22c0. Both end alike and leave the same resu
 
 Install-PageStream3, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="pagestream-3-v1-0-pretend"></a>PageStream 3 v1.0 · Pretend
+
+Install-PageStream3, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 170.".
+
 ### <a name="pagestream-3-v1-0a-novice"></a>PageStream 3 v1.0a · Novice
 
 Install-PageStream3, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing from the first two disks (35% done), the script asks with (askdisk) for its third disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
