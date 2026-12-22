@@ -3236,6 +3236,10 @@ MiserPrint/Install, InstallerLG 43e727d. Both end alike and leave the same resul
 
 MiserPrint/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff978-miserprint-pretend"></a>MiserPrint-ff978 · Pretend
+
+MiserPrint/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-print-miserprint1_17-update"></a>MiserPrint1_17 · Update
 
 MiserPrint/Install, InstallerLG 4f89436. Both end alike with nothing installed.
