@@ -2298,6 +2298,10 @@ PrinterSpooler/Install, InstallerLG 91b22c0. The script copies into System:Local
 
 PrinterSpooler/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-print-printerspooler-pretend"></a>PrinterSpooler · Pretend
+
+PrinterSpooler/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-edit-prismarecskins-novice"></a>PrismaRecSkins · Novice
 
 PrismaRecSkins/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
