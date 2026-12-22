@@ -1570,6 +1570,10 @@ TeleTerm/Install-TeleTerm, InstallerLG 94b9733. The script copies into Work:Expl
 
 TeleTerm/Install-TeleTerm, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-tcp-telnet-update"></a>telnet · Update
+
+Telnet/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-telser140-novice"></a>telser140 · Novice
 
 telser/telser_install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:bin" in line 151.".
