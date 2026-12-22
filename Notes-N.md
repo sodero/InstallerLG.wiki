@@ -1,5 +1,9 @@
 Notes for the [N](N) table.
 
+### <a name="util-wb-niremapfix-update"></a>NIRemapFix · Update
+
+NI_RemapFix/install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-news-nntpspool-novice"></a>NNTPSpool · Novice
 
 NNTPSpool1.0/Install NNTPSpool, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NNTPSpool" in line 33.".
