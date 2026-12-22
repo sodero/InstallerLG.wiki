@@ -1710,6 +1710,10 @@ ProRexxCD/Install_RexxCD, InstallerLG c065813. Both end alike with nothing insta
 
 RMan/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-misc-rman-3-3-i386-aros-pretend"></a>rman-3.3.i386-aros · Pretend
+
+RMan/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="dev-misc-robodocbuilder-update"></a>robodocbuilder · Update
 
 RoboDocBuilder.install, InstallerLG 4f89436. Both end alike with nothing installed.
