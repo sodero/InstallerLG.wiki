@@ -108,6 +108,10 @@ KRSNAke/Install KRSNAke, InstallerLG 4f89436. Both end alike with nothing instal
 
 KVICE/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-emu-kvicer1-pretend"></a>KVICEr1 · Pretend
+
+KVICE/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-emu-kvicer2-update"></a>KVICEr2 · Update
 
 KVICE/Install, InstallerLG 4f89436. Both end alike with nothing installed.
