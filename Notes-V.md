@@ -864,6 +864,10 @@ VisualPrefs/Install, InstallerLG ce697ad. The only differences are icons for a (
 
 VisualPrefs/Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info; Work:Explore Dir/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed); only in B Work:Explore Dir.info (2811 bytes ----rwed); only in A Work:Explore Dir/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-wb-visualprefs-update"></a>VisualPrefs · Update
+
+VisualPrefs/Install, InstallerLG 033fa42. Both end alike with nothing installed.
+
 ### <a name="util-misc-voiceshell-novice"></a>VoiceShell · Novice
 
 Install, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 93.".
