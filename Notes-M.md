@@ -4608,7 +4608,7 @@ mui36loc/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 ### <a name="util-libs-mui38usr-update"></a>mui38usr · Update
 
-MUI/Install-MUI, InstallerLG dfc324e. Both end alike with nothing installed.
+MUI/Install-MUI, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-libs-mui38usr-pretend"></a>mui38usr · Pretend
 
