@@ -3916,6 +3916,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed. The rig can
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
 
+### <a name="text-misc-swedish-update"></a>Swedish · Update
+
+Install, InstallerLG 2fc85c2. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
+
 ### <a name="util-moni-sysinspector14-expert"></a>SysInspector14 · Expert
 
 SysInspector/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info; System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
