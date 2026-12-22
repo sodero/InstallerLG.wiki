@@ -996,6 +996,10 @@ vbcc_bin_amigaos68k/Install, InstallerLG ad8c211. Both end alike with nothing in
 
 vbcc_bin_amigaos68k/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="dev-c-vbcc_bin_amigaosppc-update"></a>vbcc_bin_amigaosppc · Update
+
+vbcc_bin_amigaosppc/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="dev-c-vbcc_bin_powerup-novice"></a>vbcc_bin_powerup · Novice
 
 vbcc_bin_powerup/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
