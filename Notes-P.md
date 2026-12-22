@@ -2126,6 +2126,10 @@ Install-Protracker/ProtrackerEngl-Install, InstallerLG 4f89436. Commodore's Inst
 
 Publican/Install_Publican, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-misc-pumpkin10-update"></a>Pumpkin10 · Update
+
+Pumpkin/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-basic-purebas_up2-00-novice"></a>PureBas_Up2.00 · Novice
 
 PureBasic_Update_2.00/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
