@@ -4696,6 +4696,10 @@ swosedit/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 SBv0.94/Install_SymBase, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="dev-amos-symbase-pretend"></a>SymBase · Pretend
+
+SBv0.94/Install_SymBase, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-moni-sysinspector14-expert"></a>SysInspector14 · Expert
 
 SysInspector/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info; System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
