@@ -1486,6 +1486,10 @@ Trasfondo/Instalar, InstallerLG a4205c5. Both end alike with nothing installed. 
 
 Trasfondo/Instalar, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="trasfondo-os3-2-9-5-pretend"></a>Trasfondo.OS3.2.9.5 · Pretend
+
+Trasfondo/Instalar, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SYS:Utilities/Trasfondo/Arranque/Trasfondo.info" in line 176.".
+
 ### <a name="util-app-trashit-update"></a>TrashIt · Update
 
 TrashIt103/Install TrashIt, InstallerLG a4205c5. Both end alike with nothing installed.
