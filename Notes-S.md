@@ -5368,6 +5368,10 @@ smb2fs/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
 smb2fs/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-tcp-smbcn105-pretend"></a>smbcn105 · Pretend
+
+SMB-Connect/install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-net-smbconnect-novice"></a>smbconnect · Novice
 
 smbconnect/Install-smbconnect, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
