@@ -1128,6 +1128,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 InstallerGenItaCat/Install_InstallerGenItaCat, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-misc-installergenitacat-pretend"></a>InstallerGenItaCat · Pretend
+
+InstallerGenItaCat/Install_InstallerGenItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-misc-installergen-update"></a>InstallerGen · Update
 
 InstallerGen/Install_InstallerGen, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "InstallerGen Project" in line 49.".
