@@ -4414,6 +4414,10 @@ PowerUP_OS4/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 PPA/Install-PPA, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="ppa-pretend"></a>ppa · Pretend
+
+PPA/Install-PPA, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-crypt-ppcrack-i386-aros-update"></a>ppcrack.i386-aros · Update
 
 PPCrack/Install, InstallerLG 4f89436. Both end alike with nothing installed.
