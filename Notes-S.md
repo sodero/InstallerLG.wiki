@@ -2660,6 +2660,10 @@ Skimmer/Install Skimmer, InstallerLG e9b6b94. Both end alike with nothing instal
 
 SkinPatch/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-wb-skinpatch-pretend"></a>SkinPatch · Pretend
+
+SkinPatch/Install, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="skinpatch-os3-1-1-update"></a>SkinPatch.OS3.1.1 · Update
 
 SkinPatch/Install, InstallerLG c065813. Both end alike with nothing installed.
