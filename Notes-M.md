@@ -3736,6 +3736,10 @@ zOOrANDOMIZER Install, InstallerLG 4655a72. Both end alike and leave the same re
 
 zOOrANDOMIZER Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 28.". The rig cancelled the request for volume "bbs" in both runs.
 
+### <a name="multi-file-zoo-randomizer-pretend"></a>Multi File Zoo Randomizer · Pretend
+
+zOOrANDOMIZER Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 28.". The rig cancelled the request for volume "bbs" in both runs.
+
 ### <a name="util-wb-multiconcept-update"></a>MultiConcept · Update
 
 multiconcept/Install, InstallerLG 4f89436. Both end alike with nothing installed.
