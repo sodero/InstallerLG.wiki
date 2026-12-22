@@ -2072,6 +2072,10 @@ Sensei/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
 SeqGen_Dist/Install-SeqGen, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="misc-sci-seqgen-pretend"></a>SeqGen · Pretend
+
+SeqGen_Dist/Install-SeqGen, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="sequencer-32-professional-update"></a>Sequencer 32 Professional · Update
 
 Install-Sequencer, InstallerLG 4f89436. Both end alike with nothing installed.
