@@ -2448,6 +2448,10 @@ Install-SFAP, InstallerLG 884c3e9. Both end alike with nothing installed.
 
 Install-SFAP, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="siegfried-antivirus-professional-v1-4-1995-08-03-siegfried-soft-de-de-en-pretend"></a>Siegfried Antivirus Professional v1.4 1995-08-03 Siegfried Soft DE de-en · Pretend
+
+Install-SFAP, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="siegfried-copy-v1-3-update"></a>Siegfried-Copy v1.3 · Update
 
 SFC_Install_2.x, InstallerLG c065813. Both end alike with nothing installed.
