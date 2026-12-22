@@ -4012,6 +4012,10 @@ SysInspector/Install, InstallerLG 94b9733. The only differences are icons for a 
 
 SysInspector/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="util-moni-syslog-update"></a>SysLog · Update
+
+SysLog_V1.20/Install, InstallerLG 884c3e9. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/messages (content 39 -> 39 bytes).
+
 ### <a name="util-boot-syspic400-explorative"></a>SysPic400 · Explorative
 
 SysPic-4.00/Install SysPic, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
