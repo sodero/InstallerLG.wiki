@@ -1710,6 +1710,10 @@ TurboTop/TurboTop_Install, InstallerLG ad8c211. Both end alike with nothing inst
 
 TurboVal/InstallTurboVal, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="disk-cache-turboval-pretend"></a>TurboVal · Pretend
+
+TurboVal/InstallTurboVal, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="twist-v1-10-novice"></a>Twist v1.10 · Novice
 
 INSTALL-MaxonTWIST-HD, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MuchMore" in line 167.".
