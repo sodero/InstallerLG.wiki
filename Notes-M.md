@@ -1636,6 +1636,10 @@ MagicA2024/MagicA2024-Install, InstallerLG ddd9643. Both end alike with nothing 
 
 MagicA2024/MagicA2024-Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicA2024.info" in line 49.". The rig cancelled the request for volume "bin" in both runs.
 
+### <a name="util-wb-magica2024_1_1-pretend"></a>MagicA2024_1_1 · Pretend
+
+MagicA2024/MagicA2024-Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "bin" in both runs.
+
 ### <a name="misc-misc-magicbns-update"></a>MagicBNS · Update
 
 mb/Install MagicBoard, InstallerLG 4f89436. Both end alike with nothing installed.
