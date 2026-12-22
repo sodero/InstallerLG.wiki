@@ -334,6 +334,10 @@ RadeonGL/Install, InstallerLG 4f89436. Both end alike with nothing installed. Co
 
 Rainboot2_8/RainbootInstallation, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-boot-rainboot2_8-pretend"></a>Rainboot2_8 · Pretend
+
+Rainboot2_8/RainbootInstallation, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-boot-rainboot2_9-update"></a>Rainboot2_9 · Update
 
 Rainboot2_9/RainbootInstallation, InstallerLG 4f89436. Both end alike with nothing installed.
