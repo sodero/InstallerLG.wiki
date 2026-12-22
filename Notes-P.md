@@ -4426,6 +4426,10 @@ Installer_Script, InstallerLG 4f89436. Both end alike with nothing installed.
 
 PPCrack/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-crypt-ppcrack-i386-aros-pretend"></a>ppcrack.i386-aros · Pretend
+
+PPCrack/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-pphone22-update"></a>pphone22 · Update
 
 PopPhone/Install, InstallerLG 4f89436. Both end alike with nothing installed.
