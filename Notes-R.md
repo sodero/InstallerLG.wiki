@@ -994,6 +994,10 @@ R_Dogz/HD-Install, InstallerLG 94b9733. The only differences are icons for a (co
 
 R_Dogz/HD-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-actio-rebound-update"></a>rebound · Update
+
+Rebound_Arena/Install-to-HD, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-refdemo1-novice"></a>refdemo1 · Novice
 
 Ref3install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Demo1:lhex" in line 99.".
