@@ -312,6 +312,10 @@ TSGuiItaCat/Install_TSGuiItaCat, InstallerLG a4205c5. Both end alike with nothin
 
 Install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:TSMorph/View_HTML (content 56 -> 62 bytes). Cause: issue #118. With the .html files chosen (line 300), the script asks where Mosaic is with (askfile) and the default "work:Mosaic", then writes the answer into View_HTML (line 336). No such file exists: Commodore's Installer 44.10 returns "work:", InstallerLG the default as given, so the file is 6 bytes longer. PASS under the rule of issue #118: 44.10's (askfile) splitting a default (the user, 2026-12-19: "PASS. This 44.10 quirk is so quirky i'd consider it a bug.").
 
+### <a name="gfx-edit-tsmorph32-update"></a>TSMorph32 · Update
+
+Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="turboprint-professional-v4-0-novice"></a>TURBOPrint Professional v4.0 · Novice
 
 InstallerLG 3705439 and before. As in all seven TURBOPrint Professional rows: the run comes to the question for a printer file, which the rig can't answer (in the runs of v4.10 and v7.0 both installers made the same changes up to there). The script then takes the printer name's length minus 4 in a (substr): with no printer file picked the name is empty and the length -4, and Commodore's Installer 44.10 resets the Amiga on that line (shown with marker files on v4.0, 2026-12-16). InstallerLG asks for the printer file again until the rig's timeout. Counted as PASS: a bug in Commodore's Installer (the user, 2026-12-16, issue #82).
