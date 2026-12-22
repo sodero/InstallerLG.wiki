@@ -4186,6 +4186,10 @@ ALS/Install ALS, InstallerLG ddd9643. The differences are the ones of the Novice
 
 ALS/Install ALS, InstallerLG 4655a72. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "TACKON: String argument expected in line 48." there too, and that cell is PASS by the user's decision (see its note): only in B System:Locale/Help/english/ALS.guide (79705 bytes ----rwed); only in B System:Locale/Help/english/ALS.guide.info (659 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="game-misc-mowersim-update"></a>mowersim · Update
+
+ALS/Install ALS, InstallerLG 4f89436. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "TACKON: String argument expected in line 48." there too, and that cell is PASS by the user's decision (see its note): only in B System:Locale/Help/english/ALS.guide (79705 bytes ----rwed); only in B System:Locale/Help/english/ALS.guide.info (659 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="mus-misc-mp32html-novice"></a>mp32html · Novice
 
 MP3-2-HTML/Install_English, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 19.".
