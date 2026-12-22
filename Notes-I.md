@@ -784,6 +784,10 @@ Image2PDF/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Image2PDF/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="image2pdf_mos_2-8-pretend"></a>Image2PDF_MOS_2.8 · Pretend
+
+Image2PDF/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-conv-image2pdf_os3-update"></a>Image2PDF_OS3 · Update
 
 Image2PDF/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
