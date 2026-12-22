@@ -2980,6 +2980,10 @@ stormamiga_lib-V42_10/HD-Installer_script, InstallerLG ce697ad. Both end alike w
 
 stormamiga_lib-V42_10/HD-Installer_script, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "stormamiga_C++_startups.o" in line 283.". The rig cancelled the request for volume "StormC" in both runs.
 
+### <a name="dev-c-stormc_fastlib-update"></a>StormC_FastLib · Update
+
+stormamiga_lib-V42_10/HD-Installer_script, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "stormamiga_C++_startups.o" in line 283.". The rig cancelled the request for volume "StormC" in both runs.
+
 ### <a name="dev-c-stormc_twimuil-novice"></a>StormC_TWiMUIL · Novice
 
 Mui-Class-Lib/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "StormC:Include/TWiClasses" in line 294.".
