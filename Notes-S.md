@@ -3720,6 +3720,10 @@ stopmenuinstall/Install, InstallerLG 94b9733. The differences are the ones of th
 
 stopmenuinstall/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-wb-stopmenu-pretend"></a>StopMenu · Pretend
+
+stopmenuinstall/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-wb-stopmenu_free-update"></a>StopMenu_free · Update
 
 StopMenuInstall/Install, InstallerLG c065813. Both end alike with nothing installed.
