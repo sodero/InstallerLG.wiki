@@ -76,6 +76,10 @@ Install, InstallerLG 65fa058. Both end alike and leave the same results. Commodo
 
 Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 70.". The rig cancelled the request for volume "Guide" in both runs.
 
+### <a name="misc-sci-vworlds30-update"></a>VWorlds30 · Update
+
+VWorlds30_Install/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="misc-math-valcalc-novice"></a>ValCalc · Novice
 
 ValCalc/InstallValCalc, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ValCalc" in line 52.".
