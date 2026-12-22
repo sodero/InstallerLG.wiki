@@ -1024,6 +1024,10 @@ vbcc_bin_morphos/Install, InstallerLG ad8c211. Both end alike with nothing insta
 
 vbcc_bin_morphos/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="vbcc_bin_morphos_09g-update"></a>vbcc_bin_morphos_09g · Update
+
+vbcc_bin_morphos/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="dev-c-vbcc_bin_powerup-novice"></a>vbcc_bin_powerup · Novice
 
 vbcc_bin_powerup/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
