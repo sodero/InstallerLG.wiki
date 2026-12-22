@@ -2436,6 +2436,10 @@ MaxonTOOLS-DEMO/INSTALL-MaxonTOOLS, InstallerLG 4f89436. Both end alike with not
 
 MaxonTWIST_2-DEMO/INSTALL-MaxonTWIST2, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="biz-dbase-maxontwist2_d-pretend"></a>MaxonTWIST2_D · Pretend
+
+MaxonTWIST_2-DEMO/INSTALL-MaxonTWIST2, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-mcf51-update"></a>McF51 · Update
 
 McFiler5.1/Install/Install_McF, InstallerLG 4f89436. Both end alike with nothing installed.
