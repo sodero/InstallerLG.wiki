@@ -608,6 +608,10 @@ OperationStealthHD/Install_Stealth, InstallerLG 7c4dce4. Both Installers stop at
 
 O-REXX/RexxReqTools/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-play-orexx-pretend"></a>orexx · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="biz-misc-org11-novice"></a>org11 · Novice
 
 Org1.1Update/Install-Organizer1.1, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
