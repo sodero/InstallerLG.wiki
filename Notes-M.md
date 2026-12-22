@@ -1632,6 +1632,10 @@ Install-MasterISO_Demo, InstallerLG d20775f. The only differences are icons for 
 
 Install-MasterISO_Demo, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:MasterISO_Demo/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:MasterISO_Demo/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="disk-cdrom-masteriso2demo-update"></a>MasterISO2demo · Update
+
+Install-MasterISO_Demo, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-math-mathmission-explorative"></a>MathMission · Explorative
 
 MathMission/Install, InstallerLG 4655a72. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "MathMission" in line 77.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/MathMission (dir ----rwed); only in B Work:Explore New/Sub/MathMission.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/MathMission/Bilder (dir ----rwed); only in B Work:Explore New/Sub/MathMission/Fonts (dir ----rwed); only in B Work:Explore New/Sub/MathMission/Fonts/JojoF (dir ----rwed); only in B Work:Explore New/Sub/MathMission/Fonts/JojoF.font (264 bytes ----rwed); only in B Work:Explore New/Sub/MathMission/Fonts/JojoF/8 (2044 bytes ----rwed); only in B Work:Explore New/Sub/MathMission/Fonts/JojoP (dir ----rwed); and 17 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
