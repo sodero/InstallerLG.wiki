@@ -320,6 +320,10 @@ Install_Vertex_Demo, InstallerLG ce697ad. The only differences are icons for a (
 
 Install_Vertex_Demo, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Vertex/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Vertex/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="gfx-3d-vertex2-0_demo-pretend"></a>Vertex2.0_Demo · Pretend
+
+Install_Vertex_Demo, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 18.".
+
 ### <a name="util-shell-vinced-explorative"></a>ViNCEd · Explorative
 
 ViNCEd/Install/Install_VNC, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
