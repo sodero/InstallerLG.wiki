@@ -4474,6 +4474,10 @@ ppmtoscr/Install ppmtoscr, InstallerLG ce697ad. The only differences are icons f
 
 ppmtoscr/Install ppmtoscr, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-pbm-ppmtoscr-pretend"></a>ppmtoscr · Pretend
+
+ppmtoscr/Install ppmtoscr, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-ppoint29-novice"></a>ppoint29 · Novice
 
 ProPoint/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.".
