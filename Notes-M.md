@@ -3324,6 +3324,10 @@ money97-101/install.script, InstallerLG 4655a72. Both end alike with nothing ins
 
 money97-101/install.script, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="biz-misc-money97-101-pretend"></a>Money97-101 · Pretend
+
+money97-101/install.script, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:excel_16col/" in line 255.".
+
 ### <a name="biz-misc-moneymanager-update"></a>MoneyManager · Update
 
 MoneyManager.Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
