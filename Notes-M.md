@@ -2960,6 +2960,10 @@ Install-Montage24, InstallerLG ddd9643. Commodore's Installer ran the script wit
 
 Install-Montage24, InstallerLG 4655a72. Commodore's Installer ran the script with line 7: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="montage-24-aga-update"></a>Montage 24 AGA · Update
+
+Install-Montage24, InstallerLG 4f89436. Commodore's Installer ran the script with line 7: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="montage-postscript-module-novice"></a>Montage Postscript Module · Novice
 
 Install-PSModule, InstallerLG e467770. Commodore's Installer ran the script with line 7: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
