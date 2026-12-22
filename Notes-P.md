@@ -3270,6 +3270,10 @@ Install-TuneUp3, InstallerLG 4f89436. Both end alike with nothing installed. Com
 
 3.0fupdate/Install-PageStream3.0f, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-dtp-pgs3af-update"></a>pgs3af · Update
+
+3.0fupdate/Install-PageStream3.0f, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-dtp-pgs3bf-novice"></a>pgs3bf · Novice
 
 3.0fupdate/Install-PageStream3.0f, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
