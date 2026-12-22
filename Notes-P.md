@@ -2738,6 +2738,10 @@ PureBasic_Update_2.00/Install, InstallerLG 4f89436. Both end alike with nothing 
 
 PureBasicItaCat/Install_PureBasicItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-basic-purebasicitacat-pretend"></a>PureBasicItaCat · Pretend
+
+PureBasicItaCat/Install_PureBasicItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-basic-purebasicu1-40-novice"></a>PureBasicU1.40 · Novice
 
 PureBasic_UpdateV1.40/Install, InstallerLG de3896e. Both end alike with nothing installed.
