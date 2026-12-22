@@ -1028,6 +1028,10 @@ Madhouse/Install&Remove/Install, InstallerLG 4f89436. The only differences are i
 
 Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name.
 
+### <a name="driver-audio-maestix-update"></a>Maestix · Update
+
+Install-E, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dopus-magellaniipl-novice"></a>MagellanIIPL · Novice
 
 magellaniipl/Install, InstallerLG b1d5aa3. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOPUS5:Catalogs/" in line 20.".
