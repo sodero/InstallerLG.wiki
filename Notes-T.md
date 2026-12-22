@@ -1210,6 +1210,10 @@ ToolType/Install_ToolType, InstallerLG 94b9733. Commodore's Installer ran the sc
 
 ToolType/Install_ToolType, InstallerLG a4205c5. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff934-tooltype-pretend"></a>ToolType-ff934 · Pretend
+
+ToolType/Install_ToolType, InstallerLG a4205c5. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff994-tooltype-novice"></a>ToolType-ff994 · Novice
 
 ToolType/Install_ToolType, InstallerLG 43e727d. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
