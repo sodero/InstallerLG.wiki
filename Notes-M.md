@@ -244,6 +244,10 @@ MCC_SpeedBar/Install, InstallerLG 75ed5d2. Both end alike with nothing installed
 
 MCC_SpeedBar/Install, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SpeedBar.mcc" in line 33.".
 
+### <a name="dev-mui-mcc_speedbarmos-update"></a>MCC_SpeedBarMOS · Update
+
+MCC_SpeedBar/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SpeedBar.mcc" in line 33.". The rig cancelled the request for volume "MOSSYS" in both runs.
+
 ### <a name="dev-mui-mcc_tearoff-novice"></a>MCC_TearOff · Novice
 
 MCC_TearOff/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: both install the same classes and images, then the script starts its TearOff demo (default Yes), whose window covers the button of both Installers' last page, so the driver cannot press it. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
