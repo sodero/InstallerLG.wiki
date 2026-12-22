@@ -2266,6 +2266,10 @@ Parent/Install, InstallerLG d20775f. Both end alike with nothing installed. Comm
 
 Parent/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "parent.module" in line 149.". The rig cancelled the request for volume "DOpus5" in both runs.
 
+### <a name="util-dopus-parent-update"></a>parent · Update
+
+Parent/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "parent.module" in line 149.". The rig cancelled the request for volume "DOpus5" in both runs.
+
 ### <a name="comm-mebbs-pathid100-novice"></a>pathid100 · Novice
 
 PathID/Install_PathID, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PathID" in line 17.".
