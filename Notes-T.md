@@ -2686,6 +2686,10 @@ Install TurboText 2.0, InstallerLG ce697ad. Both end alike with nothing installe
 
 Install TurboText 2.0, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="text-edit-ttxdemo-pretend"></a>ttxdemo · Pretend
+
+Install TurboText 2.0, InstallerLG ad8c211. Both end alike with nothing installed. The rig cancelled the request for volume "TurboText" in Commodore's run.
+
 ### <a name="dev-misc-tucanstudio-amiga-update"></a>tucanstudio-amiga · Update
 
 tucanstudio/Install, InstallerLG a4205c5. Both end alike with nothing installed.
