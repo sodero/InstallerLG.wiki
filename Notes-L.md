@@ -906,7 +906,7 @@ Lupa-1.1.9/Install, InstallerLG ddd9643. The differences are the ones of the Ave
 
 ### <a name="lupa-os3-1-1-9-update"></a>Lupa.OS3.1.1.9 · Update
 
-Lupa-1.1.9/Install, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:WBStartup/Lupa.vol/Rig-D8B614A7.idx (content 1160 -> 2548 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.sdx (content 26372 -> 40032 bytes); changed System:WBStartup/Lupa.vol/System-0031986A.idx (content 42068 -> 42068 bytes); changed System:WBStartup/Lupa.vol/Work-AE3498C8.idx (content 104668 -> 104668 bytes).
+Lupa-1.1.9/Install, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:WBStartup/Lupa.vol/Rig-D8B614A7.idx (content 1160 -> 2548 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.sdx (content 26372 -> 40032 bytes); changed System:WBStartup/Lupa.vol/System-0031986A.idx (content 42068 -> 42068 bytes); changed System:WBStartup/Lupa.vol/Work-AE3498C8.idx (content 104668 -> 104668 bytes). Cause: the only differences are Lupa's own files in SYS:WBStartup/Lupa.vol (its indexes), which Lupa writes while it runs (the script installs it into SYS:WBStartup), not files the script installs, so not a difference between the installers. Counted as PASS, as at Novice and as Lupa 1.1.12 (the user's decisions, 2026-12-09 and 2026-12-13).
 
 ### <a name="util-wb-lupe1-9pl-novice"></a>Lupe1.9PL · Novice
 
