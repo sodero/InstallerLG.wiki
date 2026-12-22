@@ -460,6 +460,10 @@ SN_UoM/Install_UoM, InstallerLG 4f89436. Both end alike with nothing installed. 
 
 SP-ProjectMan/sp-projectman.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-play-splibusr-update"></a>SPLibUsr · Update
+
+superplay-lib_USR/Install_SPLib, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/superplay.library (5168 bytes ----rwed). Commodore's log ends with "COPYFILES: Problem with source file/drawer "libs/68030" in line 42.".
+
 ### <a name="mus-play-splaylib31-novice"></a>SPlayLib31 · Novice
 
 superplay-lib/Install_Libs.script, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
