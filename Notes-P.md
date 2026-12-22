@@ -888,6 +888,10 @@ Hard_Drive_Installation, InstallerLG d20775f. Both Installers stop at the same p
 
 Hard_Drive_Installation, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="comm-misc-palmbackup-update"></a>PalmBackup · Update
+
+PalmBackup/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-3d-paperbox-novice"></a>PaperBox · Novice
 
 PaperBox Setup/Setup, InstallerLG 75ed5d2. Both end alike with nothing installed.
