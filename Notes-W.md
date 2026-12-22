@@ -236,6 +236,10 @@ WarpWB/install/English, InstallerLG ad8c211. Both end alike with nothing install
 
 WarpWebPdt/Install_WarpWebP, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="demo-mag-warriorsinn12-dms-update"></a>WarriorsInn12.dms · Update
+
+HD_Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="util-misc-wastedtime-novice"></a>WastedTime · Novice
 
 WastedTime2.0/Install/Install_script, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
