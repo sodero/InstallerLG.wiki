@@ -3990,6 +3990,10 @@ Pidgin-2.13.0r2/Install, InstallerLG 94b9733. Both end alike with nothing instal
 
 Pidgin-2.13.0r2/Install, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="pidgin-pretend"></a>pidgin · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="pil-novice"></a>pil · Novice
 
 PIL/Install_PIL, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
