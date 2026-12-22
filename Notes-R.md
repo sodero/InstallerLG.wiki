@@ -80,6 +80,10 @@ RCON/Install RCON, InstallerLG 94b9733. The only differences are icons for a (co
 
 RCON/Install RCON, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "RCON.guide" in line 78.". The rig cancelled the request for volume "sys_help" in both runs.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff972-rcon-pretend"></a>RCON-ff972 · Pretend
+
+RCON/Install RCON, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="disk-salv-rdbsalv-novice"></a>RDBSalv · Novice
 
 Uncommented naked 'else'.
