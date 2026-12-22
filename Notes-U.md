@@ -544,6 +544,10 @@ UpdateNewIcon_V1.2/Install, InstallerLG 94b9733. Commodore's Installer ran the s
 
 UpdateNewIcon_V1.2/Install, InstallerLG a4205c5. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="util-wb-updatenewicon-pretend"></a>UpdateNewIcon · Pretend
+
+UpdateNewIcon_V1.2/Install, InstallerLG ad8c211. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="upper-disk-tools-v1-00-update"></a>Upper Disk Tools v1.00 · Update
 
 Install/Install Upper Disk Tools, InstallerLG a4205c5. Both end alike with nothing installed.
