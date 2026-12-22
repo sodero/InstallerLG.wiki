@@ -522,6 +522,10 @@ ReKeyIt/Install_ReKeyIt, InstallerLG 4f89436. Commodore's Installer ran the scri
 
 ReKeyIt/Install_ReKeyIt, InstallerLG 4f89436. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="reorg-v3-11-pretend"></a>ReOrg v3.11 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="disk-optim-reorg3_1-pretend"></a>ReOrg3_1 · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
