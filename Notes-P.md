@@ -1276,6 +1276,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 PPaint_Prefs/PP_Locale/InstallPPaint, InstallerLG 4f89436. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
 
+### <a name="personal-paint-v6-3-1994-cloanto-it-pretend"></a>Personal Paint v6.3 (1994)(Cloanto)(IT) · Pretend
+
+PPaint_Prefs/PP_Locale/InstallPPaint, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="personal-paint-v6-4-1995-cloanto-novice"></a>Personal Paint v6.4 (1995)(Cloanto) · Novice
 
 Two disks; the script, PP_Locale/InstallPPaint, is on disk 2 (PPaint_2). InstallerLG stops at the end with the script's (onerror) message (the script's own error text), where Commodore's Installer 43.3 completes. The last step is a (run) of the system's FixFonts: Commodore's run rewrites the system's .font files there (FixFonts ran), InstallerLG's leaves them untouched, and the rest of what both installed is the same. So the error is at that (run).
