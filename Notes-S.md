@@ -318,6 +318,10 @@ Install4004, InstallerLG c065813. Both end alike with nothing installed. Commodo
 
 SMB-ConnectItaCat/Install_SMB-ConnectItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-tcp-smb-connectitacat-pretend"></a>SMB-ConnectItaCat · Pretend
+
+SMB-ConnectItaCat/Install_SMB-ConnectItaCat, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="comm-net-smbmounter-update"></a>SMBMounter · Update
 
 SMBMounter/Install SMBMounter, InstallerLG 4f89436. Both end alike with nothing installed.
