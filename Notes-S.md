@@ -1572,6 +1572,10 @@ Install_MD100, InstallerLG d20775f. Both Installers stop at the same point and l
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="scala-multimedia-mm200-v2-0-pretend"></a>Scala Multimedia MM200 v2.0 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="scala-multimedia-mm300-1993-scala-as-novice"></a>Scala Multimedia MM300 (1993)(Scala AS) · Novice
 
 Both stop at the same point and change nothing (the user, 2026-12-13: both stop at the same point = PASS). Commodore's Installer 44.10 refuses the script before it runs (Can't use statement/parameter/function as data item, line 674: back, new in 44.10, used as a name). InstallerLG e467770 and Installer 43.3, which runs the script, both time out at 200 s at Novice with nothing written: the script's destination prompt repeats until the answer is a drawer, at Novice it takes the default Work:, a volume, and its message is not shown at that level, so the loop never ends. Average or Expert would let the user pick a drawer.
