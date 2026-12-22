@@ -2310,6 +2310,10 @@ IR-Master333/Install, InstallerLG 4f89436. Both end alike with nothing installed
 
 IR-Slave200/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-irslave-pretend"></a>irslave · Pretend
+
+IR-Slave200/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-rexx-isomount-update"></a>isomount · Update
 
 Isomount33/Installsoftware, InstallerLG 4f89436. For a (copyfiles) destination written with a trailing slash (ENV:sys/, ENVARC:sys/), Commodore's Installer names the drawer's icon as the destination is written, a file named .info inside it (here already left by the base install, so in both); InstallerLG gives the drawer itself its icon instead (only in B System:Prefs/Env-Archive/sys.info (2811 bytes ----rwed); only in B ENV:sys.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
