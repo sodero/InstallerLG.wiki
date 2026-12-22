@@ -1594,6 +1594,10 @@ TurboCalc installieren, InstallerLG a4205c5. Both end alike with nothing install
 
 TurboCalc installieren, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="turbocalc-v3-5-1995-schatztruhe-de-pretend"></a>TurboCalc v3.5 (1995)(Schatztruhe)(DE) · Pretend
+
+TurboCalc installieren, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="biz-spread-turbocalc401-novice"></a>TurboCalc401 · Novice
 
 Both stop at the same point with nothing installed. The update needs the original TurboCalc CD (TurboCalcCD:) or disk 1 (TurboCalc4_Disk1:), which the rig does not have: the script's (while) loop shows "The program that updates the files (TurboCalcCD:Tools/Update) is not available" again after every Proceed, in both Installers alike, until the run times out (100 s).
