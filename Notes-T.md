@@ -748,6 +748,10 @@ TBASE/TeleBASE.install, InstallerLG 94b9733. The only differences are icons for 
 
 TBASE/TeleBASE.install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-cdity-telebase2-6-pretend"></a>TeleBase2.6 · Pretend
+
+TBASE/TeleBASE.install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="telegazeta-v1-39-novice"></a>TeleGazeta v1.39 · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
