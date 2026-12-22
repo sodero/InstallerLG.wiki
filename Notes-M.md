@@ -4122,6 +4122,10 @@ Install mirror, InstallerLG 4f89436. Both end alike with nothing installed.
 
 MultiLink/MLink_Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="misc-misc-mm-reader0-9a-update"></a>mm-reader0.9a · Update
+
+Install-MM-Reader, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mmgr-mmgr-030-novice"></a>mmgr-030 · Novice
 
 MM/Installation/Workbench_2.1+/Install_MM_2.1+, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "MAIL:MM" in line 195.".
