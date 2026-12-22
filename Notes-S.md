@@ -2624,6 +2624,10 @@ simplefind3pl/Install, InstallerLG 94b9733. The script copies into System:Locale
 
 simplefind3pl/Install, InstallerLG c065813. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "simplefind3.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/simplefind3.catalog (9682 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-dir-simplefind3pl-pretend"></a>SimpleFind3PL · Pretend
+
+simplefind3pl/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-skandalfocdp-novice"></a>SkandalfoCDP · Novice
 
 SCDPlayer/Install, InstallerLG d4ad6bc. PASS by design. Line 284 is (copyfiles (source "SCDPLyrics.rexx") (dest #toal_dir) ...), and #toal_dir, a typo for #total_dir, is never set. Commodore's Installer 43.3 stops there with "DEST: String argument expected in line 284."; InstallerLG takes the unset variable without an error and goes on, so only it installs C:Delay and, in Work:SCDPlayer, the guides, catalogs, images and ARexx scripts. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08). As in Netface.
