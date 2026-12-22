@@ -336,6 +336,10 @@ NewTool/Install NewTool, InstallerLG 4f89436. Both end alike with nothing instal
 
 NewTool/Install NewTool, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-wb-newtool26-pretend"></a>NewTool26 · Pretend
+
+NewTool/Install NewTool, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-news-newscoaster_fr-update"></a>NewsCoaster_FR · Update
 
 NewsCoaster_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
