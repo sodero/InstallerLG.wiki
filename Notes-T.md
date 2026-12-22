@@ -1494,6 +1494,10 @@ Trasfondo/Instalar, InstallerLG a4205c5. Both end alike with nothing installed. 
 
 TrashIt103/Install TrashIt, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-app-trashit-pretend"></a>TrashIt · Pretend
+
+TrashIt103/Install TrashIt, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-app-trashmngr095-update"></a>TrashMngr095 · Update
 
 TrashManager0.95/Install/TrashManager-Install, InstallerLG a4205c5. Both end alike with nothing installed.
