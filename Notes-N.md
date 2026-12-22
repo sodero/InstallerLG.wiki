@@ -922,6 +922,10 @@ NL_Winner/NL_Extras/NL_Install, InstallerLG 91b22c0. Both end alike with nothing
 
 NL_Winner/NL_Extras/NL_Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NL_Winner:" in line 22.". The rig cancelled the request for volume "NL_Winner" in both runs.
 
+### <a name="util-misc-nlwinner-pretend"></a>nlwinner · Pretend
+
+NL_Winner/NL_Extras/NL_Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NL_Winner:" in line 22.". The rig cancelled the request for volume "NL_Winner" in both runs.
+
 ### <a name="util-arc-nomarch-1-4-i386-aros-update"></a>nomarch-1.4.i386-aros · Update
 
 nomarch/Install, InstallerLG 4f89436. Both end alike with nothing installed.
