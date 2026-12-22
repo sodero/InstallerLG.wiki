@@ -396,6 +396,10 @@ ONline_Check41/Install, InstallerLG 91b22c0. Both end alike with nothing install
 
 ONline_Check41/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.".
 
+### <a name="driver-print-okiml6300-update"></a>okiml6300 · Update
+
+OkiML6300/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-patch-onescaprtg-novice"></a>onEscapRTG · Novice
 
 onEscapeeRTGpatch/Install_OnEscapee_Rtg, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Start" in line 62.".
