@@ -396,6 +396,10 @@ Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) d
 
 Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info; System:Prefs/.info; System:Prefs/Env-Archive/.info; System:WBStartup/.info; ENV:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A System:Prefs/.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed); only in A System:WBStartup/.info (2811 bytes ----rwed); only in A ENV:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-cdity-winsoundv1-4-update"></a>WinSoundv1.4 · Update
+
+Install, InstallerLG ad8c211. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="util-cdity-wintofront19-explorative"></a>WinToFront19 · Explorative
 
 WindowToFront/Install, InstallerLG 94b9733. Both end alike with nothing installed.
