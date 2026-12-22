@@ -384,6 +384,10 @@ TritonRexx-Tools/Install, InstallerLG 94b9733. The differences are the ones of t
 
 TritonRexx-Tools/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-rexx-trx-tools-pretend"></a>TRX-Tools · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="disk-misc-tsguiitacat-update"></a>TSGuiItaCat · Update
 
 TSGuiItaCat/Install_TSGuiItaCat, InstallerLG a4205c5. Both end alike with nothing installed.
