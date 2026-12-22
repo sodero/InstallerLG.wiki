@@ -2100,6 +2100,10 @@ MathMission/Install, InstallerLG 4655a72. The script copies into Work:Explore Ne
 
 MathMission/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-math-mathmission-pretend"></a>MathMission · Pretend
+
+MathMission/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-math-mathscript32-novice"></a>MathScript32 · Novice
 
 Both stop at the same point and leave the same results: the script's P_ReplaceInit loops (until (= #leave 1)) around an (askdir) for the FinalWriter drawer, and leaves only when that drawer holds FWFiles/init.ps; otherwise it shows a (message), which Novice does not show. At Novice the askdir is not shown and gives @default-dest, which holds no FinalWriter, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
