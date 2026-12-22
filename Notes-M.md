@@ -2152,6 +2152,10 @@ MetaTool_install, InstallerLG 4655a72. Both end alike and leave the same results
 
 MetaTool_install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Can't open file "AmiTCP:.EMailAddr" in line 146.". The rig cancelled the request for volume "amitcp" and volume "AmiTCP" in both runs.
 
+### <a name="gfx-conv-metaviewitacat-update"></a>MetaViewItaCat · Update
+
+MetaViewItaCat/Install_MetaViewItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-conv-metaview-novice"></a>MetaView · Novice
 
 MetaView/MetaView.install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at 80% the script asks with (askbool) whether DrawStudio is installed, with Croatian labels ("Da"/"Ne") the driver has no template for, and both wait there. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
