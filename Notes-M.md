@@ -5130,6 +5130,10 @@ MUI_CD_Player/MUI_CD_Player.install, InstallerLG ddd9643. Both end alike and lea
 
 MUI_CD_Player/MUI_CD_Player.install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="disk-cdrom-muicd-pretend"></a>muicd · Pretend
+
+MUI_CD_Player/MUI_CD_Player.install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-tcp-muimiamipanel-novice"></a>muimiamipanel · Novice
 
 MUI.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 94.".
