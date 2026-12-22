@@ -344,6 +344,10 @@ jng_dt/Install, InstallerLG 4f89436. Both end alike with nothing installed. The 
 
 jpeg2000_dtc-53.2/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-jpeg2000_dtc-pretend"></a>jpeg2000_dtc · Pretend
+
+jpeg2000_dtc-53.2/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-libs-jpeglibrary-update"></a>jpeglibrary · Update
 
 jpeg.library/usr/Install-jpeglibrary, InstallerLG 4f89436. Both end alike with nothing installed.
