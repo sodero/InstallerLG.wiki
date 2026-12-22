@@ -772,6 +772,10 @@ LotsaBlankers/Install LotsaBlankers, InstallerLG 1cb8f13. Both end alike with no
 
 LotsaBlankers/Install LotsaBlankers, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-blank-lotsablankers-pretend"></a>LotsaBlankers · Pretend
+
+LotsaBlankers/Install LotsaBlankers, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:LotsaDistortion.FFP" in line 178.".
+
 ### <a name="misc-misc-lottopl-update"></a>LottoPL · Update
 
 Lotto-Install, InstallerLG 4f89436. Both end alike with nothing installed.
