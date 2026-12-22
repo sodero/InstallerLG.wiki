@@ -760,6 +760,10 @@ Upl/Upl_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Com
 
 Upl/Upl_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 49.".
 
+### <a name="dev-mui-urltext-update"></a>urltext · Update
+
+Urltext/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-wb-urouhack17-explorative"></a>urouhack17 · Explorative
 
 UrouHack/Install, InstallerLG 94b9733. Both end alike with nothing installed.
