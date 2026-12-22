@@ -2404,6 +2404,10 @@ MaxonMAGIC_2-DEMO/Install-MM-HD, InstallerLG ddd9643. The only differences are i
 
 MaxonMM-DEMO/INSTALL-MaxonMM, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-misc-maxonmmedia_d-pretend"></a>MaxonMMEDIA_D · Pretend
+
+MaxonMM-DEMO/INSTALL-MaxonMM, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dir-maxontools2_d-update"></a>MaxonTOOLS2_D · Update
 
 MaxonTOOLS2-DEMO/INSTALL-MaxonTOOLS, InstallerLG 4f89436. Both end alike with nothing installed.
