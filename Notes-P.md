@@ -3630,6 +3630,10 @@ powerpacker_library/Install, InstallerLG 43e727d. The only differences are icons
 
 powerpacker_library/Install, InstallerLG 4f89436. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-libs-powersdl-update"></a>powersdl · Update
+
+powersdl/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="os4depot-net-share-library-powerup-novice"></a>powerup · Novice
 
 PowerUP_OS4/Install, InstallerLG 3705439. Cannot be compared on the rig: an AmigaOS 4 package with no 68k program. The script aborts at its start when exec is older than version 50 (AmigaOS 4), as on the rig's 3.9. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
