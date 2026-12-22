@@ -1440,6 +1440,10 @@ InstallDemo, InstallerLG 4f89436. Both end alike with nothing installed. Commodo
 
 InstallDemo, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-show-mavi2-1t3-pretend"></a>MaVi2-1T3 · Pretend
+
+InstallDemo, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "installdisk1:libs/hrtool.library" in line 103.". The rig cancelled the request for volume "installdisk1" in both runs.
+
 ### <a name="util-dtype-macpict2-dtc-average"></a>MacPict2-dtc · Average
 
 Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
