@@ -4526,6 +4526,10 @@ mewandel/Install, InstallerLG 4655a72. Commodore's Installer ran the script with
 
 mewandel/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="util-cdity-mewandel-pretend"></a>mewandel · Pretend
+
+mewandel/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-cdity-mexch127-novice"></a>mexch127 · Novice
 
 magic-exchange/Install-Exchange, InstallerLG d6bb9f9. The script copies into Work:Documentation/ (line 62, with a trailing slash), a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Documentation/" in line 62.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:S/MagicCx.rexx (2183 bytes ----rwed); only in B System:S/MagicEx.rexx (1735 bytes ----rwed); only in B Work:Documentation (dir ----rwed); only in B Work:Documentation/Exchange.guide (6559 bytes ----rwed); only in B Work:Documentation/Exchange.guide.info (1857 bytes ----rwed); only in B Work:WbStartup (dir ----rwed); only in B Work:WbStartup/Exchange (16904 bytes ----rwed); only in B Work:WbStartup/Exchange.info (1716 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07). Until d4ad6bc the row was FAIL for one more difference: InstallerLG read "$VER: Magic-Exchange V1.27" as 1.27 and copylib copied Exchange to SYS:WBStartup; from d6bb9f9 it finds no version there, as Commodore's does, and copies nothing.
