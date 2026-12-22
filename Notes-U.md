@@ -608,6 +608,10 @@ urltools/Install_UrlTools, InstallerLG ad8c211. Commodore's Installer ran the sc
 
 u64/Install-U64, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-misc-u64ctl-pretend"></a>u64ctl · Pretend
+
+u64/Install-U64, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="misc-emu-uae-app_015-novice"></a>uae-app_015 · Novice
 
 uae-app/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
