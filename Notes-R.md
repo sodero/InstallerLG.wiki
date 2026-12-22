@@ -1778,6 +1778,10 @@ Roland.JV80/Install, InstallerLG 94b9733. The script copies into System:Explore/
 
 Roland.JV80/Install, InstallerLG 4f89436. The script copies into Work:PlugIns, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:PlugIns/Roland.JV80" in line 55.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:PlugIns (dir ----rwed); only in B Work:PlugIns/Roland.JV80 (dir ----rwed); only in B Work:PlugIns/Roland.JV80.info (2811 bytes ----rwed); only in B Work:PlugIns/Roland.JV80/Apache.PlugIn (104 bytes ----rwed); only in B Work:PlugIns/Roland.JV80/Exp.60's and 70's (3303 bytes ----rwed); only in B Work:PlugIns/Roland.JV80/Exp.Dance (3299 bytes ----rwed); only in B Work:PlugIns/Roland.JV80/Exp.Orchestral (2281 bytes ----rwed); only in B Work:PlugIns/Roland.JV80/Exp.Piano (999 bytes ----rwed); only in B Work:PlugIns/Roland.JV80/Exp.Pop (2813 bytes ----rwed); only in B Work:PlugIns/Roland.JV80/Exp.Super Sound Set (3465 bytes ----rwed); and 11 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="mus-midi-rolandjv80-pretend"></a>rolandjv80 · Pretend
+
+Roland.JV80/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="disk-misc-root-handler-update"></a>root-handler · Update
 
 root-handler/Install, InstallerLG 4f89436. Both end alike with nothing installed.
