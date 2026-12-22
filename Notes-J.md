@@ -212,6 +212,10 @@ JukeBox-Extensions/Install, InstallerLG 4f89436. Both end alike with nothing ins
 
 JumpED/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-edit-jumped-pretend"></a>JumpED · Pretend
+
+JumpED/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-janimator1-0pl-novice"></a>jAnimator1.0PL · Novice
 
 janimator1.0pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "jAnimator.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/jAnimator.catalog (4996 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
