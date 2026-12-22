@@ -748,6 +748,10 @@ LprItaCat/Install_LprItaCat, InstallerLG 4f89436. Both end alike with nothing in
 
 Lubricator/Install Lubricator, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-www-lubricator-pretend"></a>Lubricator · Pretend
+
+Lubricator/Install Lubricator, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-play-lumiamp-novice"></a>LumiAMP · Novice
 
 LumiAMP/Install, InstallerLG 1770b9a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
