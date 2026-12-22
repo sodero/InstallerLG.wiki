@@ -1038,6 +1038,10 @@ PhoneList/install-pl, InstallerLG 91b22c0. Both end alike with nothing installed
 
 PhoneList/install-pl, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "phonelist" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="biz-dbase-phonemaster-update"></a>Phonemaster · Update
+
+PM5/Install_PM5, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 118.".
+
 ### <a name="gfx-show-photofolio1_2-novice"></a>PhotoFolio1_2 · Novice
 
 photofolio/Install-PhotoFolio, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
