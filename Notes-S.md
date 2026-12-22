@@ -28,6 +28,10 @@ SANA2Meter/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 SANA2Meter/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:SANA2Meter" in line 248.". The rig cancelled the request for volume "AMITCP" in both runs.
 
+### <a name="comm-net-sana2meter-pretend"></a>SANA2Meter · Pretend
+
+SANA2Meter/Install, InstallerLG c065813. Both end alike with nothing installed. The rig cancelled the request for volume "AMITCP" in both runs.
+
 ### <a name="sas-c-compiler-v6-0-update"></a>SAS C Compiler v6.0 · Update
 
 Install-SASC, InstallerLG 4f89436. Both end alike with nothing installed.
