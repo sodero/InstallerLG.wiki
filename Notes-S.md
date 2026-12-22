@@ -5336,6 +5336,10 @@ SMail/install-smail, InstallerLG a4205c5. Both end alike with nothing installed.
 
 smb2fs/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="disk-misc-smb2fs-i386-aros-pretend"></a>smb2fs.i386-aros · Pretend
+
+smb2fs/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="disk-misc-smb2fs-m68k-amigaos-update"></a>smb2fs.m68k-amigaos · Update
 
 smb2fs/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
