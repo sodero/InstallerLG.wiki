@@ -4884,6 +4884,10 @@ Install_to_RAM, InstallerLG a4205c5. Both end alike with nothing installed.
 
 Install-Script, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="util-misc-scheduler_1-3-pretend"></a>scheduler_1.3 · Pretend
+
+Install-Script, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="gfx-conv-scr2gif-i386-aros-update"></a>scr2gif.i386-aros · Update
 
 SCR2GIF/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
