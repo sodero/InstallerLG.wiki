@@ -3588,6 +3588,10 @@ Install, InstallerLG 4655a72. Commodore's Installer ran the script with line 5: 
 
 Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 5: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="movieguide-pro-v1-1-update-disk-pretend"></a>MovieGuide Pro v1.1 - Update Disk · Pretend
+
+Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 5: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="movieguide-pro-v2-0-update-disk-novice"></a>MovieGuide Pro v2.0 - Update Disk · Novice
 
 Install, InstallerLG e467770. Commodore's Installer ran the script with line 5: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
