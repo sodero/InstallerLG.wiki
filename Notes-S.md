@@ -1690,6 +1690,10 @@ ShellBench/ShellBench.install, InstallerLG ce697ad. Commodore's Installer ran th
 
 ShellBench/ShellBench.install, InstallerLG 94b9733. Commodore's Installer ran the script with line 25: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-wb-shellbench-update"></a>ShellBench · Update
+
+ShellBench/ShellBench.install, InstallerLG c065813. Commodore's Installer ran the script with line 25: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-blank-sherman_blanke-average"></a>Sherman_blanke · Average
 
 Sherman/Install_Sherman, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info; System:Locale/.info; System:Locale/Help/.info; System:Prefs/Env-Archive/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed); only in A System:Locale/.info (2811 bytes ----rwed); only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
