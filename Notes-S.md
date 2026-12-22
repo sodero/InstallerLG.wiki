@@ -4320,6 +4320,10 @@ Studio_Update_V2.15c/Install-StudioUpdate, InstallerLG 94b9733. Both end alike a
 
 Studio_Update_V2.15c/Install-StudioUpdate, InstallerLG c065813. Both end alike and leave the same results. The rig cancelled the request for volume "StudioDisk_1" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="driver-print-studioupv215c-pretend"></a>StudioUpV215c · Pretend
+
+Studio_Update_V2.15c/Install-StudioUpdate, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "StudioDisk_1" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-print-studioupv216c-novice"></a>StudioUpV216c · Novice
 
 Studio_Update_V2.16c/Install-StudioUpdate, InstallerLG de3896e. Both end alike and leave the same results.
