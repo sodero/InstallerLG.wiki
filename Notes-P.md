@@ -2406,6 +2406,10 @@ ProPassWord/Install_PPW, InstallerLG 94b9733. Both end alike with nothing instal
 
 ProPassWord/Install_PPW, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 15.".
 
+### <a name="util-misc-propassword-pretend"></a>ProPassWord · Pretend
+
+ProPassWord/Install_PPW, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 15.".
+
 ### <a name="protracker-v3-32-novice"></a>ProTracker v3.32 · Novice
 
 Install.english, InstallerLG e467770. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
