@@ -4388,6 +4388,10 @@ InstallSDMS, InstallerLG 884c3e9. Both end alike with nothing installed.
 
 Install SPlay, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="super-play-v1-02-pretend"></a>Super Play v1.02 · Pretend
+
+Install SPlay, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-boot-superpass21-update"></a>SuperPass21 · Update
 
 Install_SuperPass, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:reboot" in line 21.".
