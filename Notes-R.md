@@ -4,6 +4,10 @@ Notes for the [R](R) table.
 
 RADManagerItaCat/Install_RADManagerItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="disk-misc-radmanageritacat-pretend"></a>RADManagerItaCat · Pretend
+
+RADManagerItaCat/Install_RADManagerItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-sys-rawbinfo-update"></a>RAWBInfo · Update
 
 RAWBInfo/Install, InstallerLG 4f89436. Both end alike with nothing installed.
