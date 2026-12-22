@@ -1088,6 +1088,10 @@ libjpeg-8b/Install-OS4, InstallerLG d108431. Both end alike with nothing install
 
 libjpeg-8b/Install-OS4, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 16.". The rig cancelled the request for volume "SObjs" in both runs.
 
+### <a name="dev-lib-libjpeg8-update"></a>libjpeg8 · Update
+
+libjpeg-8b/Install-OS4, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 16.". The rig cancelled the request for volume "SObjs" in both runs.
+
 ### <a name="dev-lib-libsps-novice"></a>libsps · Novice
 
 sps/Install, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "sps_exception.cpp" in line 106.".
