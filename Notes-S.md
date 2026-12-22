@@ -2794,7 +2794,7 @@ StarGate/install, InstallerLG 94b9733. Both finish (rc 0) but leave different re
 
 ### <a name="comm-mail-stargate2_2-update"></a>StarGate2_2 · Update
 
-StarGate/install, InstallerLG c065813. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/base64.elf (37786 bytes ----rwed).
+StarGate/install, InstallerLG c065813. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/base64.elf (37786 bytes ----rwed). Cause: line 292's (foreach "C" "#?") sends each file in the package's C drawer through (copylib) to C:; base64.elf is a PowerPC ELF build with no version string, and Commodore's Installer 44.10 skips it without a log line or a question, in its base install and again here, though none is installed; InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
 ### <a name="util-wb-startmenu-novice"></a>StartMenu · Novice
 
