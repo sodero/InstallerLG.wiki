@@ -2840,6 +2840,10 @@ MM Hard Disk Install. Nothing to compare at Novice. Commodore's Installer 43.3 r
 
 money97-101/install.script, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="biz-misc-money101b-update"></a>Money101b · Update
+
+money97-101/install.script, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-misc-money97-101-explorative"></a>Money97-101 · Explorative
 
 money97-101/install.script, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
