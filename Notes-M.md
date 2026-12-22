@@ -3296,6 +3296,10 @@ Monalisa/Install Monalisa, InstallerLG 4f89436. Both end alike with nothing inst
 
 MM Hard Disk Install. Nothing to compare at Novice. Commodore's Installer 43.3 rejects the script as it reads it (a (prompt) given to (working): "parameter outside of statement"), so it installs nothing at any level. InstallerLG accepts it, but at Novice the script can't finish: it loops until the install drawer is confirmed, and its confirming questions have no 'yes' default and aren't shown at Novice, so they always answer no (the test machine, 2026-12-12). N/A at Novice (the user's decision, 2026-12-12); at Average and Expert the questions are shown.
 
+### <a name="money-matters-v4-02-pretend"></a>Money Matters v4.02 · Pretend
+
+Install Money Matters, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="biz-misc-money101b-explorative"></a>Money101b · Explorative
 
 money97-101/install.script, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
