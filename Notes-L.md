@@ -740,6 +740,10 @@ LumiTGA/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 LumiTIFF/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
+### <a name="comm-net-lumitorrent-update"></a>LumiTorrent · Update
+
+LumiTorrent/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-misc-lumiweather-novice"></a>LumiWeather · Novice
 
 LumiWeather/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
