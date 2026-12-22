@@ -316,6 +316,10 @@ ViewCSV/Install ViewCSV, InstallerLG a4205c5. Commodore's Installer ran the scri
 
 ViewDiz-extras/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="disk-misc-viewdiz-update"></a>ViewDiz · Update
+
+ViewDiz/Installer, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="gfx-show-viewtool-novice"></a>ViewTool · Novice
 
 ViewTool/Install/Install-Script, InstallerLG de3896e. Both end alike with nothing installed.
