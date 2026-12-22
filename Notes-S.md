@@ -5568,6 +5568,10 @@ SPatch/Install, InstallerLG de3896e. Both finish (rc 0) but leave different resu
 
 SoI3.2/INSTALL_spheres, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="game-think-sphere32-pretend"></a>sphere32 · Pretend
+
+SoI3.2/INSTALL_spheres, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="mus-play-splayer_v1-9sebeta-average"></a>splayer_v1.9sebeta · Average
 
 SPlayer/Install_SPlayer, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
