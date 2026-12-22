@@ -1710,6 +1710,10 @@ Prayer2.0/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Predator/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="driver-audio-preludeahi-update"></a>PreludeAHI · Update
+
+PreludeAHI/Install PreludeAHI, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="driver-audio-preludesoftwarebundlev4-novice"></a>PreludeSoftwareBundleV4 · Novice
 
 PreludeSoftwareBundleV4/Install Prelude Bundle, InstallerLG de3896e. Both end alike with nothing installed.
