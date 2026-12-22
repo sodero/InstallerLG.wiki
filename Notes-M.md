@@ -2648,6 +2648,10 @@ MiamiSSL_Install/Install_MiamiSSL, InstallerLG ddd9643. Both end alike with noth
 
 MiamiSSL_Install/Install_MiamiSSL, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "Miami" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-tcp-miamissl221-update"></a>MiamiSSL221 · Update
+
+MiamiSSL_Install/Install_MiamiSSL, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "Miami" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-wb-minbar121-average"></a>MinBar121 · Average
 
 MinBar121/install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info; System:Prefs/Env-Archive/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
