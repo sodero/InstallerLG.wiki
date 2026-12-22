@@ -1454,6 +1454,10 @@ trekkieinstall/InstallTrekkie, InstallerLG a4205c5. Both end alike with nothing 
 
 TritonRexx/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-rexx-tritonrexx376-pretend"></a>TritonRexx376 · Pretend
+
+TritonRexx/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="trueprint-v1-0-2-update"></a>Trueprint v1.0.2 · Update
 
 Install-TruePrint24, InstallerLG a4205c5. Both end alike with nothing installed.
