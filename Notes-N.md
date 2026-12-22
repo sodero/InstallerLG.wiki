@@ -480,6 +480,10 @@ NoughtsAndCrossesDeluxe/NoughtsAndCrosses.install, InstallerLG 4f89436. Both end
 
 Install_Nucleus, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="nucleus-menu-designer-v1-0a-pretend"></a>Nucleus Menu Designer v1.0a · Pretend
+
+Install_Nucleus, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="nucleus-menu-designer-v1-1a-update"></a>Nucleus Menu Designer v1.1a · Update
 
 Install_Nucleus, InstallerLG 4f89436. Both end alike with nothing installed.
