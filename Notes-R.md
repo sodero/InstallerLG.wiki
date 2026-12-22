@@ -638,6 +638,10 @@ ReqTools/RexxReqTools/Install, InstallerLG ce697ad. Both end alike with nothing 
 
 ReqTools/RexxReqTools/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-libs-reqtoolsusr-update"></a>ReqToolsUsr · Update
+
+ReqTools/RexxReqTools/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-emu-retroarchcores_inst_3x-update"></a>RetroArchCores_Inst_3x · Update
 
 RetroArch_Cores/RetroArch_Installer, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "README.md" in line 589.".
