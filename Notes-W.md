@@ -200,6 +200,10 @@ WarpOS/Install, InstallerLG ce697ad. The differences are the ones of the Novice 
 
 WarpOS/Install, InstallerLG 94b9733. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Libs/powerpc.library (153248 bytes ----rwed); only in B System:Libs/Warp3DPPC.library (11380 bytes ----rwed); only in A System:Locale/Help/.info (2811 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-libs-warposemu-update"></a>WarpOSEmu · Update
+
+WarpOS/Install, InstallerLG ad8c211. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Libs/powerpc.library (153248 bytes ----rwed); only in B System:Libs/Warp3DPPC.library (11380 bytes ----rwed). Set aside from that cell: System:Locale/Help/.info only in A there, a file named .info that the Update base install left on both sides here (the .info rule, the user, 2026-12-14). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-dtype-warpwebpdt-explorative"></a>WarpWebPdt · Explorative
 
 WarpWebPdt/Install_WarpWebP, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
