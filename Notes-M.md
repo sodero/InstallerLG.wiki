@@ -200,6 +200,10 @@ MCC_DateString/MCC-Install, InstallerLG 4f89436. Both end alike with nothing ins
 
 MCC_DateText/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_date-update"></a>MCC_Date · Update
+
+MCC_Date/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_imagebutto-update"></a>MCC_ImageButto · Update
 
 MCC_ImageButton/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
