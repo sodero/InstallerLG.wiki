@@ -612,6 +612,10 @@ Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) d
 
 Install, InstallerLG a4205c5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/translator.library (10592 bytes ----rwed). Cause: the script's (copylib) of libs/translator.library, which has no "$VER:" (its version, 33.2, is only in an ID string); Commodore's Installer 44.10 skips it without a log line or a question, in its base install and again here, though none is installed; InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
+### <a name="take-2-v-1-7b-pretend"></a>Take-2 V.1.7b · Pretend
+
+Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="mus-misc-talkboard-adf-novice"></a>TalkBoard.adf · Novice
 
 Install-TalkBoard, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
