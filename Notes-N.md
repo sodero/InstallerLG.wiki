@@ -96,6 +96,10 @@ napalmpl/Install, InstallerLG 4f89436. The script copies into System:Locale/Cata
 
 NeochromeDT/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-nerveex1_0-update"></a>NerveEX1_0 · Update
+
+NerveEX/InstallNerveEX, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-fido-netcall20c-novice"></a>NetCall20c · Novice
 
 NetCall20c/Install_NetCall, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 104.".
