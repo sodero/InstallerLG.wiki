@@ -4706,6 +4706,10 @@ MP3-2-HTML/Install_English, InstallerLG 4655a72. The only differences are icons 
 
 MP3-2-HTML/Install_English, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 19.". The rig cancelled the request for volume "Workbench" in both runs.
 
+### <a name="mus-misc-mp32html-pretend"></a>mp32html · Pretend
+
+MP3-2-HTML/Install_English, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "languages" in line 43.".
+
 ### <a name="mus-misc-mp32html_deu-novice"></a>mp32html_deu · Novice
 
 MP3-2-HTML/Install_Deutsch, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 20.".
