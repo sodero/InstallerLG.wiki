@@ -5104,7 +5104,7 @@ MUI/Install-MUI, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-libs-mui38usr-pretend"></a>mui38usr · Pretend
 
-MUI/Install-MUI, InstallerLG dfc324e. Both end alike with nothing installed.
+MUI/Install-MUI, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="game-wb-mui_game-average"></a>mui_game · Average
 
