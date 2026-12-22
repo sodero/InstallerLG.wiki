@@ -2676,6 +2676,10 @@ HDInstall, InstallerLG 4f89436. Both end alike with nothing installed.
 
 MenuDesigner_v19a/HD_Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-wb-mendes_v19a-pretend"></a>MenDes_v19a · Pretend
+
+MenuDesigner_v19a/HD_Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-arc-menu-lzx_lha-average"></a>Menu-Lzx_Lha · Average
 
 Menu-LZX&LHA/Install_Menu-LZX&LHA, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
