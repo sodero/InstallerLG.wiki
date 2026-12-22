@@ -1078,6 +1078,10 @@ nsbmp_dt/Install, InstallerLG 91b22c0. Both end alike with nothing installed. Co
 
 nsbmp_dt/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DEVS:DataTypes/BMP" in line 3.".
 
+### <a name="util-dtype-nsbmp_dt-pretend"></a>nsbmp_dt · Pretend
+
+nsbmp_dt/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DEVS:DataTypes/BMP" in line 3.".
+
 ### <a name="util-arc-nspark-update"></a>nspark · Update
 
 nspark-1.7.7/Install, InstallerLG 4f89436. Both end alike with nothing installed.
