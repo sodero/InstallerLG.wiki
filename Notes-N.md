@@ -750,6 +750,10 @@ Install, InstallerLG 91b22c0. The only differences are icons for a (copyfiles) d
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="disk-misc-ntfs3g-i386-aros-update"></a>ntfs3g.i386-aros · Update
+
+ntfs3g/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="disk-misc-ntfs3g-m68k-amigaos-novice"></a>ntfs3g.m68k-amigaos · Novice
 
 ntfs3g/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
