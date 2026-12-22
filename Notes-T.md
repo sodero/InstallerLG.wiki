@@ -1522,6 +1522,10 @@ TyxX1_1/Installation, InstallerLG d20775f. Both end alike with nothing installed
 
 TyxX1_1/Installation, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:TyxX" in line 26.". The rig cancelled the request for volume "Prometheus" in both runs.
 
+### <a name="comm-bbs-tyxx-update"></a>TyxX · Update
+
+TyxX1_1/Installation, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:TyxX" in line 26.". The rig cancelled the request for volume "Prometheus" in both runs.
+
 ### <a name="driver-input-tabbycontrol-novice"></a>tabbycontrol · Novice
 
 TabbyControl/Install-TABBY, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TabbyControl:" in line 31.".
