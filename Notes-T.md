@@ -4,6 +4,10 @@ Notes for the [T](T) table.
 
 T-Net/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="comm-misc-t-net-pretend"></a>T-Net · Pretend
+
+T-Net/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-libs-t1engine2-0pl-novice"></a>T1Engine2.0PL · Novice
 
 t1engine2.0pl/Install, InstallerLG 7c4dce4. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "T1Manager.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/T1Manager.catalog (11198 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
