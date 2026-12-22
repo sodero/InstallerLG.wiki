@@ -1906,7 +1906,7 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 ### <a name="gimp-filters-4-novice"></a>gimp-filters-4 · Novice
 
-Gimp-2.6.11-filter-plugins-4/Install, InstallerLG 43e727d. Both end alike with nothing installed.
+Gimp-2.6.11-filter-plugins-4/Install, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="gimp-filters-4-average"></a>gimp-filters-4 · Average
 
