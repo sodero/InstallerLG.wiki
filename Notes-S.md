@@ -5592,6 +5592,10 @@ SPlayer/Install_SPlayer, InstallerLG ce697ad. The only differences are icons for
 
 SPlayer/Install_SPlayer, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Discs" in line 191.".
 
+### <a name="mus-play-splayer_v1-9sebeta-pretend"></a>splayer_v1.9sebeta · Pretend
+
+SPlayer/Install_SPlayer, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Discs" in line 191.".
+
 ### <a name="util-dtype-sprite_dt-update"></a>sprite_dt · Update
 
 sprite_dt/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
