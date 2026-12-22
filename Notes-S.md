@@ -388,6 +388,10 @@ SN_Bulletins/Install_Bulletins, InstallerLG 75ed5d2. Both end alike and leave th
 
 SN_Bulletins/Install_Bulletins, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:Bulls" in line 31.". The rig cancelled the request for volume "PFiles" in both runs.
 
+### <a name="comm-cnet-sn_bul21-update"></a>SN_Bul21 · Update
+
+SN_Bulletins/Install_Bulletins, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:Bulls" in line 31.". The rig cancelled the request for volume "PFiles" in both runs.
+
 ### <a name="comm-cnet-sn_cst11-novice"></a>SN_CSt11 · Novice
 
 SN_CallStats/Install_CallStats, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:CallStats" in line 31.".
