@@ -1820,6 +1820,10 @@ MaxonTOOLS2-DEMO/INSTALL-MaxonTOOLS, InstallerLG 4f89436. Both end alike with no
 
 MaxonTOOLS-DEMO/INSTALL-MaxonTOOLS, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="biz-dbase-maxontwist2_d-update"></a>MaxonTWIST2_D · Update
+
+MaxonTWIST_2-DEMO/INSTALL-MaxonTWIST2, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mediapoint-v3-5-average"></a>MediaPoint v3.5 · Average
 
 MediaPoint_Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/.info; System:Libs/.info; RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed); only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14). Commodore's run is 20261219-011842-pkg-commodore, from an earlier round with the same package, settings and rig.
