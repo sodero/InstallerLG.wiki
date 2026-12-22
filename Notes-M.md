@@ -2400,6 +2400,10 @@ INSTALL-MaxonPASCAL-HD, InstallerLG d20775f. Both Installers stop at the same po
 
 MaxonBASIC-DEMO/INSTALL-MaxonBASIC, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-basic-maxonbasic3_d-pretend"></a>MaxonBASIC3_D · Pretend
+
+MaxonBASIC-DEMO/INSTALL-MaxonBASIC, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="maxoncad-v2-5-update"></a>MaxonCAD v2.5 · Update
 
 Install_MCA2.5, InstallerLG 4f89436. Both end alike with nothing installed.
