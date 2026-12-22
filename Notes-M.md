@@ -804,6 +804,10 @@ MUI/Install-MUI, InstallerLG dfc324e. Both end alike with nothing installed.
 
 mui-icontrol/Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-wb-mui-icontrol-update"></a>MUI-IControl · Update
+
+mui-icontrol/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-edit-mui-vim-i386-aros-novice"></a>MUI-Vim-i386-aros · Novice
 
 MUI-Vim/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:Vim.info (content 564 -> 2548 bytes; protection ----rw-d -> ----rwed). Cause: the package's drawer icon, MUI-Vim.info, is a PNG icon (AROS, MorphOS), which the rig's AmigaOS 3.1 icon.library can't read; after the copy with (infos), Commodore's Installer 43.3 finds no icon it can read for Work:Vim and writes the default drawer icon over it, InstallerLG keeps the package's icon. A package for another platform; counted as PASS (the user's decision, 2026-12-12).
