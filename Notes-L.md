@@ -452,6 +452,10 @@ EricUpdate1.5/Install, InstallerLG 4f89436. Both end alike with nothing installe
 
 Legend/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-role-legendofelves-pretend"></a>LegendofElves · Pretend
+
+Legend/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "Eric" in both runs.
+
 ### <a name="game-edit-lem2leved210rg-novice"></a>Lem2LevEd210Rg · Novice
 
 L2Ed-Install/L2Ed-Install, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
