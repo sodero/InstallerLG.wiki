@@ -3360,6 +3360,10 @@ SPEEDUP-CD&HD Install, InstallerLG 94b9733. Both end alike with nothing installe
 
 Spitfire!/SpitfireInstall, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="driver-other-spitfire-pretend"></a>Spitfire · Pretend
+
+Spitfire!/SpitfireInstall, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="spot-v1-2d-update"></a>Spot v1.2d · Update
 
 Install/Workbench_2.1+/Install Spot, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "//Spot" in line 680.".
