@@ -2242,6 +2242,10 @@ Powermonger Install/Install, InstallerLG 4f89436. Both end alike with nothing in
 
 Pragma-V3.0/script-english, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-misc-pragma-v3-0-pretend"></a>Pragma-V3.0 · Pretend
+
+Pragma-V3.0/script-english, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-play-prayer2-update"></a>Prayer2 · Update
 
 Prayer2.0/Install, InstallerLG 4f89436. Both end alike with nothing installed.
