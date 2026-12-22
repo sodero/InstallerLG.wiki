@@ -204,6 +204,10 @@ NewCommandSet_V1.90/Install, InstallerLG 236e30a. The differences are the ones o
 
 NewCommandSet_V1.90/Install, InstallerLG 4f89436. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "COPYFILES: Couldn't copy file "App.obj" in line 64." there too, and that cell is PASS by the user's decision (see its note): only in B pkg:NewCommandSet_V1.90/NExamples/App.bb2 (1467 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/App.bb2.xtra (1214 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Asl.bb2 (2733 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Asl.bb2.xtra (1214 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Chunky.bb2 (1407 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Chunky.bb2.xtra (1206 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Clipboard.bb2 (294 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Clipboard.bb2.xtra (1206 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Commodity.bb2 (6123 bytes ----rwed); only in B pkg:NewCommandSet_V1.90/NExamples/Commodity.bb2.xtra (1218 bytes ----rwed); and 40 more. PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-batch-newext-update"></a>NewEXT · Update
+
+NewEXT/Install_NewExt, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cdity-newedit116-explorative"></a>NewEdit116 · Explorative
 
 Install, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:Explore Dir/NewEdit.info (content 1022 -> 1024 bytes). Cause: the seeded (asknumber) gives 127, and the script writes the tool type CLIPUNIT with ("%s" unit), a number through %s; Commodore's Installer 44.10 writes CLIPUNIT= followed by one byte (0x5E), InstallerLG writes CLIPUNIT=127: the two bytes of the difference (a probe on a RAM copy of the icon, 2026-12-21). Counted as PASS: InstallerLG does the right thing (the user's decision on issue #148, format strings with a number for %s).
