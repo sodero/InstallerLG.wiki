@@ -2882,6 +2882,10 @@ Python-1.6/Install_Python, InstallerLG 94b9733. Both end alike with nothing inst
 
 Python-1.6/Install_Python, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-lang-python16-pretend"></a>Python16 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="dev-lang-python20-expert"></a>Python20 · Expert
 
 Python-2.0/Install_Python, InstallerLG ce697ad. Both end alike with nothing installed.
