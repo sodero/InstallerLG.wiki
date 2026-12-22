@@ -148,6 +148,10 @@ KingFisher-Distribution/Install-KingFisher, InstallerLG d108431. Both end alike 
 
 KingFisher-Distribution/Install-KingFisher, InstallerLG 1cb8f13. Both end alike and leave the same results. Commodore's log ends with "FOREACH: Can't examine file or drawer "KF2-Inst-1:" in line 316.". The rig cancelled the request for volume "KF2-Inst-1" in both runs.
 
+### <a name="biz-dbase-kingfisher2db-update"></a>KingFisher2db · Update
+
+KingFisher-Distribution/Install-KingFisher, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "FOREACH: Can't examine file or drawer "KF2-Inst-1:" in line 316.". The rig cancelled the request for volume "KF2-Inst-1" in both runs.
+
 ### <a name="biz-dbase-kingfisher2ex-novice"></a>KingFisher2ex · Novice
 
 KingFisher-Distribution/Install-KingFisher, InstallerLG 570290d. Both end alike and leave the same results. Commodore's log ends with "FOREACH: Can't examine file or drawer "KF2-Inst-1:" in line 316.".
