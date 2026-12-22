@@ -1914,6 +1914,10 @@ Install-PCP, InstallerLG d20775f. Both Installers stop at the same point and lea
 
 Install-PCP, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script makes its default drawer, then loops asking where to install, closing each round with a confirming (askbool) that has no default. At Novice that question is not shown and answers 0 (No), so neither Installer leaves the loop: Commodore's shows its working page, InstallerLG leaves its welcome page drawn and does not answer Proceed while it loops, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="professional-draw-v3-0-update"></a>Professional Draw v3.0 · Update
+
+install_pdraw, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="professional-page-v4-0-1993-gold-disk-disk-1-of-4-hd-novice"></a>Professional Page v4.0 1993 Gold Disk Disk 1 of 4 HD · Novice
 
 Hard_Drive_Installation, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing from its first disk, the script asks with (askdisk) for its second disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
