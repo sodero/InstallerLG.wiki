@@ -416,6 +416,10 @@ Install, InstallerLG 236e30a. The script copies into System:Devs/networks, a dra
 
 Install, InstallerLG 4655a72. The script copies into System:Devs/networks, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "appp.device" in line 47.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Devs/networks (dir ----rwed); only in B System:Devs/networks/appp.device (124364 bytes ----rwed); only in B System:Explore/bin (dir ----rwed); only in B System:Explore/bin/socks5 (85296 bytes ----rwed); only in B System:Explore/db (dir ----rwed); only in B System:Explore/db/modems (4347 bytes ----rwed); only in B System:Explore/Genesis (68048 bytes ----rwed); only in B System:Explore/genesis_converter (5164 bytes ----rwed); only in B System:Explore/GenesisPrefs (133868 bytes ----rwed); only in B System:Explore/GenesisReport (39496 bytes ----rwed); and 31 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-tcp-nc22-update"></a>nc22 · Update
+
+Install, InstallerLG 4f89436. The script copies into System:Devs/networks, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "appp.device" in line 47.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Devs/networks (dir ----rwed); only in B System:Devs/networks/appp.device (124364 bytes ----rwed); only in B System:System/MUI/Libs/mui/NList.mcc (133224 bytes ----rwed); only in B System:System/MUI/Libs/mui/Textinput.mcc (31620 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="comm-tcp-nc23-novice"></a>nc23 · Novice
 
 2.3/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "AmiTCP:" in line 40.".
