@@ -3764,6 +3764,10 @@ Stumpfsinn/InstallHD, InstallerLG 2fc85c2. Both end alike with nothing installed
 
 SubTitlerDemo/HD_Install, InstallerLG 2fc85c2. Both end alike with nothing installed.
 
+### <a name="util-misc-sullotrng-update"></a>SullotRNG · Update
+
+InstallLot, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="super-play-v1-02-update"></a>Super Play v1.02 · Update
 
 Install SPlay, InstallerLG c065813. Both end alike with nothing installed.
