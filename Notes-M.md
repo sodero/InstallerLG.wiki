@@ -4410,6 +4410,10 @@ MQwkID/Install_MQwkID, InstallerLG 4f89436. Both end alike with nothing installe
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed Work:mris/mris.info (content 1087 -> 1087 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="game-misc-mris1_1-update"></a>mris1_1 · Update
+
+mris 1.1/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dtype-mspdt-novice"></a>mspdt · Novice
 
 MspDT/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
