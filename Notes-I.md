@@ -1714,6 +1714,10 @@ Irritator/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Irritator/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-show-isisppc-2_12-pretend"></a>IsisPPC-2_12 · Pretend
+
+IsisPPC_Install/Install_Isis, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-misc-istar-novice"></a>Istar · Novice
 
 Istar/Install_Istar, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/iff.library (3160 bytes ----rwed); changed System:S/user-startup (content 896 -> 975 bytes); only in B Work:Istar/_svl.html (194 bytes ----rwed); only in B Work:Istar/Docs (dir ----rwed); only in B Work:Istar/Docs.info (2811 bytes ----rwed); only in B Work:Istar/Docs/bugs.html (27571 bytes ----rwed); only in B Work:Istar/Docs/driving.html (31052 bytes ----rwed); only in B Work:Istar/Docs/dyndocs.html (7180 bytes ----rwed); only in B Work:Istar/Docs/history.html (48927 bytes ----rwed); only in B Work:Istar/Docs/index.html (5519 bytes ----rwed); and 76 more. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 52.". Cause: line 52 ends the first (copyfiles), of the program, with (confirm expert), and the script never sets a variable named expert (it means the user level). The Work:Istar drawer, made before it, is the same in both; everything only in B, including Libs:iff.library and the assigns in S:user-startup, comes from line 44 on. Counted as PASS: an unset variable where Commodore's Installer wants a value; it stops there, InstallerLG goes on (the user's decisions of 2026-12-08, 2026-12-12 and 2026-12-13; set by the user 2026-12-14).
