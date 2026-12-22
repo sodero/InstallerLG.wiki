@@ -2302,6 +2302,10 @@ IR-Master333/Install, InstallerLG 0092bb1. Both end alike and leave the same res
 
 IR-Master333/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-misc-irmaster333-pretend"></a>irmaster333 · Pretend
+
+IR-Master333/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-misc-irslave-update"></a>irslave · Update
 
 IR-Slave200/Install, InstallerLG 4f89436. Both end alike with nothing installed.
