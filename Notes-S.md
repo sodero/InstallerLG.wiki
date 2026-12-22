@@ -1432,6 +1432,10 @@ SampleE_V4.08/Install/Install_SampleE, InstallerLG 75ed5d2. Both end alike with 
 
 SampleE_V4.08/Install/Install_SampleE, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="mus-edit-samplee-pretend"></a>SampleE · Pretend
+
+SampleE_V4.08/Install/Install_SampleE, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="comm-ambos-sauginfo-novice"></a>SaugInfo · Novice
 
 SaugInfo_Install/Install_KurtSaug, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Externe/KurtSaug" in line 20.".
