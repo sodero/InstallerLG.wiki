@@ -2330,6 +2330,10 @@ tmaker/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
 ToolTypesEditor.install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="dev-c-tooltypeseditorppc-pretend"></a>tooltypeseditorppc · Pretend
+
+ToolTypesEditor.install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="topapp-novice"></a>topapp · Novice
 
 TopApp/Install TopApp, InstallerLG 43e727d. Both end alike with nothing installed.
