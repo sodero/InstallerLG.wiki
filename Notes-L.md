@@ -464,6 +464,10 @@ HD_Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodor
 
 Lexikon/Install.English, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-misc-lexikon-pretend"></a>Lexikon · Pretend
+
+Lexikon/Install.English, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-misc-lib-install-novice"></a>Lib-Install · Novice
 
 Lib-Install/Lib-Install, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
