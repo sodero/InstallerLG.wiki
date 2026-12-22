@@ -918,6 +918,10 @@ ReportPlus/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ReportPlus/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="reportplus71-pretend"></a>ReportPlus71 · Pretend
+
+ReportPlus/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-misc-reportplusmos-update"></a>ReportPlusMOS · Update
 
 ReportPlus/Install, InstallerLG 4f89436. Both end alike with nothing installed.
