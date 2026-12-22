@@ -244,6 +244,10 @@ MCC_ImageButton/MCC-Install, InstallerLG 4f89436. Both end alike with nothing in
 
 MCC_ImageButton/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_imgbutton-pretend"></a>MCC_ImgButton · Pretend
+
+MCC_ImageButton/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_lamp-update"></a>MCC_Lamp · Update
 
 MCC_Lamp/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
