@@ -636,6 +636,10 @@ MCXPrefs/Install_MCXPrefs, InstallerLG 4f89436. Both end alike with nothing inst
 
 Install/Install MCommands, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-cli-mcomms-1-4-pretend"></a>MComms-1.4 · Pretend
+
+Install/Install MCommands, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-term-meagorcomm-update"></a>MEAGORComm · Update
 
 MEAGORComm_Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
