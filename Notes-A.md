@@ -7934,6 +7934,10 @@ akSVG-Datatype/akDT_Install, InstallerLG 3705439. Commodore's Installer ran the 
 
 akSVG-Datatype/akDT_Install, InstallerLG d20775f. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-dtype-aksvg-dt-explorative"></a>akSVG-dt · Explorative
+
+Both time out at the same point: the script asks where the Datatypes drawer is, says it isn't in the drawer given and asks again, and both Installers go round that loop until the time limit, with the same disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="util-dtype-aksvg-dt-update"></a>akSVG-dt · Update
 
 akSVG-Datatype/akDT_Install, InstallerLG ce697ad. Commodore's Installer ran the script with line 32: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
