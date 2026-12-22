@@ -3306,6 +3306,10 @@ Patch/Update-Photogenics-1.2, InstallerLG d20775f. Both Installers stop at the s
 
 3.1Final/Install-3.1, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "PageStream3", volume "SoftLogik" and volume "softlogik" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-dtp-pgs31_i2-pretend"></a>pgs31_i2 · Pretend
+
+3.1Final/Install-3.1, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "PageStream3", volume "SoftLogik" and volume "softlogik" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-dtp-pgs31_i3-novice"></a>pgs31_i3 · Novice
 
 3.1Final/Install-3.1, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
