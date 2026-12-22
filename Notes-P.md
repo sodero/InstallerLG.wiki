@@ -2194,6 +2194,10 @@ PureBasic_UpdateV1.40/Install, InstallerLG ce697ad. Both end alike with nothing 
 
 PureBasic_UpdateV1.40/Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Explore Dir/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B Work:Explore Dir.info (2811 bytes ----rwed); only in A Work:Explore Dir/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="dev-basic-purebasicu1-40-update"></a>PureBasicU1.40 · Update
+
+PureBasic_UpdateV1.40/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
+
 ### <a name="dev-basic-purebasicu1-43-novice"></a>PureBasicU1.43 · Novice
 
 PureBasic_Update1.43/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
