@@ -1186,6 +1186,10 @@ RoadShowItaCat/Install_RoadShowItaCat, InstallerLG 4f89436. Both end alike with 
 
 Roadshow_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-tcp-roadshow_fr-pretend"></a>Roadshow_FR · Pretend
+
+Roadshow_FR/Install_Catalog, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="dev-c-roboticsdp-novice"></a>RoboticsDP · Novice
 
 RoboticsDP/Install, InstallerLG 43e727d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "clib.info" in line 224.".
