@@ -5844,6 +5844,10 @@ Theme Installer, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Theme Installer, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="stardockbig-pretend"></a>stardockbig · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="text-print-stardriv-novice"></a>stardriv · Novice
 
 Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Star-Drivers:drivers/Star24Plus" in line 495.".
