@@ -2232,6 +2232,10 @@ MetaView/MetaView.install, InstallerLG d20775f. Both Installers stop at the same
 
 Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix.
 
+### <a name="comm-www-metalweb401-update"></a>MetalWEB401 · Update
+
+MetalWEB4.0/Install_MetalWEB, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-miami32b-cze-novice"></a>Miami32b-cze · Novice
 
 MiamiCzech_Install/Install_Czech, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
