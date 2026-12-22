@@ -260,6 +260,10 @@ VersCheckV2/VersCheckInstallScript, InstallerLG ce697ad. The only differences ar
 
 VersCheckV2/VersCheckInstallScript, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-cli-verscheckv2-pretend"></a>VersCheckV2 · Pretend
+
+VersCheckV2/VersCheckInstallScript, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="util-cli-verscheck-syntax"></a>VersCheck · Syntax
 
 VersCheckInstallScript line 36: missing ')' at the end of line 31, (set #txt_release ...). The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
