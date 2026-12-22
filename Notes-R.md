@@ -806,6 +806,10 @@ ReportPlus/Install, InstallerLG c065813. Both end alike with nothing installed.
 
 ReportPlus/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="reportplus-os4_72-pretend"></a>ReportPlus-OS4_72 · Pretend
+
+ReportPlus/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="reportplus-os4_721-update"></a>ReportPlus-OS4_721 · Update
 
 ReportPlus/Install, InstallerLG 4f89436. Both end alike with nothing installed.
