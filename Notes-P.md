@@ -1144,6 +1144,10 @@ Install-PageStream3, InstallerLG 91b22c0. Both end alike and leave the same resu
 
 Install-PageStream3, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="pagestream-3-v3-2-pretend"></a>PageStream 3 v3.2 · Pretend
+
+Install-PageStream3, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 101.".
+
 ### <a name="pagestream-v2-2-hot-links-update"></a>PageStream v2.2 Hot Links · Update
 
 Install-HotLinks, InstallerLG 4f89436. Both end alike with nothing installed.
