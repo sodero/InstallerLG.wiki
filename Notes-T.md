@@ -52,6 +52,10 @@ Install_TAFileTagger, InstallerLG 94b9733. The script copies into Work:Explore N
 
 Install_TAFileTagger, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TAFileTagger" in line 101.". The rig cancelled the request for volume "BBS" in both runs.
 
+### <a name="comm-bbs-tafiletagger-pretend"></a>TAFileTagger · Pretend
+
+Install_TAFileTagger, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "BBS" in Commodore's run.
+
 ### <a name="biz-dbase-tb4-0-expert"></a>TB4.0 · Expert
 
 TB4.0/Install-TB, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
