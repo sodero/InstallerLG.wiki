@@ -3748,6 +3748,10 @@ Studio_Update_V221/Install-StudioUpdate, InstallerLG 94b9733. Both end alike and
 
 Studio_Update_V221/Install-StudioUpdate, InstallerLG c065813. Both end alike and leave the same results. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-think-stumpf19-update"></a>Stumpf19 · Update
+
+Stumpfsinn/InstallHD, InstallerLG 2fc85c2. Both end alike with nothing installed.
+
 ### <a name="super-play-v1-02-update"></a>Super Play v1.02 · Update
 
 Install SPlay, InstallerLG c065813. Both end alike with nothing installed.
