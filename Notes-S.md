@@ -240,6 +240,10 @@ Part 2 of 3, Install-RFH: PASS. Both end alike and leave the same results.
 
 Part 3 of 3, XPRS/Install-XPRS: PASS. Both end alike and leave the same results.
 
+### <a name="sigmath-v2-2-update"></a>SIGMAth v2.2 · Update
+
+INSTALL-SIGMAth-Demo, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-smsmastermui-novice"></a>SMSMasterMUI · Novice
 
 Install_SMSMasterMUI, InstallerLG 7373e1d. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
