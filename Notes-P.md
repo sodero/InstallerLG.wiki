@@ -1606,6 +1606,10 @@ Install Photogenics, InstallerLG 91b22c0. Both end alike with nothing installed.
 
 Install Photogenics, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="photogenics-v1-2a-rev-1-307-pretend"></a>Photogenics v1.2a rev 1.307 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="photogenics-v2-0a-rev-1-338-average"></a>Photogenics v2.0a rev 1.338 · Average
 
 Install Photogenics, InstallerLG d20775f. Both end alike with nothing installed.
