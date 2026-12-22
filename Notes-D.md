@@ -4012,7 +4012,7 @@ device-handler/Install, InstallerLG 94b9733. Both end alike with nothing install
 
 ### <a name="gfx-show-devedie-novice"></a>devedie · Novice
 
-devedie/devedie.install, InstallerLG 7373e1d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "mossys:prefs/muigfx/" in line 93.".
+devedie/devedie.install, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "mossys:prefs/muigfx/" in line 93.". The rig cancelled the request for volume "mossys" in both runs.
 
 ### <a name="gfx-show-devedie-average"></a>devedie · Average
 
