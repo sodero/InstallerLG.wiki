@@ -2900,6 +2900,10 @@ MonitorII/Install, InstallerLG 4655a72. Both finish (rc 0) but leave different r
 
 Monitor/Install, InstallerLG 4655a72. The script copies into System:Locale/Catalogs/magyar, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "monitor.catalog" in line 387.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/magyar (dir ----rwed); only in B System:Locale/Catalogs/magyar/monitor.catalog (960 bytes ----rwed); only in B Work:Monitor_Blank.cd (6147 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-moni-monitor-update"></a>Monitor · Update
+
+Monitor/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/gtlayout.library" in line 414.".
+
 ### <a name="util-wb-monitorkiller-expert"></a>Monitorkiller · Expert
 
 MonitorKiller/MonitorKiller-Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
