@@ -2918,6 +2918,10 @@ Python1.4/install_python, InstallerLG 91b22c0. Both end alike with nothing insta
 
 Python1.4/install_python, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-lang-python_14-pretend"></a>Python_14 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="comm-bbs-p_hc19f-novice"></a>p_hc19f · Novice
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 72.".
