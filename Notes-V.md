@@ -168,6 +168,10 @@ Vark15/Utils A-O/diskfull/Install, InstallerLG 94b9733. The only differences are
 
 Vark15/Utils A-O/diskfull/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-wb-vark15-pretend"></a>Vark15 · Pretend
+
+Vark15/Utils A-O/diskfull/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="misc-edu-verbes1_4-average"></a>Verbes1_4 · Average
 
 Install_Verbes, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
