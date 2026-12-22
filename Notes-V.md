@@ -248,6 +248,10 @@ videomaxe446/InstallVM, InstallerLG a4205c5. Both end alike with nothing install
 
 VideoText5.41p/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed pkg:VideoText5.41p/VideoText.info (content 1747 -> 1746 bytes). Cause: the script deletes the tool type HOMEDIR, which the icon has as "HOMEDIR=". Commodore's Installer 43.3 then keeps HOMEDIR= and loses the icon's last tool type, BURST=0, instead (its tool type code moves the last entry past the end of the list). InstallerLG deletes HOMEDIR= as asked and keeps BURST=0. Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="driver-other-videotext-update"></a>VideoText · Update
+
+VideoText5.41p/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="game-misc-vieiii-average"></a>VieIII · Average
 
 VieIII/Installation, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
