@@ -600,6 +600,10 @@ Update STFax, InstallerLG ce697ad. Both end alike with nothing installed. The sc
 
 Update STFax, InstallerLG 94b9733. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-stfax3032bupd-update"></a>STFax3032bUpd · Update
+
+Update STFax, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-misc-stfax3033bupd-novice"></a>STFax3033bUpd · Novice
 
 Update STFax, InstallerLG 75ed5d2. Both end alike with nothing installed.
