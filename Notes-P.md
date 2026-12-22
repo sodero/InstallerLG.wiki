@@ -2490,6 +2490,10 @@ Hard_Drive_Installation, InstallerLG 4f89436. Both end alike with nothing instal
 
 Hard_Drive_Installation, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing from its first disk, the script asks with (askdisk) for its second disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="professional-page-v4-0-1993-gold-disk-disk-1-of-4-hd-pretend"></a>Professional Page v4.0 1993 Gold Disk Disk 1 of 4 HD · Pretend
+
+Hard_Drive_Installation, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:prospool" in line 422.".
+
 ### <a name="professional-page-v4-1-update-novice"></a>Professional Page v4.1 Update · Novice
 
 PPage4.1 Upgrade, InstallerLG 3de4d57. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
