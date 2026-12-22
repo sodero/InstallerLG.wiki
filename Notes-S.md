@@ -426,6 +426,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 Both stop at the same point and leave the same results (the same 5 files, alike in both): at its end the script runs the Olympic demo it installed (with (execute)), which stops with a Software Failure, error #8000000B (a line-F trap, as from an FPU instruction; the rig's 68030 has no FPU), under both Installers, until the rig's timeout.
 
+### <a name="util-libs-sm_olympic_68k-pretend"></a>SM_Olympic_68k · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-libs-sm_olympic_ppc-novice"></a>SM_Olympic_PPC · Novice
 
 Olympic-GL_PPC/Olympic-Script, InstallerLG de3896e. Both end alike with nothing installed.
