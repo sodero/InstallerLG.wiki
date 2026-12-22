@@ -450,7 +450,7 @@ Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) d
 
 ### <a name="take-2-v-1-7b-update"></a>Take-2 V.1.7b · Update
 
-Install, InstallerLG a4205c5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/translator.library (10592 bytes ----rwed).
+Install, InstallerLG a4205c5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/translator.library (10592 bytes ----rwed). Cause: the script's (copylib) of libs/translator.library, which has no "$VER:" (its version, 33.2, is only in an ID string); Commodore's Installer 44.10 skips it without a log line or a question, in its base install and again here, though none is installed; InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
 ### <a name="mus-misc-talkboard-adf-novice"></a>TalkBoard.adf · Novice
 
