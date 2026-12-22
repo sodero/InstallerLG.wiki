@@ -720,6 +720,10 @@ Install-JPEG, InstallerLG ce697ad. Both end alike with nothing installed. Commod
 
 Install-JPEG, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="pagestream-3-jpeg-filter-v1-0-update"></a>PageStream 3 - JPEG Filter v1.0 · Update
+
+Install-JPEG, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="pagestream-3-postscript-printer-drivers-novice"></a>PageStream 3 - Postscript Printer Drivers · Novice
 
 Install-PPD, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
