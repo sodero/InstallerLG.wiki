@@ -2460,6 +2460,10 @@ Install-SFAP, InstallerLG 884c3e9. Both end alike with nothing installed.
 
 SFC_Install_2.x, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="siegfried-copy-v1-3-pretend"></a>Siegfried-Copy v1.3 · Pretend
+
+SFC_Install_2.x, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="siegfried-copy-v1-4-update"></a>Siegfried-Copy v1.4 · Update
 
 Install-SFC, InstallerLG c065813. Both end alike with nothing installed.
