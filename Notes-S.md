@@ -4632,6 +4632,10 @@ ShowGeo/MUIRoyale/Install, InstallerLG e9b6b94. Both end alike with nothing inst
 
 showurl/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-www-showurl-update"></a>showurl · Update
+
+showurl/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="game-role-silver_1-novice"></a>silver_1 · Novice
 
 Installiere_Silver, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
