@@ -1008,6 +1008,10 @@ ThumbMail/Install/InstallThumbMail, InstallerLG a4205c5. Both end alike with not
 
 Tickle85/Install Tickle85, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-misc-tickle85-pretend"></a>Tickle85 · Pretend
+
+Tickle85/Install Tickle85, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-misc-tickle92-update"></a>Tickle92 · Update
 
 Tickle92/Install Tickle92, InstallerLG a4205c5. Both end alike with nothing installed.
