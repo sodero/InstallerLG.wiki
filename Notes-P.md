@@ -724,6 +724,10 @@ PW_Icon95/install.script, InstallerLG d20775f. Both Installers stop at the same 
 
 PackIt/Install_PackIt, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="util-pack-packit119-update"></a>PackIt119 · Update
+
+PackIt/Install_PackIt, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="pagemonster-v1-0-update"></a>PageMonster v1.0 · Update
 
 Install_PAGEMONSTER, InstallerLG 4f89436. Both end alike with nothing installed.
