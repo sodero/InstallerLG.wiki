@@ -1040,6 +1040,10 @@ Install-MPImage, InstallerLG 4f89436. Both end alike with nothing installed. Com
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-edit-mpmorph4x-pretend"></a>MPMorph4x · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "t:MPMorph.temp" in line 478.".
+
 ### <a name="gfx-edit-mpmorph4xs-novice"></a>MPMorph4xs · Novice
 
 Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MPRender.020.inf" in line 468.".
