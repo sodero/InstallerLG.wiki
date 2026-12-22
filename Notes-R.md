@@ -1658,6 +1658,10 @@ RetroArchCores_Installer_4x/RetroArch_Installer, InstallerLG c065813. Both end a
 
 RetroArchCores_Installer_4x_Sam/RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="retroarchcores_installer_sam-pretend"></a>retroarchcores_installer_sam · Pretend
+
+RetroArchCores_Installer_4x_Sam/RetroArch_Installer, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-rexx-rexcat-update"></a>rexcat · Update
 
 RexCat/Install, InstallerLG 4f89436. Both end alike with nothing installed.
