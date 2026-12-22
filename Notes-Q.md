@@ -168,6 +168,10 @@ QuickFile/Installation, InstallerLG ce697ad. Both end alike with nothing install
 
 QuickFile/Installation, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="biz-dbase-quickfile_3-27-update"></a>QuickFile_3.27 · Update
+
+QuickFile/Installation, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-edit-quilldemo-average"></a>QuillDemo · Average
 
 Demo/Install_Quill, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info; System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
