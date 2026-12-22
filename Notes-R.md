@@ -1190,6 +1190,10 @@ RexxNet/Install-RexxNet, InstallerLG c065813. Commodore's Installer ran the scri
 
 RexxReqTools/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-rexx-rexxreqtools-pretend"></a>RexxReqTools · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-rexx-rexxtricksitacat-update"></a>RexxTricksItaCat · Update
 
 RexxTricksItaCat/Install_RexxTricksItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
