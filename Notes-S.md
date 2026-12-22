@@ -1968,6 +1968,10 @@ Script_dt/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
 scsi_list/HDInstall, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="disk-misc-scsi_listv1-5-pretend"></a>Scsi_ListV1.5 · Pretend
+
+scsi_list/HDInstall, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="morphos-storage-net-id-1715242-average"></a>SDL 2 · Average
 
 Fixed failure (getversion).
