@@ -4402,6 +4402,10 @@ MicroDot-II-14/Install_MicroDot-II, InstallerLG ddd9643. Both end alike with not
 
 MicroDot-II-14/Install_MicroDot-II, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MicroDot21.4" in line 201.".
 
+### <a name="comm-news-md2_14-pretend"></a>md2_14 · Pretend
+
+MicroDot-II-14/Install_MicroDot-II, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 201.".
+
 ### <a name="comm-mail-md2v-novice"></a>md2v · Novice
 
 MD2V/Install_MD2V, InstallerLG 0092bb1. Both end alike with nothing installed.
