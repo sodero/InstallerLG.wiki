@@ -3418,6 +3418,10 @@ Install-Plan_pix, InstallerLG ce697ad. Both end alike with nothing installed. Co
 
 Install-Plan_pix, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Tools/LhA" in line 94.".
 
+### <a name="misc-sci-pl_pix-update"></a>pl_pix · Update
+
+Install-Plan_pix, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Tools/LhA" in line 94.".
+
 ### <a name="util-dopus-player3_0opus5-novice"></a>player3_0opus5 · Novice
 
 player3_0opus5/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
