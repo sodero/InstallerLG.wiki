@@ -292,6 +292,10 @@ InstalacjaHD, InstallerLG d108431. The only differences are icons for a (copyfil
 
 InstalacjaHD, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:fonts.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="leto-v2-1-update"></a>Leto v2.1 · Update
+
+InstalacjaHD, InstallerLG 4f89436. The only differences are drawer icons InstallerLG gives (only in B System:fonts.info (2811 bytes ----rwed)). The Update base install, Commodore's first run, named each as its (copyfiles) destination was written, a file named .info (System:fonts/.info), which both runs keep alike; InstallerLG gives the drawer itself its icon as well. Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="biz-dbase-lex_demo-novice"></a>Lex_Demo · Novice
 
 HD_Install, InstallerLG 43e727d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "LEXIKA:Lexika" in line 59.".
