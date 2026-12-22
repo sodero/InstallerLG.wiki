@@ -4590,7 +4590,7 @@ SViewIV/Install_SViewIV, InstallerLG c065813. Both finish (rc 0) but leave diffe
 
 ### <a name="gfx-misc-sviv-1-pretend"></a>SvIV-1 · Pretend
 
-SViewIV/Install_SViewIV, InstallerLG a4205c5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:install_log_file (372 bytes ----rwed); only in A Work:install_log_file.info (528 bytes ----rwed); only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d).
+SViewIV/Install_SViewIV, InstallerLG a4205c5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:install_log_file (372 bytes ----rwed); only in A Work:install_log_file.info (528 bytes ----rwed); only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d). Cause, as at Update: the script starts a second Installer for its libraries ((run) of IPROGDIR:Installer), which stops at its first copy, whose files are in the -2 archive, and installs nothing. Commodore's nested Installer writes its default log (Work:install_log_file and its icon); InstallerLG's nested one writes no log, only its MUI settings in RAM (ENV:mui/INSTALLERLG.2.prefs). Counted as PASS: log files need not match (the user, 2026-12-12, 2026-12-14) (issue #119).
 
 ### <a name="gfx-misc-sviv-6-update"></a>SvIV-6 · Update
 
