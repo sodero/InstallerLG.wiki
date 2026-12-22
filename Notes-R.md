@@ -474,6 +474,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 ReadCDDA/Install_ReadCDDA, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-readcdda_1-10-pretend"></a>ReadCDDA_1.10 · Pretend
+
+ReadCDDA/Install_ReadCDDA, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="disk-misc-readrdb-expert"></a>ReadRDB · Expert
 
 ReadRDB_0.7/Install/Install_ReadRDB, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
