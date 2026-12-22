@@ -296,6 +296,10 @@ TritonRexx-Tools/Install, InstallerLG ce697ad. Both finish (rc 0) but leave diff
 
 TritonRexx-Tools/Install, InstallerLG 94b9733. The differences are the ones of the Expert cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:C/FlushTRX (2124 bytes ----rwed); only in B System:C/HandleCX (864 bytes ----rwed); only in B Work:Explore Dir/Break.rexx (3856 bytes ----rwed); only in B Work:Explore Dir/ChangeSTARTPRI.rexx (11083 bytes ----rwed); only in B Work:Explore Dir/Exchange.rexx (17192 bytes ----rwed); only in B Work:Explore Dir/PGP2GUI.rexx (24860 bytes ----rwed). The Explorative seed's drawer Work:Explore Dir (Rig:explore.txt) stands for System:S there (issue #134). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-rexx-trx-tools-update"></a>TRX-Tools · Update
+
+TritonRexx-Tools/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-tsmorph32-explorative"></a>TSMorph32 · Explorative
 
 Install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:TSMorph/View_HTML (content 56 -> 62 bytes). Cause: issue #118. With the .html files chosen (line 300), the script asks where Mosaic is with (askfile) and the default "work:Mosaic", then writes the answer into View_HTML (line 336). No such file exists: Commodore's Installer 44.10 returns "work:", InstallerLG the default as given, so the file is 6 bytes longer. PASS under the rule of issue #118: 44.10's (askfile) splitting a default (the user, 2026-12-19: "PASS. This 44.10 quirk is so quirky i'd consider it a bug.").
