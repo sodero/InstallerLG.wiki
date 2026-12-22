@@ -760,6 +760,10 @@ LotanLibs/Libs.install, InstallerLG ce697ad. Both end alike with nothing install
 
 LotanLibs/Libs.install, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for volume "BlitzLibs" and volume "Blitz2" in both runs.
 
+### <a name="dev-blitz-lotanlibs-pretend"></a>LotanLibs · Pretend
+
+LotanLibs/Libs.install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-blank-lotsablankers-explorative"></a>LotsaBlankers · Explorative
 
 LotsaBlankers/Install LotsaBlankers, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
