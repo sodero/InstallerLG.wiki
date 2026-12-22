@@ -1200,6 +1200,10 @@ Lyra3Tool/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 LastAlert2/Install-script, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-moni-lastalert2-pretend"></a>lastalert2 · Pretend
+
+LastAlert2/Install-script, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-think-lazymines-update"></a>lazymines · Update
 
 lazymines/install, InstallerLG 4f89436. Both end alike with nothing installed.
