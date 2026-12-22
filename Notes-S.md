@@ -4604,6 +4604,10 @@ SViewIV/SuperViewLibrary/SQ-Operators/Install_SQOp, InstallerLG a4205c5. Both en
 
 SvIV-PPC/Install_PPC-Plugins, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="gfx-misc-sviv-ppc-pretend"></a>SvIV-PPC · Pretend
+
+SvIV-PPC/Install_PPC-Plugins, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="game-think-swapper-update"></a>Swapper · Update
 
 Swapper/Install/InstallScript, InstallerLG c065813. Both end alike with nothing installed.
