@@ -1084,6 +1084,10 @@ InstallOpus/InstallOpus, InstallerLG 4f89436. Both end alike with nothing instal
 
 Install-PGP5/Install-PGP5.0-i, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="install-pgp5-pretend"></a>Install-PGP5 · Pretend
+
+Install-PGP5/Install-PGP5.0-i, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ENV:PGPPATH" in line 499.".
+
 ### <a name="util-boot-install-scsi-v43-45-novice"></a>Install-SCSI-v43.45 · Novice
 
 Licenses/GPatch/ExampleScripts/UpdateMyProgram.installer, InstallerLG de3896e. Both end alike with nothing installed.
