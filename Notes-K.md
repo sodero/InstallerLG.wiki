@@ -108,6 +108,10 @@ Kens-Labyrinth/Install, InstallerLG 570290d. Both end alike and leave the same r
 
 Kens-Labyrinth/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-tcp-kgserver-update"></a>KgServer · Update
+
+Install_Istar, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-edit-kickdown-explorative"></a>Kickdown · Explorative
 
 Kickdown/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
