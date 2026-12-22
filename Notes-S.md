@@ -2376,6 +2376,10 @@ TT/ShowDVI1/ShowDVI1.install, InstallerLG c065813. Both end alike with nothing i
 
 Sid4Amiga/Install_Sid4Amiga, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="mus-play-sid4amiga-pretend"></a>Sid4Amiga · Pretend
+
+Sid4Amiga/Install_Sid4Amiga, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="siegfried-awac-v1-0-update"></a>Siegfried AWAC v1.0 · Update
 
 Install-AWAC, InstallerLG c065813. Both end alike with nothing installed.
