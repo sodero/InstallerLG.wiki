@@ -2600,6 +2600,10 @@ SimpleFTP_2.7PL/Instalacja, InstallerLG e9b6b94. Both end alike with nothing ins
 
 %20/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="comm-tcp-simpleftp-pretend"></a>SimpleFTP · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-dir-simplefind3pl-novice"></a>SimpleFind3PL · Novice
 
 simplefind3pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "simplefind3.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/simplefind3.catalog (9682 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
