@@ -1578,6 +1578,10 @@ SerPrefs/SerPrefs-Install, InstallerLG d20775f. The only differences are icons f
 
 SerPrefs/SerPrefs-Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="driver-input-serialmoused-update"></a>SerialMouseD · Update
+
+SerialMouseD/Install-SerialMouse, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-time-setdst-average"></a>SetDST · Average
 
 SetDST-1.9/Install-SetDST, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
