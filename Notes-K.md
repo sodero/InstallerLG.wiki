@@ -16,6 +16,10 @@ KC1.0/Instaluj KC, InstallerLG d108431. Both end alike with nothing installed.
 
 KC1.0/Instaluj KC, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-role-kc1-0-pretend"></a>KC1.0 · Pretend
+
+KC1.0/Instaluj KC, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 19.".
+
 ### <a name="game-role-kc-novice"></a>KC · Novice
 
 KC/Instaluj KC, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "KC/KC" in line 16.".
