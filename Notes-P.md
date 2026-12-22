@@ -4050,6 +4050,10 @@ pinfo_hdtc/DT-Install, InstallerLG 5f12afb. Both end alike and leave the same re
 
 pinfo_hdtc/DT-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-pinfo_hdtc-pretend"></a>pinfo_hdtc · Pretend
+
+pinfo_hdtc/DT-Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "classes/datatypes/productinfo.datatype.030" in line 2192.".
+
 ### <a name="gfx-ppaint-pio_icon-novice"></a>pio_icon · Novice
 
 pio_icon/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "personal_icon_io.library" in line 53.".
