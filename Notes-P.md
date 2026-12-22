@@ -236,6 +236,10 @@ Install PEGGER, InstallerLG 7128ffa. The differences are the ones of the Average
 
 Install PEGGER, InstallerLG 91b22c0. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Explore/PEGGER/CJPEG_CueList1 (content 51200 -> 51200 bytes); changed System:Explore/PEGGER/CJPEG_CueList2 (content 51200 -> 51200 bytes); changed System:Explore/PEGGER/DJPEG_CueList1 (content 51200 -> 51200 bytes); changed System:Explore/PEGGER/DJPEG_CueList2 (content 51200 -> 51200 bytes); changed System:Explore/PEGGER/PEGGERError1 (content 51200 -> 51200 bytes); changed System:Explore/PEGGER/PEGGERError2 (content 51200 -> 51200 bytes); changed System:Explore/PEGGER/PEGGERSnoop1 (content 51200 -> 51200 bytes); changed System:Explore/PEGGER/PEGGERSnoop2 (content 51200 -> 51200 bytes). The Explorative seed's drawer System:Explore (Rig:explore.txt) stands for Work: there (issue #134). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="pegger-v2-06-update"></a>PEGGER v2.06 · Update
+
+Install PEGGER, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-thor-peinstaller-novice"></a>PEInstaller · Novice
 
 ProcessEvents13.install, InstallerLG 7c4dce4. Both end alike with nothing installed.
