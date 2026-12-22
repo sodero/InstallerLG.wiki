@@ -928,6 +928,10 @@ Textra116/Textra Installer, InstallerLG a4205c5. Both end alike with nothing ins
 
 Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="gfx-3d-texturestudio-pretend"></a>TextureStudio · Pretend
+
+Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-wb-thebossv2_10b-update"></a>TheBossV2_10b · Update
 
 TheBoss/Install, InstallerLG a4205c5. Both end alike with nothing installed.
