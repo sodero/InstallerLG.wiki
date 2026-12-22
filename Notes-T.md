@@ -2098,6 +2098,10 @@ xmp-tnplug/Install, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 xmp-tnplug/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="mus-play-tunenet_xmp-update"></a>tunenet_xmp · Update
+
+xmp-tnplug/Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-misc-tv-prog-explorative"></a>tv-prog · Explorative
 
 TVprogram/Install_TV, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TV" in line 710.". The rig cancelled the request for volume "Tvprog" in both runs.
