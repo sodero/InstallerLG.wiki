@@ -680,6 +680,10 @@ PPage4.1 Upgrade, InstallerLG 91b22c0. Both end alike with nothing installed. Co
 
 PPage4.1 Upgrade, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-dtp-ppage4-41updt-pretend"></a>PPAGE4-41UPDT · Pretend
+
+PPage4.1 Upgrade, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-asm-ppc68k20-update"></a>PPC68k20 · Update
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
