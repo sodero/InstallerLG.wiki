@@ -828,6 +828,10 @@ PPaint7_Update/Install, InstallerLG 4f89436. Both end alike with nothing install
 
 PPitch/install_PPitch, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-misc-ppitch12-pretend"></a>PPitch12 · Pretend
+
+PPitch/install_PPitch, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-sci-psb_111-update"></a>PSB_111 · Update
 
 psb/PSB_Install, InstallerLG 4f89436. Both end alike with nothing installed.
