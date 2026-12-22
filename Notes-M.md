@@ -1644,6 +1644,10 @@ MagicA2024/MagicA2024-Install, InstallerLG 4f89436. Both end alike with nothing 
 
 mb/Install MagicBoard, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-misc-magicbns-pretend"></a>MagicBNS · Pretend
+
+mb/Install MagicBoard, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-misc-magicbnsv1-02-novice"></a>MagicBNSv1.02 · Novice
 
 mb/Install MagicBoard, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicBoard" in line 155.".
