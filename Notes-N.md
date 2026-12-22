@@ -252,6 +252,10 @@ Install-Netface2-5, InstallerLG 236e30a. Both finish (rc 0). The differences are
 
 Install-Netface2-5, InstallerLG 4f89436. The differences are the ones of the Average cell, the same files the same way, with Commodore's log ending "DEFAULT: String argument expected in line 143." there too, and that cell is PASS by the user's decision (see its note): only in B System:C/RX (968 bytes ----rwed); only in B System:C/WaitForPort (208 bytes ----rwed); changed System:S/user-startup (content 896 -> 962 bytes); only in B pkg:NetFace/AmTelnet (dir ----rwed); only in B pkg:NetFace/AmTelnet.info (2811 bytes ----rwed); only in B pkg:NetFace/bin (dir ----rwed); only in B pkg:NetFace/bin/Make-Assigns (1087 bytes -s--rwed); only in B pkg:NetFace/bin/NNTPTransfer (957 bytes -s--rwed); only in B pkg:NetFace/bin/PrepNews (824 bytes -s--rwed); only in B pkg:NetFace/DaFTP (dir ----rwed); and 24 more. PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="comm-misc-netface-pretend"></a>Netface · Pretend
+
+Install-Netface2-5, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "DEFAULT: String argument expected in line 143.".
+
 ### <a name="networkpc-v3-8-novice"></a>NetworkPC v3.8 · Novice
 
 NetworkPC/Install, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
