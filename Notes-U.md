@@ -636,6 +636,10 @@ uae-app/Install, InstallerLG 94b9733. Both end alike with nothing installed. Com
 
 uae-app/Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-emu-uae-app_015-pretend"></a>uae-app_015 · Pretend
+
+uae-app/Install, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-emu-uae_app_015fix-novice"></a>uae_app_015fix · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
