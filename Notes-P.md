@@ -212,6 +212,10 @@ PC2Am/Install, InstallerLG 91b22c0. The only differences are icons for a (copyfi
 
 PC2Am/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-pc2am308-pretend"></a>PC2Am308 · Pretend
+
+PC2Am/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-misc-pccardinfo-update"></a>PCCardInfo · Update
 
 PCCardInfo/Install, InstallerLG 4f89436. Both end alike with nothing installed.
