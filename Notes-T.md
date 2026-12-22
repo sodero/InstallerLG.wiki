@@ -2710,6 +2710,10 @@ tucanstudio/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
 tucanstudio/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="tucanstudio-amiga-os3-0-11-1-pretend"></a>tucanstudio-amiga.OS3.0.11.1 · Pretend
+
+tucanstudio/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="tucanstudio-amiga-os3-0-11-2-update"></a>tucanstudio-amiga.OS3.0.11.2 · Update
 
 tucanstudio/Install, InstallerLG a4205c5. Both end alike with nothing installed.
