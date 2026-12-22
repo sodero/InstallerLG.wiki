@@ -400,6 +400,10 @@ VideoText5.41p/Install, InstallerLG de3896e. Both finish (rc 0) but leave differ
 
 VideoText5.41p/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="driver-other-videotext-pretend"></a>VideoText · Pretend
+
+VideoText5.41p/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="game-misc-vieiii-average"></a>VieIII · Average
 
 VieIII/Installation, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
