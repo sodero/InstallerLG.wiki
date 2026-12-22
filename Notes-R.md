@@ -590,6 +590,10 @@ Recall/Install/Install, InstallerLG 4f89436. Both end alike with nothing install
 
 Recall/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-cdity-recallv30-pretend"></a>RecallV30 · Pretend
+
+Recall/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-reccoon-eval-novice"></a>Reccoon-Eval · Novice
 
 Install, InstallerLG 0092bb1. Both end alike and leave the same results.
