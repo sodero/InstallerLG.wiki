@@ -752,6 +752,10 @@ Textra116/Textra Installer, InstallerLG a4205c5. Both end alike with nothing ins
 
 Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-wb-thebossv2_10b-update"></a>TheBossV2_10b · Update
+
+TheBoss/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-thor-thorger2_4-novice"></a>ThorGer2_4 · Novice
 
 THORdeutsch/InstallLocales, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
