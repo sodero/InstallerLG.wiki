@@ -470,6 +470,10 @@ RawStartup/Install_RawStartup, InstallerLG d20775f. The only differences are ico
 
 RawStartup/Install_RawStartup, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-boot-rawstartup1_01-pretend"></a>RawStartup1_01 · Pretend
+
+RawStartup/Install_RawStartup, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-misc-recatitpro_pl-novice"></a>ReCatItPro_PL · Novice
 
 recatitpro1.0pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "ReCatItPro.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/ReCatItPro.catalog (6862 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
