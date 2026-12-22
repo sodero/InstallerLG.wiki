@@ -2150,6 +2150,10 @@ TVprogram/Install_TV, InstallerLG a4205c5. Both end alike with nothing installed
 
 tvprogram/Install_TV, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TV" in line 502.". The rig cancelled the request for volume "Tvprog" in both runs.
 
+### <a name="util-wb-tv-prog-update"></a>tv-prog · Update
+
+tvprogram/Install_TV, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "import/html-tm-online.tv" in line 363.".
+
 ### <a name="dev-misc-txadreader-average"></a>txadreader · Average
 
 txadocreader/install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:ADocReader (126492 bytes ----rwed); only in B System:ADocReader.info (1563 bytes ----rwed); only in B System:history.guide (6043 bytes ----rwed); only in B System:history.guide.info (1611 bytes ----rwed); only in B System:Libs/expname.library (728 bytes ----rwed); only in B System:Libs/identify.library (20936 bytes ----rwed); only in B System:Locale/Catalogs/english/Identify.catalog (6676 bytes ----rwed); only in B System:Structure.Offsets (115558 bytes ----rwed); only in B System:TXADRAPP.info (1515 bytes ----rwed). Commodore's log ends with "CONFIRM: Integer or string argument expected in line 14.". Cause: line 14 has (confirm expert) in a (copylib), where expert is a variable the script never sets; Commodore's Installer 44.10 stops there, InstallerLG takes it as empty and installs the package. Counted as PASS: the unset-variable rule (2026-12-12; the user, 2026-12-16) (issue #120).
