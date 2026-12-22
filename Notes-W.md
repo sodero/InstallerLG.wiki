@@ -534,7 +534,7 @@ Wet_update/Install, InstallerLG 94b9733. Both end alike with nothing installed. 
 
 ### <a name="gfx-3d-wfmhcybergfx-novice"></a>wfmhcybergfx · Novice
 
-wfmhcybergfx_r3d/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "wfmhcybergfx_r3d.library" in line 184.".
+wfmhcybergfx_r3d/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "wfmhcybergfx_r3d.library" in line 184.". The rig cancelled the request for volume "R3D3" in both runs.
 
 ### <a name="gfx-3d-wfmhcybergfx-average"></a>wfmhcybergfx · Average
 
