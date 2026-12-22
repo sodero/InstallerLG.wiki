@@ -7674,6 +7674,10 @@ AISS4.6/Install, InstallerLG d20775f. The only differences are icons for a (copy
 
 AISS4.6/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-misc-aiss46-explorative"></a>aiss46 · Explorative
+
+AISS4.6/Install, InstallerLG c065813. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14). Commodore's run is 20261222-070309-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-misc-aiss46-update"></a>aiss46 · Update
 
 AISS4.6/Install, InstallerLG ce697ad. Both end alike with nothing installed.
