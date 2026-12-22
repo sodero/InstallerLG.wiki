@@ -188,6 +188,10 @@ MCC_Calendar/Install, InstallerLG 4f89436. The script copies into System:Classes
 
 MCC_Calendar/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_compactwin-update"></a>MCC_CompactWin · Update
+
+MCC_CompactWindow/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_imagebutto-update"></a>MCC_ImageButto · Update
 
 MCC_ImageButton/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
