@@ -2412,6 +2412,10 @@ MaxonBASIC-DEMO/INSTALL-MaxonBASIC, InstallerLG 4f89436. Both end alike with not
 
 Install_MCA2.5, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="maxoncad-v2-5-pretend"></a>MaxonCAD v2.5 · Pretend
+
+Install_MCA2.5, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-maxoncinema3_d-novice"></a>MaxonCINEMA3_D · Novice
 
 MaxonC4D_3-DEMO/INSTALL-MC4D-Demo, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 125: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
