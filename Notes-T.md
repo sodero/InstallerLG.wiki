@@ -1470,6 +1470,10 @@ TritonRexx/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 Install-TruePrint24, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="trueprint-v1-0-2-pretend"></a>Trueprint v1.0.2 · Pretend
+
+Install-TruePrint24, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-misc-tunefinder-update"></a>TuneFinder · Update
 
 TuneFinder/Install_TuneFinder, InstallerLG a4205c5. Both end alike with nothing installed.
