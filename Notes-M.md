@@ -4666,6 +4666,10 @@ Install mirror, InstallerLG 4655a72. The only differences are icons for a (copyf
 
 Install mirror, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-cli-mirror-pretend"></a>mirror · Pretend
+
+Install mirror, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-net-mlink132-explorative"></a>mlink132 · Explorative
 
 MultiLink/MLink_Install, InstallerLG 4655a72. Both end alike with nothing installed.
