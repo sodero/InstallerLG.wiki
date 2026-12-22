@@ -1128,6 +1128,10 @@ Install-PageStream3, InstallerLG d20775f. Both Installers stop at the same point
 
 Install-PageStream3, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="pagestream-3-v1-0a-pretend"></a>PageStream 3 v1.0a · Pretend
+
+Install-PageStream3, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 170.".
+
 ### <a name="pagestream-3-v3-2-explorative"></a>PageStream 3 v3.2 · Explorative
 
 Install-PageStream3, InstallerLG 91b22c0. Both end alike and leave the same results. Commodore's log ends with "Select either Proceed or Abort to exit.". The rig cancelled the request for volume "PageStream3" and volume "softlogik" in both runs.
