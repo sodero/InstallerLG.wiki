@@ -1122,6 +1122,10 @@ PhotoCraft-1.0-RC2/Install-PhotoCraft, InstallerLG ce697ad. Both end alike with 
 
 PhotoCraft-1.0-RC2/Install-PhotoCraft, InstallerLG 91b22c0. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gfx-edit-photocraft_m68k_1-0_rc2-update"></a>Photocraft_m68k_1.0_RC2 · Update
+
+PhotoCraft-1.0-RC2/Install-PhotoCraft, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="photogenics-v1-0-rev-1-161-explorative"></a>Photogenics v1.0 rev 1.161 · Explorative
 
 InstallPhotogenics, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
