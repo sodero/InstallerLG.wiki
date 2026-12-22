@@ -1450,6 +1450,10 @@ TrapPrefs/Install_TrapPrefs, InstallerLG 94b9733. Commodore's Installer ran the 
 
 TrapPrefs/Install_TrapPrefs, InstallerLG a4205c5. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="comm-fido-trapprefs1_4d-pretend"></a>TrapPrefs1_4d · Pretend
+
+TrapPrefs/Install_TrapPrefs, InstallerLG a4205c5. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-moni-trasfondo-novice"></a>Trasfondo · Novice
 
 Trasfondo/Instalar, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed ENV:Trasfondo.registro (content 45 -> 45 bytes). Cause: the script doesn't write that file. It ends by starting the pieces it installed (a (run) of its prefs program with ARRANCAR), and the Trasfondo program writes ENV:Trasfondo.registro with the date and time: the same size, other digits. A file written by a program the script runs, not by the installer: PASS (the user's decision, 2026-12-12; set by the user 2026-12-14).
