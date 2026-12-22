@@ -1284,6 +1284,10 @@ MagnifiCAD_Install/Install, InstallerLG ddd9643. Commodore's Installer ran the s
 
 MagnifiCAD_Install/Install, InstallerLG 4655a72. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Explore/MagnifiCAD/.info; System:Explore/MagnifiCAD/Drawings/.info; System:Explore/MagnifiCAD/Symbols/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Explore/MagnifiCAD/.info (2811 bytes ----rwed); only in A System:Explore/MagnifiCAD/Drawings/.info (2811 bytes ----rwed); only in A System:Explore/MagnifiCAD/Symbols/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="gfx-edit-magnificad12-update"></a>MagnifiCAD12 · Update
+
+MagnifiCAD_Install/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-dopus-magnum_opus31a-novice"></a>Magnum_Opus31a · Novice
 
 Magnum_Opus3_1/Magnum_Opus.Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
