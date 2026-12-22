@@ -628,6 +628,10 @@ PW_Icon95/install.script, InstallerLG d20775f. Both Installers stop at the same 
 
 PackIt/Install_PackIt, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="pagemonster-v1-0-update"></a>PageMonster v1.0 · Update
+
+Install_PAGEMONSTER, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="pagesetter-iii-average"></a>PageSetter III · Average
 
 Hard_Drive_Installation, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
