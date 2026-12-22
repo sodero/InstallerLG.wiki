@@ -1442,6 +1442,10 @@ playcdda_norsk/Install, InstallerLG ce697ad. Both end alike with nothing install
 
 playcdda_norsk/Install, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="disk-cdrom-playcdda_norsk-update"></a>PlayCDDA_Norsk · Update
+
+playcdda_norsk/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-play-playgui-novice"></a>PlayGUI · Novice
 
 PlayGUI/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "PlayGUI:" in line 31.".
