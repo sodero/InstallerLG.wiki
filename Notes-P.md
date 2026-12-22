@@ -1426,6 +1426,10 @@ PM5/Install_PM5, InstallerLG 4f89436. Both end alike with nothing installed. Com
 
 PhotoCD-DT-v47.1/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-photocd-dt-pretend"></a>PhotoCD-DT · Pretend
+
+PhotoCD-DT-v47.1/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-show-photofolio1_2-novice"></a>PhotoFolio1_2 · Novice
 
 photofolio/Install-PhotoFolio, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
