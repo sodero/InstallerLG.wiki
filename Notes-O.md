@@ -196,6 +196,10 @@ OpaqueMove/Install/Install-OpaqueMove, InstallerLG 91b22c0. The script copies in
 
 OpenURL/Install, InstallerLG 91b22c0. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Prefs/OpenURL.info (11024 bytes ----rwed). Cause: line 203's (foreach) over the package's Prefs drawer gives both the program and OpenURL.info (as on both Installers, a probe of 2026-12-21), and each goes through (copylib) into SYS:Prefs; the icon has no version, and Commodore's Installer 44.10 skips it without a log line or a question, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
+### <a name="comm-www-openurl-7-18-update"></a>OpenURL-7.18 · Update
+
+OpenURL/Install, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Prefs/OpenURL.info (11024 bytes ----rwed).
+
 ### <a name="util-dopus-opusftp-novice"></a>OpusFTP · Novice
 
 opusftp/Install_OpusFTP, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
