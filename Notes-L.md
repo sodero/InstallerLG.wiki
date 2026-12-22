@@ -714,7 +714,7 @@ LumiSMB/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-dtype-lumisvg-update"></a>LumiSVG · Update
 
-LumiSVG/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+LumiSVG/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-dtype-lumitga-update"></a>LumiTGA · Update
 
