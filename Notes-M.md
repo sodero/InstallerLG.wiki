@@ -1100,6 +1100,10 @@ MTool/Install, InstallerLG 43e727d. Both end alike and leave the same results.
 
 MTool/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff997-mtool-pretend"></a>MTool-ff997 · Pretend
+
+MTool/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="muidev-de-download-mui-205-0-20-20release-mui-5-0-2018r1-os3-explorative"></a>MUI-5.0-2018R1-os3 · Explorative
 
 MUI/Install-MUI, InstallerLG dfc324e. Before it replaces muimaster.library the script runs flushmui to find MUI applications still running (line 583) and asks whether to continue if there are. Under InstallerLG, flushmui finds one: InstallerLG itself, whose GUI is MUI and holds muimaster.library open; the Explorative level answers that question No (its default flipped, line 585), and the script ends with nothing installed. Commodore's Installer 44.10 is not a MUI application, gets no question and installs MUI 5 (515 files only in A, e.g. System:Libs/codesets.library). At the levels that answer the default Yes, both install alike. PASS by the user on issue #212 (2026-12-21: "PASS").
