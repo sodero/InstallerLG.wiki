@@ -4142,6 +4142,10 @@ MM/Installation/Workbench_2.1+/Install_MM_2.1+, InstallerLG ddd9643. Both end al
 
 MM/Installation/Workbench_2.1+/Install_MM_2.1+, InstallerLG 4655a72. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Explore/MM/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Explore/MM/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-mmgr-mmgr-030-update"></a>mmgr-030 · Update
+
+MM/Installation/Workbench_2.1+/Install_MM_2.1+, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "MAIL:MM" in line 195.". The rig cancelled the request for volume "MAIL" in both runs.
+
 ### <a name="comm-mmgr-mmgr-novice"></a>mmgr · Novice
 
 MM/Installation/Workbench_2.1+/Install_MM_2.1+, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "MAIL:MM" in line 195.".
