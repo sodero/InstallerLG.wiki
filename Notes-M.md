@@ -1854,7 +1854,7 @@ MyFont/MyFont.install, InstallerLG ddd9643. The only differences are icons for a
 
 ### <a name="util-wb-mymenu-novice"></a>MyMenu · Novice
 
-MyMenu.Install, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+MyMenu.Install, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="util-wb-mymenu-average"></a>MyMenu · Average
 
