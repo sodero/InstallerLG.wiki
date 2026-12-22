@@ -1184,6 +1184,10 @@ PalmMail/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 InstallPFE, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PalomaFE" in both runs.
 
+### <a name="gfx-show-palomafe-pretend"></a>PalomaFE · Pretend
+
+InstallPFE, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-show-palomafev2-1-update"></a>PalomaFEv2.1 · Update
 
 PalomaFE/InstallPFE, InstallerLG 4f89436. Both end alike with nothing installed.
