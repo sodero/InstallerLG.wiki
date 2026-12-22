@@ -3090,6 +3090,10 @@ pccard/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 pccard/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-show-pcpro10b-pretend"></a>pcpro10b · Pretend
+
+PCP-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-emu-pcxdemo21-novice"></a>pcxdemo21 · Novice
 
 InstallerScript, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.".
