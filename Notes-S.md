@@ -5912,6 +5912,10 @@ UXFormats/Install_UXFormats, InstallerLG 94b9733. The differences are the ones o
 
 UXFormats/Install_UXFormats, InstallerLG e9b6b94. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "DEST: String argument expected in line 47." there too, and that cell is PASS by the user's decision (see its note): only in B pkg:UXFormats/svobjects (dir ----rwed); only in B pkg:UXFormats/svobjects/UtahRLE.svobject (24392 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="gfx-show-svouxformats-pretend"></a>svoUXFormats · Pretend
+
+UXFormats/Install_UXFormats, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "DEST: String argument expected in line 47.".
+
 ### <a name="game-edit-swted31eval-average"></a>swted31eval · Average
 
 SWOSTED_3.1/Install_3.1, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
