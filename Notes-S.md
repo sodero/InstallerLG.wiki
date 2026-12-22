@@ -5384,6 +5384,10 @@ smbconnect/Install-smbconnect, InstallerLG de3896e. Both end alike with nothing 
 
 smbconnect/Install-smbconnect, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-net-smbconnect-pretend"></a>smbconnect · Pretend
+
+smbconnect/Install-smbconnect, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-cnet-sn_aul11-novice"></a>sn_aul11 · Novice
 
 SN_AutoUL/Install_AutoUL, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_AutoUL" in line 24.".
