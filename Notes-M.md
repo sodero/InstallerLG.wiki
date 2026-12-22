@@ -744,6 +744,10 @@ MMS/MMS-Install, InstallerLG ddd9643. Both end alike with nothing installed. Com
 
 MMS/MMS-Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MMS.info" in line 46.". The rig cancelled the request for volume "bin" in both runs.
 
+### <a name="dev-debug-mms1_0-pretend"></a>MMS1_0 · Pretend
+
+MMS/MMS-Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "bin" in both runs.
+
 ### <a name="util-libs-mmulib-explorative"></a>MMULib · Explorative
 
 MMULib/Install/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
