@@ -780,6 +780,10 @@ LumiWebP/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 LumiZip/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-arc-lumizip-update"></a>LumiZip · Update
+
+LumiZip/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-edit-luminus10-expert"></a>Luminus10 · Expert
 
 Luminus/Install_Luminus, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
