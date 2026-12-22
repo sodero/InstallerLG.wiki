@@ -3564,6 +3564,10 @@ Startmenu/Startmenu.install, InstallerLG a4205c5. Both end alike with nothing in
 
 StartPanel/Install_StartPanel, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-wb-startpanel-pretend"></a>StartPanel · Pretend
+
+StartPanel/Install_StartPanel, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-boot-startupctrl233-novice"></a>StartupCtrl233 · Novice
 
 StartupControl_V2.33/Install english, InstallerLG d4ad6bc. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "StartupControl_eng.guide" in line 59.".
