@@ -276,6 +276,16 @@ Part 2 of 3, Install-RFH: PASS. Both end alike and leave the same results.
 
 Part 3 of 3, XPRS/Install-XPRS: PASS. Both end alike and leave the same results.
 
+### <a name="comm-fido-shelter275-pretend"></a>SHELTER275 · Pretend
+
+This package has several install scripts and none is the main one: each of its 3 scripts runs on its own (the user, 2026-12-12): Install-GenMailer, Install-RFH, XPRS/Install-XPRS. The cell is PASS only when every one is PASS.
+
+Part 1 of 3, Install-GenMailer: PASS. Install-GenMailer, InstallerLG c065813. Both end alike with nothing installed. The rig cancelled the request for volume "Mail" in both runs.
+
+Part 2 of 3, Install-RFH: PASS. Install-RFH, InstallerLG c065813. Both end alike with nothing installed. The rig cancelled the request for volume "MAIL" in Commodore's run.
+
+Part 3 of 3, XPRS/Install-XPRS: PASS. XPRS/Install-XPRS, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="sigmath-v2-2-update"></a>SIGMAth v2.2 · Update
 
 INSTALL-SIGMAth-Demo, InstallerLG 4f89436. Both end alike with nothing installed.
