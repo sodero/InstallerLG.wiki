@@ -472,6 +472,10 @@ Nostalgia/Install_English, InstallerLG 4f89436. Both end alike with nothing inst
 
 NoughtsAndCrossesDeluxe/NoughtsAndCrosses.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-think-noughts-pretend"></a>Noughts · Pretend
+
+NoughtsAndCrossesDeluxe/NoughtsAndCrosses.install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="nucleus-menu-designer-v1-0a-update"></a>Nucleus Menu Designer v1.0a · Update
 
 Install_Nucleus, InstallerLG 4f89436. Both end alike with nothing installed.
