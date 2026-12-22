@@ -1266,6 +1266,10 @@ Install TurboText 2.0, InstallerLG a4205c5. Both finish (rc 0) but leave differe
 
 Disk/Install TurboText 2.0, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TurboText:Support" in line 2469.". The rig cancelled the request for volume "TurboText" in both runs.
 
+### <a name="text-edit-turbotext20-update"></a>TurboText20 · Update
+
+Disk/Install TurboText 2.0, InstallerLG a4205c5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:TurboText/Libs/tsl.library (2 bytes ----rwed). Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:TurboText/TTX" in line 2383.".
+
 ### <a name="comm-bbs-turbotop11-novice"></a>TurboTop11 · Novice
 
 TurboTop/TurboTop_Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TurboTop" in line 57.".
