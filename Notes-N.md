@@ -184,6 +184,10 @@ NetGate/Install/Workbench2.1+/Install.installer, InstallerLG 236e30a. Both end a
 
 NetGate/Install/Workbench2.1+/Install.installer, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NetGate" in line 182.". The rig cancelled the request for volume "AmiTCP" in both runs.
 
+### <a name="comm-net-netgt13a-pretend"></a>NetGt13a · Pretend
+
+NetGate/Install/Workbench2.1+/Install.installer, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-netinfoitacat-update"></a>NetInfoItaCat · Update
 
 NetInfoItaCat/Install_NetInfoItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
