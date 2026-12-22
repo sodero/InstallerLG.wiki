@@ -2270,6 +2270,10 @@ Thor2mbox/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
 TimeIt/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-time-timeit-i386-aros-pretend"></a>timeit.i386-aros · Pretend
+
+TimeIt/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="util-wb-timepiece-average"></a>timepiece · Average
 
 timepiece/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
