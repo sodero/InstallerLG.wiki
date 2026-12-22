@@ -140,6 +140,10 @@ Install-PCTask, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Update_PC-Task3.0, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="pc-task-v3-10-r2-00-updater-pretend"></a>PC-Task v3.10 r2.00 Updater · Pretend
+
+Update_PC-Task3.0, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="pc-task-v4-00-update"></a>PC-Task v4.00 · Update
 
 Install-PCTask, InstallerLG 4f89436. Both end alike with nothing installed.
