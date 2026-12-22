@@ -1442,6 +1442,10 @@ SWSyncTool_FR/Install_Catalog, InstallerLG c065813. Both end alike with nothing 
 
 Safe14.5/InstallSafe, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: right after the welcome page the script runs Safe, whose window reports that xvs.library is missing and waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-virus-safe14_5-pretend"></a>Safe14_5 · Pretend
+
+Safe14.5/InstallSafe, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-virus-safe-novice"></a>Safe · Novice
 
 S:User-Startup differs in the line (startup "Safe" (command ("%s%s%s%s%ld" (tackon dirk safename) PAR1 PAR2 PAR3 PAR4))) adds (line 164). PAR4 is (set PAR4 "") at the start and stays the empty string when the C:MOUNT question is answered No, so "%ld" gets a string. Commodore's Installer 43.3 prints the string's address: "C:Safe1075362322" (0x4018BA12); InstallerLG prints 0: "C:Safe0". The same in two runs of each.
