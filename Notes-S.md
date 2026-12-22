@@ -1510,6 +1510,10 @@ ScriptMaker/InstallScriptMaker, InstallerLG c065813. Both end alike with nothing
 
 Script_dt/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="disk-misc-scsi_listv1-5-update"></a>Scsi_ListV1.5 · Update
+
+scsi_list/HDInstall, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="morphos-storage-net-id-1715242-average"></a>SDL 2 · Average
 
 Fixed failure (getversion).
