@@ -2072,6 +2072,10 @@ ShadowofTimeDemo/Install_ISOT, InstallerLG 884c3e9. Both end alike with nothing 
 
 ShadowofTimeDemo/Install_ISOT, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="game-demo-shadowoftime_d-pretend"></a>ShadowofTime_D · Pretend
+
+ShadowofTimeDemo/Install_ISOT, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="util-wb-shania-update"></a>Shania · Update
 
 Shania/Install_Shania, InstallerLG c065813. Both end alike with nothing installed.
