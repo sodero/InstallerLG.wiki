@@ -588,6 +588,10 @@ CD Player/Install, InstallerLG ddd9643. Both end alike and leave the same result
 
 CD Player/Install, InstallerLG 1cb8f13. Both end alike and leave the same results. The rig cancelled the request for volume "MOSSYS" in both runs.
 
+### <a name="disk-cdrom-mos_cdplayer-update"></a>MOS_CDPlayer · Update
+
+CD Player/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "MOSSYS" in both runs.
+
 ### <a name="dev-gui-mpgui5x-explorative"></a>MPGui5x · Explorative
 
 Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
