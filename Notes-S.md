@@ -306,6 +306,10 @@ INSTALL-SIGMAth-Demo, InstallerLG c065813. Both end alike with nothing installed
 
 Install4004, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-emu-sim4004-pretend"></a>SIM4004 · Pretend
+
+Install4004, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ENVARC:SIM4004_PREFS" in line 125.".
+
 ### <a name="comm-tcp-smb-connectitacat-update"></a>SMB-ConnectItaCat · Update
 
 SMB-ConnectItaCat/Install_SMB-ConnectItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
