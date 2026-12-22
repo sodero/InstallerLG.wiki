@@ -348,6 +348,10 @@ QuickStarter/Install QuickStarter, InstallerLG 94b9733. Both end alike with noth
 
 QuickStarter/Install QuickStarter, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="quickstarter-pretend"></a>quickstarter · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-cli-quip7e-novice"></a>quip7e · Novice
 
 Quip/Install Quip, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:docs (dir ----rwed); only in A System:docs.info (564 bytes ----rw-d); only in A System:docs/Quip.guide (67518 bytes ----rwed); only in A System:docs/Quip.guide.info (841 bytes ----rwed); only in A System:S/Quip.dat (503526 bytes ----rwed); only in A System:S/quip.tab (14676 bytes ----rwed); only in A System:Utilities/Quip (43660 bytes ----rwed); only in A System:Utilities/Quip.info (1729 bytes ----rwed). Cause: line 2 of the script is (set @pretend 1). Commodore's Installer 43.3 ignores a set of @pretend (it keeps the mode itself) and installs for real; InstallerLG honours it, as the script asks, and runs the whole script in pretend mode, so it installs nothing. Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-09).
