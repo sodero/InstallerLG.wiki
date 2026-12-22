@@ -3508,6 +3508,10 @@ Install-MorphPlus, InstallerLG 4655a72. The only differences are icons for a (co
 
 Install-MorphPlus, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="morph-plus-pretend"></a>Morph Plus · Pretend
+
+Install-MorphPlus, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "ADPRO" and volume "MPINSTALL" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-wb-motowb-1-1-update"></a>MotoWB-1.1 · Update
 
 MotoWB/MotoWB-Install, InstallerLG 4f89436. Both end alike with nothing installed.
