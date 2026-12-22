@@ -2314,6 +2314,10 @@ SnapshotF1GP/Install_SnapshotF1GP, InstallerLG ce697ad. The only differences are
 
 SnapshotF1GP/Install_SnapshotF1GP, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="soft-cat-v2-03-update"></a>Soft-Cat v2.03 · Update
+
+Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-libs-softieee-explorative"></a>SoftIEEE · Explorative
 
 SoftIEEE/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
