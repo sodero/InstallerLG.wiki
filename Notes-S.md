@@ -1584,7 +1584,7 @@ SkyWall2_0/Installation, InstallerLG 94b9733. Both end alike with nothing instal
 
 ### <a name="comm-bbs-slotmachine-novice"></a>SlotMachine · Novice
 
-SlotMachine1_5/Installation, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SkyTools:SlotMachine" in line 26.".
+SlotMachine1_5/Installation, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SkyTools:SlotMachine" in line 26.". The rig cancelled the request for volume "SkyTools" in both runs.
 
 ### <a name="comm-bbs-slotmachine-average"></a>SlotMachine · Average
 
