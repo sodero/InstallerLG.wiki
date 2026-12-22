@@ -2668,6 +2668,10 @@ HDInstall, InstallerLG 4655a72. Both finish (rc 0) but leave different results (
 
 HDInstall, InstallerLG 4f89436. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B Work:Megalosound/Bonus/.info (35 bytes ----rwed); only in B Work:Megalosound/Extras/.info (30 bytes ----rwed); only in B Work:Megalosound/Samples/.info (26 bytes ----rwed). Set aside from that cell: System:C/.info only in A there, a file named .info that the Update base install left on both sides here (the .info rule, the user, 2026-12-14). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="megalosound-v1-39-pretend"></a>MegaloSound v1.39 · Pretend
+
+HDInstall, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-mendes_v19a-update"></a>MenDes_v19a · Update
 
 MenuDesigner_v19a/HD_Install, InstallerLG 4f89436. Both end alike with nothing installed.
