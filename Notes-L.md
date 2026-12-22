@@ -304,6 +304,10 @@ launchpadv52/LaunchPadInstall, InstallerLG 1cb8f13. The script copies into Work:
 
 launchpadv52/LaunchPadInstall, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-think-lazymines_fr-update"></a>LazyMines_FR · Update
+
+LazyMines_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-role-legendelvesupd-novice"></a>LegendElvesUpd · Novice
 
 EricUpdate1.5/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
