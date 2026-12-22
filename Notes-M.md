@@ -2448,6 +2448,10 @@ MaxonC4D_3-DEMO/INSTALL-MC4D-Demo, InstallerLG 4f89436. Commodore's Installer ra
 
 MaxonMAGIC_2-DEMO/Install-MM-HD, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-blank-maxonmagic2_d-pretend"></a>MaxonMAGIC2_D · Pretend
+
+MaxonMAGIC_2-DEMO/Install-MM-HD, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-maxonmmedia_d-update"></a>MaxonMMEDIA_D · Update
 
 MaxonMM-DEMO/INSTALL-MaxonMM, InstallerLG 4f89436. Both end alike with nothing installed.
