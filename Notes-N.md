@@ -296,6 +296,10 @@ newmode/NewMode-Install2, InstallerLG 4f89436. Both end alike with nothing insta
 
 Pointers/Installer, InstallerLG 145bf72. Both end alike and leave the same results. The rig cancelled the request for a volume in both runs.
 
+### <a name="util-wb-newpointers-update"></a>NewPointers · Update
+
+Pointers/Installer, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff947-newtool-update"></a>NewTool-ff947 · Update
 
 NewTool/Install NewTool, InstallerLG 4f89436. Both end alike with nothing installed.
