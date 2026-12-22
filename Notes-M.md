@@ -3144,6 +3144,10 @@ MicroBase_en/Install-MicroBase, InstallerLG 4f89436. Both end alike with nothing
 
 MicroChart/Install-MicroChart, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="biz-misc-microchart100-pretend"></a>MicroChart100 · Pretend
+
+MicroChart/Install-MicroChart, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-misc-mimeprefsitacat-update"></a>MimePrefsItaCat · Update
 
 MimePrefsItaCat/Install_MimePrefsItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
