@@ -2406,6 +2406,10 @@ PcxDT/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commo
 
 Pdbmake/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-conv-pdhfic-update"></a>pdhfic · Update
+
+PDHFIC_3.0/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-patch-pdreamhd-novice"></a>pdreamhd · Novice
 
 PinballDreams/Install-Pinball, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
