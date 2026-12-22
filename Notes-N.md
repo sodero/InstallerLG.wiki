@@ -592,6 +592,10 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig can
 
 2.3/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "AmiTCP:" in line 40.". The rig cancelled the request for volume "AmiTCP" in both runs.
 
+### <a name="comm-tcp-nc23-pretend"></a>nc23 · Pretend
+
+2.3/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "AmiTCP" and volume "netconnect2" in Commodore's run.
+
 ### <a name="dev-lib-neon-novice"></a>neon · Novice
 
 neon-0.29.6/Install-OS4, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
