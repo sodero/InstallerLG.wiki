@@ -284,6 +284,10 @@ NewLibrarySet_V1.10/Install, InstallerLG 4f89436. The differences are the ones o
 
 Commodore's Installer 44.10 refuses the script (line 17) and installs nothing. InstallerLG runs it and installs nl in C: with its settings in ENVARC:. Counted as PASS: Commodore's Installer refuses the script and InstallerLG installs (the user's decision, 2026-12-17).
 
+### <a name="game-wb-newmastermind_fr-update"></a>NewMasterMind_FR · Update
+
+NewMasterMind_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-newpointers-explorative"></a>NewPointers · Explorative
 
 Pointers/Installer, InstallerLG 145bf72. Both end alike and leave the same results. The rig cancelled the request for a volume in both runs.
