@@ -1546,6 +1546,10 @@ PointerEyesV4.4&3.12/PointerEyes4.4/Install, InstallerLG ce697ad. Both end alike
 
 PointerEyesV4.4&3.12/PointerEyes4.4/Install, InstallerLG 91b22c0. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PointerEyes.guide" in line 95.". The rig cancelled the request for volume "AmigaGuide" in both runs.
 
+### <a name="util-wb-pointereyes4-4-update"></a>PointerEyes4.4 · Update
+
+PointerEyesV4.4&3.12/PointerEyes4.4/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PointerEyes.guide" in line 95.". The rig cancelled the request for volume "AmigaGuide" in Commodore's run.
+
 ### <a name="util-time-polarclock-update"></a>PolarClock · Update
 
 PolarClock/Install-PolarClock, InstallerLG 4f89436. Both end alike with nothing installed.
