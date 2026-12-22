@@ -4120,6 +4120,10 @@ Install_MesaDemos, InstallerLG 94b9733. The only differences are icons for a (co
 
 Install_MesaDemos, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-libs-stormmesa_demos6ppc-pretend"></a>StormMesa_Demos6PPC · Pretend
+
+Install_MesaDemos, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-libs-stormmesa_libs68k-update"></a>StormMesa_Libs68K · Update
 
 StormMesa/Install_StormMesa, InstallerLG c065813. Both end alike with nothing installed.
