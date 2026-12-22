@@ -1406,6 +1406,10 @@ TrainerMaker/Install, InstallerLG a4205c5. Both end alike with nothing installed
 
 TranslatorPrefsItaCat/Install_TranslatorPrefsItaCat, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-sys-translatorprefsitacat-pretend"></a>TranslatorPrefsItaCat · Pretend
+
+TranslatorPrefsItaCat/Install_TranslatorPrefsItaCat, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="trapfax-v1-1-update"></a>TrapFAX v1.1 · Update
 
 Install_TrapFax, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
