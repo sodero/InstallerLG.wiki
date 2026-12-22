@@ -4440,6 +4440,10 @@ SunAUdt/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 InstallSDMS, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="super-dms-v2-001-pretend"></a>Super DMS v2.001 · Pretend
+
+InstallSDMS, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="super-play-v1-02-update"></a>Super Play v1.02 · Update
 
 Install SPlay, InstallerLG c065813. Both end alike with nothing installed.
