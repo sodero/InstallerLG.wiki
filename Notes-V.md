@@ -912,6 +912,10 @@ Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodo
 
 Install, InstallerLG 033fa42. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 93.". The rig cancelled the request for volume "Guide" in both runs.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff913-voiceshell-update"></a>VoiceShell-ff913 · Update
+
+VoiceShell/Install, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "VoiceShell/VoiceShell" in line 21.".
+
 ### <a name="text-hyper-voimariini-novice"></a>Voimariini · Novice
 
 Voimariini/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Voimariini" in line 34.".
