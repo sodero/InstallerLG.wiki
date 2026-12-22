@@ -3562,6 +3562,10 @@ Install-Popupmagic, InstallerLG 94b9733. Commodore's Installer ran the script wi
 
 Install-Popupmagic, InstallerLG 4f89436. Commodore's Installer ran the script with line 4: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiRC:pOpUpS" in line 45.". The rig cancelled the request for volume "AmiRC" in both runs.
 
+### <a name="util-shell-portlist-i386-aros-update"></a>portlist.i386-aros · Update
+
+PortList/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-os-posinstall-novice"></a>posinstall · Novice
 
 pOS_Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request for the installation CD "p.OS-PreRelease:", a CD the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-005950-pkg-commodore and 20261210-010355-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
