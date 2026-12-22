@@ -1168,6 +1168,10 @@ Hard_Drive_Installation, InstallerLG 91b22c0. Both end alike with nothing instal
 
 PalmBackup/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-palmbackup-pretend"></a>PalmBackup · Pretend
+
+PalmBackup/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-misc-palmmail-update"></a>PalmMail · Update
 
 PalmMail/Install, InstallerLG 4f89436. Both end alike with nothing installed.
