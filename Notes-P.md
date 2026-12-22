@@ -4398,6 +4398,10 @@ PowerUP_OS4/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 PowerUP_OS4/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="os4depot-net-share-library-powerup-pretend"></a>powerup · Pretend
+
+PowerUP_OS4/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="ppa-update"></a>ppa · Update
 
 PPA/Install-PPA, InstallerLG 4f89436. Both end alike with nothing installed.
