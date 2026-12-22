@@ -2868,6 +2868,10 @@ money97-101/install.script, InstallerLG 4655a72. Both end alike with nothing ins
 
 money97-101/install.script, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="biz-misc-moneymanager-update"></a>MoneyManager · Update
+
+MoneyManager.Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-moni-monitorii-explorative"></a>MonitorII · Explorative
 
 MonitorII/Install, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/gtlayout.library (105964 bytes ----rwed); only in B System:Libs/screennotify.library (2608 bytes ----rwed); only in B System:Locale/Catalogs/magyar (dir ----rwed); only in B System:Locale/Catalogs/magyar/monitorii.catalog (1372 bytes ----rwed); only in B Work:Explore Dir/MonitorII_Blank.cd (6874 bytes ----rwed). Cause: with the seeded (askoptions) both catalogs are chosen; Commodore's Installer 44.10 stops at line 381 with "COPYFILES: Couldn't copy file "monitorii.catalog"" (DOS: unable to locate a file or drawer; its screen), as LOCALE:Catalogs/magyar/ does not exist; InstallerLG creates that drawer, copies the catalog and goes on with the rest (the program's file and two libraries). Its log went to RAM:install.log, not the rig's log file (the script sets @default-dest to the chosen drawer). Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07 for a missing destination drawer).
