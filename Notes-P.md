@@ -4110,6 +4110,10 @@ Install-Planetarium, InstallerLG d20775f. Both end alike and leave the same resu
 
 Install-Planetarium, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-sci-pl_3_0-pretend"></a>pl_3_0 · Pretend
+
+Install-Planetarium, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-sci-pl_pix-novice"></a>pl_pix · Novice
 
 Install-Plan_pix, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Tools/LhA" in line 94.".
