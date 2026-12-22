@@ -916,6 +916,10 @@ STFaxPatch40-45/Update STFax, InstallerLG ce697ad. Both end alike with nothing i
 
 STFaxPatch40-45/Update STFax, InstallerLG 94b9733. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-stfax45upd-update"></a>STFax45Upd · Update
+
+STFaxPatch40-45/Update STFax, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-misc-stfax4demo-novice"></a>STFax4Demo · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/STFax.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
