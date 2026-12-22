@@ -564,6 +564,10 @@ LotanLibs/Libs.install, InstallerLG 1cb8f13. Both end alike with nothing install
 
 LotsaBlankers/Install LotsaBlankers, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-blank-lotsablankers-update"></a>LotsaBlankers · Update
+
+LotsaBlankers/Install LotsaBlankers, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-misc-lottopl-update"></a>LottoPL · Update
 
 Lotto-Install, InstallerLG 4f89436. Both end alike with nothing installed.
