@@ -1390,6 +1390,10 @@ td3/Install-HD, InstallerLG ce697ad. Both end alike and leave the same results. 
 
 td3/Install-HD, InstallerLG a4205c5. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TD2:Routes" in line 95.". The rig cancelled the request for volume "TD2" in both runs.
 
+### <a name="game-misc-traindriver3-pretend"></a>TrainDriver3 · Pretend
+
+td3/Install-HD, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TD2:Routes" in line 95.". The rig cancelled the request for volume "TD2" in both runs.
+
 ### <a name="game-hint-trainermaker-update"></a>TrainerMaker · Update
 
 TrainerMaker/Install, InstallerLG a4205c5. Both end alike with nothing installed.
