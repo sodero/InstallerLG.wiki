@@ -1422,7 +1422,7 @@ VS/InstallVS, InstallerLG 94b9733. Both finish (rc 0) but leave different result
 
 ### <a name="util-virus-vscan31-update"></a>vscan31 · Update
 
-VS/InstallVS, InstallerLG ad8c211. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/removelink.library (10284 bytes ----rwed).
+Both finish (rc 0) but leave different results: only in B System:Libs/removelink.library (10284 bytes). Cause: the script's (copylib) of libs/removelink.library, which has no "$VER:" (its date, 93.09.10, is only in an ID string); Commodore's Installer 44.10 skips it without a log line or a question, in its base install and again here, though none is installed; InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
 ### <a name="util-dtype-vtx_dt-novice"></a>vtx_dt · Novice
 
