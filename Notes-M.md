@@ -5394,6 +5394,10 @@ MySFXToolbar/Install_MySFXToolbar, InstallerLG 4655a72. Both end alike with noth
 
 MySFXToolbar/Install_MySFXToolbar, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="mus-edit-my_sfx_toolbar-pretend"></a>my_sfx_toolbar · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-cli-mykinf-novice"></a>mykinf · Novice
 
 inf25/Install Inf, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 70.".
