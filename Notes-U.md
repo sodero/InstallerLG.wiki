@@ -402,7 +402,7 @@ UmutTarlalari Install/Install, InstallerLG a4205c5. Both end alike with nothing 
 
 ### <a name="game-patch-umuttarlalari-pretend"></a>UmutTarlalari · Pretend
 
-UmutTarlalari Install/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+UmutTarlalari Install/Install, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="util-arc-unrar_fr-update"></a>UnRAR_FR · Update
 
