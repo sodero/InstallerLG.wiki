@@ -388,6 +388,10 @@ MCP133b1/MCP-Install.english, InstallerLG 1cb8f13. The differences are the ones 
 
 MCP133b1/MCP-Install.english, InstallerLG 4f89436. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "Script aborted in line 0." there too, and that cell is PASS by the user's decision (see its note): changed RAM:T/fred/data (content 509 -> 509 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-misc-mcppreload-update"></a>MCPPReload · Update
+
+MCPPReload/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cdity-mcxprefs-average"></a>MCXPrefs · Average
 
 MCXPrefs/Install_MCXPrefs, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/english/.info; System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/english/.info (2811 bytes ----rwed); only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
