@@ -44,6 +44,10 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="disk-misc-qformat-pretend"></a>QFormat · Pretend
+
+install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-misc-qmaster-novice"></a>QMaster · Novice
 
 QMaster/QMInstall, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "QMaster" in line 48.".
