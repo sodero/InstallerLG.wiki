@@ -88,6 +88,10 @@ LHArchiver_V1.11/Install, InstallerLG 4f89436. Both end alike with nothing insta
 
 LHArchiver/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-arc-lharchiver_os3-update"></a>LHArchiver_OS3 · Update
+
+LHArchiver/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-print-lj4boost121-novice"></a>LJ4Boost121 · Novice
 
 LJ4Boost/LJ4Boost-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Copy the printer driver to DEVS:Printers?", whose button Copy the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-115801-pkg-commodore and 20261210-115944-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
