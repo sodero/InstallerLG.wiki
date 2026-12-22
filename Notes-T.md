@@ -1702,6 +1702,10 @@ TurboTop/TurboTop_Install, InstallerLG ce697ad. Both end alike with nothing inst
 
 TurboTop/TurboTop_Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TurboTop" in line 57.". The rig cancelled the request for volume "BBS" in both runs.
 
+### <a name="comm-bbs-turbotop11-pretend"></a>TurboTop11 · Pretend
+
+TurboTop/TurboTop_Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="disk-cache-turboval-update"></a>TurboVal · Update
 
 TurboVal/InstallTurboVal, InstallerLG a4205c5. Both end alike with nothing installed.
