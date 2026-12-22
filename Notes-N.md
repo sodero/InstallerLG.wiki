@@ -890,6 +890,10 @@ nodelistviewer/install/Install_2.1+, InstallerLG 236e30a. The only differences a
 
 nodelistviewer/install/Install_2.1+, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-fido-nlv103-pretend"></a>nlv103 · Pretend
+
+nodelistviewer/install/Install_2.1+, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-amos-nlw_source-novice"></a>nlw_source · Novice
 
 nlw_source/NL_Merge, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the NL_Winner disks in DF0: and DF1:, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
