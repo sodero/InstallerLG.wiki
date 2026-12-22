@@ -1770,6 +1770,10 @@ demoinstall, InstallerLG 94b9733. Both end alike and leave the same results. The
 
 demoinstall, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "HD0", volume "DISK2" and volume "DISK3" in both runs.
 
+### <a name="gfx-edit-tpaint-update"></a>tpaint · Update
+
+TPaint/Install/TPaint.Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-trsi-dd1-novice"></a>trsi-dd1 · Novice
 
 DD/INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
