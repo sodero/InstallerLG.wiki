@@ -3300,6 +3300,10 @@ MM Hard Disk Install. Nothing to compare at Novice. Commodore's Installer 43.3 r
 
 Install Money Matters, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="money-matters-v4-02-1996-digita-hd-pretend"></a>Money Matters v4.02 1996 Digita HD · Pretend
+
+Install Money Matters, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="biz-misc-money101b-explorative"></a>Money101b · Explorative
 
 money97-101/install.script, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
