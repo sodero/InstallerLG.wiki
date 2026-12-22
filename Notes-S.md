@@ -4428,6 +4428,10 @@ Size1.0/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
 chamber.csv is not an installer script: a table of settings (comma-separated values) whose icon names the Installer as its default tool, so it was taken for one. The parser of the Commodore Installer 44.10 rejects it too ("Symbol name not valid here" on line 1), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12). chamber.csv is not an installer script: a table of settings (comma-separated values) whose icon names the Installer as its default tool, so it was taken for one. The parser of the Commodore Installer 44.10 rejects it too ("Symbol name not valid here" on line 1), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
+### <a name="comm-tcp-slipcall4-update"></a>slipcall4 · Update
+
+SLIPCall/Install_SLIPCall, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="comm-mail-smail2-novice"></a>smail2 · Novice
 
 SMail/install-smail, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "smail" in line 201.".
