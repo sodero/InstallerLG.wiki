@@ -1120,6 +1120,10 @@ InstallerFX/Examples/InstallerFX Example, InstallerLG 1cb8f13. Commodore's Insta
 
 InstallerFX/Examples/InstallerFX Example, InstallerLG 9bb0b8a. Commodore's Installer ran the script with line 13: (set @user-level 0) -> (user 0); line 32: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="util-misc-installerfx-pretend"></a>InstallerFX · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-misc-installergenitacat-update"></a>InstallerGenItaCat · Update
 
 InstallerGenItaCat/Install_InstallerGenItaCat, InstallerLG 9bb0b8a. Both end alike with nothing installed.
