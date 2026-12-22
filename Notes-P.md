@@ -1034,6 +1034,10 @@ PhoneList/install-pl, InstallerLG ce697ad. Both end alike with nothing installed
 
 PhoneList/install-pl, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "phonelist" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff862-phonelist-update"></a>PhoneList-ff862 · Update
+
+PhoneList/install-pl, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "phonelist" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-show-photofolio1_2-novice"></a>PhotoFolio1_2 · Novice
 
 photofolio/Install-PhotoFolio, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
