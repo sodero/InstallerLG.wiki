@@ -464,6 +464,10 @@ NetInfo_211/Install_NetInfo, InstallerLG 75ed5d2. Both finish (rc 0) but leave d
 
 NetInfo_211/Install_NetInfo, InstallerLG 236e30a. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "COPYFILES: File or drawer "" doesn't exist in line 227." there too, and that cell is PASS by the user's decision (see its note): only in B pkg:NetInfo-II.info (1233 bytes ----rwed); only in B pkg:NetInfo_211/NetInfo (dir ----rwed); only in B pkg:NetInfo_211/NetInfo.info (2811 bytes ----rwed); only in B pkg:NetInfo_211/NetInfo/NetInfo.2.11 (78712 bytes ----rwed); only in B pkg:NetInfo_211/NetInfo/NetInfo.2.11.info (4542 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="comm-tcp-netinfo-update"></a>netinfo · Update
+
+NetInfo_211/Install_NetInfo, InstallerLG 4f89436. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "COPYFILES: File or drawer "" doesn't exist in line 227." there too, and that cell is PASS by the user's decision (see its note): only in B pkg:NetInfo-II.info (1233 bytes ----rwed); only in B pkg:NetInfo_211/NetInfo (dir ----rwed); only in B pkg:NetInfo_211/NetInfo.info (2811 bytes ----rwed); only in B pkg:NetInfo_211/NetInfo/NetInfo.2.11 (78712 bytes ----rwed); only in B pkg:NetInfo_211/NetInfo/NetInfo.2.11.info (4542 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="comm-tcp-netinput37-3-novice"></a>netinput37.3 · Novice
 
 NetInput/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "netinputd" in line 109.".
