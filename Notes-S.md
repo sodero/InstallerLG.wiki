@@ -4664,6 +4664,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed. The rig can
 
 Install, InstallerLG 2fc85c2. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
 
+### <a name="text-misc-swedish-pretend"></a>Swedish · Pretend
+
+Install, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
+
 ### <a name="util-wb-sweepsys-update"></a>SweepSys · Update
 
 Install, InstallerLG 884c3e9. Both end alike with nothing installed.
