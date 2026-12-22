@@ -680,6 +680,10 @@ LocaleCS/Instalace, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Instalacija, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at 90% the script runs lhex to unpack its archive of other authors' contributions, and lhex fails in both runs with the same Software Failure requester (error 80000005), which waits for an answer until the rig's timeout. Before that, while lhex unpacked the earlier archives, InstallerLG kept its welcome page drawn, where Proceed did not react. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="misc-misc-localehr-pretend"></a>LocaleHR · Pretend
+
+Instalacija, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:Crovert" in line 140.".
+
 ### <a name="misc-misc-localepl_os39-novice"></a>LocalePL_OS39 · Novice
 
 LocalePL_OS3.9/Instalacja, InstallerLG 75ed5d2. Both end alike with nothing installed.
