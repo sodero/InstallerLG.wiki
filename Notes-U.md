@@ -480,6 +480,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 UpRate/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="mus-play-uprate-pretend"></a>UpRate · Pretend
+
+UpRate/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="biz-misc-uptodate2demo-update"></a>UpToDate2DEMO · Update
 
 UpToDate/Install English, InstallerLG a4205c5. Both end alike with nothing installed.
