@@ -3248,6 +3248,10 @@ SpamFryerTHOR/Install, InstallerLG 94b9733. The only differences are icons for a
 
 SpamFryerTHOR/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="comm-mail-spamfryerthor-pretend"></a>SpamFryerTHOR · Pretend
+
+SpamFryerTHOR/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="comm-mail-spamfryeryam-novice"></a>SpamFryerYAM · Novice
 
 SpamFryerYAM/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
