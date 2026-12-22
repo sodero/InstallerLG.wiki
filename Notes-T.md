@@ -1754,6 +1754,10 @@ titlebar_ic/Install, InstallerLG a4205c5. The differences are the ones of the Av
 
 TitleShadow/InstallData/TitleShadow.Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="misc-edu-tmaker-update"></a>tmaker · Update
+
+tmaker/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="topapp-novice"></a>topapp · Novice
 
 TopApp/Install TopApp, InstallerLG 43e727d. Both end alike with nothing installed.
