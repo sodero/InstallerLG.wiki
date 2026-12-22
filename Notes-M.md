@@ -2716,6 +2716,10 @@ MenuDesigner_v17/HD_Install, InstallerLG 4f89436. Both end alike with nothing in
 
 MenuDesigner_v17/HD_Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="merlin-install-average"></a>Merlin Install · Average
+
+Install-System, InstallerLG 4f89436. InstallerLG ends at once (rc 0) and installs nothing, where Commodore's Installer 44.10 runs the script: the package's base install puts an old muimaster.library (MUI 1.x, 6.435 of 1993) into System:Libs, ahead of the system's MUI 3.8 (19.35) in MUI:Libs, so InstallerLG's MUI window cannot open (its OpenLibrary of muimaster.library version 19 fails; issue #219, and PR #220 adds a requester that says so). Commodore's Installer does not use MUI. PASS by the user (2026-12-22 on IRC: "If the Merlin install wrecks mui then Installerlg cant be blamed for not running").
+
 ### <a name="merlin-install-update"></a>Merlin Install · Update
 
 Install-System, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A RAM:T/Classes (dir ----rwed); only in A RAM:T/Classes/Images (dir ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowdown.image (1612 bytes ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowdown2.image (1788 bytes ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowleft.image (1608 bytes ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowleft2.image (1780 bytes ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowright.image (1608 bytes ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowright2.image (1776 bytes ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowup.image (1608 bytes ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowup2.image (1776 bytes ----rwed); and 47 more.
