@@ -450,6 +450,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 RattyFont/Install_Fonts, InstallerLG 4f89436. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); System:Fonts/RattyM.font (content 1304 -> 1304 bytes; known: the same font sizes in another order); System:Fonts/RattyP.font (content 1304 -> 1304 bytes; known: the same font sizes in another order).
 
+### <a name="text-bfont-rattyfont-pretend"></a>RattyFont · Pretend
+
+RattyFont/Install_Fonts, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-misc-ravescope-update"></a>RaveScope · Update
 
 RaveScope/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "RaveScope" in line 117.".
