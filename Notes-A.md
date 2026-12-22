@@ -830,6 +830,10 @@ AGA-Morph-V2.2/Install, InstallerLG ddd9643. The only differences are icons for 
 
 AGA-Morph-V2.2/Install, InstallerLG 236e30a. Both end alike with nothing installed.
 
+### <a name="misc-misc-agasoftware2_3-update"></a>AGASoftware2_3 · Update
+
+gblanker/Install, InstallerLG a4205c5. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-misc-agasoftware2_3-pretend"></a>AGASoftware2_3 · Pretend
 
 gblanker/Install, InstallerLG 236e30a. Both end alike with nothing installed.
