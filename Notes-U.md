@@ -140,6 +140,10 @@ Install-UMS, InstallerLG 94b9733. Both end alike with nothing installed. Commodo
 
 Install-UMS, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Work:user/libs/amigaguide.library" in line 146.". The rig cancelled the request for volume "UMS-Release_10.9_1" in both runs.
 
+### <a name="comm-ums-ums109_1-pretend"></a>UMS109_1 · Pretend
+
+Install-UMS, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Work:user/libs/amigaguide.library" in line 146.".
+
 ### <a name="comm-ums-ums11_6_beta-novice"></a>UMS11_6_beta · Novice
 
 UMS/UMS-Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
