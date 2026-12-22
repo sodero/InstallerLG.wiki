@@ -456,6 +456,10 @@ SN_UoM/Install_UoM, InstallerLG 94b9733. Both end alike and leave the same resul
 
 SN_UoM/Install_UoM, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:UoM" in line 23.". The rig cancelled the request for volume "PFiles" in both runs.
 
+### <a name="dev-misc-sp-projectman-update"></a>SP-ProjectMan · Update
+
+SP-ProjectMan/sp-projectman.install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-play-splaylib31-novice"></a>SPlayLib31 · Novice
 
 superplay-lib/Install_Libs.script, InstallerLG e90b872. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
