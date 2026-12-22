@@ -3808,6 +3808,10 @@ Install-MultiLayer, InstallerLG 4f89436. Commodore's Installer ran the script wi
 
 MultiRen/MultiRen-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-multiren-pretend"></a>MultiRen · Pretend
+
+MultiRen/MultiRen-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-misc-multiuser18ext-update"></a>MultiUser18ext · Update
 
 MultiUser/Extern/DosWedge1.1/Install, InstallerLG 4f89436. Both end alike with nothing installed.
