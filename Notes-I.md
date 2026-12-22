@@ -1072,6 +1072,10 @@ InstallOpus/InstallOpus, InstallerLG d108431. Both end alike with nothing instal
 
 InstallOpus/InstallOpus, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-dopus-install-o55cd-pretend"></a>Install-O55CD · Pretend
+
+InstallOpus/InstallOpus, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="install-pgp5-update"></a>Install-PGP5 · Update
 
 Install-PGP5/Install-PGP5.0-i, InstallerLG 9bb0b8a. Both end alike with nothing installed.
