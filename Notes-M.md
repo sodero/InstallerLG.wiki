@@ -3864,6 +3864,10 @@ Install Music-X, InstallerLG 4655a72. The only differences are icons for a (copy
 
 Install Music-X, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="music-x-v2-0-pretend"></a>Music-X v2.0 · Pretend
+
+Install Music-X, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-musicmanager-update"></a>MusicManager · Update
 
 MusicManager/Instaluj, InstallerLG 4f89436. Both end alike with nothing installed.
