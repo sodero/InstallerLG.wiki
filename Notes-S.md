@@ -2424,6 +2424,10 @@ Install-ALPHA, InstallerLG 94b9733. The only differences are icons for a (copyfi
 
 Install-ALPHA, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="siegfried-alpha-v1-0-pretend"></a>Siegfried Alpha v1.0 · Pretend
+
+Install-ALPHA, InstallerLG 884c3e9. Both end alike with nothing installed. The rig cancelled the request for volume "SF_Tools" in Commodore's run.
+
 ### <a name="siegfried-antivirus-professional-v1-0-update"></a>Siegfried Antivirus Professional v1.0 · Update
 
 Install-SFAP, InstallerLG c065813. Both end alike with nothing installed.
