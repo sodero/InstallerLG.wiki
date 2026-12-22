@@ -1658,6 +1658,10 @@ PowerPlayer/Install-PowerPlayer, InstallerLG ce697ad. The only differences are i
 
 PowerPlayer/Install-PowerPlayer, InstallerLG 91b22c0. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "PowerPlayer" in line 371.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Explore/PMC (3964 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/PowerPlayer (120788 bytes ----rwed); only in B Work:Explore New/Sub/PowerPlayer.info (1542 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff960-powerplayer-update"></a>PowerPlayer-ff960 · Update
+
+PowerPlayer/Install-PowerPlayer, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="powertablet-driver-for-genius-newsketch-v1-1-average"></a>PowerTablet Driver for Genius Newsketch v1.1 · Average
 
 Install-PowerTab, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
