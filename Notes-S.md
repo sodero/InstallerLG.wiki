@@ -4736,6 +4736,10 @@ Installiere_Silver, InstallerLG e9b6b94. Both end alike with nothing installed. 
 
 SimpleFind3/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="simplehtml_dtc-update"></a>simplehtml_dtc · Update
+
+simplehtml_dtc/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="simplesmbfsgui-update"></a>simplesmbfsgui · Update
 
 SimpleSMBFSGUI/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
