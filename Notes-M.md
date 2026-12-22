@@ -2436,6 +2436,10 @@ MaxonC4D_3-DEMO/INSTALL-MC4D-Demo, InstallerLG 4655a72. Commodore's Installer ra
 
 MaxonC4D_3-DEMO/INSTALL-MC4D-Demo, InstallerLG 4f89436. Commodore's Installer ran the script with line 125: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="gfx-3d-maxoncinema3_d-pretend"></a>MaxonCINEMA3_D · Pretend
+
+MaxonC4D_3-DEMO/INSTALL-MC4D-Demo, InstallerLG 4f89436. Commodore's Installer ran the script with line 125: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-blank-maxonmagic2_d-expert"></a>MaxonMAGIC2_D · Expert
 
 MaxonMAGIC_2-DEMO/Install-MM-HD, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
