@@ -1274,6 +1274,10 @@ RunBar/Install, InstallerLG ce697ad. The only differences are icons for a (copyf
 
 RunBar/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-wb-runbar31-pretend"></a>RunBar31 · Pretend
+
+RunBar/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-wb-runner12-novice"></a>Runner12 · Novice
 
 Both stop at the same point with the same files. At its end the script starts the program it installed, (run "Runner") (line 306), which stays running (its screen title "Runner Waiting..."), so neither Installer gets to the end before the run times out (100 s).
