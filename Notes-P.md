@@ -4094,6 +4094,10 @@ Install-PioneerStrategyGame, InstallerLG 4f89436. Both end alike with nothing in
 
 pixman_lib-53.4/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-libs-pixman_lib-pretend"></a>pixman_lib · Pretend
+
+pixman_lib-53.4/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-sci-pl_3_0-average"></a>pl_3_0 · Average
 
 Install-Planetarium, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
