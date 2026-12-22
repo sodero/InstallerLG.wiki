@@ -2416,6 +2416,10 @@ MaxonMM-DEMO/INSTALL-MaxonMM, InstallerLG 4f89436. Both end alike with nothing i
 
 MaxonTOOLS2-DEMO/INSTALL-MaxonTOOLS, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dir-maxontools2_d-pretend"></a>MaxonTOOLS2_D · Pretend
+
+MaxonTOOLS2-DEMO/INSTALL-MaxonTOOLS, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dir-maxontoolsdemo-update"></a>MaxonTOOLSDemo · Update
 
 MaxonTOOLS-DEMO/INSTALL-MaxonTOOLS, InstallerLG 4f89436. Both end alike with nothing installed.
