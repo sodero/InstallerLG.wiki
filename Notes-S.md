@@ -2388,6 +2388,10 @@ Sid4Amiga/Install_Sid4Amiga, InstallerLG 884c3e9. Both end alike with nothing in
 
 Install-AWAC, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="siegfried-awac-v1-0-pretend"></a>Siegfried AWAC v1.0 · Pretend
+
+Install-AWAC, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="siegfried-awac-v1-2-update"></a>Siegfried AWAC v1.2 · Update
 
 Install-AWAC, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 57.".
