@@ -452,6 +452,10 @@ neon-0.29.6/Install-OS4, InstallerLG 236e30a. Both end alike with nothing instal
 
 neon-0.29.6/Install-OS4, InstallerLG 145bf72. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.". The rig cancelled the request for volume "SObjs" in both runs.
 
+### <a name="dev-lib-neon-update"></a>neon · Update
+
+neon-0.29.6/Install-OS4, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.". The rig cancelled the request for volume "SObjs" in both runs.
+
 ### <a name="comm-tcp-netinfo-novice"></a>netinfo · Novice
 
 NetInfo_211/Install_NetInfo, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:NetInfo-II.info (1233 bytes ----rwed); only in B pkg:NetInfo_211/NetInfo (dir ----rwed); only in B pkg:NetInfo_211/NetInfo.info (2811 bytes ----rwed); only in B pkg:NetInfo_211/NetInfo/NetInfo.2.11 (78712 bytes ----rwed); only in B pkg:NetInfo_211/NetInfo/NetInfo.2.11.info (4542 bytes ----rwed). Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 227.". Cause: the askdir default for the program's drawer is the AmiTCP: or Inet: assign, which the rig does not have, so the destination is "", the package's own drawer. The script then takes its own NetInfo for an installed old version: it copies it to NetInfo.2.11 and deletes it (lines 217 and 223, alike in both), and at line 227 copies that back into a drawer named NetInfo, which Commodore's Installer 44.10 does not create ("File or drawer "" doesn't exist"); InstallerLG creates it and goes on. Everything only in B comes from line 227 on. An artifact of the test machine's setup. Counted as PASS: InstallerLG creates a drawer that Commodore's Installer won't (the user's decision of 2026-12-07; set by the user 2026-12-14).
