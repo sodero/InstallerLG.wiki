@@ -1040,6 +1040,10 @@ InfoWin/InfoWin.install, InstallerLG d108431. The only differences are icons for
 
 Install-InfoNexus, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-rexx-infrarexx-pretend"></a>InfraRexx · Pretend
+
+InfraRexx/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dopus-install-o55cd-novice"></a>Install-O55CD · Novice
 
 InstallOpus/InstallOpus, InstallerLG 0812e2e. Both end alike with nothing installed.
