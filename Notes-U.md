@@ -688,6 +688,10 @@ UltimateBB_CD/InstallBlitz2, InstallerLG ce697ad. Both end alike and leave the s
 
 UltimateBB_CD/InstallBlitz2, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BlitzCD:Blitz2/Blitz2" in line 61.". The rig cancelled the request for volume "BlitzCD" in both runs.
 
+### <a name="dev-blitz-ubbinstall-pretend"></a>ubbinstall · Pretend
+
+UltimateBB_CD/InstallBlitz2, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "BlitzCD:Blitz2/Blitz2" in line 61.". The rig cancelled the request for volume "BlitzCD" in both runs.
+
 ### <a name="ufraw-novice"></a>ufraw · Novice
 
 UFRaw-0.22/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
