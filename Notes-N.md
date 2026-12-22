@@ -296,6 +296,10 @@ NewTool/Install NewTool, InstallerLG 4f89436. Both end alike with nothing instal
 
 NewsCoaster_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-news-newscoaster_mos-update"></a>NewsCoaster_MOS · Update
+
+NewsCoaster/install_newscoaster, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NewsCoaster.info" in line 132.".
+
 ### <a name="comm-news-newsrogdemo-explorative"></a>NewsRogDemo · Explorative
 
 NewsRog/Install/Install-NewsRog, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
