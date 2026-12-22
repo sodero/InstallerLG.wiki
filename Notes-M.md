@@ -3764,6 +3764,10 @@ MarbleMadness2/Install_MarbleMadness, InstallerLG ddd9643. Both end alike and le
 
 MarbleMadness2/Install_MarbleMadness, InstallerLG 4655a72. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MarbleMadness!:" in line 44.". The rig cancelled the request for volume "MarbleMadness!" in both runs.
 
+### <a name="game-patch-marble2hd-update"></a>marble2hd · Update
+
+MarbleMadness2/Install_MarbleMadness, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MarbleMadness!:" in line 44.". The rig cancelled the request for volume "MarbleMadness!" in both runs.
+
 ### <a name="util-dtype-markdown_dt-explorative"></a>markdown_dt · Explorative
 
 markdown_dt/Install-markdown_dt, InstallerLG b69c34a. Both end alike with nothing installed.
