@@ -1320,6 +1320,10 @@ Install_Software, InstallerLG ce697ad. The only differences are icons for a (cop
 
 Install_Software, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/Env-Archive/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="driver-other-vc-2_2-update"></a>vc-2_2 · Update
+
+Install_Software, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "vectorpar.h" in line 203.". The rig cancelled the request for volume "SC" in both runs.
+
 ### <a name="util-dopus-version-novice"></a>version · Novice
 
 Version/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "version.module" in line 149.".
