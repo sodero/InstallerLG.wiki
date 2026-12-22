@@ -1230,6 +1230,10 @@ Install_RQ, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Install_RQ, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-app-rubbdump-pretend"></a>RubbDump · Pretend
+
+RubbishDump/Install_Dump, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:cookie" in line 64.".
+
 ### <a name="util-misc-rudemouser-update"></a>RudeMouser · Update
 
 mouser/Install_Mouser, InstallerLG 4f89436. Both end alike with nothing installed.
