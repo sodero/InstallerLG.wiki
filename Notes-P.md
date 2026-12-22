@@ -3354,6 +3354,10 @@ pio_icon/Install, InstallerLG ce697ad. Both end alike with nothing installed. Co
 
 pio_icon/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "personal_icon_io.library" in line 53.". The rig cancelled the request for volume "PPAINT" in both runs.
 
+### <a name="pioneerstrategygame-update"></a>pioneerstrategygame · Update
+
+Install-PioneerStrategyGame, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-sci-pl_3_0-average"></a>pl_3_0 · Average
 
 Install-Planetarium, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
