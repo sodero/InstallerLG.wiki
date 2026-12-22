@@ -3680,6 +3680,10 @@ MsqlLib/install_script, InstallerLG ddd9643. Both end alike and leave the same r
 
 Mu680x0Libs/Install/Install, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-sys-mu680x0libs-pretend"></a>Mu680x0Libs · Pretend
+
+Mu680x0Libs/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-misc-mumu10-novice"></a>MuMu10 · Novice
 
 MuMu/Install MuMu, InstallerLG d4ad6bc. Both end alike with nothing installed.
