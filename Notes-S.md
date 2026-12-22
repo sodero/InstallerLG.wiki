@@ -2406,6 +2406,10 @@ SouthTyrolAnim/Install, InstallerLG d20775f. Both end alike with nothing install
 
 SouthTyrolAnim/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-www-southtyrolanim-update"></a>SouthTyrolAnim · Update
+
+SouthTyrolAnim/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="comm-mail-spamfryerpatch-novice"></a>SpamFryerPatch · Novice
 
 SpamFryerPatch/Patch, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
