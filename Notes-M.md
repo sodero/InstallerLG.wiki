@@ -3878,6 +3878,10 @@ messplus/InstallMESS+, InstallerLG ddd9643. Both end alike and leave the same re
 
 messplus/InstallMESS+, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-www-metalweb-update"></a>metalweb · Update
+
+MetalWEB 3.0/MetalWEB_Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cdity-mewandel-novice"></a>mewandel · Novice
 
 mewandel/Install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
