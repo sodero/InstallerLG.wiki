@@ -736,6 +736,10 @@ NetSurf/Install, InstallerLG 91b22c0. Both end alike with nothing installed. The
 
 NetSurf/Install, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="netsurf_38-pretend"></a>netsurf_38 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="comm-www-netsurf_os3-novice"></a>netsurf_os3 · Novice
 
 NetSurf/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
