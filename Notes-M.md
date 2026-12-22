@@ -5338,6 +5338,10 @@ MuchMore/Install_MuchMore, InstallerLG 4655a72. The script copies into Work:Expl
 
 MuchMore/Install_MuchMore, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-show-mumo40-pretend"></a>mumo40 · Pretend
+
+MuchMore/Install_MuchMore, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-mv-m132-novice"></a>mv-m132 · Novice
 
 MVMail_install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DayDream:Utils" in line 77.".
