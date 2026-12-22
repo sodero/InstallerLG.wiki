@@ -296,6 +296,10 @@ Quip/Install Quip, InstallerLG d20775f. The only differences are icons for a (co
 
 Quip/Install Quip, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-cli-quip7e-update"></a>quip7e · Update
+
+Quip/Install Quip, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Utilities/Quip.info (content 1729 -> 1729 bytes).
+
 ### <a name="misc-edu-quizzometro08b-average"></a>quizzometro08b · Average
 
 Quizzometro/Install_QUIZ, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
