@@ -1758,7 +1758,7 @@ DalHelper/Install_DalHelper, InstallerLG 94b9733. Both end alike with nothing in
 
 ### <a name="text-misc-danish-novice"></a>Danish · Novice
 
-Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
+Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
 
 ### <a name="text-misc-danish-average"></a>Danish · Average
 
