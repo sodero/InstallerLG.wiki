@@ -252,6 +252,10 @@ jng_dt/Install, InstallerLG 1cb8f13. Both end alike and leave the same results. 
 
 jng_dt/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "SObjs" in both runs.
 
+### <a name="util-dtype-jpeg2000_dtc-update"></a>jpeg2000_dtc · Update
+
+jpeg2000_dtc-53.2/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-patch-jst32b_dev-explorative"></a>jst32b_dev · Explorative
 
 jst_dev/Install-Script, InstallerLG 1cb8f13. The Explorative seed answered a drawer that does not exist, Work:Explore New/Sub (Rig:explore.txt). Commodore's Installer 44.10 cannot make it or copy into it and stops (line 83: "COPYFILES: Couldn't create directory "Work:Explore New/Sub" in line 83."). InstallerLG makes it, installs into it and goes on with the script: only in B Work:Explore Dir/JST/docs/disk2file.readme (571 bytes ----rwed); only in B Work:Explore Dir/JST/docs/disk2file.readme.info (1355 bytes ----rwed); only in B Work:Explore Dir/JST/docs/functions.guide (91906 bytes ----rwed); only in B Work:Explore Dir/JST/docs/functions.guide.info (3192 bytes ----rwed); only in B Work:Explore Dir/JST/docs/JOTDHDInstall.guide (88637 bytes ----rwed); only in B Work:Explore Dir/JST/docs/JOTDHDInstall.guide.info (3191 bytes ----rwed); only in B Work:Explore Dir/JST/docs/jotdstartup.doc (85989 bytes ----rwed); only in B Work:Explore Dir/JST/docs/jst_english.guide (50598 bytes ----rwed); only in B Work:Explore Dir/JST/docs/jst_english.guide.info (3775 bytes ----rwed); only in B Work:Explore Dir/JST/docs/raw2file.readme (514 bytes ----rwed); and 60 more. PASS under the rule for a destination drawer that Commodore's Installer cannot make or copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13).
