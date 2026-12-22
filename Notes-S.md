@@ -1362,6 +1362,10 @@ Scion508/InstallScion, InstallerLG 4f89436. Commodore's Installer ran the script
 
 ScionDT/InstallDT, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-demo-scionspreview2-update"></a>ScionsPreview2 · Update
+
+ScionsPreview2/Install_Scions, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="screamernet-v3-42b-novice"></a>ScreamerNet v3.42b · Novice
 
 InstallScreamerNet, InstallerLG d20775f. Both Installers stop at the same point (35% done) and leave the same disk: after unpacking the network part, the script asks for the drawer of the next part ((askdir), not shown at Novice, which gives a default drawer that does not exist) and repeats a free-space check on it while the space is too small, telling the user with a (message), which Novice does not show. The check never passes on the rig, so neither Installer leaves that loop; both still show the working text of the previous step until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
