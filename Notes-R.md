@@ -554,6 +554,10 @@ Reminder/Install-Reminder, InstallerLG ce697ad. The differences are the ones of 
 
 ReportPlus/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="reportplus-os4_74-update"></a>ReportPlus-OS4_74 · Update
+
+ReportPlus/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="reportplus-os4_80-update"></a>ReportPlus-OS4_80 · Update
 
 ReportPlus/Install, InstallerLG 4f89436. Both end alike with nothing installed.
