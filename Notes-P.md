@@ -2818,6 +2818,10 @@ PureBasic_Update_2.33/Install, InstallerLG 94b9733. The only differences are ico
 
 PureBasic_Update_2.33/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
 
+### <a name="dev-basic-purebasicupd-pretend"></a>PureBasicUpd · Pretend
+
+PureBasic_Update_2.33/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
+
 ### <a name="dev-basic-purebasic-novice"></a>PureBasic · Novice
 
 PureBasic/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PureBasic.info" in line 135.".
