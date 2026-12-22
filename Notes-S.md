@@ -1052,6 +1052,10 @@ SView5/Install_SView5, InstallerLG ce697ad. Both finish (rc 0) but leave differe
 
 SView5/Install_SView5, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "ImageFX:Modules" in line 255.". The rig cancelled the request for volume "ImageFX" in both runs.
 
+### <a name="gfx-misc-sview5-68k-update"></a>SView5-68k · Update
+
+SView5/Install_SView5, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Libs/install_log_file (content 13423 -> 13551 bytes); only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d); only in B pkg:SView5/SView5Library/install_log_file (56895 bytes ----rwed).
+
 ### <a name="util-virus-safe14_5-novice"></a>Safe14_5 · Novice
 
 Safe14.5/InstallSafe, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: right after the welcome page the script runs Safe, whose window reports that xvs.library is missing and waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
