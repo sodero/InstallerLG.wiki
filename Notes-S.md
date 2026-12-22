@@ -3760,6 +3760,10 @@ SViewII/Install_SViewII, InstallerLG 94b9733. The Explorative seed answered a dr
 
 SViewII/Install_SViewII, InstallerLG c065813. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d). Cause, as at the other levels: ENV:mui/INSTALLERLG.2.prefs holds the MUI settings, in RAM, of the second InstallerLG the script starts with (run) for its libraries (here the nested Commodore Installer's default log, already on the tree the base install left, is the same on both sides). Counted as PASS: log files need not match (the user, 2026-12-12, 2026-12-14) (issue #119).
 
+### <a name="gfx-misc-svii-6-update"></a>SvII-6 · Update
+
+SViewII/SuperViewLibrary/SQ-Operators/Install_SQOp, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-svii-ux-average"></a>SvII-UX · Average
 
 UXFormats/Install_UXFormats, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:UXFormats/svobjects (dir ----rwed); only in B pkg:UXFormats/svobjects/UtahRLE.svobject (24392 bytes ----rwed). Commodore's log ends with "DEST: String argument expected in line 47.". Cause: lines 42-50 copy to #svlibdir, which is never set (the script sets svlibdir, without the #); Commodore's Installer 44.10 stops there, InstallerLG takes it as empty and copies to the current drawer. Counted as PASS: the unset-variable rule (2026-12-12; the user, 2026-12-16) (issue #119).
