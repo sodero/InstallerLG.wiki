@@ -2386,6 +2386,10 @@ demoinstall, InstallerLG ad8c211. Both end alike with nothing installed. The rig
 
 TPaint/Install/TPaint.Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="gfx-edit-tpaint-pretend"></a>tpaint · Pretend
+
+TPaint/Install/TPaint.Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="game-edit-transacheat-update"></a>transacheat · Update
 
 transacheat/Install TransACheat, InstallerLG a4205c5. Both end alike with nothing installed.
