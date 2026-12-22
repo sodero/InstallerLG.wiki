@@ -3772,6 +3772,10 @@ Mui-Class-Lib/Install, InstallerLG ce697ad. Both end alike and leave the same re
 
 Mui-Class-Lib/Install, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "StormC:Include/TWiClasses" in line 294.". The rig cancelled the request for volume "StormC" in both runs.
 
+### <a name="dev-c-stormc_twimuil-pretend"></a>StormC_TWiMUIL · Pretend
+
+Mui-Class-Lib/Install, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "StormC" in Commodore's run.
+
 ### <a name="stormdj-os3-1-0-novice"></a>StormDJ.OS3.1.0 · Novice
 
 Install-Extras, InstallerLG 75ed5d2. Both end alike with nothing installed.
