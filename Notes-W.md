@@ -52,6 +52,10 @@ wbinfo3.1pl/Instalacja, InstallerLG ad8c211. The script copies into System:Local
 
 WBPInstall/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: WBPerplexity and its guide, which the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-160906-pkg-commodore and 20261210-161109-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="util-boot-wbreboot-update"></a>WBReboot · Update
+
+WBReboot1.10/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="util-boot-wbstartupplus-novice"></a>WBStartupPlus · Novice
 
 WBStartup+V2.8/Install, InstallerLG 9bb0b8a. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WBStartup+.guide" in line 135.". The rig cancelled the request for volume "AmigaGuide" in both runs.
