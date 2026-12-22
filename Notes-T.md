@@ -536,6 +536,10 @@ Tabulator/Install, InstallerLG 94b9733. The script copies into System:Locale/Cat
 
 Tabulator/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="dev-c-tabulator-pretend"></a>Tabulator · Pretend
+
+Tabulator/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-www-tachyon-update"></a>Tachyon · Update
 
 Tachyon/Instalar, InstallerLG a4205c5. Both end alike with nothing installed.
