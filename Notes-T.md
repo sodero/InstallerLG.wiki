@@ -1090,6 +1090,10 @@ TimeGuardian_1,2a/TGinstall, InstallerLG 94b9733. Both end alike and leave the s
 
 TimeGuardian_1,2a/TGinstall, InstallerLG a4205c5. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-time-timeguardian-pretend"></a>TimeGuardian · Pretend
+
+TimeGuardian_1,2a/TGinstall, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-misc-tinydev-update"></a>TinyDev · Update
 
 TinyDev/Install, InstallerLG a4205c5. Both end alike with nothing installed.
