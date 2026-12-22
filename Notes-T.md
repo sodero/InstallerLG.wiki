@@ -616,6 +616,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="telegazeta-v1-57-update"></a>TeleGazeta v1.57 · Update
+
+Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="telegazeta-v1-59-beta-novice"></a>TeleGazeta v1.59 beta · Novice
 
 InstalacjaHD, InstallerLG 75ed5d2. Both end alike with nothing installed.
