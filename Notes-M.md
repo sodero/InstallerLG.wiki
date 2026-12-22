@@ -2712,6 +2712,10 @@ MenuDesigner_v18/HD_Install, InstallerLG 4f89436. Both end alike with nothing in
 
 MenuDesigner_v17/HD_Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-gui-menudesigner-pretend"></a>MenuDesigner · Pretend
+
+MenuDesigner_v17/HD_Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="merlin-install-update"></a>Merlin Install · Update
 
 Install-System, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A RAM:T/Classes (dir ----rwed); only in A RAM:T/Classes/Images (dir ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowdown.image (1612 bytes ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowdown2.image (1788 bytes ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowleft.image (1608 bytes ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowleft2.image (1780 bytes ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowright.image (1608 bytes ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowright2.image (1776 bytes ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowup.image (1608 bytes ----rwed); only in A RAM:T/Classes/Images/mui-kmelarrowup2.image (1776 bytes ----rwed); and 47 more.
