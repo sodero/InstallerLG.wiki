@@ -524,6 +524,10 @@ LocalePL_OS3.9/Instalacja, InstallerLG 75ed5d2. Both end alike with nothing inst
 
 LocalePL_OS3.9/Instalacja, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-misc-localizer1-38-update"></a>Localizer1.38 · Update
+
+Localizer/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-blitz-lotanlibs-novice"></a>LotanLibs · Novice
 
 LotanLibs/Libs.install, InstallerLG d20775f. Both end alike with nothing installed.
