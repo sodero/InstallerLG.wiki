@@ -1780,6 +1780,10 @@ ScionDT/InstallDT, InstallerLG c065813. Both end alike with nothing installed.
 
 ScionsPreview2/Install_Scions, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-demo-scionspreview2-pretend"></a>ScionsPreview2 · Pretend
+
+ScionsPreview2/Install_Scions, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-moni-scoutitacat-update"></a>ScoutItaCat · Update
 
 ScoutItaCat/Install_ScoutItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
