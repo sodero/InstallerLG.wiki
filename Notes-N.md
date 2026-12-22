@@ -1134,6 +1134,10 @@ Install, InstallerLG 91b22c0. The script copies into Work:Local, a drawer the ri
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "nuqneH" in line 21.". The rig cancelled the request for volume "SDK" in both runs.
 
+### <a name="dev-c-nuqneh-pretend"></a>nuqneh · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-misc-nvcontrol-average"></a>nvcontrol · Average
 
 Programy/NVControl/InstallEng, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
