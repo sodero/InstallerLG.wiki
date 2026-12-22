@@ -3144,6 +3144,10 @@ minerva-update/Install, InstallerLG 7c4dce4. Both Installers stop at the same po
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="driver-print-mintprint-pretend"></a>MintPRINT · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-mintscan-update"></a>MintSCAN · Update
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
