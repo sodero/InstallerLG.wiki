@@ -2696,6 +2696,10 @@ Menu-LZX&LHA/Install_Menu-LZX&LHA, InstallerLG 4655a72. The only differences are
 
 Menu-LZX&LHA/Install_Menu-LZX&LHA, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-arc-menu-lzx_lha-pretend"></a>Menu-Lzx_Lha · Pretend
+
+Menu-LZX&LHA/Install_Menu-LZX&LHA, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-misc-menudesigner18-update"></a>MenuDesigner18 · Update
 
 MenuDesigner_v18/HD_Install, InstallerLG 4f89436. Both end alike with nothing installed.
