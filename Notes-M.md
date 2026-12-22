@@ -4422,6 +4422,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 mris 1.1/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-mail-ms-qwik_46-update"></a>ms-qwik_46 · Update
+
+Install_MS-QWiK, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dtype-mspdt-novice"></a>mspdt · Novice
 
 MspDT/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
