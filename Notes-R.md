@@ -1486,6 +1486,10 @@ R_Dogz/HD-Install, InstallerLG 94b9733. The only differences are icons for a (co
 
 R_Dogz/HD-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-shoot-rdogz-pretend"></a>rdogz · Pretend
+
+R_Dogz/HD-Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="game-actio-rebound-update"></a>rebound · Update
 
 Rebound_Arena/Install-to-HD, InstallerLG 4f89436. Both end alike with nothing installed.
