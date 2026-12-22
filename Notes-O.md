@@ -112,6 +112,10 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Offset/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-misc-offset-pretend"></a>Offset · Pretend
+
+Offset/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-onform_v20-novice"></a>OnForm_V20 · Novice
 
 OnF_Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OnFormV2.0:libs/Amos.library" in line 92.".
