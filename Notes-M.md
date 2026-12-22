@@ -4626,6 +4626,10 @@ Install English, InstallerLG d20775f. The only differences are icons for a (copy
 
 Install English, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="game-wb-mui_game-update"></a>mui_game · Update
+
+Install English, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-muibwmiamipane-novice"></a>muibwmiamipane · Novice
 
 MUI_BW.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI_BW.MiamiPanel" in line 94.".
