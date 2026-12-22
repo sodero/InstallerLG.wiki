@@ -3420,6 +3420,10 @@ Install-Montage, InstallerLG 4f89436. Commodore's Installer ran the script with 
 
 Moods/Install Moods, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-wb-moods10-pretend"></a>Moods10 · Pretend
+
+Moods/Install Moods, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-net-moonlight-amiga-update"></a>Moonlight-Amiga · Update
 
 Moonlight/Install/Install-En, InstallerLG 4f89436. Both end alike with nothing installed.
