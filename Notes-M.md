@@ -1500,6 +1500,10 @@ Madhouse/Install&Remove/Install, InstallerLG ddd9643. The only differences are i
 
 Madhouse/Install&Remove/Install, InstallerLG 4f89436. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Rig:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Rig:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-blank-madhouse260-pretend"></a>Madhouse260 · Pretend
+
+Madhouse/Install&Remove/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="driver-audio-maestix-novice"></a>Maestix · Novice
 
 Doesn't work with the CBM installer (44.10) either. Non terminated (set) and keyword 'default' used as variable name.
