@@ -436,6 +436,10 @@ SN_Run/Install_Run, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 SN_Run/Install_Run, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "RUN" in line 37.". The rig cancelled the request for volume "SysText" in both runs.
 
+### <a name="comm-cnet-sn_run31-update"></a>SN_Run31 · Update
+
+SN_Run/Install_Run, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_Run" in line 23.". The rig cancelled the request for volume "PFiles" in both runs.
+
 ### <a name="comm-cnet-sn_uom13-novice"></a>SN_UoM13 · Novice
 
 SN_UoM/Install_UoM, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:UoM" in line 23.".
