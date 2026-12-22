@@ -5048,7 +5048,7 @@ MUI/MUI-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="dev-mui-mui20usr-pretend"></a>mui20usr · Pretend
 
-MUI/MUI-Install, InstallerLG dfc324e. Both end alike with nothing installed.
+MUI/MUI-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="dev-mui-mui36loc-novice"></a>mui36loc · Novice
 
