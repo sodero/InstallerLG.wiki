@@ -4290,6 +4290,10 @@ Install-Popupmagic, InstallerLG 4f89436. Commodore's Installer ran the script wi
 
 PortList/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-shell-portlist-i386-aros-pretend"></a>portlist.i386-aros · Pretend
+
+PortList/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-os-posinstall-novice"></a>posinstall · Novice
 
 pOS_Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request for the installation CD "p.OS-PreRelease:", a CD the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-005950-pkg-commodore and 20261210-010355-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
