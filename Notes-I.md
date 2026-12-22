@@ -1270,7 +1270,7 @@ Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-ppc-morphos-pretend"></a>InstallerLG.ppc-morphos · Pretend
 
-Install, InstallerLG b69c34a. Both end alike with nothing installed.
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="installerlg-ppc-morphos_010_alpha20180928-pretend"></a>InstallerLG.ppc-morphos_010_alpha20180928 · Pretend
 
