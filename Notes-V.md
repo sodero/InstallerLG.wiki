@@ -1436,6 +1436,10 @@ visual/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
 Install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: after copying Tools/LHA to RAM:, its DestMenu procedure repeats (askdir (default @default-dest)) while @dest equals (pathonly @dest), and the Novice answer, the default volume, is its own pathonly. Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
 
+### <a name="misc-edu-vokabeltr2-3b-update"></a>vokabeltr2.3b · Update
+
+Install-Vokabeltrainer, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="util-virus-vscan31-average"></a>vscan31 · Average
 
 VS/InstallVS, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
