@@ -4116,6 +4116,10 @@ Install-6.3-Patch, InstallerLG 94b9733. Both end alike with nothing installed. C
 
 Install-Script, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="gfx-conv-scr2gif-i386-aros-update"></a>scr2gif.i386-aros · Update
+
+SCR2GIF/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="sdl_mixer-so-novice"></a>sdl_mixer.so · Novice
 
 SDL_mixer/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 29.".
