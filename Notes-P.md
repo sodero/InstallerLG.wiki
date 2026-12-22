@@ -980,6 +980,10 @@ Install PcdGui, InstallerLG ce697ad. The differences are the ones of the Novice 
 
 Install PcdGui, InstallerLG 4f89436. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "COPYFILES: Couldn't copy file "PcdGui" in line 17." there too, and that cell is PASS by the user's decision (see its note): only in B System:Libs/ixemul.library (128592 bytes ----rwed); changed System:Libs/reqtools.library (content 46148 -> 43628 bytes); only in B System:Prefs/Env-Archive/PcdGui.Prefs (824 bytes ----rwed); only in B ENV:PcdGui.Prefs (824 bytes ----rwed); only in B pkg:hpcdtoppm.000 (84352 bytes ----rwed); only in B pkg:hpcdtoppm.020 (76324 bytes ----rwed); only in B pkg:PhotoCDAGA (32684 bytes ----rwed); only in B pkg:ppm2AGA.000 (28588 bytes ----rwed); only in B pkg:ppm2AGA.020 (26028 bytes ----rwed); only in B pkg:ppmto24 (5416 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="mus-misc-pegaseitacat-update"></a>PegaseItaCat · Update
+
+PegaseItaCat/Install_PegaseItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="personal-paint-v6-3-1994-cloanto-novice"></a>Personal Paint v6.3 (1994)(Cloanto) · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
