@@ -2374,6 +2374,10 @@ demoinstall, InstallerLG 94b9733. Both end alike and leave the same results. The
 
 demoinstall, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "HD0", volume "DISK2" and volume "DISK3" in both runs.
 
+### <a name="demo-tp95-tp5-emb1-dms-pretend"></a>tp5-emb1.dms · Pretend
+
+demoinstall, InstallerLG ad8c211. Both end alike with nothing installed. The rig cancelled the request for volume "DISK2" and volume "DISK3" in both runs.
+
 ### <a name="gfx-edit-tpaint-update"></a>tpaint · Update
 
 TPaint/Install/TPaint.Install, InstallerLG a4205c5. Both end alike with nothing installed.
