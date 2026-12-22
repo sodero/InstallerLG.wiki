@@ -5260,6 +5260,10 @@ Installiere_Silver, InstallerLG a4205c5. Both end alike with nothing installed. 
 
 SimpleFind3/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="util-dir-simplefind3-pretend"></a>simplefind3 · Pretend
+
+SimpleFind3/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="simplehtml_dtc-update"></a>simplehtml_dtc · Update
 
 simplehtml_dtc/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
