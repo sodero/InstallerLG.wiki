@@ -4212,6 +4212,10 @@ setcmd/Install_SetCmd, InstallerLG 884c3e9. Both end alike with nothing installe
 
 SeventhSense-0.14c/Install, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "multimedia" in line 100.".
 
+### <a name="text-misc-sf_trans-update"></a>sf_TRANS · Update
+
+SF_TRANSLATE/Install_SFTrans, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-sfmv-novice"></a>sfmv · Novice
 
 Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SFMV:" in line 51.".
