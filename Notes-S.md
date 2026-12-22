@@ -2688,6 +2688,10 @@ SkinsArTKanoid/Installer, InstallerLG 94b9733. The script copies into Work:gfx a
 
 SkoEd/SkoEd_Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="text-edit-skoed116-pretend"></a>SkoEd116 · Pretend
+
+SkoEd/SkoEd_Install, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-skychat-novice"></a>SkyChat · Novice
 
 SkyChat3_1/Installation, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools" in line 19.".
