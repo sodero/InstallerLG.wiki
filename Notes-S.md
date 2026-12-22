@@ -114,7 +114,7 @@ Install.scsi, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="scsi-tool-disk-v2-2b-1997-01-17-phase-5-de-de-en-pretend"></a>SCSI Tool Disk v2.2b (1997-01-17)(Phase 5)(DE)(de-en) · Pretend
 
-Install.scsi, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:amicdfs2" in line 410.".
+Install.scsi, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:amicdfs2" in line 410.".
 
 ### <a name="scsi-tool-disk-v2-4-average"></a>SCSI Tool Disk v2.4 · Average
 
