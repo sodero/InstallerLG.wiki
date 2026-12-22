@@ -1778,6 +1778,10 @@ show2.11.6iso/Install, InstallerLG ce697ad. The script copies into System:Locale
 
 show2.11.6iso/Install, InstallerLG 94b9733. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Show.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Show.catalog (12680 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="gfx-show-show2-11-6iso-update"></a>Show2.11.6ISO · Update
+
+show2.11.6iso/Install, InstallerLG c065813. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Show.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Show.catalog (12680 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="util-boot-showamiga96-novice"></a>ShowAmiga96 · Novice
 
 ShowAmiga96_Install/Install_ShowAmiga96, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's message "Attention! Please do not remove ShowAmiga96_Close from your WBStartup drawer...". Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-021244-pkg-commodore and 20261210-021628-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
