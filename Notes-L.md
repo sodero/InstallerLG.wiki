@@ -672,6 +672,10 @@ Ling/Install, InstallerLG 4f89436. Both end alike with nothing installed. The ri
 
 LocaleCS/Instalace, InstallerLG d20775f. Commodore's Installer 44.10 hangs on this package in most runs (7 of 9 since 2026-12-14): at 90% done, while copying, its window closes and Rig:run never ends (last screen: an empty Workbench). InstallerLG finishes in 58 s, and what it leaves is the same as Commodore's one recent run that finished (2026-12-18 03:48, the same settings and system), apart from its MUI settings file in ENV:, which is not counted. InstallerLG's earlier timeouts here were the user-level page layout bug that PR #102 fixed. PASS under the rule for packages where Commodore's Installer hangs (the user, 2026-12-10).
 
+### <a name="misc-misc-localecs_main-pretend"></a>LocaleCS_main · Pretend
+
+LocaleCS/Instalace, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-misc-localehr-novice"></a>LocaleHR · Novice
 
 Instalacija, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at 90% the script runs lhex to unpack its archive of other authors' contributions, and lhex fails in both runs with the same Software Failure requester (error 80000005), which waits for an answer until the rig's timeout. Before that, while lhex unpacked the earlier archives, InstallerLG kept its welcome page drawn, where Proceed did not react. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
