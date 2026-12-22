@@ -1120,6 +1120,10 @@ sps/Install, InstallerLG d108431. Both end alike with nothing installed. Commodo
 
 sps/Install, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="dev-lib-libsps-update"></a>libsps · Update
+
+sps/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "sps_exception.cpp" in line 106.". The rig cancelled the request for volume "sdk" in both runs.
+
 ### <a name="dev-lib-libtiff-novice"></a>libtiff · Novice
 
 libtiff/Install-OS4, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
