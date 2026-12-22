@@ -3712,6 +3712,10 @@ Studio_Update_V2.16c/Install-StudioUpdate, InstallerLG ce697ad. Both end alike a
 
 Studio_Update_V2.16c/Install-StudioUpdate, InstallerLG 94b9733. Both end alike and leave the same results. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="driver-print-studioupv216c-update"></a>StudioUpV216c · Update
+
+Studio_Update_V2.16c/Install-StudioUpdate, InstallerLG c065813. Both end alike and leave the same results. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-print-studioupv221-novice"></a>StudioUpV221 · Novice
 
 Studio_Update_V221/Install-StudioUpdate, InstallerLG 43e727d. Both end alike and leave the same results.
