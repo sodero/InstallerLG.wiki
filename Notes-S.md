@@ -3068,6 +3068,10 @@ stopmenuinstall/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave diffe
 
 stopmenuinstall/Install, InstallerLG 94b9733. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Libs/newicon.library (content 4756 -> 3588 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-wb-stopmenu-update"></a>StopMenu · Update
+
+stopmenuinstall/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-misc-stopper1_0-explorative"></a>Stopper1_0 · Explorative
 
 stopper/Install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Fonts/XenPL.font (784 bytes ----rwed). Cause: the script copies XenPL.font to FONTS: with (copylib) when it is not there (line 61); the font file has no version. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
