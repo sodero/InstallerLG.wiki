@@ -1080,6 +1080,10 @@ Install/Install_ME13_English, InstallerLG d20775f. Both end alike with nothing i
 
 Install/Install_ME13_English, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INCLUDE:libraries/" in line 61.".
 
+### <a name="magic-expansion-v1-3-update"></a>Magic Expansion v1.3 · Update
+
+Install/Install_ME13_English, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INCLUDE:libraries/" in line 61.". The rig cancelled the request for volume "INCLUDE" in both runs.
+
 ### <a name="magic-workbench-extras-volume-2-novice"></a>Magic Workbench Extras Volume 2 · Novice
 
 MagicExpansion/Install/Install_ME12_English, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INCLUDE:libraries/" in line 59.".
