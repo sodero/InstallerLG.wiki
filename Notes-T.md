@@ -244,6 +244,10 @@ TPP/Install/Install_TPP, InstallerLG d20775f. Both end alike and leave the same 
 
 TPP/Install/Install_TPP, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "TeX:macros/latex" in line 453.". The rig cancelled the request for volume "TeX" in both runs.
 
+### <a name="text-tex-tpp500-update"></a>TPP500 · Update
+
+TPP/Install/Install_TPP, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "TeX:macros/latex" in line 453.". The rig cancelled the request for volume "TeX" in both runs.
+
 ### <a name="comm-bbs-trsi-dc110p-novice"></a>TRSI-DC110p · Novice
 
 DComment1.10p/DComment.Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
