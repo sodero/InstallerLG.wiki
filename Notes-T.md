@@ -1260,7 +1260,7 @@ Install TurboText 2.0, InstallerLG ce697ad. Both end alike with nothing installe
 
 ### <a name="turbotext-v2-0-update"></a>TurboText v2.0 · Update
 
-Install TurboText 2.0, InstallerLG a4205c5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:TurboText/Libs/tsl.library (40720 bytes ----rw-d).
+Install TurboText 2.0, InstallerLG a4205c5. Both end alike with nothing installed.
 
 ### <a name="text-edit-turbotext20-expert"></a>TurboText20 · Expert
 
