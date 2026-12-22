@@ -1538,6 +1538,10 @@ TeaMail/tea_install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 TeaMail/tea_install, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "BBS" in both runs.
 
+### <a name="comm-term-teleterm11-update"></a>teleterm11 · Update
+
+TeleTerm/Install-TeleTerm, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-term-teleterm11xtra-explorative"></a>teleterm11xtra · Explorative
 
 TeleTermExtras/Install xemrip, InstallerLG 94b9733. The Explorative seed answered a drawer that does not exist, Work:Explore New/Sub (Rig:explore.txt). Commodore's Installer 44.10 cannot make it or copy into it and stops (line 24: "COPYFILES: Couldn't create directory "Work:Explore New/Sub" in line 24."). InstallerLG makes it, installs into it and goes on with the script: changed System:S/user-startup (content 896 -> 973 bytes); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/CleanIBM (dir ----rwed); only in B Work:Explore New/Sub/CleanIBM.font (264 bytes ----rwed); only in B Work:Explore New/Sub/CleanIBM/8 (3236 bytes ----rwed); only in B Work:Explore New/Sub/Fonts (dir ----rwed); only in B Work:Explore New/Sub/Fonts/BOLD.CHR (14670 bytes ----rwed); only in B Work:Explore New/Sub/Fonts/EURO.CHR (8439 bytes ----rwed); only in B Work:Explore New/Sub/Fonts/GOTH.CHR (18063 bytes ----rwed); and 27 more. PASS under the rule for a destination drawer that Commodore's Installer cannot make or copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13).
