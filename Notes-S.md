@@ -3040,6 +3040,10 @@ SnapshotF1GP/Install_SnapshotF1GP, InstallerLG ce697ad. The only differences are
 
 SnapshotF1GP/Install_SnapshotF1GP, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="game-race-snapshotf1gp-pretend"></a>SnapshotF1GP · Pretend
+
+SnapshotF1GP/Install_SnapshotF1GP, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="soft-cat-v2-03-update"></a>Soft-Cat v2.03 · Update
 
 Install, InstallerLG c065813. Both end alike with nothing installed.
