@@ -192,6 +192,10 @@ MCC_MathString/MCC-Install, InstallerLG 4f89436. Both end alike with nothing ins
 
 MCC_MimeEditor1_4/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_minimailer-update"></a>MCC_MiniMailer · Update
+
+MCC_MiniMailer/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_speedbarmos-novice"></a>MCC_SpeedBarMOS · Novice
 
 MCC_SpeedBar/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SpeedBar.mcc" in line 33.".
