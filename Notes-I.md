@@ -1994,6 +1994,10 @@ ignition-Installation, InstallerLG 0092bb1. Both finish (rc 0) but leave differe
 
 ignitionOS4-Installation/ignition-install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="ignition_1-00beta6-pretend"></a>ignition_1.00beta6 · Pretend
+
+ignitionOS4-Installation/ignition-install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-imagdx241-update"></a>imagdx241 · Update
 
 Install_ImageDex, InstallerLG 4f89436. Both end alike with nothing installed.
