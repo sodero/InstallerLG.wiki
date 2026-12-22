@@ -2258,6 +2258,10 @@ Prayer2.0/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Predator/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-sci-predator-pretend"></a>Predator · Pretend
+
+Predator/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="driver-audio-preludeahi-update"></a>PreludeAHI · Update
 
 PreludeAHI/Install PreludeAHI, InstallerLG 4f89436. Both end alike with nothing installed.
