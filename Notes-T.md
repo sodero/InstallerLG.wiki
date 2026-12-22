@@ -1048,6 +1048,10 @@ TC/Install/Install_TC, InstallerLG 94b9733. Both end alike and leave the same re
 
 TC/Install/Install_TC, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:TC" in line 297.". The rig cancelled the request for volume "AmiTCP" in both runs.
 
+### <a name="comm-misc-timeconnect-pretend"></a>TimeConnect · Pretend
+
+TC/Install/Install_TC, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "AmiTCP" in both runs.
+
 ### <a name="util-time-timee1_1-novice"></a>TimeE1_1 · Novice
 
 TimeEvent_1.1/Install/Installer.script, InstallerLG 0092bb1. Both end alike with nothing installed.
