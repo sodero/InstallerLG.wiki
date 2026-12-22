@@ -3064,6 +3064,10 @@ Install, InstallerLG e9b6b94. Both end alike with nothing installed.
 
 SoftCinema/Install_SoftCinema, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SoftCinema_English.guide" in line 342.".
 
+### <a name="gfx-show-softcinema-pretend"></a>SoftCinema · Pretend
+
+SoftCinema/Install_SoftCinema, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SoftCinema_English.guide" in line 342.".
+
 ### <a name="util-libs-softieee-explorative"></a>SoftIEEE · Explorative
 
 SoftIEEE/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
