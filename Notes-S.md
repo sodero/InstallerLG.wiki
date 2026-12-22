@@ -4192,6 +4192,10 @@ setcmd/Install_SetCmd, InstallerLG 94b9733. Both end alike with nothing installe
 
 setcmd/Install_SetCmd, InstallerLG 884c3e9. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-www-seventhsense-update"></a>seventhsense · Update
+
+SeventhSense-0.14c/Install, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "multimedia" in line 100.".
+
 ### <a name="gfx-misc-sfmv-novice"></a>sfmv · Novice
 
 Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SFMV:" in line 51.".
