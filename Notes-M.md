@@ -4838,6 +4838,10 @@ MPLS_Patch_v1.4_DEMO/Install MPLS Patch DEMO, InstallerLG 75ed5d2. Both end alik
 
 MPLS_Patch_v1.4_DEMO/Install MPLS Patch DEMO, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-cdity-mpls_v1_4_demo-pretend"></a>mpls_v1_4_demo · Pretend
+
+MPLS_Patch_v1.4_DEMO/Install MPLS Patch DEMO, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cdity-mplspatch_1_85-syntax"></a>mplspatch_1_85 · Syntax
 
 Install_DataTypes line 66: the French string has no closing '"' at the end of line 66, so the quotes pair up wrongly from there on. The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
