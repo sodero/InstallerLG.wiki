@@ -1866,6 +1866,10 @@ FileCheck/Install-FileCheck, InstallerLG 4f89436. Both end alike with nothing in
 
 iffDT402/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Can't open file "ENV:Datatypes/iff.prefs" in line 309.".
 
+### <a name="util-dtype-iffdt402-pretend"></a>iffDT402 · Pretend
+
+iffDT402/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-misc-ifr11-update"></a>ifr11 · Update
 
 ifr/Install-IFR, InstallerLG 9bb0b8a. Both end alike with nothing installed.
