@@ -5960,6 +5960,10 @@ SWOSTED_3.2/Install_3.2, InstallerLG ce697ad. The only differences are icons for
 
 SWOSTED_3.2/Install_3.2, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="game-edit-swted32eval-pretend"></a>swted32eval · Pretend
+
+SWOSTED_3.2/Install_3.2, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-mail-sylpheed-novice"></a>sylpheed · Novice
 
 Sylpheed-3.7.0/Install, InstallerLG 5f12afb. Both end alike with nothing installed.
