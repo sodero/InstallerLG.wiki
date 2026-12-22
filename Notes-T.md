@@ -1130,6 +1130,10 @@ TuneFinderMUI/Install_TuneFinder, InstallerLG a4205c5. Both end alike with nothi
 
 TuneFinderMUI/Install_TuneFinder, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="tunefindermui_0-7beta-update"></a>TuneFinderMUI_0.7beta · Update
+
+TuneFinderMUI/Install_TuneFinder, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="text-bfont-tupelo_fonts-novice"></a>Tupelo_Fonts · Novice
 
 DWFfont_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Fonts" in line 6.".
