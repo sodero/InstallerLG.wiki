@@ -4680,6 +4680,10 @@ Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 swosedit/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="game-edit-swoseditor_151-pretend"></a>SwosEditor_151 · Pretend
+
+swosedit/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="game-edit-swoseditorv152-update"></a>SwosEditorv152 · Update
 
 swosedit/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
