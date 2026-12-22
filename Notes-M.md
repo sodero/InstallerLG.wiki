@@ -1464,6 +1464,10 @@ Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) d
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-macpict2-dtc-pretend"></a>MacPict2-dtc · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="macro68-v3-165-explorative"></a>Macro68 v3.165 · Explorative
 
 InstallMacro68, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
