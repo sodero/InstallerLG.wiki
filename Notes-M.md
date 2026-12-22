@@ -1756,6 +1756,10 @@ MagnifiCAD_Install/Install, InstallerLG 4655a72. Commodore's Installer ran the s
 
 MagnifiCAD_Install/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="gfx-edit-magnificad12-pretend"></a>MagnifiCAD12 · Pretend
+
+MagnifiCAD_Install/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 9: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:temp/MagnifiCAD" in line 177.".
+
 ### <a name="util-dopus-magnum_opus31a-novice"></a>Magnum_Opus31a · Novice
 
 Magnum_Opus3_1/Magnum_Opus.Install, InstallerLG 994aa38. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
