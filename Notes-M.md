@@ -4190,6 +4190,10 @@ MM/Installation/Workbench_2.1+/Install_MM_2.1+, InstallerLG 4f89436. Both end al
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-shell-modlist-i386-aros-update"></a>modlist.i386-aros · Update
+
+ModList/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-patch-moktarhd-novice"></a>moktarhd · Novice
 
 MoktarHD/Install_Moktar, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Insérez le disque de Moktar dans un lecteur", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-133054-pkg-commodore and 20261210-133438-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
