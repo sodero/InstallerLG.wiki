@@ -1404,6 +1404,10 @@ MUIWBPattern/Install, InstallerLG 4f89436. Both end alike with nothing installed
 
 muixanim10/Install_MUIXanim, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-show-muixanim10-pretend"></a>MUIXAnim10 · Pretend
+
+muixanim10/Install_MUIXanim, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="muibase-4-0-novice"></a>MUIbase-4.0 · Novice
 
 MUIbase/Install-MUIbase, InstallerLG 7373e1d. Both end alike with nothing installed.
