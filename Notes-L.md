@@ -968,6 +968,10 @@ LBreakout2_net-2.5.2/Install_LBreakout2, InstallerLG ddd9643. Both end alike wit
 
 LBreakout2_net-2.5.2/Install_LBreakout2, InstallerLG 1cb8f13. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="lbreakout2_net-update"></a>lbreakout2_net · Update
+
+LBreakout2_net-2.5.2/Install_LBreakout2, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-misc-lexicon-multi-novice"></a>lexicon-multi · Novice
 
 LeXiCoN/Install-Lexicon, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Vent.AMIRX" in line 109.".
