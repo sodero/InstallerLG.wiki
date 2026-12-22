@@ -1354,6 +1354,10 @@ Scion508/InstallScion, InstallerLG ce697ad. Commodore's Installer ran the script
 
 Scion508/InstallScion, InstallerLG 94b9733. Commodore's Installer ran the script with line 33: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="biz-dbase-scion508-update"></a>Scion508 · Update
+
+Scion508/InstallScion, InstallerLG 4f89436. Commodore's Installer ran the script with line 33: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="screamernet-v3-42b-novice"></a>ScreamerNet v3.42b · Novice
 
 InstallScreamerNet, InstallerLG d20775f. Both Installers stop at the same point (35% done) and leave the same disk: after unpacking the network part, the script asks for the drawer of the next part ((askdir), not shown at Novice, which gives a default drawer that does not exist) and repeats a free-space check on it while the space is too small, telling the user with a (message), which Novice does not show. The check never passes on the rig, so neither Installer leaves that loop; both still show the working text of the previous step until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
