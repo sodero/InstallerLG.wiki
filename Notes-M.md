@@ -276,6 +276,10 @@ MCC_DateText/MCC-Install, InstallerLG 4f89436. Both end alike with nothing insta
 
 MCC_Date/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_date-pretend"></a>MCC_Date · Pretend
+
+MCC_Date/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_guigfx-update"></a>MCC_Guigfx · Update
 
 MCC_Guigfx/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
