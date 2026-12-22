@@ -76,6 +76,10 @@ NetCall20c/Install_NetCall, InstallerLG fcdba66. Both end alike with nothing ins
 
 NetCall20c/Install_NetCall, InstallerLG 4655a72. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-fido-netcall20c-update"></a>NetCall20c · Update
+
+NetCall20c/Install_NetCall, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 104.". The rig cancelled the request for volume "Mail" in both runs.
+
 ### <a name="comm-net-netfs-revised-explorative"></a>NetFS · Explorative
 
 NetFS/Install, InstallerLG 4655a72. The script copies into System:Explore/Prefs/Presets, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "def_Disk.info" in line 1058.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Explore/Prefs/Presets (dir ----rwed); only in B System:Explore/Prefs/Presets/NetFS (dir ----rwed); only in B System:Explore/Prefs/Presets/NetFS/banner.dtpic (12720 bytes ----rw-d); only in B System:Explore/Prefs/Presets/NetFS/def_Disk.info (1569 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
