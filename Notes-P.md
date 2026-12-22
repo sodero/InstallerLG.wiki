@@ -3190,6 +3190,10 @@ Install-TuneUp3, InstallerLG 94b9733. Both end alike with nothing installed. Com
 
 3.0iupdate/Install-PageStream3.0i, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "PageStream3", volume "SoftLogik" and volume "softlogik" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gfx-misc-piccat-update"></a>piccat · Update
+
+Install_PicCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="pidgin-novice"></a>pidgin · Novice
 
 Pidgin-2.13.0r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
