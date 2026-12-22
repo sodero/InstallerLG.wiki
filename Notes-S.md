@@ -2274,6 +2274,10 @@ smarty2.2/install/English.install, InstallerLG ce697ad. The only differences are
 
 smarty2.2/install/English.install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/Catalogs/español (dir ----rwed); only in B System:Locale/Catalogs/español/smarty.catalog (8806 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "smarty.catalog" in line 99.". Cause: the Explorative seed chose the Spanish catalog in the (askoptions) at line 95; its destination drawer, LOCALE:Catalogs/español, does not exist on the rig; Commodore's Installer 44.10 cannot copy into it and stops, InstallerLG makes it and copies. Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07 for a missing destination drawer); Work:.info: counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-dir-smarty22-update"></a>Smarty22 · Update
+
+smarty2.2/install/English.install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="game-race-snapshotf1gp-average"></a>SnapshotF1GP · Average
 
 SnapshotF1GP/Install_SnapshotF1GP, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
