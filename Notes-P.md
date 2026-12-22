@@ -68,6 +68,10 @@ PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 91b22c0. Both end alike wi
 
 PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-demo-pbdemoup01-pretend"></a>PBDemoUp01 · Pretend
+
+PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-demo-pbdemoup02-novice"></a>PBDemoUp02 · Novice
 
 PBDemoUpdate02/PuzzleBOBS_Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
