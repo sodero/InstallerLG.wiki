@@ -380,6 +380,10 @@ Liga2005-06/Instalar, InstallerLG d20775f. Both end alike with nothing installed
 
 Liga2005-06/Instalar, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TEAM.035" in line 72.".
 
+### <a name="game-data-liga05-06-update"></a>Liga05-06 · Update
+
+Liga2005-06/Instalar, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TEAM.035" in line 72.". The rig cancelled the request for a volume in both runs.
+
 ### <a name="game-data-liga2002-03-novice"></a>Liga2002-03 · Novice
 
 Instalar, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TEAM.035" in line 57.".
