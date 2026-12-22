@@ -88,6 +88,10 @@ KRSNAke/Install KRSNAke, InstallerLG 4f89436. Both end alike with nothing instal
 
 KVICE/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-emu-kvicer2-update"></a>KVICEr2 · Update
+
+KVICE/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-shoot-kens-labyrinth-novice"></a>Kens-Labyrinth · Novice
 
 Kens-Labyrinth/Install, InstallerLG 570290d. Both end alike and leave the same results.
