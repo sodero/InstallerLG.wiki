@@ -262,7 +262,7 @@ MMULib/Install/Install, InstallerLG 1cb8f13. Both end alike with nothing install
 
 ### <a name="mmv8_302_disk_1-novice"></a>MMV8_302_Disk_1 · Novice
 
-install-mm, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 370.".
+install-mm, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 370.". The rig cancelled the request for volume "MMV8" in both runs.
 
 ### <a name="mmv8_302_disk_1-average"></a>MMV8_302_Disk_1 · Average
 
