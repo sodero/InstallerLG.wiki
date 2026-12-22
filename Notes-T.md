@@ -2314,6 +2314,10 @@ titlebar_ic/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
 TitleShadow/InstallData/TitleShadow.Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-boot-titleshadow-pretend"></a>titleshadow · Pretend
+
+TitleShadow/InstallData/TitleShadow.Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="misc-edu-tmaker-update"></a>tmaker · Update
 
 tmaker/Install, InstallerLG a4205c5. Both end alike with nothing installed.
