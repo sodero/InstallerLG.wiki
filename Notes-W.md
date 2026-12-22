@@ -496,6 +496,10 @@ WookieChat2.11_OS3_Installer/Install, InstallerLG 3705439. The only differences 
 
 WookieChat2.11_OS3_Installer/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-irc-wookiechat2-11_os3-update"></a>WookieChat2.11_OS3 · Update
+
+WookieChat2.11_OS3_Installer/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="comm-irc-wookiechat2-11_os4-average"></a>WookieChat2.11_OS4 · Average
 
 WookieChat2.11_OS4_Installer/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
