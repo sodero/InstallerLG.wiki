@@ -734,7 +734,7 @@ LumiSnap/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-dtype-lumitga-update"></a>LumiTGA · Update
 
-LumiTGA/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+LumiTGA/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-dtype-lumitiff-update"></a>LumiTIFF · Update
 
