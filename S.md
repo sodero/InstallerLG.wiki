@@ -393,7 +393,7 @@
 | sfx-bin_20 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sfx-bin_20-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown | PASS<br><sub>2026-12-22</sub> | Unknown |
 | sfx-bin_20m | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sfx-bin_20m-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown | PASS<br><sub>2026-12-22</sub> | Unknown |
 | sfx-bin_30 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sfx-bin_30-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown | PASS<br><sub>2026-12-22</sub> | Unknown |
-| sfx-bin_30m | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sfx-bin_30m-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
+| sfx-bin_30m | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sfx-bin_30m-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown | PASS<br><sub>2026-12-22</sub> | Unknown |
 | sfx-bin_40m | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sfx-bin_40m-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
 | sfx-bin_60m | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#sfx-bin_60m-novice)</sup><br><sub>2026-12-17</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
 | [sgmls](http://aminet.net/dev/lang/sgmls.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-07-30</sub> | PASS<br><sub>2026-12-20</sub> | PASS<sup>[*](Notes-S#dev-lang-sgmls-explorative)</sup><br><sub>2026-12-21</sub> | PASS<sup>[*](Notes-S#dev-lang-sgmls-update)</sup><br><sub>2026-12-22</sub> | Unknown | Unknown |
