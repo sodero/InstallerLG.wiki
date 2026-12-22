@@ -28,6 +28,10 @@ UConv_PBMPGM_Kit/Install, InstallerLG ad8c211. Commodore's Installer ran the scr
 
 UFO_EU_Full/UFO_Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="game-misc-ufo_eu_full-pretend"></a>UFO_EU_Full · Pretend
+
+UFO_EU_Full/UFO_Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="game-patch-ufoquicksav-novice"></a>UFOquicksav · Novice
 
 UFOInstall/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
