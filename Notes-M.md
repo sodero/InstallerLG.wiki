@@ -4390,6 +4390,10 @@ meautostart/Install, InstallerLG 4f89436. Commodore's Installer ran the script w
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-libs-medplayer_lib-pretend"></a>medplayer_lib · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cdity-meexchange-novice"></a>meexchange · Novice
 
 meexchange/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
