@@ -214,6 +214,10 @@ RadeonGL/Install, InstallerLG ce697ad. Both end alike with nothing installed. Co
 
 RadeonGL/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="driver-video-radeongl-update"></a>RadeonGL · Update
+
+RadeonGL/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-boot-rainboot3-expert"></a>Rainboot3 · Expert
 
 Rainboot3/RainbootInstallation, InstallerLG f42facb. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/Rainboot3 (15736 bytes ----rwed). Rainboot3/RainbootInstallation, InstallerLG f42facb (PR #176 merged). Only in B System:C/Rainboot3 (15736 bytes): the script's (copylib) of a file whose version Commodore's Installer 44.10 cannot read into C:, which has none; 44.10 skips it, InstallerLG installs it, by the user's decision on issue #171 ("Copy versionless when destination is missing"). PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's #171 decision; _lg_fix_'s review, 2026-12-20.
