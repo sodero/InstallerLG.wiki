@@ -584,6 +584,10 @@ ksmED/Install_ksmED, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 ksmED/Install_ksmED, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "Miami" and volume "AmIRC" in Commodore's run; for volume "AmIRC" in InstallerLG's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-irc-ksmed-pretend"></a>ksmED · Pretend
+
+ksmED/Install_ksmED, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "Miami" and volume "AmIRC" in Commodore's run; for volume "AmIRC" in InstallerLG's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-patch-kulthd-novice"></a>kulthd · Novice
 
 Kult/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
