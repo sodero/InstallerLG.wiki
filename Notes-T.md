@@ -224,6 +224,10 @@ TrapListPrefs_pch/Install_DutchCat, InstallerLG a4205c5. Both end alike with not
 
 TNet-Avon/Install-Lib/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="comm-misc-tnet-avon-update"></a>TNet-Avon · Update
+
+TNet-Avon/Install-Lib/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="text-tex-tpp500-novice"></a>TPP500 · Novice
 
 TPP/Install/Install_TPP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "TeX:macros/latex" in line 453.".
