@@ -4680,6 +4680,10 @@ SPlayer/Install_SPlayer, InstallerLG d20775f. The only differences are icons for
 
 SPlayer/Install_SPlayer, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="mus-play-splayer_v1-9sebeta-update"></a>splayer_v1.9sebeta · Update
+
+SPlayer/Install_SPlayer, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Discs" in line 191.".
+
 ### <a name="driver-media-sq101105-novice"></a>sq101105 · Novice
 
 SquirrelSCSI_1.01-1.05/SquirrelUpdate_1.01-1.05, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
