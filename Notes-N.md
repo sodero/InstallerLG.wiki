@@ -1086,6 +1086,10 @@ nsbmp_dt/Install, InstallerLG 4f89436. Both end alike with nothing installed. Co
 
 nspark-1.7.7/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-arc-nspark-pretend"></a>nspark · Pretend
+
+nspark-1.7.7/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-arc-nspark-i386-aros-update"></a>nspark.i386-aros · Update
 
 NSpark/Install, InstallerLG 4f89436. Both end alike with nothing installed.
