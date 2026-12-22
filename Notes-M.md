@@ -3764,6 +3764,10 @@ MuchMore/Install_MuchMore, InstallerLG ddd9643. The only differences are icons f
 
 MuchMore/Install_MuchMore, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff962-muchmore-pretend"></a>MuchMore-ff962 · Pretend
+
+MuchMore/Install_MuchMore, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-misc-muirechnung227-update"></a>MuiRechnung227 · Update
 
 Mui-Rechnung/Installation, InstallerLG 4f89436. Both end alike with nothing installed.
