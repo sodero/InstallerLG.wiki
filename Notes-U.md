@@ -440,6 +440,10 @@ UniversalTranslator/Install, InstallerLG 94b9733. The script copies into System:
 
 UniversalTranslator/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="dev-misc-univtrnsltr-pretend"></a>UnivTrnsltr · Pretend
+
+UniversalTranslator/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="util-wb-upbr-novice"></a>UpBR · Novice
 
 UpBR 1.6/Instalar Upgrade Brasil, InstallerLG 75ed5d2. Both end alike with nothing installed.
