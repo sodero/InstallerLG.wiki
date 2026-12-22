@@ -480,6 +480,10 @@ superplay-lib/Install_Libs.script, InstallerLG ce697ad. Both end alike with noth
 
 superplay-lib/Install_Libs.script, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
 
+### <a name="mus-play-splaylib31-update"></a>SPlayLib31 · Update
+
+superplay-lib/Install_Libs.script, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
+
 ### <a name="mus-play-splayer_v1-9e-average"></a>SPlayer_v1.9e · Average
 
 SPlayer_1.9e/Install_SPlayer, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
