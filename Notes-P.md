@@ -2454,6 +2454,10 @@ Install.english, InstallerLG 94b9733. Commodore's Installer ran the script with 
 
 Install.english, InstallerLG 4f89436. Commodore's Installer ran the script with line 8: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="protracker-v3-33-pretend"></a>ProTracker v3.33 · Pretend
+
+Install.english, InstallerLG 4f89436. Commodore's Installer ran the script with line 8: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="protracker-v3-50-novice"></a>ProTracker v3.50 · Novice
 
 Install.english, InstallerLG d20775f. Both Installers stop at the same point and leave the disk as it was: the script's first step asks with (askdisk) for its disk under another name than the one the rig's copy of the disk carries, so neither Installer finds it; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
