@@ -1234,6 +1234,10 @@ ToolTypeEditor/Install, InstallerLG 94b9733. The script copies into System:Local
 
 ToolTypeEditor/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-sys-tooltypeeditor-pretend"></a>ToolTypeEditor · Pretend
+
+ToolTypeEditor/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-cdity-toolsmenu_fr-update"></a>ToolsMenu_FR · Update
 
 ToolsMenu_FR/Install_Catalog, InstallerLG a4205c5. Both end alike with nothing installed.
