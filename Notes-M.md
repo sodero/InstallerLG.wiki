@@ -3044,6 +3044,10 @@ Install, InstallerLG ddd9643. Commodore's Installer ran the script with line 5: 
 
 Install, InstallerLG 4655a72. Commodore's Installer ran the script with line 5: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="movieguide-pro-v2-0-update-disk-update"></a>MovieGuide Pro v2.0 - Update Disk · Update
+
+Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 5: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="movieguide-pro-v2-0c-novice"></a>MovieGuide Pro v2.0c · Novice
 
 Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for its seventeenth disk, which the package does not include (it has sixteen); Commodore's asks again after every Proceed, InstallerLG's request waits, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
