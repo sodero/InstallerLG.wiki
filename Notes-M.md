@@ -428,6 +428,10 @@ MCC_TearOff/Install, InstallerLG d20775f. Both Installers stop at the same point
 
 MCC_TearOff/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_tearoff-pretend"></a>MCC_TearOff · Pretend
+
+MCC_TearOff/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_texteditor-15-56-update"></a>MCC_TextEditor-15.56 · Update
 
 MCC_TextEditor/Install-MCC, InstallerLG 4f89436. Both end alike with nothing installed.
