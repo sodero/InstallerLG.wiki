@@ -1272,6 +1272,10 @@ MUIFFR/Install/Install_MUIFFR, InstallerLG 43e727d. Both end alike and leave the
 
 MUIFFR/Install/Install_MUIFFR, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff993-muiffr-pretend"></a>MUIFFR-ff993 · Pretend
+
+MUIFFR/Install/Install_MUIFFR, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-fido-muiffr12-update"></a>MUIFFR12 · Update
 
 MUIFFR/Install/Install_MUIFFR, InstallerLG 4f89436. Both end alike with nothing installed.
