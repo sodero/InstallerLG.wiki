@@ -4860,6 +4860,10 @@ setcmd/Install_SetCmd, InstallerLG 94b9733. Both end alike with nothing installe
 
 setcmd/Install_SetCmd, InstallerLG 884c3e9. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-shell-setcmd-pretend"></a>setcmd · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="comm-www-seventhsense-update"></a>seventhsense · Update
 
 SeventhSense-0.14c/Install, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "multimedia" in line 100.".
