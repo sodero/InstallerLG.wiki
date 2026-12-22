@@ -4642,6 +4642,10 @@ MicroDot1_16/Install-MicroDot, InstallerLG 4655a72. The only differences are ico
 
 MicroDot1_16/Install-MicroDot, InstallerLG 4f89436. The only differences are drawer icons InstallerLG gives (only in B Work:Rexx.info (2811 bytes ----rwed)). The Update base install, Commodore's first run, named each as its (copyfiles) destination was written, a file named .info (Work:Rexx/.info), which both runs keep alike; InstallerLG gives the drawer itself its icon as well. Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-uucp-microdot1_16-pretend"></a>microdot1_16 · Pretend
+
+MicroDot1_16/Install-MicroDot, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cli-mirror-explorative"></a>mirror · Explorative
 
 Install mirror, InstallerLG 4655a72. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
