@@ -2704,6 +2704,10 @@ Menu-LZX&LHA/Install_Menu-LZX&LHA, InstallerLG 4f89436. Both end alike with noth
 
 MenuDesigner_v18/HD_Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-misc-menudesigner18-pretend"></a>MenuDesigner18 · Pretend
+
+MenuDesigner_v18/HD_Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-gui-menudesigner-update"></a>MenuDesigner · Update
 
 MenuDesigner_v17/HD_Install, InstallerLG 4f89436. Both end alike with nothing installed.
