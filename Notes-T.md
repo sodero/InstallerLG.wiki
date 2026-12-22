@@ -412,6 +412,10 @@ Install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A:
 
 Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="gfx-edit-tsmorph32-pretend"></a>TSMorph32 · Pretend
+
+Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-tsmorph32s-update"></a>TSMorph32s · Update
 
 Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TSMorph" in line 155.".
