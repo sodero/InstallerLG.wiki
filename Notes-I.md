@@ -988,6 +988,10 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="imagine-v4-0-pretend"></a>Imagine v4.0 · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-role-imppr620-update"></a>ImpPr620 · Update
 
 ImpProRelease/Install-ImpPro, InstallerLG 9bb0b8a. Both end alike with nothing installed.
