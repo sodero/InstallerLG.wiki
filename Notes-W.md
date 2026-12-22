@@ -292,6 +292,10 @@ werbe-maker_Installer, InstallerLG ce697ad. Both end alike and leave the same re
 
 werbe-maker_Installer, InstallerLG ad8c211. Both end alike with nothing installed. The rig cancelled the request for volume "prometheus" in both runs.
 
+### <a name="mags-misc-whatiff4-18-update"></a>WhatIFF4.18 · Update
+
+WhatIFF4.18/Coverdisk/Top Utils/LimpidClock/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="comm-www-whatsrelated-novice"></a>WhatsRelated · Novice
 
 Install-WhatsRelated, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
