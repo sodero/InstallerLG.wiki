@@ -292,6 +292,10 @@ MCC_MimeEditor1_4/MCC-Install, InstallerLG 4f89436. Both end alike with nothing 
 
 MCC_MiniMailer/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_minimailer-pretend"></a>MCC_MiniMailer · Pretend
+
+MCC_MiniMailer/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_monthnavi-update"></a>MCC_MonthNavi · Update
 
 MCC_MonthNavigator/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
