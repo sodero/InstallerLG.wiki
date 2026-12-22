@@ -160,6 +160,10 @@ KeyReq/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Install_Istar, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-tcp-kgserver-pretend"></a>KgServer · Pretend
+
+Install_Istar, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-edit-kickdown-explorative"></a>Kickdown · Explorative
 
 Kickdown/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
