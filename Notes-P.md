@@ -3902,6 +3902,10 @@ prism2v2/Install, InstallerLG d20775f. Both end alike and leave the same results
 
 prism2v2/Install, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="dev-asm-proasm174-update"></a>proasm174 · Update
+
+ProAsm/install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-libs-progargs1_2-average"></a>progargs1_2 · Average
 
 ProgArgs/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
