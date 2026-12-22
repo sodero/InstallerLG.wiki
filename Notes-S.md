@@ -4396,6 +4396,10 @@ showurl/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Installiere_Silver, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="simplesmbfsgui-update"></a>simplesmbfsgui · Update
+
+SimpleSMBFSGUI/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="skeinforge-syntax"></a>skeinforge · Syntax
 
 chamber.csv is not an installer script: a table of settings (comma-separated values) whose icon names the Installer as its default tool, so it was taken for one. The parser of the Commodore Installer 44.10 rejects it too ("Symbol name not valid here" on line 1), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12). chamber.csv is not an installer script: a table of settings (comma-separated values) whose icon names the Installer as its default tool, so it was taken for one. The parser of the Commodore Installer 44.10 rejects it too ("Symbol name not valid here" on line 1), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
