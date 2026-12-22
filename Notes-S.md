@@ -1278,6 +1278,10 @@ Scalos-OPM/Install_OS3.5, InstallerLG 94b9733. Both end alike with nothing insta
 
 Scalos-OPM/Install_OS3.5, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpendrawerMUI" in line 59.". The rig cancelled the request for volume "Scalos" in both runs.
 
+### <a name="util-wb-scalos-update"></a>Scalos · Update
+
+Scalos/Install.Scalos, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Expansion/Scalos/.info (2811 bytes ----rwed); changed System:Libs/newicon.library (content 4756 -> 3588 bytes).
+
 ### <a name="util-wb-scalos_informa-novice"></a>Scalos_Informa · Novice
 
 Scalos_Info/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Information.module" in line 57.".
