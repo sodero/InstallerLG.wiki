@@ -3226,6 +3226,10 @@ Pidgin-2.13.0r2/Install, InstallerLG ce697ad. Both end alike with nothing instal
 
 Pidgin-2.13.0r2/Install, InstallerLG 94b9733. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="pidgin-update"></a>pidgin · Update
+
+Pidgin-2.13.0r2/Install, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="pil-novice"></a>pil · Novice
 
 PIL/Install_PIL, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
