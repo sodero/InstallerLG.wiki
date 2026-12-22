@@ -1390,6 +1390,10 @@ InstalacjaHD, InstallerLG d20775f. The only differences are icons for a (copyfil
 
 InstalacjaHD, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="pisarz-v3-0-update"></a>Pisarz v3.0 · Update
+
+InstalacjaHD, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-sci-pl_2_51-average"></a>Pl_2_51 · Average
 
 Install-Planetarium, InstallerLG ddd9643. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
