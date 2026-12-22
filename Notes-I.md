@@ -240,6 +240,10 @@ Install, InstallerLG d20775f. Both Installers stop at the same point and leave t
 
 IDEfixCD32Guide-Inst, InstallerLG dfc324e. The Explorative seed answered a drawer that does not exist, Work:Explore New/Sub (Rig:explore.txt). Commodore's Installer 44.10 cannot make it or copy into it and stops (line 544: "COPYFILES: Couldn't copy file "IDEfixCD32Emul.eng.guide" in line 544."). InstallerLG makes it, installs into it and goes on with the script: only in B System:C/ReqCh.bat (793 bytes ----rwed); only in B System:C/ReqCh.bat.info (1584 bytes ----rwed); only in B System:C/ReqCh.doc (2386 bytes ----rwed); only in B System:C/ReqCh.doc.info (1584 bytes ----rwed); only in B System:C/ReqCh.readme (389 bytes ----rwed); only in B System:C/ReqCh.s (8967 bytes ----rwed); only in B System:C/ReqCh.s.info (1631 bytes ----rwed); changed System:C/RequestChoice (content 1120 -> 1224 bytes); only in B System:C/RequestChoiceOld.bak (1120 bytes ----rwed); only in B System:S/IDEfixCD32Guide-StartUp (285 bytes -s--rw-d); and 13 more. PASS under the rule for a destination drawer that Commodore's Installer cannot make or copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13).
 
+### <a name="misc-emu-idefxcd32g-pretend"></a>IDEfxCD32G · Pretend
+
+IDEfixCD32Guide-Inst, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:ReqCh" in line 601.".
+
 ### <a name="util-wb-iderprefs-update"></a>IDerPrefs · Update
 
 IDerPrefs/IDerPrefs.install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
