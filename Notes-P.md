@@ -92,6 +92,10 @@ PBDemoUpdate02/PuzzleBOBS_Install, InstallerLG 91b22c0. Both end alike with noth
 
 PBDemoUpdate02/PuzzleBOBS_Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-demo-pbdemoup02-pretend"></a>PBDemoUp02 · Pretend
+
+PBDemoUpdate02/PuzzleBOBS_Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-data-pbtimelev-novice"></a>PBTimeLev · Novice
 
 PuzzleBOBS_TIME.lev/Install_level, InstallerLG 0812e2e. Both end alike with nothing installed.
