@@ -1838,6 +1838,10 @@ IcoDT/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commo
 
 IcoDT/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dtype-icodt_santer-expert"></a>icodt_santer · Expert
+
+IcoDT/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dtype-icodt_santer-explorative"></a>icodt_santer · Explorative
 
 IcoDT/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
