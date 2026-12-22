@@ -4306,6 +4306,10 @@ pnmview_grf/Install, InstallerLG 4f89436. Commodore's Installer ran the script w
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-edit-polyed2-pretend"></a>polyed2 · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-sci-polyfit-update"></a>polyfit · Update
 
 PolyFit/Install_with_Installer, InstallerLG 4f89436. Both end alike with nothing installed.
