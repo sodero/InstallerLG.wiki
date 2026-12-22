@@ -2506,6 +2506,10 @@ SpamFryerYAM/Install, InstallerLG ce697ad. The only differences are icons for a 
 
 SpamFryerYAM/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-libs-spanishaccent-update"></a>SpanishAccent · Update
+
+spanish_accent/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="text-misc-spanish-novice"></a>Spanish · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
