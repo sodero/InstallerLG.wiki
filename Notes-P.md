@@ -2478,6 +2478,10 @@ install_pdraw, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Hard_Drive_Installation, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/GDArexxSupport.library (9484 bytes ----rwed). Cause: the script unpacks the package's libraries to RAM: and puts each in LIBS: with (copylib); this one has no "$VER:", and its RomTag's name and ID strings lie outside its first hunk. Commodore's Installer 44.10 skips it without a log line or a question, in its base install and again here, though none is installed; InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
+### <a name="professional-page-v4-0-pretend"></a>Professional Page v4.0 · Pretend
+
+Hard_Drive_Installation, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:prospool" in line 422.".
+
 ### <a name="professional-page-v4-0-1993-gold-disk-disk-1-of-4-hd-novice"></a>Professional Page v4.0 1993 Gold Disk Disk 1 of 4 HD · Novice
 
 Hard_Drive_Installation, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing from its first disk, the script asks with (askdisk) for its second disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
