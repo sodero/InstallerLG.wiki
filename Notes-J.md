@@ -60,6 +60,10 @@ JLE/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 JPEG-BoxEL/Install_JPEG-Box, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-conv-jpeg-box-pretend"></a>JPEG-Box · Pretend
+
+JPEG-BoxEL/Install_JPEG-Box, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dtype-jpeg-dt35-update"></a>JPEG-DT35 · Update
 
 JPEG-DT35/Install, InstallerLG 4f89436. Both end alike with nothing installed.
