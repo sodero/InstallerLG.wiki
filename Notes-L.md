@@ -1312,6 +1312,10 @@ lucyplay/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 lucyplay/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-wb-lupe-update"></a>Lupe · Update
+
+Lupe/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-arc-lzd-1-2-i386-aros-update"></a>lzd-1.2.i386-aros · Update
 
 Lzd/Install, InstallerLG 4f89436. Both end alike with nothing installed.
