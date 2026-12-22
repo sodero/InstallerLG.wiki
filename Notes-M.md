@@ -4750,6 +4750,10 @@ MM/Installation/Workbench_2.1+/Install_MM_2.1+, InstallerLG 4655a72. The only di
 
 MM/Installation/Workbench_2.1+/Install_MM_2.1+, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "MAIL:MM" in line 195.". The rig cancelled the request for volume "MAIL" in both runs.
 
+### <a name="comm-mmgr-mmgr-pretend"></a>mmgr · Pretend
+
+MM/Installation/Workbench_2.1+/Install_MM_2.1+, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="modicon-update"></a>modicon · Update
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
