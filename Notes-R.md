@@ -94,6 +94,10 @@ RDB-Salv/Install, InstallerLG 7f58a2b. Commodore's Installer 43.3 does not finis
 
 RDB-Salv/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="disk-salv-rdbsalv-pretend"></a>RDBSalv · Pretend
+
+RDB-Salv/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-redd_txt-novice"></a>REDD_Txt · Novice
 
 REDD_Txt/Install, InstallerLG 75ed5d2. The script copies into Work:StarBase, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "REDD.Text" in line 26.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:StarBase (dir ----rwed); only in B Work:StarBase/Data (dir ----rwed); only in B Work:StarBase/Data/REDD.Text (56840 bytes ----rwed); only in B Work:StarBase/Run_REDD (32 bytes ----rwed); only in B Work:StarBase/Run_REDD.info (1554 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
