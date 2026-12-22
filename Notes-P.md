@@ -2686,6 +2686,10 @@ Install-Protracker/ProtrackerEngl-Install, InstallerLG 94b9733. Commodore's Inst
 
 Install-Protracker/ProtrackerEngl-Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/mod2smp.library (16544 bytes ----rw-d). Cause, as at Explorative: mod2smp.library's version string reads "Mod2Smp V0.78" (a V before the number), so neither Installer finds a version in it (getversion 0 on both, probes/b14-vver.tsv); for a versionless file and no file at the destination (44.10's base install left none), Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
+### <a name="mus-edit-protracker3-61-pretend"></a>Protracker3.61 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-misc-publican-update"></a>Publican · Update
 
 Publican/Install_Publican, InstallerLG 4f89436. Both end alike with nothing installed.
