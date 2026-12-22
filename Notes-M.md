@@ -2740,6 +2740,10 @@ MetaTool_install, InstallerLG 4f89436. Both end alike with nothing installed. Th
 
 MetaViewItaCat/Install_MetaViewItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-conv-metaviewitacat-pretend"></a>MetaViewItaCat · Pretend
+
+MetaViewItaCat/Install_MetaViewItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-conv-metaview-novice"></a>MetaView · Novice
 
 MetaView/MetaView.install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at 80% the script asks with (askbool) whether DrawStudio is installed, with Croatian labels ("Da"/"Ne") the driver has no template for, and both wait there. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
