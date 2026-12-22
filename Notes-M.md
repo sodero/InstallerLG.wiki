@@ -2692,6 +2692,10 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Messie/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="driver-other-messie-pretend"></a>Messie · Pretend
+
+Messie/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mail-metainstall16a-novice"></a>MetaInstall16a · Novice
 
 MetaTool_install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Can't open file "AmiTCP:.EMailAddr" in line 146.".
