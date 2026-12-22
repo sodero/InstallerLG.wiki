@@ -1666,6 +1666,10 @@ ShadowofTimeDemo/Install_ISOT, InstallerLG c065813. Both end alike with nothing 
 
 Shania/Install_Shania, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="gfx-show-shazzan-update"></a>ShazzaN · Update
+
+ShazzaN_Install/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-wb-shellbench-novice"></a>ShellBench · Novice
 
 ShellBench/ShellBench.install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 25: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
