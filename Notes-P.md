@@ -1518,6 +1518,10 @@ InstallPhotogenics, InstallerLG 91b22c0. Both end alike with nothing installed. 
 
 InstallPhotogenics, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="photogenics-v1-0-rev-1-161-pretend"></a>Photogenics v1.0 rev 1.161 · Pretend
+
+InstallPhotogenics, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="photogenics-v1-1-rev-1-177-explorative"></a>Photogenics v1.1 rev 1.177 · Explorative
 
 InstallPhotogenics, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
