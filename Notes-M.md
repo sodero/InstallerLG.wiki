@@ -2000,6 +2000,10 @@ INSTALL-MaxonPASCAL-HD, InstallerLG 4f89436. Both end alike with nothing install
 
 INSTALL-MaxonPASCAL-HD, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for its second disk, which the rig does not have (the package is the set's first disk); Commodore's asks again after every Proceed, InstallerLG's request waits, until the rig's timeout. The compare lists one change it does not count, the case of one file name: the script writes a settings file over one it copied before under the same name in other case, and Commodore's leaves the name as first copied, InstallerLG's as the script writes it (name case alone does not count, the user, 2026-12-07). PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="dev-basic-maxonbasic3_d-update"></a>MaxonBASIC3_D · Update
+
+MaxonBASIC-DEMO/INSTALL-MaxonBASIC, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-maxoncinema3_d-novice"></a>MaxonCINEMA3_D · Novice
 
 MaxonC4D_3-DEMO/INSTALL-MC4D-Demo, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 125: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
