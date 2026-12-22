@@ -332,6 +332,10 @@ klondike_update/Klondike_Update_Install, InstallerLG d108431. Both end alike wit
 
 klondike_update/Klondike_Update_Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-kl3up-update"></a>kl3up · Update
+
+klondike_update/Klondike_Update_Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 18.". The rig cancelled the request for volume "Klondike" in both runs.
+
 ### <a name="game-think-klondikeadpt25-novice"></a>klondikeadpt25 · Novice
 
 Klondike_ADPTools_v2.5/Install/Install_Klondike_ADPTools, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
