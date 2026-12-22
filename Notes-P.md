@@ -1846,6 +1846,10 @@ PlayGUI/Install, InstallerLG 4f89436. Both end alike with nothing installed. Com
 
 PlayGUI/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-edit-playhd-pretend"></a>PlayHD · Pretend
+
+PlayHD/InstallPlayHD, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-plotter3d-novice"></a>Plotter3D · Novice
 
 Plotter3D/Install-Plotter3D, InstallerLG d20775f. Both Installers install the same files and add the same Assign to S:User-Startup, so the disk is the same; Commodore's then shows its Installation complete page and, at Proceed, fails with a Software Failure (error 80000003), so its run never ends, while InstallerLG's ends normally. PASS under the rule for a Commodore hang where InstallerLG's result is plausible (the user, 2026-12-10).
