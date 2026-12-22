@@ -1624,6 +1624,10 @@ LTris-1.0.9+/Install_LTris+, InstallerLG 1cb8f13. Both end alike with nothing in
 
 LTris-1.0.9+/Install_LTris+, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-think-ltris-pretend"></a>ltris · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-libs-lucyplay5-update"></a>lucyplay5 · Update
 
 lucyplay/Install, InstallerLG 4f89436. Both end alike with nothing installed.
