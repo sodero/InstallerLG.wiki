@@ -722,6 +722,10 @@ SQLMan/Install_SQLMan, InstallerLG 94b9733. The only differences are icons for a
 
 SQLMan/Install_SQLMan, InstallerLG 4f89436. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="biz-dbase-sqlman-pretend"></a>SQLMan · Pretend
+
+SQLMan/Install_SQLMan, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-boot-ssclock-update"></a>SSClock · Update
 
 SSClock/Install, InstallerLG 4f89436. Both end alike with nothing installed.
