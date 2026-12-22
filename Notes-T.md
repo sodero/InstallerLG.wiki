@@ -2398,6 +2398,10 @@ TPaint/Install/TPaint.Install, InstallerLG ad8c211. Both end alike with nothing 
 
 transacheat/Install TransACheat, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="game-edit-transacheat-pretend"></a>transacheat · Pretend
+
+transacheat/Install TransACheat, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="util-libs-translator42-update"></a>translator42 · Update
 
 Translator/Install, InstallerLG a4205c5. Both end alike with nothing installed.
