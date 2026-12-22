@@ -958,6 +958,10 @@ Rachmistrz_Demo/Instalacja, InstallerLG ce697ad. Both finish (rc 0) but leave di
 
 Rachmistrz_Demo/Instalacja, InstallerLG 94b9733. The differences are the ones of the Expert cell, the same files the same way, with Commodore's log ending "COPYFILES: No help text specified in line 120." there too, and that cell is PASS by the user's decision (see its note): changed System:Explore/Rachmistrz_Demo.info (content 2811 -> 2323 bytes); only in B System:Explore/Rachmistrz_Demo/Gauss.info (2428 bytes ----rwed); only in B System:Explore/Rachmistrz_Demo/Obrazki.info (2433 bytes ----rwed); only in B System:Explore/Rachmistrz_Demo/orderform (953 bytes ----rwed); only in B System:Explore/Rachmistrz_Demo/Rachmistrz.readme (939 bytes ----rwed); only in B System:Explore/Rachmistrz_Demo/RachmistrzV2.0_Demo.info (5591 bytes ----rwed); only in B System:Explore/Rachmistrz_Demo/Regresja.info (2433 bytes ----rwed); only in B System:Explore/Rachmistrz_Demo/ScreenShots.info (2207 bytes ----rwed); only in B System:Explore/Rachmistrz_Demo/Skrypty.info (2271 bytes ----rwed); only in B System:Explore/Rachmistrz_Demo/Wzory.info (2247 bytes ----rwed). The Explorative seed's drawer System:Explore (Rig:explore.txt) stands for Work: there (issue #134). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="misc-math-rachmist-update"></a>rachmist · Update
+
+Rachmistrz_Demo/Instalacja, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-raconmod10-expert"></a>raconmod10 · Expert
 
 RaconMOD/Installation, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
