@@ -1074,6 +1074,10 @@ RetroArch_Cores/RetroArch_Installer, InstallerLG c065813. Both end alike with no
 
 RetroArchCores_Installer_3x/RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="retroarchcores_inst_3x_v-21beta10-pretend"></a>RetroArchCores_Inst_3x_v.21beta10 · Pretend
+
+RetroArchCores_Installer_3x/RetroArch_Installer, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="misc-emu-retroarchwos-update"></a>RetroArchWOS · Update
 
 RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed.
