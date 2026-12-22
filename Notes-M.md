@@ -3312,6 +3312,10 @@ money97-101/install.script, InstallerLG 4655a72. Both end alike with nothing ins
 
 money97-101/install.script, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="biz-misc-money101b-pretend"></a>Money101b · Pretend
+
+money97-101/install.script, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:excel_16col/" in line 255.".
+
 ### <a name="biz-misc-money97-101-explorative"></a>Money97-101 · Explorative
 
 money97-101/install.script, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
