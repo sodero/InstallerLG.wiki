@@ -5196,6 +5196,10 @@ show_opus5/Install, InstallerLG a4205c5. Both end alike with nothing installed. 
 
 ShowGeo/MUIRoyale/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="gfx-3d-showgeo-pretend"></a>showgeo · Pretend
+
+ShowGeo/MUIRoyale/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-www-showurl-explorative"></a>showurl · Explorative
 
 showurl/Install, InstallerLG 94b9733. Both end alike with nothing installed.
