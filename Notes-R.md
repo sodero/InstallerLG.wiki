@@ -190,6 +190,10 @@ RTInstall/RTInstall/Install_R-Type, InstallerLG 4f89436. Both end alike with not
 
 RTracker/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-math-rachmistrz-update"></a>Rachmistrz · Update
+
+Rachmistrz_Demo/Instalacja, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="driver-video-radeongl-novice"></a>RadeonGL · Novice
 
 RadeonGL/Install, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
