@@ -328,6 +328,10 @@ WebVision/Install WebVision, InstallerLG d20775f. Both finish (rc 0) but leave d
 
 WebVision/Install WebVision, InstallerLG ce697ad. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Prefs/Env-Archive/OpenURL.prefs (content 4758 -> 4758 bytes); changed ENV:OpenURL.prefs (content 4758 -> 4758 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="comm-tcp-webvision22a-update"></a>WebVision22a · Update
+
+WebVision/Install WebVision, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Work:WebVision/WebVision" in line 88.".
+
 ### <a name="comm-bbs-werbemakerv2-novice"></a>WerbemakerV2 · Novice
 
 werbe-maker_Installer, InstallerLG de3896e. Both end alike and leave the same results.
