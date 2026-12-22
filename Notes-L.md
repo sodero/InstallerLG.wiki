@@ -936,6 +936,10 @@ Lyra3Tool/Install, InstallerLG d20775f. The only differences are icons for a (co
 
 Lyra3Tool/Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="driver-input-lyra3tool-update"></a>Lyra3Tool · Update
+
+Lyra3Tool/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="lbreakout2_net-novice"></a>lbreakout2_net · Novice
 
 LBreakout2_net-2.5.2/Install_LBreakout2, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
