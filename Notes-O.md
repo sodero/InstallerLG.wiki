@@ -516,6 +516,10 @@ ONline_Check41/Install, InstallerLG 91b22c0. Both end alike with nothing install
 
 ONline_Check41/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.".
 
+### <a name="comm-misc-oc41pro-pretend"></a>oc41pro · Pretend
+
+ONline_Check41/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.".
+
 ### <a name="driver-print-okiml6300-update"></a>okiml6300 · Update
 
 OkiML6300/Install, InstallerLG 4f89436. Both end alike with nothing installed.
