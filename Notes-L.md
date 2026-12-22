@@ -120,6 +120,10 @@ LHArchiver_V1.11/Install, InstallerLG 4f89436. Both end alike with nothing insta
 
 LHArchiver/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-arc-lharchiver_mos-pretend"></a>LHArchiver_MOS · Pretend
+
+LHArchiver/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-arc-lharchiver_os3-update"></a>LHArchiver_OS3 · Update
 
 LHArchiver/Install, InstallerLG 4f89436. Both end alike with nothing installed.
