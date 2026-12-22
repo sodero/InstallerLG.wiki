@@ -1726,6 +1726,10 @@ InstalacjaHD, InstallerLG 4f89436. Both end alike with nothing installed.
 
 InstallPP2, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="pixel-3d-professional-v2-0-pretend"></a>Pixel 3D Professional v2.0 · Pretend
+
+InstallPP2, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-pixload-4-3a-update"></a>Pixload-4.3a · Update
 
 Pixload-4.3/Sound-DT-41/Install, InstallerLG 4f89436. Both end alike with nothing installed.
