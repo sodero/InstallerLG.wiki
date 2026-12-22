@@ -1714,6 +1714,10 @@ The script asks for the separate BBS archive with (askfile (default "Rig:pkg/THO
 
 THOR_2.6/InstallThor, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed pkg:THOR_2.6/Thor/Data/Globals.data (content 964 -> 964 bytes); changed pkg:THOR_2.6/Thor/Data/Globals.data.bak (content 804 -> 804 bytes); changed pkg:THOR_2.6/Thor/Data/Globals.data.dup (content 964 -> 964 bytes). Commodore's log ends with "COPYFILES: Problem with source file/drawer "Thor_Install:rexx" in line 1417.". Both stop at the (copyfiles) of "Thor_Install:rexx" (line 1417), a drawer this archive does not hold; InstallerLG's error names line 1421. The Globals.data files are written by the THOR programs the script runs (initarc, InitCharsets) and differ between two runs of Commodore's Installer 44.10 as well (rerun 2026-12-21, slot 20). Counted as PASS: files written by a program the script runs (the user's decision, 2026-12-09), and both stop at the same point (the user, 2026-12-13) (issue #119).
 
+### <a name="comm-thor-thor2mbox-update"></a>thor2mbox · Update
+
+Thor2mbox/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-wb-timepiece-average"></a>timepiece · Average
 
 timepiece/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
