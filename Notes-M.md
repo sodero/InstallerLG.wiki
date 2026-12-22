@@ -3220,6 +3220,10 @@ MISERPRINT/Install, InstallerLG 4655a72. The only differences are icons for a (c
 
 MISERPRINT/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff928-miserprint-pretend"></a>MiserPrint-ff928 · Pretend
+
+MISERPRINT/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff978-miserprint-novice"></a>MiserPrint-ff978 · Novice
 
 MiserPrint/Install, InstallerLG 43e727d. Both end alike and leave the same results.
