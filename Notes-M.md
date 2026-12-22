@@ -2064,6 +2064,10 @@ Install-MasterISO, InstallerLG ddd9643. Both end alike and leave the same result
 
 Install-MasterISO, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "AsimCDFS:MasterISO" in line 64.". The rig cancelled the request for volume "AsimCDFS" in both runs.
 
+### <a name="masteriso-v1-29-pretend"></a>MasterISO v1.29 · Pretend
+
+Install-MasterISO, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "MasterISO_Dest" in both runs.
+
 ### <a name="masteriso-v2-5-update"></a>MasterISO v2.5 · Update
 
 Install-MasterISO, InstallerLG 4f89436. Both end alike with nothing installed.
