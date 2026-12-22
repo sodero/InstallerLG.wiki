@@ -150,6 +150,10 @@ RIPcomm.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 RIPgraf.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-bbs-ripgraf-pretend"></a>RIPGRAF · Pretend
+
+RIPgraf.install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-ambos-rkarclist-novice"></a>RKArcList · Novice
 
 FMS-Install, InstallerLG 75ed5d2. Both end alike and leave the same results.
