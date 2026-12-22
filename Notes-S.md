@@ -2198,6 +2198,10 @@ SlotMachine1_5/Installation, InstallerLG c065813. Both end alike with nothing in
 
 SlowBoot/Make_BootDisk, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after the welcome page the script runs Format on the floppy drive, which waits in its window for Return; the rig has no floppy disk. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="disk-misc-smartinfoitacat-update"></a>SmartInfoItaCat · Update
+
+SmartInfoItaCat/Install_SmartInfoItaCat, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="disk-misc-smartinfo-novice"></a>SmartInfo · Novice
 
 SmartInfo/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SmartInfo" in line 34.".
