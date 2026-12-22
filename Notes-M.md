@@ -4056,6 +4056,10 @@ MagicParNET1.3/Installation, InstallerLG ddd9643. The only differences are icons
 
 MagicParNET1.3/Installation, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:L/netpitnet-handler (13052 bytes ----rwed); only in B System:L/netpnet-handler (13052 bytes ----rwed). Cause: the two handlers carry no version string (getversion gives 0), and Commodore's Installer's (copylib) skips such a file without a word even when none is installed (no copy, no log line; a probe with the package's files, 2026-12-22), while InstallerLG installs it as the script asks, as 43.3 did. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.")
 
+### <a name="comm-net-magicparnet-pretend"></a>magicparnet · Pretend
+
+MagicParNET1.3/Installation, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-boot-magicscrip-novice"></a>magicscrip · Novice
 
 MagicScripts/Install-Scripts, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "KillAll.sh" in line 86.".
