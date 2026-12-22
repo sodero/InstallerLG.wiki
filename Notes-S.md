@@ -4808,6 +4808,10 @@ sFilter/install, InstallerLG 94b9733. The only differences are icons for a (copy
 
 sFilter/install, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "C4D:sFilter" in line 113.". The rig cancelled the request for volume "C4D" in both runs.
 
+### <a name="gfx-edit-sfilter-pretend"></a>sFilter · Pretend
+
+sFilter/install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="dev-c-sc655pch-novice"></a>sc655pch · Novice
 
 Install_6.55_Patch, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SASC_6.50_Disk_1:makegst" in line 25.".
