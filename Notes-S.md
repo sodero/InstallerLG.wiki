@@ -4404,6 +4404,10 @@ Install SPlay, InstallerLG a4205c5. Both end alike with nothing installed.
 
 Install_SuperPass, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:reboot" in line 21.".
 
+### <a name="util-boot-superpass21-pretend"></a>SuperPass21 · Pretend
+
+Install_SuperPass, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:reboot" in line 21.".
+
 ### <a name="mus-play-superplaylib31-novice"></a>SuperPlayLib31 · Novice
 
 superplay-lib/Install_Libs.script, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
