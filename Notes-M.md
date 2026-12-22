@@ -1552,6 +1552,10 @@ magellaniipl/Install, InstallerLG 1cb8f13. Both end alike with nothing installed
 
 magellaniipl/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOPUS5:Catalogs/" in line 20.". The rig cancelled the request for volume "DOPUS5" in both runs.
 
+### <a name="util-dopus-magellaniipl-pretend"></a>MagellanIIPL · Pretend
+
+magellaniipl/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="magic-expansion-v1-3-novice"></a>Magic Expansion v1.3 · Novice
 
 Install/Install_ME13_English, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INCLUDE:libraries/" in line 61.". The rig cancelled the request for volume "INCLUDE" in both runs.
