@@ -3496,6 +3496,10 @@ StarAm Plan/Installieren, InstallerLG 94b9733. Both end alike with nothing insta
 
 StarAm Plan/Installieren, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="biz-spread-staram_plan-pretend"></a>StarAm_Plan · Pretend
+
+StarAm Plan/Installieren, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-starbase_cli-update"></a>StarBase_CLI · Update
 
 StarBase_CLI/Install, InstallerLG c065813. Both end alike with nothing installed.
