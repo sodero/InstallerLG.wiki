@@ -336,6 +336,10 @@ Install, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A:
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-cdity-newedit116-pretend"></a>NewEdit116 · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-misc-newhomer-update"></a>NewHomer · Update
 
 NewHomer/Install, InstallerLG 4f89436. Both end alike with nothing installed.
