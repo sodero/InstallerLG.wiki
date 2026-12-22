@@ -2032,6 +2032,10 @@ SearchGuide/Install/Install_SearchGuide, InstallerLG 884c3e9. Both end alike wit
 
 Install-Secal, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="secal-v1-0-pretend"></a>Secal v1.0 · Pretend
+
+Install-Secal, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="mus-misc-secondspin_ins-update"></a>SecondSpin_Ins · Update
 
 Install-SecondSpin/Install-SecondSpin, InstallerLG c065813. Both end alike with nothing installed.
