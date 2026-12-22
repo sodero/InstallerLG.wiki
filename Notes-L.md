@@ -80,6 +80,10 @@ LDBA Install Script, InstallerLG d108431. Both end alike with nothing installed.
 
 lharchie/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:lharchie/LHArchie.catalog (2354 bytes ----rwed). Commodore's log ends with "DEST: String argument expected in line 121.". Cause: the script sets its destination drawers only in its blocks for the Average and Expert user levels (lines 50-103), so at Novice #helpdest is never set, and line 121 is (dest #helpdest). InstallerLG's one extra file, the German catalog in the package's drawer, comes from line 131, whose destination (#deutsch) is unset too. Nothing before line 121 differs. Counted as PASS: an unset variable where Commodore's Installer wants a value; it stops there, InstallerLG goes on (the user's decisions of 2026-12-08, 2026-12-12 and 2026-12-13; set by the user 2026-12-14).
 
+### <a name="lharchiver_1-11-update"></a>LHArchiver_1.11 · Update
+
+LHArchiver_V1.11/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-print-lj4boost121-novice"></a>LJ4Boost121 · Novice
 
 LJ4Boost/LJ4Boost-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the question "Copy the printer driver to DEVS:Printers?", whose button Copy the rig has no template for. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-115801-pkg-commodore and 20261210-115944-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
