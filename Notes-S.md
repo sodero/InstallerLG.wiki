@@ -3136,6 +3136,10 @@ SoundPlayer/Install, InstallerLG 94b9733. The script copies into System:Locale/C
 
 SoundPlayer/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="mus-play-soundplayer-pretend"></a>SoundPlayer · Pretend
+
+SoundPlayer/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="comm-www-southtyrolanim-novice"></a>SouthTyrolAnim · Novice
 
 SouthTyrolAnim/Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
