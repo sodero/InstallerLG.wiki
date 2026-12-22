@@ -1960,6 +1960,10 @@ AmiSuperLotto/Install, InstallerLG 7128ffa. Both end alike with nothing installe
 
 AmiSuperLotto/Install, InstallerLG c4cd559. Both end alike with nothing installed.
 
+### <a name="util-blank-aswarmii2_0-update"></a>ASwarmII2_0 · Update
+
+ASwarmII/ASwarmII-Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "English Online Manual".
+
 ### <a name="util-blank-aswarmii2_0-pretend"></a>ASwarmII2_0 · Pretend
 
 ASwarmII/ASwarmII-Install, InstallerLG c4cd559. Both end alike with nothing installed.
