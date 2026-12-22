@@ -1564,6 +1564,10 @@ LineID/Install_LineID, InstallerLG 4f89436. Both end alike with nothing installe
 
 Ling/install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "MOSMUI" in line 193.".
 
+### <a name="util-crypt-lingmui4-pretend"></a>lingMUI4 · Pretend
+
+Ling/install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "MOSMUI" in line 193.".
+
 ### <a name="misc-misc-loto-francais-novice"></a>loto-francais · Novice
 
 Install.LOTO, InstallerLG 9493985. Both end alike and leave the same results.
