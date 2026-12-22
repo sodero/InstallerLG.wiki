@@ -2304,6 +2304,10 @@ Install-CINEMA-HD, InstallerLG 4f89436. Both end alike with nothing installed. C
 
 Install-CINEMA-HD, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "C4D" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="maxon-cinema-4d-v1-5-pretend"></a>Maxon Cinema 4D v1.5 · Pretend
+
+Installiere, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="maxon-magic-v3-0-average"></a>Maxon Magic v3.0 · Average
 
 Install-MM-HD, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14). Commodore's run is 20261219-011432-pkg-commodore, from an earlier round with the same package, settings and rig.
