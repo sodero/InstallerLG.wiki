@@ -76,6 +76,10 @@ UFT-Istec/Install, InstallerLG ce697ad. The only differences are icons for a (co
 
 UFT-Istec/Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-misc-uft-istec-update"></a>UFT-Istec · Update
+
+UFT-Istec/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-misc-uft-istec_usr-average"></a>UFT-Istec_usr · Average
 
 UFT-Istec/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info; Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
