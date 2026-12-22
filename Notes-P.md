@@ -2630,6 +2630,10 @@ Install ProperGrammar_II, InstallerLG 4f89436. Both end alike with nothing insta
 
 Install_Protext, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing from all four disks, the script starts the program's configuration tool as its last step, and that tool waits for its user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="protext-v6-10-pretend"></a>Protext v6.10 · Pretend
+
+Install_Protext, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="protext-v6-11-novice"></a>Protext v6.11 · Novice
 
 Install_Protext, InstallerLG d20775f. Both Installers stop at the same point and leave the disk as it was: the script loops over its choice of install drawer until a free-space check passes. Its question there is an (askbool) with no default, which Novice does not show and answers 0, so the script asks for the drawer again with an (askdir), which Novice does not show either and which gives the same default; the free-space check then sends it round again, so neither Installer leaves the loop or writes anything. Commodore's keeps its welcome page up with the buttons ghosted, InstallerLG leaves its welcome page drawn and does not answer Proceed, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
