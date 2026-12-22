@@ -672,6 +672,10 @@ Install-MPImage, InstallerLG ddd9643. Both end alike with nothing installed. Com
 
 Install-MPImage, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 176.".
 
+### <a name="gfx-conv-mpimage7xs-update"></a>MPImage7xs · Update
+
+Install-MPImage, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 176.".
+
 ### <a name="gfx-conv-mpimage82-novice"></a>MPImage82 · Novice
 
 Install-MPImage, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/MPImage.library (94076 bytes ----rwed). Cause: line 221's (copylib) of MPImage.library.020 (as MPImage.library): 44.10's (getversion) gives 0.0 for that file, InstallerLG's 8.2 (Version: "MPImage.library_020 8.2 (1997-07-11)"). A destination without the file counts as 0 too, and Commodore's Installer skips equal versions without a message, so it never installs the library the package needs (no line in its log); InstallerLG installs it. (database "cpu") and (database "fpu") are the same in both, and both copy MPGui.library. Counted as PASS: a version bug of Commodore's Installer 44.10, which reads a version it can't find as 0; InstallerLG reads it and keeps the newer file, which is what (copylib) is for (set by the user 2026-12-14).
