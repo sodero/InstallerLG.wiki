@@ -408,6 +408,10 @@ SN_MaintRec/Install_MaintRec, InstallerLG 75ed5d2. Both end alike and leave the 
 
 SN_MaintRec/Install_MaintRec, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_Info.readme" in line 31.". The rig cancelled the request for volume "PFiles" in both runs.
 
+### <a name="comm-cnet-sn_mrc11-update"></a>SN_MRc11 · Update
+
+SN_MaintRec/Install_MaintRec, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_Info.readme" in line 31.". The rig cancelled the request for volume "PFiles" in both runs.
+
 ### <a name="comm-cnet-sn_rfi10-novice"></a>SN_RFI10 · Novice
 
 SN_RTFRI/Install_RTFRI, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_RTFRI" in line 29.". The rig cancelled the request for volume "PFiles" in both runs.
