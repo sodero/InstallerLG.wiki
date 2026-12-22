@@ -612,6 +612,10 @@ CD Player/Install, InstallerLG 4f89436. Both end alike with nothing installed. T
 
 Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="dev-gui-mpgui5x-update"></a>MPGui5x · Update
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-gui-mpgui5xs-novice"></a>MPGui5xs · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 85.".
