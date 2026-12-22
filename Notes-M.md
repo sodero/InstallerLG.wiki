@@ -1668,6 +1668,10 @@ mb/Install MagicBoard, InstallerLG 1cb8f13. Both end alike with nothing installe
 
 mb/Install MagicBoard, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicBoard" in line 155.". The rig cancelled the request for volume "MagicBoard" in both runs.
 
+### <a name="misc-misc-magicbnsv1-02-pretend"></a>MagicBNSv1.02 · Pretend
+
+mb/Install MagicBoard, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "MagicBoard" in Commodore's run.
+
 ### <a name="util-wb-magicclockv1-1-update"></a>MagicClockV1.1 · Update
 
 MCArchive/MagicClock-Install.eng, InstallerLG 4f89436. Both end alike with nothing installed.
