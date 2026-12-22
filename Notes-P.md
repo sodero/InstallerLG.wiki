@@ -2098,6 +2098,10 @@ PowerPlayer/Install-PowerPlayer, InstallerLG 91b22c0. The script copies into Wor
 
 PowerPlayer/Install-PowerPlayer, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="power-player-v4-0-pretend"></a>Power Player v4.0 · Pretend
+
+PowerPlayer/Install-PowerPlayer, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-powercrawler-update"></a>PowerCrawler · Update
 
 PowerCrawler/Install, InstallerLG 4f89436. Both end alike with nothing installed.
