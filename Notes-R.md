@@ -326,6 +326,10 @@ RadeonGL/Install, InstallerLG 94b9733. Both end alike with nothing installed. Co
 
 RadeonGL/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="driver-video-radeongl-pretend"></a>RadeonGL · Pretend
+
+RadeonGL/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-boot-rainboot2_8-update"></a>Rainboot2_8 · Update
 
 Rainboot2_8/RainbootInstallation, InstallerLG 4f89436. Both end alike with nothing installed.
