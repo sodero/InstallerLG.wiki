@@ -322,7 +322,7 @@ install-mm, InstallerLG 4655a72. Both end alike with nothing installed. Commodor
 
 ### <a name="comm-tcp-mosnet-base-novice"></a>MOSNet-Base · Novice
 
-MOSNet-Base/Install_MOSNet, InstallerLG 75ed5d2. Both end alike with nothing installed.
+MOSNet-Base/Install_MOSNet, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="comm-tcp-mosnet-base-expert"></a>MOSNet-Base · Expert
 
