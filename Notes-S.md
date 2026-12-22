@@ -104,6 +104,10 @@ Install.scsi, InstallerLG ce697ad. The only differences are icons for a (copyfil
 
 Install.scsi, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="scsi-tool-disk-v2-4-update"></a>SCSI Tool Disk v2.4 · Update
+
+Install.scsi, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-moni-scsibenchitacat-update"></a>SCSIBenchItaCat · Update
 
 SCSIBenchItaCat/Install_SCSIBenchItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
