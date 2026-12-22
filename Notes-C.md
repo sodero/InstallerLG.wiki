@@ -2870,7 +2870,7 @@ CyberClock/Install CyberClock, InstallerLG 3705439. Both end alike with nothing 
 
 ### <a name="game-patch-cyberforce2hd-novice"></a>CyberForce2HD · Novice
 
-HD_INSTALL, InstallerLG d741022. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "CF:" in line 41.".
+HD_INSTALL, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "CF:" in line 41.". The rig cancelled the request for volume "CF" in both runs.
 
 ### <a name="game-patch-cyberforce2hd-average"></a>CyberForce2HD · Average
 
