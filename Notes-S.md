@@ -4872,6 +4872,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 SeventhSense-0.14c/Install, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "multimedia" in line 100.".
 
+### <a name="comm-www-seventhsense-pretend"></a>seventhsense · Pretend
+
+SeventhSense-0.14c/Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "multimedia" in line 100.".
+
 ### <a name="text-misc-sf_trans-update"></a>sf_TRANS · Update
 
 SF_TRANSLATE/Install_SFTrans, InstallerLG 884c3e9. Both end alike with nothing installed.
