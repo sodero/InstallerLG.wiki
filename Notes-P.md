@@ -108,6 +108,10 @@ Install-PCTask, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Install-PCTask, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="pc-task-v3-10-r2-00-updater-update"></a>PC-Task v3.10 r2.00 Updater · Update
+
+Update_PC-Task3.0, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-misc-pc2am308-novice"></a>PC2Am308 · Novice
 
 PC2Am/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
