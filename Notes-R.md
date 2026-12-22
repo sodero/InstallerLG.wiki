@@ -486,6 +486,10 @@ Ref3install, InstallerLG ce697ad. Commodore's log ends with "CONFIRM: Integer or
 
 Ref3install, InstallerLG 94b9733. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 224.": line 224 has (confirm average), and average is a variable the script never sets. Commodore's Installer 44.10 stops there; InstallerLG takes it as empty and installs (changed System:S/user-startup (content 896 -> 987 bytes)). PASS under the unset-variable rule (the user, 2026-12-08, 12 and 13; issue #111).
 
+### <a name="reflections-v3-06-update"></a>Reflections v3.06 · Update
+
+Ref3install, InstallerLG 4f89436. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 224.": line 224 has (confirm average), and average is a variable the script never sets. Commodore's Installer 44.10 stops there; InstallerLG takes it as empty and installs (changed System:S/user-startup (content 896 -> 987 bytes)). PASS under the unset-variable rule (the user, 2026-12-08, 12 and 13; issue #111).
+
 ### <a name="gfx-3d-reflections4de-novice"></a>Reflections4De · Novice
 
 Ref4Demo/Ref4_Demo-Installation, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "REF4_Demo:AMIGA/lhex" in line 129.".
