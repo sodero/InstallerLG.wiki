@@ -248,6 +248,10 @@ PDPro/Install/Workbench2.1+/Install.Installer, InstallerLG 7128ffa. The only dif
 
 PDPro/Install/Workbench2.1+/Install.Installer, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-pack-pdpro1_0b-pretend"></a>PDPro1_0b · Pretend
+
+PDPro/Install/Workbench2.1+/Install.Installer, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-edit-ped-phrcmp-novice"></a>PED-PhrCmp · Novice
 
 ped-phrasecomp/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PhraseCompletion" in line 93.".
