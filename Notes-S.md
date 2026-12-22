@@ -614,6 +614,10 @@ SN_UoM/Install_UoM, InstallerLG c065813. Both end alike with nothing installed. 
 
 SP-ProjectMan/sp-projectman.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-misc-sp-projectman-pretend"></a>SP-ProjectMan · Pretend
+
+SP-ProjectMan/sp-projectman.install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="mus-play-splibusr-update"></a>SPLibUsr · Update
 
 superplay-lib_USR/Install_SPLib, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/superplay.library (5168 bytes ----rwed). Commodore's log ends with "COPYFILES: Problem with source file/drawer "libs/68030" in line 42." (the package has no libs/68030). Cause: line 11's (copylib) of libs/superplay.library, which has no "$VER:" (its version, 7.2, is only in the RomTag's ID string); Commodore's Installer 44.10 skips it without a log line or a question, in its base install and again here, though none is installed; InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
