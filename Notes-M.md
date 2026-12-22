@@ -5362,6 +5362,10 @@ MVMail_install, InstallerLG 236e30a. Both end alike with nothing installed. Comm
 
 MVMail_install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DayDream:Utils" in line 77.". The rig cancelled the request for volume "DayDream" in both runs.
 
+### <a name="comm-bbs-mv-m132-pretend"></a>mv-m132 · Pretend
+
+MVMail_install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "DayDream" in Commodore's run.
+
 ### <a name="gfx-show-mw_demo-update"></a>mw_demo · Update
 
 MultiWORKS_Install/InstallMultiWorks, InstallerLG 4f89436. Both end alike with nothing installed.
