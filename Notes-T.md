@@ -56,6 +56,10 @@ Install_TAFileTagger, InstallerLG e9b6b94. Both end alike with nothing installed
 
 Install_TAFileTagger, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "BBS" in Commodore's run.
 
+### <a name="mus-misc-tb-303-pretend"></a>TB-303 · Pretend
+
+303emu2/Install_303emu2, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-tb4-0-expert"></a>TB4.0 · Expert
 
 TB4.0/Install-TB, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
