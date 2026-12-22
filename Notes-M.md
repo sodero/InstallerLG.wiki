@@ -1428,6 +1428,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 InstallDemo, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-show-mavi1-0t1a-pretend"></a>MaVi1-0T1A · Pretend
+
+InstallDemo, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "installdisk1:libs/hrtool.library" in line 90.". The rig cancelled the request for volume "installdisk1" in both runs.
+
 ### <a name="gfx-show-mavi2-1t3-update"></a>MaVi2-1T3 · Update
 
 InstallDemo, InstallerLG 4f89436. Both end alike with nothing installed.
