@@ -1644,6 +1644,10 @@ Install-MasterISO_Demo, InstallerLG 4f89436. Both end alike with nothing install
 
 MathMission/Install, InstallerLG 4655a72. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "MathMission" in line 77.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/MathMission (dir ----rwed); only in B Work:Explore New/Sub/MathMission.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/MathMission/Bilder (dir ----rwed); only in B Work:Explore New/Sub/MathMission/Fonts (dir ----rwed); only in B Work:Explore New/Sub/MathMission/Fonts/JojoF (dir ----rwed); only in B Work:Explore New/Sub/MathMission/Fonts/JojoF.font (264 bytes ----rwed); only in B Work:Explore New/Sub/MathMission/Fonts/JojoF/8 (2044 bytes ----rwed); only in B Work:Explore New/Sub/MathMission/Fonts/JojoP (dir ----rwed); and 17 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="misc-math-mathmission-update"></a>MathMission · Update
+
+MathMission/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-math-mathscript32-novice"></a>MathScript32 · Novice
 
 Both stop at the same point and leave the same results: the script's P_ReplaceInit loops (until (= #leave 1)) around an (askdir) for the FinalWriter drawer, and leaves only when that drawer holds FWFiles/init.ps; otherwise it shows a (message), which Novice does not show. At Novice the askdir is not shown and gives @default-dest, which holds no FinalWriter, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
