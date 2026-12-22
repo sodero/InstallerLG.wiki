@@ -5258,6 +5258,10 @@ MUI.MiamiPanel/Install, InstallerLG 4655a72. Both finish (rc 0) but leave differ
 
 MUI.MiamiPanel/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 95.". The rig cancelled the request for volume "MIAMI" in both runs.
 
+### <a name="comm-tcp-muipanel-pretend"></a>muipanel · Pretend
+
+MUI.MiamiPanel/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "MIAMI" in both runs.
+
 ### <a name="text-dtp-muipiccatalog-novice"></a>muipiccatalog · Novice
 
 MUIPictureCatalog/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIPictureCatalog" in line 75.".
