@@ -6015,3 +6015,7 @@ Install.script, InstallerLG 94b9733. Both end alike and leave the same results. 
 ### <a name="comm-bbs-systeminfo1_2-update"></a>systeminfo1_2 · Update
 
 Install.script, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "systeminfo" in line 44.". The rig cancelled the request for volume "prometheus" in both runs.
+
+### <a name="comm-bbs-systeminfo1_2-pretend"></a>systeminfo1_2 · Pretend
+
+Install.script, InstallerLG a4205c5. Both end alike with nothing installed.
