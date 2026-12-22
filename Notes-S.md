@@ -4884,6 +4884,10 @@ SeventhSense-0.14c/Install, InstallerLG a4205c5. Both end alike with nothing ins
 
 SF_TRANSLATE/Install_SFTrans, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="text-misc-sf_trans-pretend"></a>sf_TRANS · Pretend
+
+SF_TRANSLATE/Install_SFTrans, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-sfmv-novice"></a>sfmv · Novice
 
 Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SFMV:" in line 51.".
