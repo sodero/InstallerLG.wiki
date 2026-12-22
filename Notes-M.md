@@ -536,6 +536,10 @@ MusicMaker_V8/Install-MM, InstallerLG ddd9643. The differences are the ones of t
 
 MusicMaker_V8/Install-MM, InstallerLG 4655a72. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Locale/Catalogs/Deutsch.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed); only in B Work:Explore Dir/MusicMaker/Sound-Demos/.info (170 bytes ----rwed). The Explorative seed's drawer Work:Explore Dir (Rig:explore.txt) stands for System: there (issue #134). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="mus-edit-mmv8_complete-update"></a>MMV8_Complete · Update
+
+MusicMaker_V8/Install-MM, InstallerLG 4f89436. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Locale/Catalogs/Deutsch.info (2811 bytes ----rwed); only in B System:MusicMaker/Sound-Demos/.info (170 bytes ----rwed). Set aside from that cell: System:Prefs/Env-Archive/.info, System:S/.info only in A there, a file named .info that the Update base install left on both sides here (the .info rule, the user, 2026-12-14). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="mmv8_disk_1-novice"></a>MMV8_Disk_1 · Novice
 
 install-mm, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 370.".
