@@ -100,6 +100,10 @@ KRSNAke/Install KRSNAke, InstallerLG 1cb8f13. Both end alike and leave the same 
 
 KRSNAke/Install KRSNAke, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "DOpus5" in Commodore's run.
 
+### <a name="game-wb-krsnake-pretend"></a>KRSNAke · Pretend
+
+KRSNAke/Install KRSNAke, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "DOpus5" in Commodore's run.
+
 ### <a name="misc-emu-kvicer1-update"></a>KVICEr1 · Update
 
 KVICE/Install, InstallerLG 4f89436. Both end alike with nothing installed.
