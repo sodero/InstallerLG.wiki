@@ -4958,6 +4958,10 @@ Install_MS-QWiK, InstallerLG 4f89436. Both end alike with nothing installed.
 
 MSDOS_36/DosWedge/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-shell-msdos_36-pretend"></a>msdos_36 · Pretend
+
+MSDOS_36/DosWedge/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dtype-mspdt-novice"></a>mspdt · Novice
 
 MspDT/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
