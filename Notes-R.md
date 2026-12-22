@@ -1570,6 +1570,10 @@ Ref3install, InstallerLG c065813. Both end alike with nothing installed. Commodo
 
 remote/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-c-remote-pretend"></a>remote · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="mus-play-resid_tnplug-novice"></a>resid_tnplug · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
