@@ -5413,3 +5413,7 @@ inf25/Install Inf, InstallerLG 236e30a. Both end alike and leave the same result
 ### <a name="util-cli-mykinf-update"></a>mykinf · Update
 
 inf25/Install Inf, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 70.". The rig cancelled the request for volume "man" in InstallerLG's run.
+
+### <a name="util-cli-mykinf-pretend"></a>mykinf · Pretend
+
+inf25/Install Inf, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 70.".
