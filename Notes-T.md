@@ -1702,6 +1702,10 @@ TeX/Install-Packages, InstallerLG a4205c5. Both end alike with nothing installed
 
 Install, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="thefryingpan-update"></a>thefryingpan · Update
+
+Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-thor-thor26_main-novice"></a>thor26_main · Novice
 
 The script asks for the separate BBS archive with (askfile (default "Rig:pkg/THOR_2.6/thor26_bbs.lha")), with no (newpath), and the rig has no such file. Commodore's Installer keeps the name in the requester and returns the path that does not exist; the script then asks "File doesn't exist. Do you want to try again?", the rig answers Yes, and the two repeat until the timeout (also at 400 s). InstallerLG allows a default that does not exist only with (newpath), as the Installer guide has it: it offers the drawer, returns Rig:pkg/THOR_2.6, the script's (exists) is true for the drawer, and the install goes on to the end (ClassAct classes, Work:Thor). Commodore's Installer is stuck in the loop, so InstallerLG is judged alone (the user, 2026-12-10); its result is plausible.
