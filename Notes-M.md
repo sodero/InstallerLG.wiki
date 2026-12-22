@@ -800,6 +800,10 @@ MMonitor_PL/Install_MMonitor_PL, InstallerLG 4f89436. Both end alike with nothin
 
 MOOS/Install_MOOS, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-rexx-moos-pretend"></a>MOOS · Pretend
+
+MOOS/Install_MOOS, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-mosnet-base-novice"></a>MOSNet-Base · Novice
 
 MOSNet-Base/Install_MOSNet, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
