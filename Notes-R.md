@@ -494,6 +494,10 @@ ReadRDB_0.7/Install/Install_ReadRDB, InstallerLG ce697ad. The only differences a
 
 ReadRDB_0.7/Install/Install_ReadRDB, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="disk-misc-readrdb-pretend"></a>ReadRDB · Pretend
+
+ReadRDB_0.7/Install/Install_ReadRDB, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="real-3d-v2-47-novice"></a>Real 3D v2.47 · Novice
 
 install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing from its first two disks, the script asks with (askdisk) for its third disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
