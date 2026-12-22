@@ -1290,7 +1290,7 @@ Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-x86_64-aros-pretend"></a>InstallerLG.x86_64-aros · Pretend
 
-Install, InstallerLG b69c34a. Both end alike with nothing installed.
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerng-novice"></a>InstallerNG · Novice
 
