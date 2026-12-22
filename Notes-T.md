@@ -1746,6 +1746,10 @@ titlebar_ic/Install, InstallerLG d20775f. Both finish (rc 0) but leave different
 
 titlebar_ic/Install, InstallerLG a4205c5. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Classes/Images/titlebar.image (content 7272 -> 8004 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-boot-titleshadow-update"></a>titleshadow · Update
+
+TitleShadow/InstallData/TitleShadow.Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="topapp-novice"></a>topapp · Novice
 
 TopApp/Install TopApp, InstallerLG 43e727d. Both end alike with nothing installed.
