@@ -5310,6 +5310,10 @@ MUI-TransAmiga-Cfg Instal, InstallerLG 4655a72. The script copies into Work:Expl
 
 MUI-TransAmiga-Cfg Instal, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUITACfg.info" in line 17.". The rig cancelled the request for volume "BBS" in both runs.
 
+### <a name="comm-bbs-muita-pretend"></a>muita · Pretend
+
+MUI-TransAmiga-Cfg Instal, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Libs/muimaster.library" in line 41.". The rig cancelled the request for volume "BBS" in both runs.
+
 ### <a name="game-think-multipuzzle-update"></a>multipuzzle · Update
 
 multipuzzle/install, InstallerLG 4f89436. Both end alike with nothing installed.
