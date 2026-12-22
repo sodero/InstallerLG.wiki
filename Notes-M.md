@@ -340,6 +340,10 @@ MCF4AmIRC/Install_MCF, InstallerLG 75ed5d2. Both end alike with nothing installe
 
 MCF4AmIRC/Install_MCF, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 211.".
 
+### <a name="comm-irc-mcf4amirc-update"></a>MCF4AmIRC · Update
+
+MCF4AmIRC/Install_MCF, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 211.". The rig cancelled the request for volume "AmiTCP" in both runs.
+
 ### <a name="util-cdity-mcp130-average"></a>MCP130 · Average
 
 MCP/Install_MCP, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
