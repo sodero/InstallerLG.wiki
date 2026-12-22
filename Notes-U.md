@@ -292,6 +292,10 @@ UcodeGlyphs4/Install-UcodeGlyphs4, InstallerLG 94b9733. Both end alike with noth
 
 UcodeGlyphs4/Install-UcodeGlyphs4, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-show-ucodeglyphs4-pretend"></a>UcodeGlyphs4 · Pretend
+
+UcodeGlyphs4/Install-UcodeGlyphs4, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-show-ucodeglyphs5-novice"></a>UcodeGlyphs5 · Novice
 
 UcodeGlyphs5/Install-UcodeGlyphs5, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
