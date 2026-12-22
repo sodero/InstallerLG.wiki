@@ -176,6 +176,10 @@ PCD-DT35/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 PCD-DT/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-pcd-dt-pretend"></a>PCD-DT · Pretend
+
+PCD-DT/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-misc-pcall175-update"></a>PCall175 · Update
 
 PhoneCall_V1.75/Install&Update_PhoneCall, InstallerLG 4f89436. Both end alike with nothing installed.
