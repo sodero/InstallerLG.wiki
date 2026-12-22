@@ -200,6 +200,10 @@ JukeBox-Extensions/Install, InstallerLG 1cb8f13. The only differences are icons 
 
 JukeBox-Extensions/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-jukebox-ext-pretend"></a>JukeBox-Ext · Pretend
+
+JukeBox-Extensions/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-edit-jumped-update"></a>JumpED · Update
 
 JumpED/Install, InstallerLG 4f89436. Both end alike with nothing installed.
