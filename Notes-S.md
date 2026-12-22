@@ -5204,6 +5204,10 @@ install, InstallerLG ce697ad. Both end alike with nothing installed. The rig can
 
 install, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for volume "CD0" in both runs.
 
+### <a name="biz-misc-stp96pch-update"></a>stp96pch · Update
+
+install, InstallerLG e9b6b94. Both end alike with nothing installed. The rig cancelled the request for volume "CD0" in both runs.
+
 ### <a name="comm-www-streamer-explorative"></a>streamer · Explorative
 
 streamer/install, InstallerLG 94b9733. The Explorative seed answered a drawer that does not exist, Work:Explore New/Sub (Rig:explore.txt). Commodore's Installer 44.10 cannot make it or copy into it and stops (line 85: "COPYFILES: Couldn't copy file "streamer2" in line 85."). InstallerLG makes it, installs into it and goes on with the script: only in B System:Explore/Streamer2-docs (dir ----rwed); only in B System:Explore/Streamer2-docs.info (2811 bytes ----rwed); only in B System:Explore/Streamer2-docs/images (dir ----rwed); only in B System:Explore/Streamer2-docs/images/streamermpegprefs.png (4726 bytes ----rwed); only in B System:Explore/Streamer2-docs/images/streamermpegprefs.png.info (2636 bytes ----rwed); only in B System:Explore/Streamer2-docs/images/streamerprogramprefs.png (3889 bytes ----rwed); only in B System:Explore/Streamer2-docs/images/streamerprogramprefs.png.info (2468 bytes ----rwed); only in B System:Explore/Streamer2-docs/images/streamerraprefs.png (3054 bytes ----rwed); only in B System:Explore/Streamer2-docs/images/streamerraprefs.png.info (2334 bytes ----rwed); only in B System:Explore/Streamer2-docs/images/streamerwin.png (3360 bytes ----rwed); and 22 more. PASS under the rule for a destination drawer that Commodore's Installer cannot make or copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13).
