@@ -288,6 +288,10 @@ TrapListPrefs/Install_TrapListPrefs, InstallerLG a4205c5. Commodore's Installer 
 
 TrapListPrefs_pch/Install_DutchCat, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-fido-tlprefs12a_pch-pretend"></a>TLPrefs12a_pch · Pretend
+
+TrapListPrefs_pch/Install_DutchCat, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-misc-tnet-avon-average"></a>TNet-Avon · Average
 
 TNet-Avon/Install-Lib/Install, InstallerLG d20775f. Both end alike with nothing installed.
