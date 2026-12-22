@@ -376,6 +376,10 @@ UpdateNewIcon_V1.0/Install, InstallerLG ce697ad. Commodore's Installer ran the s
 
 UpdateNewIcon_V1.0/Install, InstallerLG 94b9733. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-wb-updatenicon1-0-update"></a>UpdateNIcon1.0 · Update
+
+UpdateNewIcon_V1.0/Install, InstallerLG a4205c5. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-wb-updatenewicon-novice"></a>UpdateNewIcon · Novice
 
 UpdateNewIcon_V1.2/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
