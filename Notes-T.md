@@ -2694,6 +2694,10 @@ Install TurboText 2.0, InstallerLG ad8c211. Both end alike with nothing installe
 
 tucanstudio/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="dev-misc-tucanstudio-amiga-pretend"></a>tucanstudio-amiga · Pretend
+
+tucanstudio/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="tucanstudio-amiga-os3-0-11-0-update"></a>tucanstudio-amiga.OS3.0.11.0 · Update
 
 tucanstudio/Install, InstallerLG a4205c5. Both end alike with nothing installed.
