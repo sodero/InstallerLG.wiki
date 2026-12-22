@@ -2478,6 +2478,10 @@ dRE!NEW_PUB/Install/Weektop.install, InstallerLG 94b9733. Both finish (rc 0) but
 
 dRE!NEW_PUB/Install/Weektop.install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!NEW" in line 84.". The rig cancelled the request for volume "DOORS" in both runs.
 
+### <a name="comm-bbs-trsi-dn3-pretend"></a>trsi-dn3 · Pretend
+
+dRE!NEW_PUB/Install/Weektop.install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-trsi-dw2-novice"></a>trsi-dw2 · Novice
 
 dRE!WEEk_PUB/Install/Weektop.install, InstallerLG d4ad6bc. Both end alike with nothing installed.
