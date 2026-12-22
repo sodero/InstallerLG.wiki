@@ -1586,6 +1586,10 @@ TaskBar/install_TaskBar6, InstallerLG ce697ad. The only differences are icons fo
 
 TaskBar/install_TaskBar6, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "TaskBar" in line 49.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:C/WBRun (1012 bytes ----rwed); only in B System:Explore.info (2811 bytes ----rwed); only in B System:Explore/TaskBar.guide (28096 bytes ----rwed); only in B System:Explore/TaskBar.guide.info (469 bytes ----rwed); only in B System:Explore/Tellscreens (5012 bytes ----rwed); only in B System:Explore/Tellscreens.info (860 bytes ----rwed); only in B System:Libs/parm.library (24592 bytes ----rwed); only in B System:Prefs/Env-Archive/TaskBar4.prefs (1922 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); and 4 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-wb-taskba62-update"></a>taskba62 · Update
+
+TaskBar/install_TaskBar6, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="gfx-show-tdmplayergui-update"></a>tdmplayergui · Update
 
 TDmplayerGUI/Install, InstallerLG a4205c5. Both end alike with nothing installed.
