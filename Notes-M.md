@@ -1908,6 +1908,10 @@ Majordome/Install/Install, InstallerLG 4f89436. Both end alike with nothing inst
 
 MakeCD_3.2d/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing, the script starts MakeCD (the default answer to its question), and MakeCD's first requester, which asks for Novice or Expert mode, waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="disk-cdrom-makecd_3-2d-pretend"></a>MakeCD_3.2d · Pretend
+
+MakeCD_3.2d/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="disk-misc-makedrivers-update"></a>MakeDrivers · Update
 
 MakeDrivers/MakeDrivers, InstallerLG 4f89436. Both end alike with nothing installed.
