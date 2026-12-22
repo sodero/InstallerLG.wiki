@@ -112,6 +112,10 @@ Boards/Install, InstallerLG ce697ad. Both end alike with nothing installed. Comm
 
 Boards/Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Boards.doc" in line 59.". The rig cancelled the request for volume "PFiles" in both runs.
 
+### <a name="comm-cnet-tboards20-pretend"></a>TBoards20 · Pretend
+
+Boards/Install, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "PFiles" in Commodore's run.
+
 ### <a name="comm-cnet-tboards20f-novice"></a>TBoards20f · Novice
 
 Boards/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Boards.doc" in line 59.".
