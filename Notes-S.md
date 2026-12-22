@@ -3504,6 +3504,10 @@ StarAm Plan/Installieren, InstallerLG a4205c5. Both end alike with nothing insta
 
 StarBase_CLI/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="biz-dbase-starbase_cli-pretend"></a>StarBase_CLI · Pretend
+
+StarBase_CLI/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-starbase_scr-update"></a>StarBase_SCR · Update
 
 StarBase_SCR/Install, InstallerLG c065813. Both end alike with nothing installed.
