@@ -1416,6 +1416,10 @@ VS/InstallVS, InstallerLG ce697ad. The only differences are icons for a (copyfil
 
 VS/InstallVS, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/removelink.library (10284 bytes ----rwed). Cause, as VirusScanner v2.1: the script copies removelink.library to LIBS: with (copylib) (line 134); the library (the same file) has no version string, both Installers read its version as 0 (checked on slot 20, 2026-12-21), and LIBS: has none. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
+### <a name="util-virus-vscan31-update"></a>vscan31 · Update
+
+VS/InstallVS, InstallerLG ad8c211. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/removelink.library (10284 bytes ----rwed).
+
 ### <a name="util-dtype-vtx_dt-novice"></a>vtx_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/CPT-ASCII.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/CPT.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/Teletext.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/Videotex.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
