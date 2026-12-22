@@ -264,6 +264,10 @@ VieIII/Installation, InstallerLG d20775f. The only differences are icons for a (
 
 VieIII/Installation, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="game-misc-vieiii-update"></a>VieIII · Update
+
+VieIII/Installation, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-viewcsv-novice"></a>ViewCSV · Novice
 
 ViewCSV/Install ViewCSV, InstallerLG 0092bb1. Commodore's Installer ran the script with line 28: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
