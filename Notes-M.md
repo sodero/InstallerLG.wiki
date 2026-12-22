@@ -2644,6 +2644,10 @@ HDInstall, InstallerLG 4655a72. Both finish (rc 0) but leave different results (
 
 HDInstall, InstallerLG 4f89436. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B Work:Megalosound/Bonus/.info (35 bytes ----rwed); only in B Work:Megalosound/Extras/.info (30 bytes ----rwed); only in B Work:Megalosound/Samples/.info (26 bytes ----rwed). Set aside from that cell: System:C/.info only in A there, a file named .info that the Update base install left on both sides here (the .info rule, the user, 2026-12-14). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="megalosound-v1-37-pretend"></a>MegaloSound v1.37 · Pretend
+
+HDInstall, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="megalosound-v1-39-average"></a>MegaloSound v1.39 · Average
 
 HDInstall, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:C/.info (2811 bytes ----rwed); only in B Work:Megalosound/Bonus/.info (35 bytes ----rwed); only in B Work:Megalosound/Extras/.info (30 bytes ----rwed); only in B Work:Megalosound/Samples/.info (26 bytes ----rwed). Cause: a (copyfiles ... (pattern "#?") (infos)) of a drawer that holds a file named .info: InstallerLG copies it, Commodore's Installer 44.10 leaves it out here (it copied one in the probe of 2026-12-13); the other .info files only in A are destination icons as written (the .info rule, 2026-12-14). Counted as PASS: "#? is #?" (the user on issue #109, 2026-12-19; no InstallerLG change).
