@@ -2214,6 +2214,10 @@ TeX/Install-Packages, InstallerLG ce697ad. Both end alike with nothing installed
 
 TeX/Install-Packages, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="texlive2025-pretend"></a>texlive2025 · Pretend
+
+TeX/Install-Packages, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "TeX" and volume "TeXBin" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="thefryingpan-novice"></a>thefryingpan · Novice
 
 Install, InstallerLG 3705439. Both end alike and leave the same results.
