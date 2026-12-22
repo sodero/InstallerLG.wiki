@@ -1952,6 +1952,10 @@ INSTALL-MaxonPASCAL-HD, InstallerLG d20775f. The only differences are icons for 
 
 INSTALL-MaxonPASCAL-HD, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="maxon-pascal-v3-00-0-update"></a>Maxon Pascal v3.00.0 · Update
+
+INSTALL-MaxonPASCAL-HD, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="maxon-pascal-v3-00-0-1994-07-27-maxon-computer-de-disk-1-of-3-hd-novice"></a>Maxon Pascal v3.00.0 1994-07-27 MAXON Computer DE Disk 1 of 3 HD · Novice
 
 INSTALL-MaxonPASCAL-HD, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for its second disk, which the rig does not have (the package is the set's first disk); Commodore's asks again after every Proceed, InstallerLG's request waits, until the rig's timeout. The compare lists one change it does not count, the case of one file name: the script writes a settings file over one it copied before under the same name in other case, and Commodore's leaves the name as first copied, InstallerLG's as the script writes it (name case alone does not count, the user, 2026-12-07). PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
