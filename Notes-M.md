@@ -1200,6 +1200,10 @@ mb/Install MagicBoard, InstallerLG 4f89436. Both end alike with nothing installe
 
 MCArchive/MagicClock-Install.eng, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-wb-magicmenu_3-1-update"></a>MagicMenu_3.1 · Update
+
+MagicMenu/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-magicmenu_si-novice"></a>MagicMenu_SI · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (until (exists #dest)) around an (askdir) whose default is "HELP:slovensko/". At Novice the askdir is not shown and gives that default, which does not exist, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
