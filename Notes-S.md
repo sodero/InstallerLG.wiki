@@ -1004,6 +1004,10 @@ STIMP_noise/Install, InstallerLG ce697ad. Commodore's Installer ran the script w
 
 STIMP_noise/Install, InstallerLG 94b9733. Commodore's Installer ran the script with line 13: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="gfx-pbm-stimp_noise-update"></a>STIMP_noise · Update
+
+STIMP_noise/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 13: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GFX:STIMP" in line 64.". The rig cancelled the request for volume "GFX" in both runs.
+
 ### <a name="util-dopus-svconvert15-novice"></a>SVConvert15 · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SVConvert.dopus5" in line 31.".
