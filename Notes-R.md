@@ -1014,6 +1014,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 requestor/install/workbench_2.1+/install requestor, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-fido-requestor-pretend"></a>Requestor · Pretend
+
+requestor/install/workbench_2.1+/install requestor, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-emu-retroarch68k-update"></a>RetroArch68k · Update
 
 RetroArch_68k/RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:RetroArch/7800 BIOS (U).rom" in line 1440.".
