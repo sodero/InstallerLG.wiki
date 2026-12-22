@@ -228,6 +228,10 @@ Installiere_JdL, InstallerLG d108431. The only differences are icons for a (copy
 
 Installiere_JdL, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Explore/Juwelen_des_Lichts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Explore/Juwelen_des_Lichts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="game-role-jdl-update"></a>jdl · Update
+
+Installiere_JdL, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dtype-jng_dt-novice"></a>jng_dt · Novice
 
 jng_dt/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Not counted, known differences (the user, 2026-12-08): System:Devs/DataTypes/JNG.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); System:Devs/DataTypes/MNG.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
