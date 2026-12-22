@@ -2788,6 +2788,10 @@ Starfield/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 StarGate/install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/base64.elf (37786 bytes ----rwed). Cause: the script copies each file of its C drawer to C: with (copylib) (a (foreach) at line 292); base64.elf is an ELF program with no version string, and C: has none of that name yet. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
+### <a name="comm-mail-stargate2_2-update"></a>StarGate2_2 · Update
+
+StarGate/install, InstallerLG c065813. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/base64.elf (37786 bytes ----rwed).
+
 ### <a name="util-wb-startmenu-novice"></a>StartMenu · Novice
 
 Startmenu/Startmenu.install, InstallerLG 7c4dce4. Both Installers stop at the same point: the Software Failure of sys:prefs/startmenuprefs (error 80000006), a program the script runs, which crashes in both runs. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-145709-pkg-commodore and 20261210-150053-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
