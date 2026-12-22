@@ -92,6 +92,10 @@ Not judged: the run of 2026-12-13 17:1x started A and B from different systems (
 
 HD_Install, Commodore's Installer 44.10 and InstallerLG e467770. Both stop at the same point: after the same 23 changes, each asks for the set's second disk, which this entry does not include, and waits (200 s). The compare finds no difference on disk.
 
+### <a name="dev-misc-offset-update"></a>Offset · Update
+
+Offset/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-onform_v20-novice"></a>OnForm_V20 · Novice
 
 OnF_Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OnFormV2.0:libs/Amos.library" in line 92.".
