@@ -4886,6 +4886,10 @@ MUIPrefsBS/install, InstallerLG 4655a72. The only differences are icons for a (c
 
 MUIPrefsBS/install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-boot-mprefsbs-pretend"></a>mprefsbs · Pretend
+
+MUIPrefsBS/install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mebbs-mqwkid100-novice"></a>mqwkid100 · Novice
 
 MQwkID/Install_MQwkID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:MQwkID" in line 16.".
