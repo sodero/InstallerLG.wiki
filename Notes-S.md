@@ -1732,6 +1732,10 @@ Schlachtfeld/Installieren, InstallerLG c065813. Commodore's Installer ran the sc
 
 HD-Installation, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="schreibmaschine-v2-0-pretend"></a>Schreibmaschine v2.0 · Pretend
+
+HD-Installation, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-scion508-novice"></a>Scion508 · Novice
 
 Scion508/InstallScion, InstallerLG 0092bb1. Commodore's Installer ran the script with line 33: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
