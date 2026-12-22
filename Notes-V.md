@@ -420,6 +420,10 @@ VieIII/Installation, InstallerLG ce697ad. The only differences are icons for a (
 
 VieIII/Installation, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="game-misc-vieiii-pretend"></a>VieIII · Pretend
+
+VieIII/Installation, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-viewcsv-novice"></a>ViewCSV · Novice
 
 ViewCSV/Install ViewCSV, InstallerLG 0092bb1. Commodore's Installer ran the script with line 28: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
