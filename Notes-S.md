@@ -1398,6 +1398,10 @@ SView5/Install_SView5, InstallerLG 94b9733. Both end alike and leave the same re
 
 SView5/Install_SView5, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Libs/install_log_file (content 13423 -> 13551 bytes); only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d); only in B pkg:SView5/SView5Library/install_log_file (56895 bytes ----rwed). Cause, as at Average and Expert (issue #119): System:Libs/install_log_file is the default log of the Installer the script starts with (run) for its libraries (on the tree the base install left, each side appends to it), pkg:SView5/SView5Library/install_log_file the log of the second InstallerLG the script starts, ENV:mui/INSTALLERLG.2.prefs that InstallerLG's MUI settings in RAM. PASS under the rule that log files need not match (the user, 2026-12-12, 2026-12-14).
 
+### <a name="gfx-misc-sview5-68k-pretend"></a>SView5-68k · Pretend
+
+SView5/Install_SView5, InstallerLG c065813. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Libs/exifdata.library (137032 bytes ----rwed); only in A System:Libs/install_log_file (13504 bytes ----rwed); only in A System:Libs/install_log_file.info (528 bytes ----rwed); only in A System:Libs/iptcdata.library (34336 bytes ----rwed); only in A System:Libs/sv5drivers (dir ----rwed); only in A System:Libs/sv5drivers/AGA.sv5driver (7464 bytes ----rwed); only in A System:Libs/sv5drivers/CgxOverlay.sv5driver (6520 bytes ----rwed); only in A System:Libs/sv5drivers/CyberGraphics.sv5driver (7144 bytes ----rwed); only in A System:Libs/sv5drivers/ECS.sv5driver (7316 bytes ----rwed); only in A System:Libs/sv5drivers/EGS7.sv5driver (5920 bytes ----rwed); and 425 more.
+
 ### <a name="game-edit-swosed-update"></a>SWOSEd · Update
 
 SWOSEd/Install, InstallerLG 4f89436. Both end alike with nothing installed.
