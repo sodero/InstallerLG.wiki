@@ -4564,6 +4564,10 @@ ShellID/Install_ShellID, InstallerLG ce697ad. Both end alike with nothing instal
 
 ShellID/Install_ShellID, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:ShellID" in line 53.". The rig cancelled the request for volume "DOORS" in both runs.
 
+### <a name="text-misc-shh-wdma-update"></a>shh-wdma · Update
+
+WordMania/Install, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SHOAH.Guide" in line 53.".
+
 ### <a name="util-dopus-show_opus5-novice"></a>show_opus5 · Novice
 
 show_opus5/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
