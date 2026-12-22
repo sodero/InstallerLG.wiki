@@ -3300,6 +3300,10 @@ Install-MultiLayer, InstallerLG 4f89436. Commodore's Installer ran the script wi
 
 MultiRen/MultiRen-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-multiuser18ext-update"></a>MultiUser18ext · Update
+
+MultiUser/Extern/DosWedge1.1/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="multitudinous-v4-0-novice"></a>Multitudinous v4.0 · Novice
 
 Not judged: the run of 2026-12-13 17:1x started A and B from different systems (the rig's test copy of AmigaOS 3.9 was being changed); its FAIL is withdrawn and the row is queued for a rerun.
