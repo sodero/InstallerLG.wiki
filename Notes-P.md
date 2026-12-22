@@ -1706,6 +1706,10 @@ Pragma-V3.0/script-english, InstallerLG 4f89436. Both end alike with nothing ins
 
 Prayer2.0/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-sci-predator-update"></a>Predator · Update
+
+Predator/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="driver-audio-preludesoftwarebundlev4-novice"></a>PreludeSoftwareBundleV4 · Novice
 
 PreludeSoftwareBundleV4/Install Prelude Bundle, InstallerLG de3896e. Both end alike with nothing installed.
