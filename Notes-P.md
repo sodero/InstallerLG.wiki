@@ -1478,6 +1478,10 @@ Install PhotoworX, InstallerLG 91b22c0. The only differences are icons for a (co
 
 Install PhotoworX, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="photoworkx-v1-71-pretend"></a>PhotoWorkX v1.71 · Pretend
+
+Install PhotoworX, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-photocraft_m68k_1-0_rc2-novice"></a>Photocraft_m68k_1.0_RC2 · Novice
 
 PhotoCraft-1.0-RC2/Install-PhotoCraft, InstallerLG 7c4dce4. Both end alike with nothing installed.
