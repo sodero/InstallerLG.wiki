@@ -644,6 +644,10 @@ PPMC/Installation/Workbench2.1+/Install_PPMC, InstallerLG d20775f. The only diff
 
 PPMC/Installation/Workbench2.1+/Install_PPMC, InstallerLG 7128ffa. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Tools/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Tools/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-boot-pps-update"></a>PPS · Update
+
+PPS3/PPS-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-show-ppshow40-expert"></a>PPShow40 · Expert
 
 PPShow/Install, InstallerLG 7128ffa. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
