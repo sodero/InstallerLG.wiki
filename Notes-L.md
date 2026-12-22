@@ -1632,6 +1632,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 lucyplay/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-libs-lucyplay5-pretend"></a>lucyplay5 · Pretend
+
+lucyplay/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-libs-lucyplay-update"></a>lucyplay · Update
 
 lucyplay/Install, InstallerLG 4f89436. Both end alike with nothing installed.
