@@ -148,6 +148,10 @@ LMChat/Install-LMChat, InstallerLG 4f89436. Both end alike with nothing installe
 
 LOS_ED/Instaluj na HD, InstallerLG 1cb8f13. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "LOS_ED.info" in line 36.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/LOS_ED (dir ----rwed); only in B Work:Explore New/Sub/LOS_ED.info (1990 bytes ----rwed); only in B Work:Explore New/Sub/LOS_ED/LOS_ED.exe (96708 bytes ----rwed); only in B Work:Explore New/Sub/LOS_ED/LOS_ED.exe.info (2486 bytes ----rwed); only in B Work:Explore New/Sub/LOS_ED/LOS_ED.guide (16568 bytes ----rwed); only in B Work:Explore New/Sub/LOS_ED/LOS_ED.guide.info (1432 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="game-edit-los_ed-update"></a>LOS_ED · Update
+
+LOS_ED/Instaluj na HD, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-lw4up060-novice"></a>LW4UP060 · Novice
 
 LW4UP060 Install/Install-LW4UP060, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
