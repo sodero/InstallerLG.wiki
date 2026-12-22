@@ -1392,6 +1392,10 @@ muisearch1.3pl/Install, InstallerLG 4f89436. Both end alike with nothing install
 
 MUIVideo_Install/Install/MUIVideo.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-wb-muiwbpatternfr-pretend"></a>MUIWBPatternFr · Pretend
+
+MUIWBPatternFr/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-show-muixanim10-update"></a>MUIXAnim10 · Update
 
 muixanim10/Install_MUIXanim, InstallerLG 4f89436. Both end alike with nothing installed.
