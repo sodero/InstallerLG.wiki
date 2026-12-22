@@ -476,6 +476,10 @@ MCC_Urltext/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 MCC_Wheel/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_wheel-pretend"></a>MCC_Wheel · Pretend
+
+MCC_Wheel/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-edit-mced-1-2-update"></a>MCEd-1.2 · Update
 
 Install MCEd, InstallerLG 4f89436. Both end alike with nothing installed.
