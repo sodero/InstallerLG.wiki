@@ -2188,6 +2188,10 @@ Menu-LZX&LHA/Install_Menu-LZX&LHA, InstallerLG 4f89436. Both end alike with noth
 
 MenuDesigner_v18/HD_Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-gui-menudesigner-update"></a>MenuDesigner · Update
+
+MenuDesigner_v17/HD_Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="merlin-install-v1-36-novice"></a>Merlin Install v1.36 · Novice
 
 Install-System, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after its closing message the script's last step opens the package's read-me in the text editor Ed, which waits for its user in both runs until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
