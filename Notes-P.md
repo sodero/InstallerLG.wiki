@@ -1192,6 +1192,10 @@ InstallPFE, InstallerLG 4f89436. Both end alike with nothing installed.
 
 PalomaFE/InstallPFE, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-show-palomafev2-1-pretend"></a>PalomaFEv2.1 · Pretend
+
+PalomaFE/InstallPFE, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-paperbox-novice"></a>PaperBox · Novice
 
 PaperBox Setup/Setup, InstallerLG 75ed5d2. Both end alike with nothing installed.
