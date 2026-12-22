@@ -2290,6 +2290,10 @@ Iris/Install-Iris, InstallerLG d108431. The only differences are icons for a (co
 
 Iris/Install-Iris, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-mail-iris-pretend"></a>iris · Pretend
+
+Iris/Install-Iris, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-misc-irmaster333-novice"></a>irmaster333 · Novice
 
 IR-Master333/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
