@@ -4720,6 +4720,10 @@ SystemPrefs/Install, InstallerLG ce697ad. The only differences are icons for a (
 
 SystemPrefs/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-wb-systemprefs-pretend"></a>SystemPrefs · Pretend
+
+SystemPrefs/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-wb-systemreset-explorative"></a>SystemReset · Explorative
 
 programy/SystemReset/InstallEng, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
