@@ -576,6 +576,10 @@ Tag/Tag-Install, InstallerLG ce697ad. Both end alike and leave the same results.
 
 Tag/Tag-Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Tag.guide" in line 42.". The rig cancelled the request for volume "AmigaGuide" in both runs.
 
+### <a name="comm-bbs-tag11-pretend"></a>Tag11 · Pretend
+
+Tag/Tag-Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-misc-tagomiga-novice"></a>TagoMiga · Novice
 
 Tag-o-Miga/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "MAIL:Tag-o-Miga" in line 36.".
