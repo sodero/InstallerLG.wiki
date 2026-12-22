@@ -408,6 +408,10 @@ UpdateNewIcon_V1.2/Install, InstallerLG 94b9733. Commodore's Installer ran the s
 
 UpdateNewIcon_V1.2/Install, InstallerLG a4205c5. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="upper-disk-tools-v1-00-update"></a>Upper Disk Tools v1.00 · Update
+
+Install/Install Upper Disk Tools, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-www-urltools-novice"></a>UrlTools · Novice
 
 urltools/Install_UrlTools, InstallerLG 65fa058. Commodore's Installer ran the script with line 4: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Fonts/UrlTools (dir ----rwed); only in B System:Fonts/UrlTools/8 (2440 bytes ----rwed). Cause: line 124, the script's last copy, is (copyfiles (source "Fonts/UrlTools/8") (dest "Fonts:UrlTools/")), and the rig has no Fonts:UrlTools (line 63 makes "Fonts:FontUrl" instead, a slip of the script's). Commodore's Installer 44.10 does not create the drawer for a single file, so A has Fonts:UrlTools.font (line 120, the same in both) without its size file; InstallerLG creates the drawer and copies it. Everything before line 124 is the same in both. Counted as PASS: InstallerLG creates a drawer that Commodore's Installer won't (the user's decision of 2026-12-07; set by the user 2026-12-14).
