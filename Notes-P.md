@@ -2114,6 +2114,10 @@ PowerPlayer/Install-PowerPlayer, InstallerLG 4f89436. Both end alike with nothin
 
 PowerCrawler/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-misc-powercrawler-pretend"></a>PowerCrawler · Pretend
+
+PowerCrawler/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-hyper-powerguide-upd-novice"></a>PowerGuide-Upd · Novice
 
 PowerGuide/AMINET15, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PowerGuide" in line 27.". The rig cancelled the request for volume "AMINET15" in both runs.
