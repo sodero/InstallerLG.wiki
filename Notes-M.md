@@ -3448,6 +3448,10 @@ Moonlight/Install/Install-En, InstallerLG 4f89436. Both end alike with nothing i
 
 Moonlight-Amiga-src/release-files/Install/Install-En, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/Moonlight" in line 28.".
 
+### <a name="comm-net-moonlight-amiga-src-pretend"></a>Moonlight-Amiga-src · Pretend
+
+Moonlight-Amiga-src/release-files/Install/Install-En, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/Moonlight" in line 28.".
+
 ### <a name="moonlight-amiga-os3-0-3-38-novice"></a>Moonlight-Amiga.OS3.0.3.38 · Novice
 
 Moonlight/Install/Install-En, InstallerLG 3705439. Both end alike and leave the same results.
