@@ -160,6 +160,10 @@ MCC_Calendar/Install, InstallerLG 75ed5d2. The script copies into System:Classes
 
 MCC_ImageButton/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_imgbutton-update"></a>MCC_ImgButton · Update
+
+MCC_ImageButton/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_speedbarmos-novice"></a>MCC_SpeedBarMOS · Novice
 
 MCC_SpeedBar/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SpeedBar.mcc" in line 33.".
