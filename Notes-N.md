@@ -738,6 +738,10 @@ Install, InstallerLG 236e30a. The only differences are icons for a (copyfiles) d
 
 Install, InstallerLG 91b22c0. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Explore New/Sub/nst0002/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Explore New/Sub/nst0002/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="demo-sound-nst0002-adf-update"></a>nst0002.adf · Update
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="disk-misc-ntfs3g-m68k-amigaos-novice"></a>ntfs3g.m68k-amigaos · Novice
 
 ntfs3g/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
