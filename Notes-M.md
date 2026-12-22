@@ -1232,6 +1232,10 @@ MUIBank1.62/Installation, InstallerLG ddd9643. Both end alike with nothing insta
 
 MUIBank1.62/Installation, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/MUIBank.68020" in line 146.".
 
+### <a name="biz-misc-muibank1-62-pretend"></a>MUIBank1-62 · Pretend
+
+MUIBank1.62/Installation, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/MUIBank.68020" in line 146.".
+
 ### <a name="util-sys-muiexchangepl-novice"></a>MUIExchangePL · Novice
 
 muiexchangepl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "exchange.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/exchange.catalog (646 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
