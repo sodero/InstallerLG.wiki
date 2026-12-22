@@ -1248,6 +1248,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 PPaint_Prefs/PP_Locale/InstallPPaint, InstallerLG 4f89436. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
 
+### <a name="personal-paint-v6-3-1994-cloanto-pretend"></a>Personal Paint v6.3 (1994)(Cloanto) · Pretend
+
+PPaint_Prefs/PP_Locale/InstallPPaint, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="personal-paint-v6-3-1994-cloanto-it-novice"></a>Personal Paint v6.3 (1994)(Cloanto)(IT) · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
