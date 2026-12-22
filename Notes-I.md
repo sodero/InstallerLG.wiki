@@ -1332,6 +1332,10 @@ InstallerLG-0.1.0-alpha.50/dist/InstallerLG installer, InstallerLG 1cb8f13. Both
 
 InstallerLG-0.1.0-alpha.50/dist/InstallerLG installer, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Installer" in line 93.".
 
+### <a name="installerlg-src_20200728-pretend"></a>InstallerLG.src_20200728 · Pretend
+
+InstallerLG-0.1.0-alpha.50/dist/InstallerLG installer, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Installer" in line 93.".
+
 ### <a name="util-sys-installerlg-x86_64-aros-novice"></a>InstallerLG.x86_64-aros · Novice
 
 Install, InstallerLG e25a985. Both end alike with nothing installed.
