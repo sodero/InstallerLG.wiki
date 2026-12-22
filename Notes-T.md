@@ -312,6 +312,10 @@ TV-Logo/Install, InstallerLG ce697ad. Both end alike with nothing installed. Com
 
 TV-Logo/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DF0:" in line 148.". The rig cancelled the request for a volume in both runs.
 
+### <a name="gfx-misc-tv-logo-update"></a>TV-Logo · Update
+
+TV-Logo/Install, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DF0:" in line 148.". The rig cancelled the request for a volume in both runs.
+
 ### <a name="comm-tcp-tview1-3-10pl-novice"></a>TView1.3.10PL · Novice
 
 tview1.3.10pl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "TView.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/TView.catalog (2406 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
