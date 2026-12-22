@@ -896,6 +896,10 @@ PVKat/PVKat-Install, InstallerLG 91b22c0. Both end alike with nothing installed.
 
 PVKat/PVKat-Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gfx-misc-pvkat-pretend"></a>PVKat · Pretend
+
+PVKat/PVKat-Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-misc-pw_icon95-novice"></a>PW_Icon95 · Novice
 
 PW_Icon95/install.script, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after the welcome page the script loops until the chosen drawer holds PowerWindows' ExtRoutines; at Novice level neither Installer shows the loop's (askdir) or (message), the default drawer is not it, so the loop never ends. Commodore's leaves its welcome page ghosted, InstallerLG's leaves it drawn. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
