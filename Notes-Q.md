@@ -220,6 +220,10 @@ Qt4.7-Minimal/Extras/qtdtimage/Install, InstallerLG ce697ad. Both end alike with
 
 Qt4.7-Minimal/Extras/qtdtimage/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "libqdt.so" in line 19.". The rig cancelled the request for volume "Qt" in both runs.
 
+### <a name="qt-minimal-update"></a>qt-minimal · Update
+
+Qt4.7-Minimal/Extras/qtdtimage/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "libqdt.so" in line 19.". The rig cancelled the request for volume "Qt" in both runs.
+
 ### <a name="quarterback_src-novice"></a>quarterback_src · Novice
 
 quarterback_src/v6.01/Hard Drive Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing changed): the script raises the level from Novice to Average itself, asks for the destination drawer and whether to install the program (Yes), then asks with (askdisk) for its program disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
