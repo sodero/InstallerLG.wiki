@@ -966,10 +966,6 @@ rsys/rsys13.install, InstallerLG 236e30a. Line 10 of the script is (set @pretend
 
 Both stop at the same point with nothing installed. The script asks with (askdisk) for the disk "ARTIKELFinder", which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press. Both wait there until the run times out (100 s). This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): artikelfinder/install-afinder, installer/installer1.24/install-test. The cell is PASS only when every one is PASS. Part 1 of 2, artikelfinder/install-afinder: Unknown. Not judged: Commodore's Installer: TIMEOUT pkg-commodore after 100s: Rig:run did not finish. Part 2 of 2, installer/installer1.24/install-test: FAIL. installer/installer1.24/install-test, InstallerLG 45635d4. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed RAM:T/fred/data (content 486 -> 486 bytes). Commodore's log ends with "Script aborted in line 0.". Not counted, known differences (the user, 2026-12-08): RAM:T/fred.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). Cause: T:fred/data is the output of the Info command that the test script runs, which lists the free space of RAM: among others; that depends on the memory each installer uses, not on what it installs. Part 1 waits for its disk in both, as before. Counted as PASS (the user's decision, 2026-12-12).
 
-### <a name="misc-amag-am9410_2-novice"></a>AM9410_2 · Novice
-
-ScreenPatch/ScreenPatch/InstallSP, InstallerLG 7c4dce4. Both end alike and leave the same results.
-
 ### <a name="misc-amag-am9410_2-update"></a>AM9410_2 · Update
 
 ScreenPatch/ScreenPatch/InstallSP, InstallerLG 236e30a. Both end alike with nothing installed.
