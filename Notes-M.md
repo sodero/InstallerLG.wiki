@@ -4080,6 +4080,10 @@ MagicScripts/Install-Scripts, InstallerLG ddd9643. Both end alike with nothing i
 
 MagicScripts/Install-Scripts, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "KillAll.sh" in line 86.". The rig cancelled the request for volume "CSH" in both runs.
 
+### <a name="util-boot-magicscrip-pretend"></a>magicscrip · Pretend
+
+MagicScripts/Install-Scripts, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-c-makecat-novice"></a>makecat · Novice
 
 MakeCat/Install/MakeCat_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":MakeCat/MakeCat" in line 179.".
