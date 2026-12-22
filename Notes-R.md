@@ -1242,6 +1242,10 @@ RubbishDump/Install_Dump, InstallerLG c065813. Both end alike with nothing insta
 
 mouser/Install_Mouser, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-rudemouser-pretend"></a>RudeMouser · Pretend
+
+mouser/Install_Mouser, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-misc-rudetaper-update"></a>RudeTaper · Update
 
 taper/Install_Taper, InstallerLG 4f89436. Both end alike with nothing installed.
