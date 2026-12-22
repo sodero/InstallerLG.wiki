@@ -536,6 +536,10 @@ InstallerLG d130bf7. Both Installers stop at the same point and leave the same d
 
 Both stop at the same point and leave the same disk, PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). On InstallerLG 3705439 both wait at the language step's disk request (line 4559) for the Locale floppy, which the rig has not got, and neither has changed anything. InstallerLG now wants a real disk there and no longer takes the LOCALE: assign for it, as Commodore's 44.10 (the user, 2026-12-15).
 
+### <a name="world-construction-set-v1-092-update"></a>World Construction Set v1.092 · Update
+
+InstallWCS, InstallerLG a5d8f6b. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A assign WCSClasses: System:Classes; only in A assign WCSProg: Work:WCS.
+
 ### <a name="world-construction-set-v1-1-novice"></a>World Construction Set v1.1 · Novice
 
 InstallWCS, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating the program drawer, the unpacking program the script copies to RAM: and runs fails with a Software Failure requester in both runs, and the script waits for it there. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
