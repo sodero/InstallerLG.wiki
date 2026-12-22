@@ -1182,7 +1182,7 @@ InstallerLG installer, InstallerLG 4f89436. Both end alike with nothing installe
 
 ### <a name="installerlg-i386-aros_010_alpha_20180928-pretend"></a>InstallerLG.i386-aros_010_alpha_20180928 · Pretend
 
-InstallerLG installer, InstallerLG 63f3e10. Both end alike with nothing installed.
+InstallerLG installer, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-m68k-amiga-novice"></a>InstallerLG.m68k-amiga · Novice
 
