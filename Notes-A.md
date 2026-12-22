@@ -1018,6 +1018,10 @@ MicroDot 1.6/MicroDot-Install/Install-MicroDot, InstallerLG c7cbab5. Both end al
 
 MicroDot 1.6/MicroDot-Install/Install-MicroDot, InstallerLG 236e30a. The icons of the Novice row, half of them already in place: Commodore's base install wrote Work:MicroDot/Rexx/.info (the icon named as the destination "Rexx/" is written), so it is in both before-listings. The update copies into "Rexx/" with (infos) again: Commodore's Installer writes that .info once more, InstallerLG gives the drawer itself its icon (only in B Work:MicroDot/Rexx.info, 2811 bytes). A probe of (copyfiles (dest "D/") (infos)) shows the same on a clean disk. PASS under the rule for a .info named as the destination is written, which is never a valid icon (the user, 2026-12-14).
 
+### <a name="misc-amag-am9412_6-pretend"></a>AM9412_6 · Pretend
+
+MicroDot 1.6/MicroDot-Install/Install-MicroDot, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-amag-am9503_2-novice"></a>AM9503_2 · Novice
 
 CyberGraphics/Cybershare/CyberGfx_Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "drivers/adpro/CyBERgraphics" in line 777.".
