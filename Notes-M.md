@@ -4338,6 +4338,10 @@ MPLS_Patch_v1.4_DEMO/Install MPLS Patch DEMO, InstallerLG 4f89436. Both end alik
 
 Install_DataTypes line 66: the French string has no closing '"' at the end of line 66, so the quotes pair up wrongly from there on. The parser of the Commodore Installer 43.3 rejects the script too, so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
 
+### <a name="util-cdity-mplspatch_1_85-update"></a>mplspatch_1_85 · Update
+
+MPLS_Patch_v1.85/Install/Install_MPLS_Patch, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:patch/68020" in line 614.".
+
 ### <a name="util-boot-mprefsbs-average"></a>mprefsbs · Average
 
 MUIPrefsBS/install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
