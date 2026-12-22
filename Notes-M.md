@@ -1672,6 +1672,10 @@ mb/Install MagicBoard, InstallerLG 4f89436. Both end alike with nothing installe
 
 mb/Install MagicBoard, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "MagicBoard" in Commodore's run.
 
+### <a name="util-cdity-magiccx12-pretend"></a>MagicCX12 · Pretend
+
+MagicCX/Install-MagicCX/Install-MagicCX, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:MCX" in line 1030.".
+
 ### <a name="util-wb-magicclockv1-1-update"></a>MagicClockV1.1 · Update
 
 MCArchive/MagicClock-Install.eng, InstallerLG 4f89436. Both end alike with nothing installed.
