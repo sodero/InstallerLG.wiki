@@ -4596,6 +4596,10 @@ SViewIV/Install_SViewIV, InstallerLG a4205c5. Both finish (rc 0) but leave diffe
 
 SViewIV/SuperViewLibrary/SQ-Operators/Install_SQOp, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="gfx-misc-sviv-6-pretend"></a>SvIV-6 · Pretend
+
+SViewIV/SuperViewLibrary/SQ-Operators/Install_SQOp, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-sviv-ppc-update"></a>SvIV-PPC · Update
 
 SvIV-PPC/Install_PPC-Plugins, InstallerLG c065813. Both end alike with nothing installed.
