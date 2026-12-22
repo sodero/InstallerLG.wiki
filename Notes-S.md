@@ -4896,6 +4896,10 @@ Install-Script, InstallerLG a4205c5. Both end alike with nothing installed.
 
 SCR2GIF/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="gfx-conv-scr2gif-i386-aros-pretend"></a>scr2gif.i386-aros · Pretend
+
+SCR2GIF/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-dtype-scr_dt-update"></a>scr_dt · Update
 
 scr_dt/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
