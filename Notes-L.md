@@ -132,6 +132,10 @@ lharchie/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different re
 
 lharchie/Install, InstallerLG 4f89436. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "DEST: String argument expected in line 121." there too, and that cell is PASS by the user's decision (see its note): only in B pkg:lharchie/LHArchie.catalog (2354 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-arc-lharchie-pretend"></a>LHArchie · Pretend
+
+lharchie/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="lharchiver_1-11-update"></a>LHArchiver_1.11 · Update
 
 LHArchiver_V1.11/Install, InstallerLG 4f89436. Both end alike with nothing installed.
