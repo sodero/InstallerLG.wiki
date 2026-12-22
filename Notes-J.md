@@ -80,6 +80,10 @@ JPEG-DT/Install, InstallerLG 1cb8f13. The only differences are icons for a (copy
 
 JPEG-DT/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-jpeg-dt-pretend"></a>JPEG-DT · Pretend
+
+JPEG-DT/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-libs-jpeglibrary_fr-update"></a>JPEGLibrary_FR · Update
 
 JPEGLibrary_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
