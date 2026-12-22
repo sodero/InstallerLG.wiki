@@ -5596,6 +5596,10 @@ sortmail/Install SortMail, InstallerLG 94b9733. Both end alike with nothing inst
 
 sortmail/Install SortMail, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-thor-sortmail-pretend"></a>sortmail · Pretend
+
+sortmail/Install SortMail, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dtype-sounddt41-update"></a>soundDT41 · Update
 
 SoundDT41/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
