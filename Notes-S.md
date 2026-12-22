@@ -3388,6 +3388,10 @@ Jaz-Install, InstallerLG 75ed5d2. Both stop at the same point with nothing insta
 
 SCSI-Install, InstallerLG 75ed5d2. Both stop at the same point and leave the same results (the same 77 files and drawers, alike in both): after its copies the script starts the package's CD device preferences program, whose window waits for Save or Cancel, which the rig leaves alone, until the rig's timeout (200 s). Counted as PASS: both stop at the same point (the user, 2026-12-10).
 
+### <a name="squirrel-scsi-installer-v1-07-pretend"></a>Squirrel SCSI Installer v1.07 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="squirrel-scsi-installer-v1-10-novice"></a>Squirrel SCSI Installer v1.10 · Novice
 
 SCSI-Install, InstallerLG 75ed5d2. Both stop at the same point and leave the same results (the same 140 files and drawers, alike in both): after its copies the script starts the package's CD device preferences program, whose window waits for Save or Cancel, which the rig leaves alone, until the rig's timeout (200 s). Counted as PASS: both stop at the same point (the user, 2026-12-10).
