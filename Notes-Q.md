@@ -388,6 +388,10 @@ Quizzometro/Install_QUIZ, InstallerLG 94b9733. The only differences are icons fo
 
 Quizzometro/Install_QUIZ, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-edu-quizzometro08b-pretend"></a>quizzometro08b · Pretend
+
+Quizzometro/Install_QUIZ, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-cnet-qwe_flut4-novice"></a>qwe_flut4 · Novice
 
 Flut!/Install_English, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Pfiles:Flut!" in line 155.".
