@@ -1596,6 +1596,10 @@ lsdBase/Install, InstallerLG ddd9643. The only differences are icons for a (copy
 
 lsdBase/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="biz-dbase-lsdbase-pretend"></a>lsdbase · Pretend
+
+lsdBase/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-misc-ltools23_demo-update"></a>ltools23_demo · Update
 
 LangTools.install, InstallerLG 4f89436. Both end alike with nothing installed.
