@@ -316,6 +316,10 @@ konto/Install, InstallerLG 1cb8f13. Commodore's Installer ran the script with li
 
 konto/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 6: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="biz-misc-konto-pretend"></a>Konto · Pretend
+
+konto/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 6: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Line 5 of the script is (set @pretend 0). The rig picked "Pretend" on both options pages: Commodore's Installer 44.10 keeps the dry run, InstallerLG honours the set and installs for real (only in B System:S/KontoStartup (20 bytes ----rwed); only in B Work:konto (dir ----rwed); only in B Work:Konto.info (2802 bytes ----rwed); only in B Work:konto/Install (2522 bytes ----rwed); only in B Work:konto/Install.info (1856 bytes ----rwed); only in B Work:konto/Konto (88672 bytes ----rwed); only in B Work:konto/Konto.Guide (9444 bytes ----rwed); only in B Work:konto/Konto.Guide.info (4232 bytes ----rwed); only in B Work:konto/Konto.info (3252 bytes ----rwed); only in B Work:konto/konto_dat (dir ----rwed); and 1 more). Commodore's log ends with "COPYFILES: Problem with source file/drawer "KontoStartup" in line 101.". PASS under the rule for a script that sets @pretend, which InstallerLG honours (the user, 2026-12-09, quip7e: "No, we shall honour @pretend").
+
 ### <a name="comm-irc-kuangeleven3gm-novice"></a>KuangEleven3Gm · Novice
 
 Kuang Eleven 3/Install Kuang Eleven, InstallerLG 45635d4. Both end alike with nothing installed.
