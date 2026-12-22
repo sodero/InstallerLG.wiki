@@ -316,6 +316,10 @@ HD_Install, InstallerLG d108431. Both end alike and leave the same results. Comm
 
 HD_Install, InstallerLG 1cb8f13. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "LEXIKA:Lexika" in line 59.". The rig cancelled the request for volume "LEXIKA" in both runs.
 
+### <a name="biz-dbase-lex_demo-update"></a>Lex_Demo · Update
+
+HD_Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "LEXIKA:Lexika" in line 59.". The rig cancelled the request for volume "LEXIKA" in both runs.
+
 ### <a name="dev-misc-lib-install-novice"></a>Lib-Install · Novice
 
 Lib-Install/Lib-Install, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
