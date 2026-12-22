@@ -104,6 +104,10 @@ LDBA Install Script, InstallerLG 4f89436. Both end alike with nothing installed.
 
 lharchie/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:lharchie/LHArchie.catalog (2354 bytes ----rwed). Commodore's log ends with "DEST: String argument expected in line 121.". Cause: the script sets its destination drawers only in its blocks for the Average and Expert user levels (lines 50-103), so at Novice #helpdest is never set, and line 121 is (dest #helpdest). InstallerLG's one extra file, the German catalog in the package's drawer, comes from line 131, whose destination (#deutsch) is unset too. Nothing before line 121 differs. Counted as PASS: an unset variable where Commodore's Installer wants a value; it stops there, InstallerLG goes on (the user's decisions of 2026-12-08, 2026-12-12 and 2026-12-13; set by the user 2026-12-14).
 
+### <a name="util-arc-lharchie-update"></a>LHArchie · Update
+
+lharchie/Install, InstallerLG 4f89436. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "DEST: String argument expected in line 121." there too, and that cell is PASS by the user's decision (see its note): only in B pkg:lharchie/LHArchie.catalog (2354 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="lharchiver_1-11-update"></a>LHArchiver_1.11 · Update
 
 LHArchiver_V1.11/Install, InstallerLG 4f89436. Both end alike with nothing installed.
