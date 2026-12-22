@@ -4964,6 +4964,10 @@ SDL_mixer/Install, InstallerLG 94b9733. Both end alike with nothing installed. C
 
 SDL_mixer/Install, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 29.". The rig cancelled the request for volume "SObjs" in both runs.
 
+### <a name="sdl_mixer-so-pretend"></a>sdl_mixer.so · Pretend
+
+SDL_mixer/Install, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "SObjs" in Commodore's run.
+
 ### <a name="mus-misc-secondspin_218-update"></a>secondspin_218 · Update
 
 Install-SecondSpin/Install-SecondSpin, InstallerLG 884c3e9. Both end alike with nothing installed.
