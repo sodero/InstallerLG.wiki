@@ -1199,3 +1199,7 @@ Lzd/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 ### <a name="util-pack-lzip-1-22-i386-aros-update"></a>lzip-1.22.i386-aros · Update
 
 LZip/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
+### <a name="util-libs-lzma_lib-update"></a>lzma_lib · Update
+
+lzma_lib/Install, InstallerLG 4f89436. Both end alike with nothing installed.
