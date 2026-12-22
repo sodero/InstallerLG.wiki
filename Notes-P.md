@@ -1604,7 +1604,7 @@ Picasso96Install/InstallPicasso96, InstallerLG 4f89436. Both end alike with noth
 
 ### <a name="driver-video-picasso96-pretend"></a>Picasso96 · Pretend
 
-Picasso96Install/InstallPicasso96, InstallerLG dfc324e. Both end alike with nothing installed.
+Picasso96Install/InstallPicasso96, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="picasso96-install-v1-33-novice"></a>Picasso96 Install v1.33 · Novice
 
