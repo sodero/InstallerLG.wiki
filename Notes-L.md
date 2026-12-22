@@ -212,6 +212,10 @@ LaTeX-Hilfe/Install-LaTeX-Hilfe, InstallerLG 4f89436. Both end alike with nothin
 
 LaTeX-Hilfe/Install-LaTeX-Hilfe, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TEX:help" in line 39.".
 
+### <a name="text-tex-latex-hilfe-update"></a>LaTeX-Hilfe · Update
+
+LaTeX-Hilfe/Install-LaTeX-Hilfe, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TEX:help" in line 39.". The rig cancelled the request for volume "TEX" in both runs.
+
 ### <a name="game-patch-lalesavascilari-novice"></a>LaleSavascilari · Novice
 
 LaleSavascilari Install/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
