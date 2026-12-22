@@ -4536,6 +4536,10 @@ SViewII/Install_SViewII, InstallerLG 94b9733. The Explorative seed answered a dr
 
 SViewII/Install_SViewII, InstallerLG c065813. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d). Cause, as at the other levels: ENV:mui/INSTALLERLG.2.prefs holds the MUI settings, in RAM, of the second InstallerLG the script starts with (run) for its libraries (here the nested Commodore Installer's default log, already on the tree the base install left, is the same on both sides). Counted as PASS: log files need not match (the user, 2026-12-12, 2026-12-14) (issue #119).
 
+### <a name="gfx-misc-svii-1-pretend"></a>SvII-1 · Pretend
+
+SViewII/Install_SViewII, InstallerLG a4205c5. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in A Work:install_log_file (372 bytes ----rwed); only in A Work:install_log_file.info (528 bytes ----rwed); only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="gfx-misc-svii-6-update"></a>SvII-6 · Update
 
 SViewII/SuperViewLibrary/SQ-Operators/Install_SQOp, InstallerLG c065813. Both end alike with nothing installed.
