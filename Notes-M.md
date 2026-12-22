@@ -292,6 +292,10 @@ MCC_Guigfx/MCC-Install, InstallerLG 4f89436. Both end alike with nothing install
 
 MCC_HTMLtext/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_htmltext-pretend"></a>MCC_HTMLtext · Pretend
+
+MCC_HTMLtext/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_imagebutto-update"></a>MCC_ImageButto · Update
 
 MCC_ImageButton/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
