@@ -4936,6 +4936,10 @@ ScreenWizard/Install ScreenWizard, InstallerLG a4205c5. Both end alike with noth
 
 Install StartupDate, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="util-boot-sdate10-pretend"></a>sdate10 · Pretend
+
+Install StartupDate, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="sdl_mixer-so-novice"></a>sdl_mixer.so · Novice
 
 SDL_mixer/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 29.".
