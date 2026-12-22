@@ -412,6 +412,10 @@ launchpadv52/LaunchPadInstall, InstallerLG 4f89436. Both end alike with nothing 
 
 LazyMines_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-think-lazymines_fr-pretend"></a>LazyMines_FR · Pretend
+
+LazyMines_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-leagues10-update"></a>Leagues10 · Update
 
 Leagues/Install, InstallerLG 4f89436. Both end alike with nothing installed.
