@@ -552,6 +552,10 @@ PNG-BoxEL/Install_PNG-Box, InstallerLG 91b22c0. The script copies into Work:Expl
 
 PNG-BoxEL/Install_PNG-Box, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-conv-png-box-pretend"></a>PNG-Box · Pretend
+
+PNG-BoxEL/Install_PNG-Box, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dtype-png_dt-update"></a>PNG_dt · Update
 
 PNG_dt/Install-PNG, InstallerLG 4f89436. Both end alike with nothing installed.
