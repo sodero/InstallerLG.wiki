@@ -1284,6 +1284,10 @@ InstallerLG installer, InstallerLG 4f89436. Both end alike with nothing installe
 
 InstallerLG installer, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="installerlg-ppc-morphos_010alpha34-pretend"></a>InstallerLG.ppc-morphos_010alpha34 · Pretend
+
+InstallerLG installer, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-sys-installerlg-src-novice"></a>InstallerLG.src · Novice
 
 InstallerLG-1.0.3/dist/InstallerLG installer, InstallerLG 570290d. Both end alike with nothing installed.
