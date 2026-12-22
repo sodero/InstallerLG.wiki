@@ -294,6 +294,10 @@ Part 3 of 3, XPRS/Install-XPRS: PASS. XPRS/Install-XPRS, InstallerLG c065813. Bo
 
 INSTALL-SIGMAth-Demo, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="sigmath-v2-2-pretend"></a>SIGMAth v2.2 · Pretend
+
+INSTALL-SIGMAth-Demo, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:InstallTemp/" in line 144.".
+
 ### <a name="misc-emu-sim4004-update"></a>SIM4004 · Update
 
 Install4004, InstallerLG 4f89436. Both end alike with nothing installed.
