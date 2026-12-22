@@ -1038,6 +1038,10 @@ CyberGraphics/Cybershare/CyberGfx_Install, InstallerLG 236e30a. Both end alike a
 
 CyberGraphics/Cybershare/CyberGfx_Install, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "drivers/adpro/CyBERgraphics" in line 777.".
 
+### <a name="misc-amag-am9503_6a-update"></a>AM9503_6a · Update
+
+BrowserII/Install-BrowserII, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="misc-amag-am9503_6a-pretend"></a>AM9503_6a · Pretend
 
 BrowserII/Install-BrowserII, InstallerLG 236e30a. Both end alike with nothing installed.
