@@ -340,6 +340,10 @@ ViewTool/Install/Install-Script, InstallerLG d20775f. Both end alike with nothin
 
 ViewTool/Install/Install-Script, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="gfx-show-viewtool-update"></a>ViewTool · Update
+
+ViewTool/Install/Install-Script, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="whdload-de-games-vikingchild-novice"></a>VikingChild · Novice
 
 VikingChildHD/Install, InstallerLG 3705439. Cannot be compared on the rig: a WHDLoad game installer. The script runs Which WHDLoad and aborts when WHDLoad is not found, which the rig has not got; with it, the game's disks would be asked for next, which the rig has not got either. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
