@@ -290,6 +290,10 @@ RTInstall/RTInstall/Install_R-Type, InstallerLG 4f89436. Both end alike with not
 
 RTracker/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-701-800-ff732-rtracker-pretend"></a>RTracker-ff732 · Pretend
+
+RTracker/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-math-rachmistrz-update"></a>Rachmistrz · Update
 
 Rachmistrz_Demo/Instalacja, InstallerLG 4f89436. Both end alike with nothing installed.
