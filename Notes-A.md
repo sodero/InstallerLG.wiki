@@ -584,7 +584,7 @@ afm3/Install, InstallerLG ddd9643. Both end alike with nothing installed.
 
 ### <a name="afs-ami-filesafe-pro-v2-1-rev-14-03-novice"></a>AFS - Ami-FileSafe Pro v2.1 Rev 14.03 · Novice
 
-Tools/MFS/MFS-install, InstallerLG de3896e. Both end alike and leave the same results.
+Tools/MFS/MFS-install, InstallerLG 4f89436. Both end alike and leave the same results. The rig cancelled the request for a volume in both runs.
 
 ### <a name="afs-ami-filesafe-pro-v2-1-rev-14-03-average"></a>AFS - Ami-FileSafe Pro v2.1 Rev 14.03 · Average
 
