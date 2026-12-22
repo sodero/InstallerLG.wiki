@@ -5872,6 +5872,10 @@ SuperMAN.install, InstallerLG a4205c5. Both end alike with nothing installed. Co
 
 SUPERVISOR/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="dev-debug-sv128e-pretend"></a>sv128e · Pretend
+
+SUPERVISOR/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-dtype-svg_dt-update"></a>svg_dt · Update
 
 Install, InstallerLG e9b6b94. Both end alike with nothing installed.
