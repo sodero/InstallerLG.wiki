@@ -790,6 +790,10 @@ RoboticsDP/Install, InstallerLG 43e727d. Both end alike and leave the same resul
 
 RoboticsDP/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "clib.info" in line 224.".
 
+### <a name="dev-c-roboticsdp-update"></a>RoboticsDP · Update
+
+RoboticsDP/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "clib.info" in line 224.". The rig cancelled the request for volume "StormC" in both runs.
+
 ### <a name="game-think-romanikquiz-explorative"></a>Romanikquiz · Explorative
 
 Install_RQ, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Explore New/Sub" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/Anfangsbild (117150 bytes ----rwed); only in B Work:Explore New/Sub/Auswertung (142462 bytes ----rwed); only in B Work:Explore New/Sub/Falsch (144420 bytes ----rwed); only in B Work:Explore New/Sub/Falsch2 (144224 bytes ----rwed); only in B Work:Explore New/Sub/Hauptmenü (262654 bytes ----rwed); only in B Work:Explore New/Sub/Info01A (211522 bytes ----rwed); only in B Work:Explore New/Sub/Info03 (212222 bytes ----rwed); only in B Work:Explore New/Sub/Info04 (200918 bytes ----rwed); and 67 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
