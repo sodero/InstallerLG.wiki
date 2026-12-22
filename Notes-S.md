@@ -3032,6 +3032,10 @@ Sound2Motion/Install, InstallerLG 884c3e9. Both end alike with nothing installed
 
 SoundBoxItaCat/Install_SounBoxItaCat, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="mus-misc-soundboxitacat-pretend"></a>SoundBoxItaCat · Pretend
+
+SoundBoxItaCat/Install_SounBoxItaCat, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="mus-misc-soundbox-explorative"></a>SoundBox · Explorative
 
 SoundBox/Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
