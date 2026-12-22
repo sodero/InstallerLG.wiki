@@ -2268,6 +2268,10 @@ install/Deutsch.ins, InstallerLG 884c3e9. Both end alike with nothing installed.
 
 shortqt_v1.4/install/English.ins, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-arc-shortqtv14-pretend"></a>ShortQtv14 · Pretend
+
+shortqt_v1.4/install/English.ins, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="util-misc-show1-0-update"></a>Show1.0 · Update
 
 show/Show_Install, InstallerLG c065813. Both end alike with nothing installed.
