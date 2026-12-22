@@ -806,6 +806,10 @@ nsbmp_dt/Install, InstallerLG 91b22c0. Both end alike with nothing installed. Co
 
 nsbmp_dt/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DEVS:DataTypes/BMP" in line 3.".
 
+### <a name="util-arc-nspark-update"></a>nspark · Update
+
+nspark-1.7.7/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="demo-sound-nst0002-adf-average"></a>nst0002.adf · Average
 
 Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:nst0002/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:nst0002/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
