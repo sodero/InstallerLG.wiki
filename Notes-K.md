@@ -260,6 +260,10 @@ keen4-amiga/Install, InstallerLG c4cd559. Both end alike with nothing installed.
 
 keen4-amiga/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-jump-keen4-update"></a>keen4 · Update
+
+keen4-amiga/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-misc-keno-belge-novice"></a>keno-belge · Novice
 
 Install.KENO, InstallerLG 9493985. Both end alike and leave the same results.
