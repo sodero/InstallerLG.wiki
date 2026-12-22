@@ -292,6 +292,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INet:WebFTP_DEMO" in line 51.". The rig cancelled the request for volume "INet" in both runs.
 
+### <a name="comm-tcp-webftp_demo-update"></a>WebFTP_DEMO · Update
+
+Install, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "INet:WebFTP_DEMO" in line 51.". The rig cancelled the request for volume "INet" in both runs.
+
 ### <a name="text-hyper-webmaker1_1-explorative"></a>WebMaker1_1 · Explorative
 
 WebMaker/Install/Install_WebMaker, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "WebMaker1_1" in line 393.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/Webmaker (dir ----rwed); only in B Work:Explore New/Sub/Webmaker.info (4402 bytes ----rwed); only in B Work:Explore New/Sub/Webmaker/Catalogs (dir ----rwed); only in B Work:Explore New/Sub/Webmaker/Catalogs/English (dir ----rwed); only in B Work:Explore New/Sub/Webmaker/Contribs (dir ----rwed); only in B Work:Explore New/Sub/Webmaker/Contribs.info (1233 bytes ----rwed); only in B Work:Explore New/Sub/Webmaker/Contribs/HTMLView (dir ----rwed); only in B Work:Explore New/Sub/Webmaker/Contribs/HTMLView.info (2273 bytes ----rwed); and 44 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
