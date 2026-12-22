@@ -736,6 +736,10 @@ newmastermind/install, InstallerLG 4f89436. Both end alike with nothing installe
 
 NewsCoaster/install_newscoaster, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-news-newscoaster-pretend"></a>newscoaster · Pretend
+
+NewsCoaster/install_newscoaster, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-net-nfs-handler_rs-novice"></a>nfs-handler_rs · Novice
 
 nfs-handler/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
