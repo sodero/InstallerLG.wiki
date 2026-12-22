@@ -5464,6 +5464,10 @@ SN_XFerTracker/Install_XFT, InstallerLG 94b9733. Both end alike and leave the sa
 
 SN_XFerTracker/Install_XFT, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SN_XFerTracker" in line 33.". The rig cancelled the request for volume "PFiles" in both runs.
 
+### <a name="comm-cnet-sn_xft12-pretend"></a>sn_xft12 · Pretend
+
+SN_XFerTracker/Install_XFT, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-socklink100-novice"></a>socklink100 · Novice
 
 socklink/socklink_install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:bin" in line 53.".
