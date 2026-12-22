@@ -2048,6 +2048,10 @@ SetDST-1.9/Install-SetDST, InstallerLG c065813. Both end alike with nothing inst
 
 Setup LaserJet/Setup LaserJet, InstallerLG d130bf7. Both Installers stop at the same point and leave the same disk: after writing its configuration to RAM:, the script sends it to the printer with copy to PAR:, and the rig has no printer, so both wait at "Sending configuration to the printer." until the time limit (InstallerLG did so since #124, which runs the script's copy commands as 44.10 does). PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="text-print-setuplj-pretend"></a>SetupLJ · Pretend
+
+Setup LaserJet/Setup LaserJet, InstallerLG 2fc85c2. Both end alike and leave the same results. The rig cancelled the request for a volume in both runs.
+
 ### <a name="game-demo-shadowoftimed-update"></a>ShadowofTimeD · Update
 
 ShadowofTimeDemo/Install_ISOT, InstallerLG c065813. Both end alike with nothing installed.
