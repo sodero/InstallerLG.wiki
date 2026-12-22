@@ -566,7 +566,7 @@ LumiFTP/Install, InstallerLG 4f89436. Both end alike with nothing installed. Com
 
 ### <a name="util-dtype-lumigif-update"></a>LumiGIF · Update
 
-LumiGIF/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+LumiGIF/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="comm-net-lumigram-novice"></a>LumiGram · Novice
 
