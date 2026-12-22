@@ -1064,6 +1064,10 @@ SView5/Install_SView5, InstallerLG 4f89436. Both finish (rc 0) but leave differe
 
 SWOSEd/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="disk-bakup-swsynctool_fr-update"></a>SWSyncTool_FR · Update
+
+SWSyncTool_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-virus-safe14_5-novice"></a>Safe14_5 · Novice
 
 Safe14.5/InstallSafe, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: right after the welcome page the script runs Safe, whose window reports that xvs.library is missing and waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
