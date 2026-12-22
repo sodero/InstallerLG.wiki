@@ -3052,6 +3052,10 @@ SnapshotF1GP/Install_SnapshotF1GP, InstallerLG e9b6b94. Both end alike with noth
 
 Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="soft-cat-v2-03-pretend"></a>Soft-Cat v2.03 · Pretend
+
+Install, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="gfx-show-softcinema-update"></a>SoftCinema · Update
 
 SoftCinema/Install_SoftCinema, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SoftCinema_English.guide" in line 342.".
