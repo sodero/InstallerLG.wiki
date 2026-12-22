@@ -430,6 +430,10 @@ recoverdeldir1.2pl/Instalacja, InstallerLG 94b9733. The script copies into Syste
 
 recoverdeldir1.2pl/Instalacja, InstallerLG 4f89436. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "RecoverDelDir.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/RecoverDelDir.catalog (2856 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-net-redethitacat-update"></a>RedEthItaCat · Update
+
+RedEthItaCat/Install_RedEthItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="reflections-v3-05-novice"></a>Reflections v3.05 · Novice
 
 Ref3install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 979 bytes). Commodore's log ends with "CONFIRM: Integer or string argument expected in line 284.". Cause: the script's last step, a (textfile) that appends the REF3: assign to S:user-startup, has (confirm) with a variable the script never sets; Commodore's Installer stops there before writing, InstallerLG takes the unset value, appends the assign and finishes. Everything else is the same. An unset variable where Commodore's Installer wants a value: PASS by design (the user's decisions, 2026-12-08, 2026-12-12 and 2026-12-13).
