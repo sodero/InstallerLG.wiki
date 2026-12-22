@@ -4114,6 +4114,10 @@ Install-Help3.0b, InstallerLG 4f89436. Both end alike with nothing installed. Co
 
 PSXPort.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-tex-pt14l-update"></a>pt14l · Update
+
+PasTeX_1.4/Install.HD, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-play-ptplay_tnplug-novice"></a>ptplay_tnplug · Novice
 
 TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins in the package's drawer and copy TN_PTPlay.tnplug there; same results (the rig compares the package drawer too).
