@@ -328,6 +328,10 @@ EricUpdate1.5/Install, InstallerLG ce697ad. Both end alike with nothing installe
 
 EricUpdate1.5/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-role-legendelvesupd-update"></a>LegendElvesUpd · Update
+
+EricUpdate1.5/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-edit-lem2leved210rg-novice"></a>Lem2LevEd210Rg · Novice
 
 L2Ed-Install/L2Ed-Install, InstallerLG 5f12afb. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
