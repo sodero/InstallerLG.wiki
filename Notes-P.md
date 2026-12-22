@@ -1878,6 +1878,10 @@ Plotter3D/Install-Plotter3D, InstallerLG 91b22c0. Both end alike with nothing in
 
 Plotter3D/Install-Plotter3D, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-3d-plotter3d_upd-pretend"></a>Plotter3D_Upd · Pretend
+
+Plotter3D/Install-Plotter3D, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-plugged-novice"></a>Plugged · Novice
 
 Plugged/Install_Plugged, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Plugged.guide" in line 53.".
