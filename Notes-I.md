@@ -2022,6 +2022,10 @@ ignitionOS4-Installation/ignition-install, InstallerLG 4f89436. Both end alike w
 
 Install_ImageDex, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-misc-imagdx241-pretend"></a>imagdx241 · Pretend
+
+Install_ImageDex, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-imaged-novice"></a>imaged · Novice
 
 ImageDescriptor2.4/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the script runs ShowNI ("Available icons") for the user to pick the program's icon, and that program waits for its user in both runs until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
