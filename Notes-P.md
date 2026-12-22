@@ -2230,6 +2230,10 @@ Powermonger Install/Install, InstallerLG 94b9733. Both end alike with nothing in
 
 Powermonger Install/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="whdload-de-games-powermonger-pretend"></a>Powermonger · Pretend
+
+Powermonger Install/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-misc-pragma-v3-0-update"></a>Pragma-V3.0 · Update
 
 Pragma-V3.0/script-english, InstallerLG 4f89436. Both end alike with nothing installed.
