@@ -296,6 +296,10 @@ Qt4.7-Minimal/Extras/qtdtimage/Install, InstallerLG 94b9733. Both end alike with
 
 Qt4.7-Minimal/Extras/qtdtimage/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "libqdt.so" in line 19.". The rig cancelled the request for volume "Qt" in both runs.
 
+### <a name="qt-minimal-pretend"></a>qt-minimal · Pretend
+
+Qt4.7-Minimal/Extras/qtdtimage/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "Qt" in both runs.
+
 ### <a name="qt6demos-update"></a>qt6demos · Update
 
 Qt6Demos/Install, InstallerLG 4f89436. Both end alike with nothing installed.
