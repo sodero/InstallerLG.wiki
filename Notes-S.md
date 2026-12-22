@@ -3220,6 +3220,10 @@ strategoprefs/Install, InstallerLG ce697ad. The only differences are icons for a
 
 strategoprefs/Install, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Stratego_Setup.iff" in line 173.".
 
+### <a name="comm-www-streamer2itacat-update"></a>Streamer2ItaCat · Update
+
+Streamer2ItaCat/Install_Streamer2ItaCat, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-cdity-stroke-novice"></a>Stroke · Novice
 
 Stroke/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
