@@ -1486,6 +1486,10 @@ Install InterBase, InstallerLG 9bb0b8a. Both end alike with nothing installed. C
 
 Install InterBase, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="interchange-plus-v3-0-pretend"></a>InterChange Plus v3.0 · Pretend
+
+Install-ICP, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="interspread-pro-v1-00-novice"></a>InterSpread Pro v1.00 · Novice
 
 Install InterSpread, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
