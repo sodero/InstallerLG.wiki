@@ -2522,6 +2522,10 @@ mEGA-vIEW/INSTALL, InstallerLG 94b9733. Commodore's Installer ran the script wit
 
 mEGA-vIEW/INSTALL, InstallerLG a4205c5. Commodore's Installer ran the script with line 23: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-trsi-m34-pretend"></a>trsi-m34 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="comm-bbs-trsi-mcheck16-average"></a>trsi-mcheck16 · Average
 
 MCHECK/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
