@@ -1394,6 +1394,10 @@ InstalacjaHD, InstallerLG ce697ad. The only differences are icons for a (copyfil
 
 InstalacjaHD, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="pixel-3d-professional-v2-0-update"></a>Pixel 3D Professional v2.0 · Update
+
+InstallPP2, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-sci-pl_2_51-average"></a>Pl_2_51 · Average
 
 Install-Planetarium, InstallerLG ddd9643. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
