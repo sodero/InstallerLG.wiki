@@ -112,6 +112,10 @@ lharchie/Install, InstallerLG 4f89436. The differences are the ones of the Novic
 
 LHArchiver_V1.11/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="lharchiver_1-11-pretend"></a>LHArchiver_1.11 · Pretend
+
+LHArchiver_V1.11/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-arc-lharchiver_mos-update"></a>LHArchiver_MOS · Update
 
 LHArchiver/Install, InstallerLG 4f89436. Both end alike with nothing installed.
