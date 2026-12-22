@@ -4108,6 +4108,10 @@ MakeCat/Install/MakeCat_Install, InstallerLG 4655a72. Both end alike with nothin
 
 MakeCat/Install/MakeCat_Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":MakeCat/MakeCat" in line 179.".
 
+### <a name="dev-c-makecat-pretend"></a>makecat · Pretend
+
+MakeCat/Install/MakeCat_Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":MakeCat/MakeCat" in line 179.".
+
 ### <a name="misc-emu-mame030-novice"></a>mame030 · Novice
 
 MAME/Install Mame, InstallerLG 7c4dce4. Both Installers stop at the same point: a full-screen picture of the program the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-131256-pkg-commodore and 20261210-131701-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
