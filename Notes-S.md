@@ -5324,6 +5324,10 @@ SMail/install-smail, InstallerLG 94b9733. Both end alike with nothing installed.
 
 SMail/install-smail, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/netsupport.library" in line 177.". The rig cancelled the request for volume "UUCP" in both runs.
 
+### <a name="comm-mail-smailsr2-pretend"></a>smailsr2 · Pretend
+
+SMail/install-smail, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/netsupport.library" in line 177.".
+
 ### <a name="disk-misc-smb2fs-i386-aros-update"></a>smb2fs.i386-aros · Update
 
 smb2fs/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
