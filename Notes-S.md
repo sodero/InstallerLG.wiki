@@ -248,6 +248,10 @@ INSTALL-SIGMAth-Demo, InstallerLG 4f89436. Both end alike with nothing installed
 
 Install4004, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-tcp-smb-connectitacat-update"></a>SMB-ConnectItaCat · Update
+
+SMB-ConnectItaCat/Install_SMB-ConnectItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-smsmastermui-novice"></a>SMSMasterMUI · Novice
 
 Install_SMSMasterMUI, InstallerLG 7373e1d. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
