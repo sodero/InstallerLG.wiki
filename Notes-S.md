@@ -5224,6 +5224,10 @@ simplehtml_dtc/Install, InstallerLG e9b6b94. Both end alike with nothing install
 
 SimpleSMBFSGUI/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="simplesmbfsgui-pretend"></a>simplesmbfsgui · Pretend
+
+SimpleSMBFSGUI/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-sys-size10-update"></a>size10 · Update
 
 Size1.0/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
