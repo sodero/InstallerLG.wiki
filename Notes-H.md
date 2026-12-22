@@ -246,7 +246,7 @@ HSMathLibs_060/HSML-Installer, InstallerLG 884c3e9. Both finish (rc 0) but leave
 
 ### <a name="util-libs-hsmathlibs_881-update"></a>HSMathLibs_881 · Update
 
-HSMathLibs_881/HSML-Installer, InstallerLG dfc324e. On the tree the base install left, whose math libraries need an FPU the test machine (a 68030) lacks, neither Installer starts: Commodore's Installer 44.10 shows "Can't open needed libraries." and exits with rc 0 (which the rig first took for a finished run), InstallerLG prints "mathieeedoubbas.library failed to open" and exits with rc 20; neither runs the script or changes the disk. PASS: both stop at the same point (the user, 2026-12-13) (issue #119). See issue #215.
+HSMathLibs_881/HSML-Installer, InstallerLG 884c3e9. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/HSML-BAK/C (dir ----rwed); only in B System:Libs/HSML-BAK/C/mathffp-Patch (1660 bytes ----rwed); only in B System:Libs/HSML-BAK/C/mathieeesingbas-Patch (1092 bytes ----rwed); only in B System:Libs/HSML-BAK/ENVARC (dir ----rwed); only in B System:Libs/HSML-BAK/ENVARC/HSML-bakdir (5 bytes ----rwed); only in B System:Libs/HSML-BAK/ENVARC/HSML-mathffp (1 bytes ----rwed); only in B System:Libs/HSML-BAK/ENVARC/HSML-mathieeesingbas (1 bytes ----rwed); changed System:Libs/HSML-BAK/Libs/mathieeedoubbas.library (content 3612 -> 1648 bytes); changed System:Libs/HSML-BAK/Libs/mathieeedoubtrans.library (content 9088 -> 1240 bytes); changed System:Libs/HSML-BAK/Libs/mathieeesingtrans.library (content 6844 -> 980 bytes); and 3 more.
 
 ### <a name="text-hyper-html-heaven-average"></a>HTML-Heaven · Average
 
