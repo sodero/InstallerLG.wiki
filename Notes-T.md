@@ -2646,6 +2646,10 @@ t&tscanner/VLabScan.install, InstallerLG 94b9733. Commodore's Installer ran the 
 
 t&tscanner/VLabScan.install, InstallerLG a4205c5. Commodore's Installer ran the script with line 19: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="gfx-show-ttscanner-pretend"></a>ttscanner · Pretend
+
+t&tscanner/VLabScan.install, InstallerLG ad8c211. Commodore's Installer ran the script with line 19: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="gfx-show-ttviewer-novice"></a>ttviewer · Novice
 
 ttviewer/Viewer.install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 45: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
