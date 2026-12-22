@@ -1962,6 +1962,10 @@ PPage4.1 Upgrade, InstallerLG ce697ad. Both end alike with nothing installed. Co
 
 PPage4.1 Upgrade, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="professional-page-v4-1-update-update"></a>Professional Page v4.1 Update · Update
+
+PPage4.1 Upgrade, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="professional-page-v4-1-update-1993-gold-disk-update-disk-novice"></a>Professional Page v4.1 Update 1993 Gold Disk update disk · Novice
 
 PPage4.1 Upgrade, InstallerLG 3de4d57. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
