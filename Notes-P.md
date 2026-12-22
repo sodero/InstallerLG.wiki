@@ -1978,6 +1978,10 @@ Install-PowerPlayer, InstallerLG 4f89436. Both end alike with nothing installed.
 
 PointRiderUIItaCat/Install_PointRiderUIItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-show-pointrideruiitacat-pretend"></a>PointRiderUIItaCat · Pretend
+
+PointRiderUIItaCat/Install_PointRiderUIItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-pointereyes4-4-novice"></a>PointerEyes4.4 · Novice
 
 PointerEyesV4.4&3.12/PointerEyes4.4/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PointerEyes.guide" in line 95.".
