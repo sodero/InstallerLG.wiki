@@ -48,6 +48,10 @@ Install_TAFileTagger, InstallerLG e9b6b94. Both end alike with nothing installed
 
 TB4.0/Install-TB, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="biz-dbase-tb4-0-update"></a>TB4.0 · Update
+
+TB4.0/Install-TB, InstallerLG a4205c5. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="whdload-de-demos-tbl_captureddreams-novice"></a>TBL_CapturedDreams · Novice
 
 CapturedDreamsHD/Install-CapturedDreams, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
