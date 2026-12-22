@@ -774,6 +774,10 @@ RemusItaCat/Install_RemusItaCat, InstallerLG c065813. Both end alike with nothin
 
 Remus_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-os-remus_fr-pretend"></a>Remus_FR · Pretend
+
+Remus_FR/Install_Catalog, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-misc-reportplus-os4-update"></a>ReportPlus-OS4 · Update
 
 ReportPlus/Install, InstallerLG 4f89436. Both end alike with nothing installed.
