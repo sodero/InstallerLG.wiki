@@ -2558,6 +2558,10 @@ PPage4.1 Upgrade, InstallerLG 91b22c0. Both end alike with nothing installed. Co
 
 PPage4.1 Upgrade, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="professional-page-v4-1-update-1993-gold-disk-update-disk-pretend"></a>Professional Page v4.1 Update 1993 Gold Disk update disk · Pretend
+
+PPage4.1 Upgrade, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-misc-profipacket-novice"></a>ProfiPacket · Novice
 
 ProfiPacket/Install_HD, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:ProfiPacket/Data/users.dat (content 678 -> 678 bytes); changed System:ProfiPacket/Data/users.idx (content 32 -> 32 bytes). Cause: the only differences are users.dat and users.idx, which the package's ConvertUsers writes: the script runs it on users.dat (line 547). Not a difference between the installers. Counted as PASS (the user's decision, 2026-12-09).
