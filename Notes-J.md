@@ -300,6 +300,10 @@ jst_dev/Install-Script, InstallerLG 1cb8f13. The Explorative seed answered a dra
 
 jst_dev/Install-Script, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-patch-jst32b_dev-pretend"></a>jst32b_dev · Pretend
+
+jst_dev/Install-Script, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-patch-jst-update"></a>jst · Update
 
 jst_usr/Install-Script, InstallerLG 4f89436. Both end alike with nothing installed.
