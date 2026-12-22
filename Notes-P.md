@@ -2942,6 +2942,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "checker" in line 72.". The rig cancelled the request for volume "prometheus" in both runs.
 
+### <a name="comm-bbs-p_hc19f-pretend"></a>p_hc19f · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/rexxsupport.library" in line 143.".
+
 ### <a name="util-dopus-parent-novice"></a>parent · Novice
 
 Parent/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "parent.module" in line 149.".
