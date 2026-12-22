@@ -468,6 +468,10 @@ UpBR 1.6/Instalar Upgrade Brasil, InstallerLG 94b9733. Both end alike with nothi
 
 UpBR 1.6/Instalar Upgrade Brasil, InstallerLG a4205c5. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-wb-upbr-pretend"></a>UpBR · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="mus-play-uprate-update"></a>UpRate · Update
 
 UpRate/Install, InstallerLG a4205c5. Both end alike with nothing installed.
