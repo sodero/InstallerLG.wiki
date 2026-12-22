@@ -560,6 +560,10 @@ ST25-Patch/Install-Patch, InstallerLG ce697ad. Both end alike with nothing insta
 
 ST25-Patch/Install-Patch, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-patch-st25th-patch-update"></a>ST25th-Patch · Update
+
+ST25-Patch/Install-Patch, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="stfax-professional-v3-1-novice"></a>STFax Professional v3.1 · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 90.".
