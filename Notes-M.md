@@ -476,6 +476,10 @@ install-mm, InstallerLG ddd9643. Both end alike with nothing installed. Commodor
 
 install-mm, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 371.". The rig cancelled the request for volume "MMV8" in both runs.
 
+### <a name="mmv8_disk_1_303-update"></a>MMV8_Disk_1_303 · Update
+
+install-mm, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MMV8:" in line 371.". The rig cancelled the request for volume "MMV8" in both runs.
+
 ### <a name="comm-tcp-mosnet-base-novice"></a>MOSNet-Base · Novice
 
 MOSNet-Base/Install_MOSNet, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
