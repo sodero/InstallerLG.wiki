@@ -1170,6 +1170,10 @@ SaugInfo_Install/Install_KurtSaug, InstallerLG ce697ad. Both end alike with noth
 
 SaugInfo_Install/Install_KurtSaug, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-ambos-sauginfo-update"></a>SaugInfo · Update
+
+SaugInfo_Install/Install_KurtSaug, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Externe/KurtSaug" in line 20.". The rig cancelled the request for volume "BBS" in both runs.
+
 ### <a name="comm-www-savepage-novice"></a>SavePage · Novice
 
 SavePage/Install SavePage, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B pkg:SavePage/Plugins (dir ----rwed); only in B pkg:SavePage/Plugins.info (564 bytes ----rw-d); only in B pkg:SavePage/Plugins/SavePage.awebrx (13704 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.awebrx.info (1873 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme (537 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme.info (1430 bytes ----rwed). Commodore's log ends with "COPYFILES: File or drawer "Install SavePage" doesn't exist in line 174.". Cause: with no AWeb drawer the script's destination is the relative drawer Plugins, which doesn't exist. Commodore's Installer 43.3 fails on a (copyfiles) with (choices) to a relative destination that doesn't exist, with a message naming the script's own file (an absolute destination works: the test machine's probes); InstallerLG makes the drawer and copies the files. Counted as PASS (the user's decision, 2026-12-12).
