@@ -224,6 +224,10 @@ PDBase/Install/Install, InstallerLG 7128ffa. The only differences are icons for 
 
 PDBase/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="biz-dbase-pdbase12b-pretend"></a>PDBase12b · Pretend
+
+PDBase/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dtype-pdfdatatype-explorative"></a>PDFDatatype · Explorative
 
 PDFDatatype/Install, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
