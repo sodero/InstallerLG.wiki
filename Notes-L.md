@@ -684,6 +684,10 @@ Instalacija, InstallerLG d20775f. Both Installers stop at the same point and lea
 
 Instalacija, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:Crovert" in line 140.".
 
+### <a name="misc-misc-localepl20-pretend"></a>LocalePL20 · Pretend
+
+WFMH_LocalePL_v2.0/Instaluj_LocalePL, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-misc-localepl_os39-novice"></a>LocalePL_OS39 · Novice
 
 LocalePL_OS3.9/Instalacja, InstallerLG 75ed5d2. Both end alike with nothing installed.
