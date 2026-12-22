@@ -3146,6 +3146,10 @@ PcxDT/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commo
 
 Pdbmake/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-conv-pdbmake-pretend"></a>pdbmake · Pretend
+
+Pdbmake/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-conv-pdhfic-update"></a>pdhfic · Update
 
 PDHFIC_3.0/Install, InstallerLG 4f89436. Both end alike with nothing installed.
