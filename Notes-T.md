@@ -1398,6 +1398,10 @@ td3/Install-HD, InstallerLG a4205c5. Both end alike with nothing installed. Comm
 
 TrainerMaker/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="game-hint-trainermaker-pretend"></a>TrainerMaker · Pretend
+
+TrainerMaker/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-sys-translatorprefsitacat-update"></a>TranslatorPrefsItaCat · Update
 
 TranslatorPrefsItaCat/Install_TranslatorPrefsItaCat, InstallerLG a4205c5. Both end alike with nothing installed.
