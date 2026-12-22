@@ -3110,6 +3110,10 @@ AmiTranslateItaCat/Install_AmiTranslateItaCat, InstallerLG ce697ad. Both end ali
 
 AmiTranslateItaCat/Install_AmiTranslateItaCat, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-misc-amivcs-novice"></a>AmiVCS · Novice
+
+Both time out at the same point: the script starts AmiVCS, whose settings window waits for input, and both Installers wait for it. The only difference is the System:Locale/Help/.info that Commodore's Installer 44.10 writes for a (copyfiles) destination, under the rule that a .info is never a valid icon (the user, 2026-12-14). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="amiga-client-software-for-novell-netware-v1-4-expert"></a>Amiga Client Software for Novell NetWare v1.4 · Expert
 
 Install_ACS, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Network/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Network/.info (129 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
