@@ -96,6 +96,10 @@ QuadraComposer/QCInstall2.1, InstallerLG ce697ad. The only differences are icons
 
 QuadraComposer/QCInstall2.1, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-edit-quadracomp-pretend"></a>QuadraComp · Pretend
+
+QuadraComposer/QCInstall2.1, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-data-quake_fin-novice"></a>Quake_FIN · Novice
 
 Quake_FIN/Asenna, InstallerLG 7c4dce4. Both end alike with nothing installed.
