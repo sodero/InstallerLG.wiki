@@ -720,6 +720,10 @@ localizer/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 LockEye/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-boot-lockeye-pretend"></a>LockEye · Pretend
+
+LockEye/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-emu-lorraine-update"></a>Lorraine · Update
 
 Lorraine/Third-Party/WHDLoad/Install, InstallerLG 4f89436. Both end alike with nothing installed.
