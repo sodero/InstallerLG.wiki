@@ -68,6 +68,10 @@ NS4 Nav Bar 4 IB/Install, InstallerLG 4655a72. Both end alike with nothing insta
 
 NS4 Nav Bar 4 IB/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-www-ns4navbar4ib-pretend"></a>NS4NavBar4IB · Pretend
+
+NS4 Nav Bar 4 IB/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="disk-misc-nsdpatch43_20-explorative"></a>NSDPatch43_20 · Explorative
 
 NSDPatch/Install, InstallerLG 4655a72. Both end alike with nothing installed.
