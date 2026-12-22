@@ -4204,6 +4204,10 @@ Man3.801/Install, InstallerLG 4655a72. The script copies into Work:Explore New, 
 
 Man3.801/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-man3801-pretend"></a>man3801 · Pretend
+
+Man3.801/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-mandt_v39-4-novice"></a>mandt_v39.4 · Novice
 
 mandt/Install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "man_dtc.doc" in line 82.".
