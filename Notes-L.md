@@ -904,6 +904,10 @@ Lupa-1.1.9/Install, InstallerLG d20775f. Both finish (rc 0) but leave different 
 
 Lupa-1.1.9/Install, InstallerLG ddd9643. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:WBStartup/Lupa.vol/Lupa-7CD67D76.idx (content 252 -> 252 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.idx (content 1124 -> 1260 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.sdx (content 26004 -> 26696 bytes); changed System:WBStartup/Lupa.vol/Share-DCEBBB18.idx (content 252 -> 252 bytes); changed System:WBStartup/Lupa.vol/System-0031986A.idx (content 41728 -> 41728 bytes); changed System:WBStartup/Lupa.vol/Work-AE3498C8.idx (content 104668 -> 104668 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="lupa-os3-1-1-9-update"></a>Lupa.OS3.1.1.9 · Update
+
+Lupa-1.1.9/Install, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:WBStartup/Lupa.vol/Rig-D8B614A7.idx (content 1160 -> 2548 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.sdx (content 26372 -> 40032 bytes); changed System:WBStartup/Lupa.vol/System-0031986A.idx (content 42068 -> 42068 bytes); changed System:WBStartup/Lupa.vol/Work-AE3498C8.idx (content 104668 -> 104668 bytes).
+
 ### <a name="util-wb-lupe1-9pl-novice"></a>Lupe1.9PL · Novice
 
 lupe1.9pl/Install, InstallerLG 75ed5d2. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "lupe.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/lupe.catalog (2058 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
