@@ -1582,6 +1582,10 @@ DWFfont_Install, InstallerLG a4205c5. Both end alike with nothing installed. Com
 
 TurboCalc installieren, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="turbocalc-v3-5-1995-scatztruhe-pretend"></a>TurboCalc v3.5 (1995)(Scatztruhe) · Pretend
+
+TurboCalc installieren, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="turbocalc-v3-5-1995-schatztruhe-de-update"></a>TurboCalc v3.5 (1995)(Schatztruhe)(DE) · Update
 
 TurboCalc installieren, InstallerLG a4205c5. Both end alike with nothing installed.
