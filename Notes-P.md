@@ -4786,6 +4786,10 @@ Install-Help3.0b, InstallerLG 4f89436. Both end alike with nothing installed. Co
 
 3.0dUpdate/Install-PageStream3.0d, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-dtp-ps3d-pretend"></a>ps3d · Pretend
+
+3.0dUpdate/Install-PageStream3.0d, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-input-psxport-user-update"></a>psxport-user · Update
 
 PSXPort.install, InstallerLG 4f89436. Both end alike with nothing installed.
