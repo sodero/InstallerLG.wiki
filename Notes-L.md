@@ -534,7 +534,7 @@ LumiAMP/Install, InstallerLG 4f89436. Both end alike with nothing installed. Com
 
 ### <a name="util-dtype-lumibmp-update"></a>LumiBMP · Update
 
-LumiBMP/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+LumiBMP/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-dtype-lumidtprefs-update"></a>LumiDTPrefs · Update
 
