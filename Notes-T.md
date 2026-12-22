@@ -1786,6 +1786,10 @@ TPaint/Install/TPaint.Install, InstallerLG a4205c5. Both end alike with nothing 
 
 transacheat/Install TransACheat, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-libs-translator42-update"></a>translator42 · Update
+
+Translator/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-trsi-dd1-novice"></a>trsi-dd1 · Novice
 
 DD/INSTALL, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
