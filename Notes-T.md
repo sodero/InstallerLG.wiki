@@ -1162,6 +1162,10 @@ ToolManager/Install/Install_ToolManager, InstallerLG 94b9733. Both end alike and
 
 ToolManager/Install/Install_ToolManager, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-wb-toolmanagerbin-pretend"></a>ToolManagerBin · Pretend
+
+ToolManager/Install/Install_ToolManager, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-ambos-toolpaket_01-novice"></a>ToolPaket_01 · Novice
 
 ToolPaket01/MaReg_V1.1/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicRequest.mdRexx" in line 69.".
