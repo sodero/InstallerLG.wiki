@@ -212,6 +212,10 @@ TrapListPrefs/Install_TrapListPrefs, InstallerLG 94b9733. Commodore's Installer 
 
 TrapListPrefs/Install_TrapListPrefs, InstallerLG a4205c5. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="comm-fido-tlprefs12a_pch-update"></a>TLPrefs12a_pch · Update
+
+TrapListPrefs_pch/Install_DutchCat, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-misc-tnet-avon-average"></a>TNet-Avon · Average
 
 TNet-Avon/Install-Lib/Install, InstallerLG d20775f. Both end alike with nothing installed.
