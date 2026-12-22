@@ -1482,6 +1482,10 @@ Install-TruePrint24, InstallerLG a4205c5. Both end alike with nothing installed.
 
 TuneFinder/Install_TuneFinder, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-misc-tunefinder-pretend"></a>TuneFinder · Pretend
+
+TuneFinder/Install_TuneFinder, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-misc-tunefindermui-update"></a>TuneFinderMUI · Update
 
 TuneFinderMUI/Install_TuneFinder, InstallerLG a4205c5. Both end alike with nothing installed.
