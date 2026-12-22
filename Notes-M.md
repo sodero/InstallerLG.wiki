@@ -2116,6 +2116,10 @@ MaxMenu/MaxMenu_Install, InstallerLG 4655a72. The only differences are icons for
 
 MaxMenu/MaxMenu_Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-wb-maxmenu-pretend"></a>MaxMenu · Pretend
+
+MaxMenu/MaxMenu_Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="maxon-c-light-v3-00-0-novice"></a>Maxon C++ Light v3.00.0 · Novice
 
 INSTALL-MaxonC++-HD, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DDX:MCPP" in line 252.".
