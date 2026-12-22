@@ -1414,6 +1414,10 @@ SView5/Install_SView5, InstallerLG c065813. Both finish (rc 0) but leave differe
 
 SWOSEd/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-edit-swosed-pretend"></a>SWOSEd · Pretend
+
+SWOSEd/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="disk-bakup-swsynctool_fr-update"></a>SWSyncTool_FR · Update
 
 SWSyncTool_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
