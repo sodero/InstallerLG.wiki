@@ -752,6 +752,10 @@ MMS/MMS-Install, InstallerLG 4f89436. Both end alike with nothing installed. The
 
 MMULib/Install/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-libs-mmulib-pretend"></a>MMULib · Pretend
+
+MMULib/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mmulib-os3-47-12-explorative"></a>MMULib.OS3.47.12 · Explorative
 
 MMULib/Install/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
