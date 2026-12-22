@@ -3522,6 +3522,10 @@ Install, InstallerLG d20775f. Both end alike with nothing installed.
 
 Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="mus-play-pmd_tnplug-update"></a>pmd_tnplug · Update
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-gui-pmdev-average"></a>pmdev · Average
 
 PopupMenuDeveloper/Install, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "INCLUDE:" in line 115.".
