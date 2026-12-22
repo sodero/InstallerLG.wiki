@@ -34,7 +34,7 @@ P96Speed/InstallP96Speed, InstallerLG dfc324e. Both end alike with nothing insta
 
 ### <a name="misc-emu-p96_svd_14-update"></a>P96_SVD_14 · Update
 
-Install_P96_SVD, InstallerLG dfc324e. Both end alike with nothing installed.
+Install_P96_SVD, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="misc-emu-p96_svd_14-pretend"></a>P96_SVD_14 · Pretend
 
