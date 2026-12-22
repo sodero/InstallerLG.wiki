@@ -3652,6 +3652,10 @@ INSTALL2_0, InstallerLG 4f89436. Commodore's Installer ran the script with line 
 
 Install-MovieShop, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="movieshop-v2-1-pretend"></a>MovieShop v2.1 · Pretend
+
+Install-MovieShop, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="movieshop-v4-2-explorative"></a>MovieShop v4.2 · Explorative
 
 install-movieshop, InstallerLG 4655a72. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "MovieShop.pic" in line 491.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/dmotion.library (29148 bytes ----rwed); only in B System:Libs/motioneffect.library (12968 bytes ----rwed); only in B System:Libs/movieshop.library (5116 bytes ----rwed); only in B System:Libs/multipic.library (25304 bytes ----rwed); only in B System:Libs/multisnd.library (14304 bytes ----rwed); only in B System:Libs/pfile.library (9784 bytes ----rwed); only in B System:Libs/scsisupport.library (5588 bytes ----rwed); only in B System:Libs/vmotion.library (44172 bytes ----rwed); only in B System:Prefs/Env-Archive/MovieShop (dir ----rwed); only in B System:Prefs/Env-Archive/MovieShop/def_field.info (1524 bytes ----rwed); and 165 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
