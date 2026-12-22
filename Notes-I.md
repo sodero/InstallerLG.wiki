@@ -2266,6 +2266,10 @@ ipp_dev_r1/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 IRCom/IRCom.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="driver-other-ircom-pretend"></a>ircom · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="driver-other-ircomremote-update"></a>ircomremote · Update
 
 IRComRemote/IRComRemote.install, InstallerLG 4f89436. Both end alike with nothing installed.
