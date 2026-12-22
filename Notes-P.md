@@ -180,6 +180,10 @@ PC-TaskPatch4.2/Update_PC-Task4.1, InstallerLG 4f89436. Both end alike with noth
 
 PC-TaskPatch4.3/Update_PC-Task4.2, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-emu-pc-taskpatch43-pretend"></a>PC-TaskPatch43 · Pretend
+
+PC-TaskPatch4.3/Update_PC-Task4.2, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-emu-pc-taskpatch44-update"></a>PC-TaskPatch44 · Update
 
 PC-TaskPatch4.4/Update_PC-Task4.3, InstallerLG 4f89436. Both end alike with nothing installed.
