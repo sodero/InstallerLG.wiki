@@ -512,6 +512,10 @@ tview1.3.10pl/Install, InstallerLG 94b9733. The script copies into System:Locale
 
 tview1.3.10pl/Install, InstallerLG e9b6b94. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "TView.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/TView.catalog (2406 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-tcp-tview1-3-10pl-pretend"></a>TView1.3.10PL · Pretend
+
+tview1.3.10pl/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="dev-c-tabulator-explorative"></a>Tabulator · Explorative
 
 Tabulator/Install, InstallerLG 94b9733. The script copies into System:Locale/Catalogs/magyar, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "tabulator.catalog" in line 387.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/gtlayout.library (105964 bytes ----rwed); only in B System:Libs/screennotify.library (2608 bytes ----rwed); only in B System:Locale/Catalogs/magyar (dir ----rwed); only in B System:Locale/Catalogs/magyar/tabulator.catalog (3994 bytes ----rwed); only in B Work:Tabulator_Blank.cd (11124 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
