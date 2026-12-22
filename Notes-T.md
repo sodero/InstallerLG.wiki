@@ -1074,6 +1074,10 @@ trekkieinstall/InstallTrekkie, InstallerLG ce697ad. The only differences are ico
 
 TritonRexx/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="trueprint-v1-0-2-update"></a>Trueprint v1.0.2 · Update
+
+Install-TruePrint24, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="text-bfont-tupelo_fonts-novice"></a>Tupelo_Fonts · Novice
 
 DWFfont_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":Fonts" in line 6.".
