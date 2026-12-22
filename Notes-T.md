@@ -140,6 +140,10 @@ TGuestbook/Install, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 TGuestbook/Install, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "guestbook" in line 70.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore Dir/background.gif (9216 bytes ----rwed); only in B Work:Explore Dir/guestbook.html (1034 bytes ----rwed); only in B Work:Explore Dir/ruler.gif (748 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/guestbook (5389 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-tcp-tguestbook-update"></a>TGuestbook · Update
+
+TGuestbook/Install, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "guestbook" in line 70.". The rig cancelled the request for volume "Apache" in both runs.
+
 ### <a name="util-wb-the-novice"></a>THE · Novice
 
 T.H.E%2e/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
