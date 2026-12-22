@@ -946,6 +946,10 @@ HDInstall_RACER_V1.1, InstallerLG ce697ad. Both end alike with nothing installed
 
 HDInstall_RACER_V1.1, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "RacerLores" in line 11.". The rig cancelled the request for volume "DHR" in both runs.
 
+### <a name="game-race-racer_up-update"></a>racer_up · Update
+
+HDInstall_RACER_V1.1, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "RacerLores" in line 11.". The rig cancelled the request for volume "DHR" in both runs.
+
 ### <a name="misc-math-rachmist-expert"></a>rachmist · Expert
 
 Rachmistrz_Demo/Instalacja, InstallerLG ce697ad. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:Rachmistrz_Demo.info (content 2811 -> 2323 bytes); only in B Work:Rachmistrz_Demo/Gauss.info (2428 bytes ----rwed); only in B Work:Rachmistrz_Demo/Obrazki.info (2433 bytes ----rwed); only in B Work:Rachmistrz_Demo/orderform (953 bytes ----rwed); only in B Work:Rachmistrz_Demo/Rachmistrz.readme (939 bytes ----rwed); only in B Work:Rachmistrz_Demo/RachmistrzV2.0_Demo.info (5591 bytes ----rwed); only in B Work:Rachmistrz_Demo/Regresja.info (2433 bytes ----rwed); only in B Work:Rachmistrz_Demo/ScreenShots.info (2207 bytes ----rwed); only in B Work:Rachmistrz_Demo/Skrypty.info (2271 bytes ----rwed); only in B Work:Rachmistrz_Demo/Wzory.info (2247 bytes ----rwed). Commodore's log ends with "COPYFILES: No help text specified in line 120.". Cause: line 120 is a (copyfiles) with (prompt) and (confirm) but no (help); at Expert Commodore's Installer 44.10 stops there with "COPYFILES: No help text specified". InstallerLG asks and goes on: Rachmistrz.readme, orderform and the icons are only in B (Work:Rachmistrz_Demo.info is the package's icon in B, the default one in A). Counted as PASS (the user's decision on issue #170, 2026-12-20, as #128).
