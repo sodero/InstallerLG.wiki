@@ -4044,6 +4044,10 @@ MCHECK/Install, InstallerLG 4655a72. The script copies into Work:Explore New, a 
 
 MCHECK/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-amiex-multi-check-pretend"></a>mULTI-cHECK · Pretend
+
+MCHECK/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="driver-input-mackbd-novice"></a>mackbd · Novice
 
 MacKbd/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the keymaps, the script runs SYS:Prefs/Input so that the user can pick the Mac keymap and save, and Input Preferences waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
