@@ -1294,6 +1294,10 @@ INSTALL-MaxonTWIST-HD, InstallerLG ce697ad. The only differences are icons for a
 
 INSTALL-MaxonTWIST-HD, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="twist2-v2-08-update"></a>Twist2 v2.08 · Update
+
+INSTALL-MaxonTWIST-HD, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="twist2-v2-11-novice"></a>Twist2 v2.11 · Novice
 
 Install-Twist, InstallerLG c1dbe55. Commodore's Installer 44.10 stops at line 20, "SET: Can't change a reserved name": a (set) of MEDIA, the name of a procedure of the script; it runs the script's onerror and changes nothing. InstallerLG goes on; at Novice the serial number question gives an empty answer, which the script's check rejects, so it asks again until the run timed out. Counted as PASS (the user's decision, 2026-12-16).
