@@ -1684,6 +1684,10 @@ Scalos_Rename/Install, InstallerLG 94b9733. Both end alike with nothing installe
 
 Scalos_Rename/Install, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Rename.module" in line 54.". The rig cancelled the request for volume "Scalos" in both runs.
 
+### <a name="util-wb-scalos_rename-pretend"></a>Scalos_Rename · Pretend
+
+Scalos_Rename/Install, InstallerLG 884c3e9. Both end alike with nothing installed. The rig cancelled the request for volume "Scalos" in Commodore's run.
+
 ### <a name="gfx-misc-scancenter-expert"></a>ScanCenter · Expert
 
 Install_DEUTSCH, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
