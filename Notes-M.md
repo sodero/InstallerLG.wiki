@@ -1152,6 +1152,10 @@ MUI-Vim/Install, InstallerLG de3896e. Both finish (rc 0) but leave different res
 
 MUI-Vim/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-edit-mui-vim-i386-aros-pretend"></a>MUI-Vim-i386-aros · Pretend
+
+MUI-Vim/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-edit-mui-vim-m68k-amigaos-novice"></a>MUI-Vim-m68k-amigaos · Novice
 
 MUI-Vim/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
