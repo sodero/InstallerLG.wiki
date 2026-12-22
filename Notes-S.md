@@ -40,6 +40,10 @@ Install-SASC, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Install_SASC_6.50, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="sas-c-compiler-v6-50-1993-10-31-sas-institute-pretend"></a>SAS C Compiler v6.50 (1993-10-31)(SAS Institute) · Pretend
+
+Install_SASC_6.50, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="driver-other-scandalitacat-update"></a>SCANdalItaCat · Update
 
 SCANdalItaCat/Install_SCANdalItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
