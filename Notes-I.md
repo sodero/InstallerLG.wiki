@@ -1742,6 +1742,10 @@ Istar/Install_Istar, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Ital25a/Arexx/Alessandro_Ponzio/Install-Guide2Ital, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":libs/" in line 155.".
 
+### <a name="util-misc-ital25a-pretend"></a>Ital25a · Pretend
+
+Ital25a/Arexx/Alessandro_Ponzio/Install-Guide2Ital, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":libs/" in line 155.".
+
 ### <a name="text-misc-ital299-update"></a>Ital299 · Update
 
 Ital2.99/Varie/Arexx/Alessandro_Ponzio/Install-Guide2Ital, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer ":libs/" in line 155.".
