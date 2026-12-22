@@ -80,6 +80,10 @@ KRSNAke/Install KRSNAke, InstallerLG d108431. Both end alike and leave the same 
 
 KRSNAke/Install KRSNAke, InstallerLG 1cb8f13. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Languages/kewl.language" in line 130.". The rig cancelled the request for volume "DOpus5" in Commodore's run.
 
+### <a name="game-wb-krsnake-update"></a>KRSNAke · Update
+
+KRSNAke/Install KRSNAke, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "DOpus5" in Commodore's run.
+
 ### <a name="game-shoot-kens-labyrinth-novice"></a>Kens-Labyrinth · Novice
 
 Kens-Labyrinth/Install, InstallerLG 570290d. Both end alike and leave the same results.
