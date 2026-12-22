@@ -4996,6 +4996,10 @@ select_gc/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 SeriousSam-Installer/SeriousSam_Installer, InstallerLG d20775f. Judged on InstallerLG's run alone, as the rig's snapshot of Commodore's run failed and cut the compare short. At Novice the script's (askdir) for the drawer holding the game's PC data takes its default, the default destination drawer, so the script copies that whole drawer, including the game drawer it has just begun there, into a drawer inside that game drawer. Commodore's Installer copies the new drawer into its own copy deeper and deeper (more than 280 levels) until it fails with a Software Failure requester and the run times out. InstallerLG copies the source drawer as it was when the copy began (one copy of the partly made game drawer, no deeper), then goes on: the unpack and music conversion steps find nothing to work on in that source, it copies the remaining game files, settings, licences, readme and fonts, sets the protection bits (the one protection difference in the compare), opens the readme in the system's text viewer and ends with its final page. That is what the script asks for with this default. PASS under the rule for a Commodore hang where InstallerLG's result is plausible (the user, 2026-12-10).
 
+### <a name="serioussam-pretend"></a>serioussam · Pretend
+
+SeriousSam-Installer/SeriousSam_Installer, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-shell-setcmd-novice"></a>setcmd · Novice
 
 setcmd/Install_SetCmd, InstallerLG 75ed5d2. Both end alike with nothing installed.
