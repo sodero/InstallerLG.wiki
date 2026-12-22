@@ -1608,6 +1608,10 @@ Scalos-OPM/Install_OS3.5, InstallerLG 94b9733. Both end alike with nothing insta
 
 Scalos-OPM/Install_OS3.5, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpendrawerMUI" in line 59.". The rig cancelled the request for volume "Scalos" in both runs.
 
+### <a name="util-wb-scalos-opm-pretend"></a>Scalos-OPM · Pretend
+
+Scalos-OPM/Install_OS3.5, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="util-wb-scalos-update"></a>Scalos · Update
 
 Scalos/Install.Scalos, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Expansion/Scalos/.info (2811 bytes ----rwed); changed System:Libs/newicon.library (content 4756 -> 3588 bytes). Causes: line 410's (copylib) of the package's Libs/newicon.library ("newicon high-end 40.1", 4,756 bytes): 44.10's (copylib) puts it over the rig's own newicon.library 45.0 (3,588 bytes; its version only in the RomTag's ID string), InstallerLG reads 45.0 and keeps the rig's file, which is what (copylib) is for; PASS under the rule for that version bug of Commodore's Installer 44.10 (the user, 2026-12-14, as NewIcons46). And Commodore's Installer names an icon for a destination written with a trailing slash a file named .info (System:Expansion/Scalos/.info), InstallerLG does not; PASS under the rule that a .info is never a valid icon (the user, 2026-12-14).
