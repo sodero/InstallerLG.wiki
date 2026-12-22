@@ -2190,6 +2190,10 @@ termcomp/Install-TermComp, InstallerLG a4205c5. Both end alike with nothing inst
 
 TestDMS/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-arc-testdms-i386-aros-pretend"></a>testdms.i386-aros · Pretend
+
+TestDMS/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="texlive2025-novice"></a>texlive2025 · Novice
 
 TeX/Install-Packages, InstallerLG 43e727d. Both end alike with nothing installed.
