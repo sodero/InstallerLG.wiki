@@ -844,6 +844,10 @@ InstalacjaHD, InstallerLG 94b9733. Both end alike with nothing installed.
 
 InstalacjaHD, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="telegazeta-v2-04-test-pretend"></a>TeleGazeta v2.04 test · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="termite-novice"></a>Termite · Novice
 
 Install-Termite, InstallerLG d20775f. Both Installers stop at the same point and leave the disk as it was: the script's first step runs the program's registration tool, which waits for its user in both runs (InstallerLG's welcome page stays drawn behind it and does not answer Proceed). PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
