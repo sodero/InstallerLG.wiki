@@ -4206,6 +4206,10 @@ PLone/Install, InstallerLG 0092bb1. Both finish (rc 0) but leave different resul
 
 Install_HD, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gfx-misc-pm5_demo-pretend"></a>pm5_demo · Pretend
+
+Install_HD, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:PicManager/.tempinstall/libs/svobjects" in line 233.".
+
 ### <a name="mus-play-pmd_tnplug-novice"></a>pmd_tnplug · Novice
 
 TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins and Plugins/data in the package's drawer and copy the plugin there; same results (the rig compares the package drawer too).
