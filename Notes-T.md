@@ -432,6 +432,10 @@ Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 TSO/Install-TSO, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="disk-optim-tso-ii-v2-2-pretend"></a>TSO-II-V2.2 · Pretend
+
+TSO/Install-TSO, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-libs-ttengineitacat-update"></a>TTEngineItaCat · Update
 
 TTEngineItaCat/Install_TTEngineItaCat, InstallerLG a4205c5. Both end alike with nothing installed.
