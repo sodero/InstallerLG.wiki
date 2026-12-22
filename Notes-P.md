@@ -128,6 +128,10 @@ PC-TaskPatch4.1/Update_PC-Task4.0, InstallerLG 4f89436. Both end alike with noth
 
 PC-TaskPatch4.2/Update_PC-Task4.1, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-emu-pc-taskpatch43-update"></a>PC-TaskPatch43 · Update
+
+PC-TaskPatch4.3/Update_PC-Task4.2, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-misc-pc2am308-novice"></a>PC2Am308 · Novice
 
 PC2Am/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
