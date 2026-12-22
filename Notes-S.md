@@ -4684,6 +4684,10 @@ SysSpeedItaCat/Install_SysSpeedItaCat, InstallerLG a4205c5. Both end alike with 
 
 SysSpeed_FR/Install_Catalog, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-moni-sysspeed_fr-pretend"></a>SysSpeed_FR · Pretend
+
+SysSpeed_FR/Install_Catalog, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-moni-sysstat-sbar-update"></a>SysStat-sbar · Update
 
 SysStat-sbar/Install-SysStat, InstallerLG 63f3e10. Both end alike with nothing installed.
