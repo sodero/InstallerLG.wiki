@@ -756,6 +756,10 @@ LumiTorrent/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 LumiWeather/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-misc-lumiweather-update"></a>LumiWeather · Update
+
+LumiWeather/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dtype-lumiwebp-update"></a>LumiWebP · Update
 
 LumiWebP/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
