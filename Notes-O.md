@@ -36,6 +36,10 @@ ONline_Check413/Install, InstallerLG 4f89436. Both end alike with nothing instal
 
 olga/Install-Olga, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-misc-olga_v1-23-pretend"></a>OLGA_v1-23 · Pretend
+
+olga/Install-Olga, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-emu-os4emu-novice"></a>OS4Emu · Novice
 
 OS4Emu/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:S/user-startup (content 1326 -> 1326 bytes). Cause: only the case of the name of the block the script adds to S:User-Startup differs: Commodore's Installer 43.3 writes ;BEGIN OS4EMU, InstallerLG ;BEGIN OS4Emu. The script's (startup) has no name; InstallerLG takes the application name, and 43.3 takes a value one of the statement's options leaves behind (here the (help) text; with other options it stops with an error instead). Commodore finds such a block again without regard to case. Counted as PASS (the user's decision, 2026-12-12).
