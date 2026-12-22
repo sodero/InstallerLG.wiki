@@ -324,6 +324,10 @@ NewTool/Install NewTool, InstallerLG 43e727d. Both end alike and leave the same 
 
 NewTool/Install NewTool, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff985-newtool-pretend"></a>NewTool-ff985 · Pretend
+
+NewTool/Install NewTool, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-newtool26-update"></a>NewTool26 · Update
 
 NewTool/Install NewTool, InstallerLG 4f89436. Both end alike with nothing installed.
