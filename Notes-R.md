@@ -1234,6 +1234,10 @@ rndpic/Module-Install, InstallerLG c065813. Both end alike with nothing installe
 
 RoadShowItaCat/Install_RoadShowItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-tcp-roadshowitacat-pretend"></a>RoadShowItaCat · Pretend
+
+RoadShowItaCat/Install_RoadShowItaCat, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-roadshow_fr-update"></a>Roadshow_FR · Update
 
 Roadshow_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
