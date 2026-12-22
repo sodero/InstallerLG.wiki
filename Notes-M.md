@@ -452,6 +452,10 @@ MCC_TextEditor/Install-MCC, InstallerLG 4f89436. Both end alike with nothing ins
 
 MCC_Textinput/Install_Textinput, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_textinput-pretend"></a>MCC_TextInput · Pretend
+
+MCC_Textinput/Install_Textinput, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_thebar-26-22-novice"></a>MCC_TheBar-26.22 · Novice
 
 MCC_TheBar/Install-MCC, InstallerLG 0092bb1. Both end alike with nothing installed.
