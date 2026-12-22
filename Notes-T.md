@@ -820,6 +820,10 @@ InstalacjaHD, InstallerLG 94b9733. Both end alike with nothing installed.
 
 InstalacjaHD, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="telegazeta-v1-59-beta-pretend"></a>TeleGazeta v1.59 beta · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="telegazeta-v2-04-test-novice"></a>TeleGazeta v2.04 test · Novice
 
 InstalacjaHD, InstallerLG 75ed5d2. Both end alike with nothing installed.
