@@ -106,6 +106,10 @@ REDD_Txt/Install, InstallerLG 75ed5d2. The script copies into Work:StarBase, a d
 
 REDD_Txt/Install, InstallerLG 4f89436. The script copies into Work:StarBase, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "REDD.Text" in line 26.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:StarBase (dir ----rwed); only in B Work:StarBase/Data (dir ----rwed); only in B Work:StarBase/Data/REDD.Text (56840 bytes ----rwed); only in B Work:StarBase/Run_REDD (32 bytes ----rwed); only in B Work:StarBase/Run_REDD.info (1554 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="biz-dbase-redd_txt-pretend"></a>REDD_Txt · Pretend
+
+REDD_Txt/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-ifx-redfix-novice"></a>REDFiX · Novice
 
 REDFiX/Install_REDFiX, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
