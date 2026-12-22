@@ -2014,6 +2014,10 @@ TRX2X/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 2.5bUpdate/Install-TypeSmith2.5b, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-font-ts25b-update"></a>ts25b · Update
+
+2.5bUpdate/Install-TypeSmith2.5b, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-libs-ttflib-explorative"></a>ttflib · Explorative
 
 ttflib/Install-ttflib, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "ttfmanager" in line 47.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/bitline (10244 bytes ----rwed); only in B Work:Explore New/Sub/ftview (75208 bytes ----rwed); only in B Work:Explore New/Sub/ttfcp (10564 bytes ----rwed); only in B Work:Explore New/Sub/ttfinstall (70244 bytes ----rwed); only in B Work:Explore New/Sub/ttflib.guide (46383 bytes ----rwed); only in B Work:Explore New/Sub/ttflib.guide.info (503 bytes ----rwed); only in B Work:Explore New/Sub/ttflist (69536 bytes ----rwed); and 2 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
