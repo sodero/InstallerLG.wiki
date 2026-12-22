@@ -2248,6 +2248,10 @@ install/Deutsch.ins, InstallerLG 94b9733. Both end alike with nothing installed.
 
 install/Deutsch.ins, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/files/ShortQt" in line 55.".
 
+### <a name="util-arc-shortqtg-pretend"></a>ShortQtG · Pretend
+
+install/Deutsch.ins, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/files/ShortQt" in line 55.".
+
 ### <a name="util-arc-shortqtv14-update"></a>ShortQtv14 · Update
 
 shortqt_v1.4/install/English.ins, InstallerLG c065813. Both end alike with nothing installed.
