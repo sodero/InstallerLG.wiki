@@ -174,6 +174,10 @@ FMS-Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodo
 
 RO/Install/RO-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dir-ro_v127-pretend"></a>RO_V127 · Pretend
+
+RO/Install/RO-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dir-ro_v125-update"></a>RO_v125 · Update
 
 RO/Install/RO-Install, InstallerLG 4f89436. Both end alike with nothing installed.
