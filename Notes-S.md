@@ -5300,6 +5300,10 @@ SWOSTED_3.2/Install_3.2, InstallerLG d20775f. The only differences are icons for
 
 SWOSTED_3.2/Install_3.2, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="game-edit-swted32eval-update"></a>swted32eval · Update
+
+SWOSTED_3.2/Install_3.2, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="comm-mail-sylpheed-novice"></a>sylpheed · Novice
 
 Sylpheed-3.7.0/Install, InstallerLG 5f12afb. Both end alike with nothing installed.
