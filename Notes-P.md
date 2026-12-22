@@ -316,6 +316,10 @@ Install PEGGER, InstallerLG 91b22c0. The differences are the ones of the Average
 
 Install PEGGER, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="pegger-v2-06-pretend"></a>PEGGER v2.06 · Pretend
+
+Install PEGGER, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-thor-peinstaller-novice"></a>PEInstaller · Novice
 
 ProcessEvents13.install, InstallerLG 7c4dce4. Both end alike with nothing installed.
