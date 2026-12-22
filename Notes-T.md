@@ -668,6 +668,10 @@ tango/Install_Tango, InstallerLG a4205c5. Both end alike with nothing installed.
 
 TankMouse/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="driver-input-tankmouse-pretend"></a>TankMouse · Pretend
+
+TankMouse/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="tapeworm-fs-v1-0-novice"></a>TapeWorm-FS v1.0 · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 27.".
