@@ -1004,6 +1004,10 @@ MUIbase/Install-MUIbase, InstallerLG ddd9643. Both end alike with nothing instal
 
 MUIbase/Install-MUIbase, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="muibase-4-0-update"></a>MUIbase-4.0 · Update
+
+MUIbase/Install-MUIbase, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mavi-preview-1-novice"></a>MaVi Preview 1 · Novice
 
 install, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 64.".
