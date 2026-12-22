@@ -2364,6 +2364,10 @@ ShowConfigEnh-Install/ShowConfigEnh-Install, InstallerLG 94b9733. Both end alike
 
 ShowConfigEnh-Install/ShowConfigEnh-Install, InstallerLG c065813. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-sys-showconfigenh-pretend"></a>ShowConfigEnh · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="text-tex-showdvi1-novice"></a>ShowDVI1 · Novice
 
 TT/ShowDVI1/ShowDVI1.install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
