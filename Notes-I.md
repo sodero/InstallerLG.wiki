@@ -1272,6 +1272,10 @@ Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="installerlg-ppc-morphos_0-1-0-alpha-36-pretend"></a>InstallerLG.ppc-morphos_0.1.0-alpha.36 · Pretend
+
+InstallerLG installer, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="installerlg-ppc-morphos_010_alpha20180928-pretend"></a>InstallerLG.ppc-morphos_010_alpha20180928 · Pretend
 
 InstallerLG installer, InstallerLG 63f3e10. Both end alike with nothing installed.
