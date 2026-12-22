@@ -4242,6 +4242,10 @@ Populous/Install, InstallerLG 94b9733. Both end alike with nothing installed. Th
 
 Populous/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Populous:" in line 275.". The rig cancelled the request for volume "populous" and volume "Populous" in Commodore's run; for volume "Populous" in InstallerLG's run.
 
+### <a name="game-patch-populoushd-pretend"></a>populoushd · Pretend
+
+Populous/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Populous:" in line 275.". The rig cancelled the request for volume "populous" and volume "Populous" in Commodore's run; for volume "Populous" in InstallerLG's run.
+
 ### <a name="comm-irc-popupmagic-novice"></a>popupmagic · Novice
 
 Install-Popupmagic, InstallerLG 43e727d. Commodore's Installer ran the script with line 4: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
