@@ -188,6 +188,10 @@ QuickDOS/Installation, InstallerLG 94b9733. The only differences are icons for a
 
 QuickDOS/Installation, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-libs-quickdos-pretend"></a>QuickDOS · Pretend
+
+QuickDOS/Installation, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-quickfile_3-27-novice"></a>QuickFile_3.27 · Novice
 
 QuickFile/Installation, InstallerLG 0092bb1. Both end alike with nothing installed.
