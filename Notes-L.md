@@ -468,6 +468,10 @@ InstallLightwave, InstallerLG 1cb8f13. Commodore's Installer ran the script with
 
 InstallLightwave, InstallerLG 4f89436. Commodore's Installer ran the script with line 14: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-misc-limitwhite-update"></a>LimitWhite · Update
+
+LimitWhite/Install_LimitWhite, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-misc-ling-novice"></a>Ling · Novice
 
 Ling/Install, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NList.mcc" in line 194.".
