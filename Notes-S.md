@@ -818,6 +818,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 90.".
 
+### <a name="stfax-professional-v3-1-pretend"></a>STFax Professional v3.1 · Pretend
+
+Install, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "STFaxInstall:STFax.020" in line 155.". The rig cancelled the request for volume "STFaxInstall" in both runs.
+
 ### <a name="comm-misc-stfax3032bupd-novice"></a>STFax3032bUpd · Novice
 
 Update STFax, InstallerLG 75ed5d2. Both end alike with nothing installed.
