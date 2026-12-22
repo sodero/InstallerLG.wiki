@@ -1546,6 +1546,10 @@ Install-Demo, InstallerLG ce697ad. Both end alike and leave the same results. Co
 
 Install-Demo, InstallerLG 91b22c0. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Poswiz:" in line 24.". The rig cancelled the request for volume "Poswiz" in both runs.
 
+### <a name="biz-misc-poswiz_demo-update"></a>Poswiz_Demo · Update
+
+Install-Demo, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Poswiz:" in line 24.". The rig cancelled the request for volume "Poswiz" in both runs.
+
 ### <a name="whdload-de-games-powder-novice"></a>Powder · Novice
 
 PowderInstall/Install, InstallerLG 3705439. Cannot be compared on the rig: a WHDLoad game installer. The script runs Which WHDLoad and aborts when WHDLoad is not found, which the rig has not got; with it, the game's disks would be asked for next, which the rig has not got either. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
