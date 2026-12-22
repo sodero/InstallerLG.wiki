@@ -1748,6 +1748,10 @@ INSTALL-MaxonC++, InstallerLG 4655a72. Commodore's Installer 44.10 stops with "S
 
 INSTALL-MaxonC++, InstallerLG 4f89436. Commodore's Installer 44.10 stops with "SET: Can't change type of an '@' symbol in line 160.": the script sets variables of its own named with @ (@alibsize, @anzeige, @arexxsize, @asminclsize, @asmsize and 26 more), which it counts as reserved names, and installs nothing. InstallerLG accepts the names and installs (only in B System:Libs/rct.library (88292 bytes ----rwed); only in B System:S/MaxonC++.config (859 bytes ----rwed); only in B System:S/rctfiler.conf (582 bytes ----rwed); changed System:S/user-startup (content 896 -> 982 bytes); only in B Work:MCPP/AREXX (dir ----rwed); only in B Work:MCPP/AREXX.info (2811 bytes ----rwed); only in B Work:MCPP/AREXX/CmdShell.ed (1781 bytes ----rwed); only in B Work:MCPP/AREXX/loadall.ed (497 bytes ----rwed); only in B Work:MCPP/AREXX/StripCom.ed (96 bytes ----rwed); only in B Work:MCPP/AREXX/tst.ed (194 bytes ----rwed); and 586 more). Counted as PASS: names starting with @ are allowed, InstallerLG is less strict here (the user's decision, 2026-12-13).
 
+### <a name="maxon-cinema-4d-professional-v2-1-1995-maxon-computer-update"></a>Maxon Cinema 4D Professional v2.1 (1995)(MAXON Computer) · Update
+
+Install-Cinema4D, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="maxon-cinema-4d-professional-v2-1-demo-1995-maxon-computer-novice"></a>Maxon Cinema 4D Professional v2.1 (demo) (1995)(MAXON Computer) · Novice
 
 Install-Cinema4D-Demo, InstallerLG 7373e1d. Commodore's Installer ran the script with line 97: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
