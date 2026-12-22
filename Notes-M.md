@@ -3368,6 +3368,10 @@ MonitorKiller/MonitorKiller-Install, InstallerLG 4f89436. Both end alike with no
 
 Install_Monsoon, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-mail-monsoon090-pretend"></a>Monsoon090 · Pretend
+
+Install_Monsoon, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="montage-24-aga-novice"></a>Montage 24 AGA · Novice
 
 Install-Montage24, InstallerLG e467770. Commodore's Installer ran the script with line 7: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
