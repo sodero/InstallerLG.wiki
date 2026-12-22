@@ -196,6 +196,10 @@ NetGate/Install/Workbench2.1+/Install.installer, InstallerLG 4f89436. Both end a
 
 NetInfoItaCat/Install_NetInfoItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-tcp-netinfoitacat-pretend"></a>NetInfoItaCat · Pretend
+
+NetInfoItaCat/Install_NetInfoItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mail-netmail-13-update"></a>NetMail-13 · Update
 
 NetMail/Install, InstallerLG 4f89436. Both end alike with nothing installed.
