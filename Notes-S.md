@@ -1358,6 +1358,10 @@ Install_DEUTSCH, InstallerLG c065813. Both end alike with nothing installed.
 
 ScanQuix5ItaCat/Install_ScanQuix5ItaCat, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="driver-other-scantek4_6-update"></a>ScanTek4_6 · Update
+
+ScanTek/ScanTek-Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="driver-other-scantrax-novice"></a>ScanTrax · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed pkg:ScanTrax/ScanTrax/ScanTrax.info (content 3164 -> 3164 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
