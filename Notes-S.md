@@ -112,6 +112,10 @@ Install.scsi, InstallerLG 4f89436. Both end alike with nothing installed.
 
 SCSIBenchItaCat/Install_SCSIBenchItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-moni-scsibenchitacat-pretend"></a>SCSIBenchItaCat · Pretend
+
+SCSIBenchItaCat/Install_SCSIBenchItaCat, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-moni-scsibench-update"></a>SCSIBench · Update
 
 SCSIBench/SCSIBench-Install, InstallerLG 4f89436. Both end alike with nothing installed.
