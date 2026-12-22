@@ -1706,6 +1706,10 @@ Install_RTGMaster, InstallerLG 94b9733. The only differences are icons for a (co
 
 Install_RTGMaster, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="driver-video-rtgmv13-pretend"></a>rtgmv13 · Pretend
+
+Install_RTGMaster, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="dev-lang-ruby-os4-update"></a>ruby-os4 · Update
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
