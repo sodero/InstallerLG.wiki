@@ -2916,6 +2916,10 @@ SlowBoot/Make_BootDisk, InstallerLG d20775f. Both Installers stop at the same po
 
 SmartInfoItaCat/Install_SmartInfoItaCat, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="disk-misc-smartinfoitacat-pretend"></a>SmartInfoItaCat · Pretend
+
+SmartInfoItaCat/Install_SmartInfoItaCat, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="disk-misc-smartinfo-novice"></a>SmartInfo · Novice
 
 SmartInfo/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SmartInfo" in line 34.".
