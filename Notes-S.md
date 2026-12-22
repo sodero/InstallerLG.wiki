@@ -5268,6 +5268,10 @@ SimpleFind3/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 simplehtml_dtc/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="simplehtml_dtc-pretend"></a>simplehtml_dtc · Pretend
+
+simplehtml_dtc/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="simplesmbfsgui-update"></a>simplesmbfsgui · Update
 
 SimpleSMBFSGUI/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
