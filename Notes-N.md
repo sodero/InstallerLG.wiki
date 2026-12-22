@@ -284,6 +284,10 @@ NetworkPC/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 NetworkSnooperItaCat/Install_NetworkSnoopItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-tcp-networksnooperitacat-pretend"></a>NetworkSnooperItaCat · Pretend
+
+NetworkSnooperItaCat/Install_NetworkSnoopItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cdity-newchange13-update"></a>NewChange13 · Update
 
 NewChange/Install, InstallerLG 4f89436. Both end alike with nothing installed.
