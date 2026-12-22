@@ -300,6 +300,10 @@ opusftp/Install_OpusFTP, InstallerLG 4f89436. Both end alike with nothing instal
 
 opusftp/Install_OpusFTP, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-opusmpega-novice"></a>OpusMPEGA · Novice
+
+Both time out at the same point: the script shows the Opus MPEGA picture screen, which waits, and the disks are the same. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="util-dopus-opusmpega_star-novice"></a>OpusMPEGA_Star · Novice
 
 opusmpega.startrek/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.StarTrek" in line 105.".
