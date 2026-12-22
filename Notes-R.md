@@ -1146,6 +1146,10 @@ RetroArchCores_Installer_4x/RetroArch_Installer, InstallerLG 4f89436. Both end a
 
 RetroArchCores_Installer_4x_Sam/RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-rexx-rexcat-update"></a>rexcat · Update
+
+RexCat/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-rexxcd-novice"></a>rexxcd · Novice
 
 ProRexxCD/Install_RexxCD, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Catalogs" in line 78.".
