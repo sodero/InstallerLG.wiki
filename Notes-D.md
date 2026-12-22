@@ -3946,6 +3946,10 @@ dcn!nuke/Install, InstallerLG 94b9733. Both end alike with nothing installed. Co
 
 Both stop at the same point with the same files (apart from the case of some icon names, which the rig does not count: Dev.Guide.info and Dev.GUIDE.info). During the copy a program the script runs asks "Enter your alias/handle" in a string requester, which the rig does not answer, in both Installers alike, until the run times out (100 s).
 
+### <a name="comm-bbs-dcsxm100-average"></a>dcsxm100 · Average
+
+SX/SX_Install, InstallerLG a4205c5. Both stop at the same point: while copying /c/move a program the script runs asks "Enter your alias/handle" in a string requester, which the rig does not answer, in both Installers alike, until the time limit. The files left differ only in icons: Commodore's Installer writes a file named .info for two (copyfiles) destinations (System:Devs/.info, System:Libs/.info), and two icon names differ in case only (Dev.Guide.info / Dev.GUIDE.info, SX.Guide.info / sx.guide.info). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13); a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-bbs-dcsxm100-expert"></a>dcsxm100 · Expert
 
 SX/SX_Install, InstallerLG a4205c5. Both stop at the same point: during the copy a program the script runs asks "Enter your alias/handle" in a string requester, which the rig does not answer, in both Installers alike, until the time limit. The files left differ only in icons: Commodore's Installer writes a file named .info for two (copyfiles) destinations (System:Devs/.info, System:Libs/.info), and two icon names differ in case only (Dev.Guide.info / Dev.GUIDE.info, SX.Guide.info / sx.guide.info). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13); a .info is never a valid icon (the user's decision, 2026-12-14).
