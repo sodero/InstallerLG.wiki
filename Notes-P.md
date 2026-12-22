@@ -688,6 +688,10 @@ PPaint7_Update/Install, InstallerLG 4f89436. Both end alike with nothing install
 
 PPitch/install_PPitch, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-sci-psb_111-update"></a>PSB_111 · Update
+
+psb/PSB_Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cdity-pscalc-explorative"></a>PSCalc · Explorative
 
 PSCalc/Install/PSCalc-Install, InstallerLG 91b22c0. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PSCalc.key_file" in line 252.". The rig cancelled the request for volume "keyfiles" in both runs.
