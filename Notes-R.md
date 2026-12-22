@@ -1534,6 +1534,10 @@ raystorm_2.22/Patch, InstallerLG c065813. Both end alike with nothing installed.
 
 Install_RayStorm, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-3d-raystorm_ppc-pretend"></a>raystorm_ppc · Pretend
+
+Install_RayStorm, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-rc-ftpd-update"></a>rc-ftpd · Update
 
 RCFTPd/Install, InstallerLG 4f89436. Both end alike with nothing installed.
