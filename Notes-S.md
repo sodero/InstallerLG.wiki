@@ -3004,6 +3004,10 @@ smarty2.2/install/English.install, InstallerLG 94b9733. Both finish (rc 0) but l
 
 smarty2.2/install/English.install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-dir-smarty22-pretend"></a>Smarty22 · Pretend
+
+smarty2.2/install/English.install, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="text-bfont-smilefonts-update"></a>SmileFonts · Update
 
 SmileFonts/Install, InstallerLG c065813. Both end alike with nothing installed.
