@@ -536,6 +536,10 @@ Install, InstallerLG 1cb8f13. The script copies into Work:Explore New, a drawer 
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-play-klystrack_tnplug-pretend"></a>klystrack_tnplug · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-ums-kms20-novice"></a>kms20 · Novice
 
 KMS/KMS-Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:KMS/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A System:KMS/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
