@@ -352,6 +352,10 @@ Ordering/Install_Ordering, InstallerLG d20775f. The only differences are icons f
 
 Ordering/Install_Ordering, InstallerLG ceb2c29. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-dir-ordering_v1-18-update"></a>Ordering_v1.18 · Update
+
+Ordering/Install_Ordering, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-edit-origami_1_6_92-average"></a>Origami_1_6_92 · Average
 
 Origami/install_origami, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/dirfold (22024 bytes ----rwed); only in B System:C/GetKeyCode (10620 bytes ----rwed); only in B System:C/keybind (104888 bytes ----rwed); only in B System:C/origami (134644 bytes ----rwed); only in B System:C/origami.info (1562 bytes ----rwed); only in B System:C/orisort (6508 bytes ----rwed); only in B System:C/viewrc (43452 bytes ----rwed); only in B System:S/.modeorirc (173576 bytes ----rwed); only in B System:S/.origamimsg (11726 bytes ----rwed); only in B System:S/.origamirc (96673 bytes ----rwed); and 3 more. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 72.". Cause: line 72 has (confirm average) in the (copyfiles) of bin to C:, where average is a variable the script never sets; Commodore's Installer 44.10 stops there, InstallerLG takes it as empty and installs. Counted as PASS: the unset-variable rule (2026-12-08/12/13) (issue #111).
