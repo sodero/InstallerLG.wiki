@@ -734,6 +734,10 @@ SQLMan/Install_SQLMan, InstallerLG c065813. Both end alike with nothing installe
 
 SSClock/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-boot-ssclock-pretend"></a>SSClock · Pretend
+
+SSClock/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-ssprodisk1a-novice"></a>SSProDisk1a · Novice
 
 Install-SSPro, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the master program disk "SSPro_Install", which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
