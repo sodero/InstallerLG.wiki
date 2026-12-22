@@ -1552,6 +1552,10 @@ Install-MasterISO, InstallerLG ddd9643. The only differences are icons for a (co
 
 Install-MasterISO, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="masteriso-v1-26-update"></a>MasterISO v1.26 · Update
+
+Install-MasterISO, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="masteriso-v1-29-novice"></a>MasterISO v1.29 · Novice
 
 Install-MasterISO, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (only the fonts the script unpacks first): the script starts a picture viewer on the package's logo in the background and unpacks its fonts; after that neither Installer draws another page, and both stay behind the viewer's window with their first copy page until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
