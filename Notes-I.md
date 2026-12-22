@@ -1696,7 +1696,7 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-arc-icearc150-novice"></a>icearc150 · Novice
 
-IceArc/IceArc_Install, InstallerLG 2e47acd. Both copy IceArc into C: (29480 bytes) and then stop (rc 0) at line 42, the copy of IceArc.guide to the askdir default AmigaGuide:, an assign the rig does not have (the rig cancels the volume requester), leaving the same files.
+IceArc/IceArc_Install, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "IceArc.guide" in line 42.". The rig cancelled the request for volume "AmigaGuide" in both runs.
 
 ### <a name="util-arc-icearc150-average"></a>icearc150 · Average
 
