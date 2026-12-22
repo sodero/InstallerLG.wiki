@@ -4942,6 +4942,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 mris 1.1/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-misc-mris1_1-pretend"></a>mris1_1 · Pretend
+
+mris 1.1/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "DEFAULT: String argument expected in line 284.".
+
 ### <a name="comm-mail-ms-qwik_46-update"></a>ms-qwik_46 · Update
 
 Install_MS-QWiK, InstallerLG 4f89436. Both end alike with nothing installed.
