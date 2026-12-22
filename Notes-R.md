@@ -790,6 +790,10 @@ RexxNet/Install-RexxNet, InstallerLG 4f89436. Commodore's Installer ran the scri
 
 RexxReqTools/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-rexx-rexxtricksitacat-update"></a>RexxTricksItaCat · Update
+
+RexxTricksItaCat/Install_RexxTricksItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dopus-rndpic1-3-novice"></a>RndPic1.3 · Novice
 
 rndpic/Module-Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DOpus5:Help/" in line 70.".
