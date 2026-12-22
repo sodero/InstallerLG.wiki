@@ -3512,6 +3512,10 @@ StarBase_CLI/Install, InstallerLG a4205c5. Both end alike with nothing installed
 
 StarBase_SCR/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="biz-dbase-starbase_scr-pretend"></a>StarBase_SCR · Pretend
+
+StarBase_SCR/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="ultragelb-com-releases-starfield-novice"></a>Starfield Blanker · Novice
 
 Starfield/Install, InstallerLG dfc324e. The script copies into System:Classes/Blankers, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Starfield.btd" in line 14.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Classes/Blankers (dir ----rwed); only in B System:Classes/Blankers/Starfield.btd (35716 bytes ----rwed); only in B System:Locale/Catalogs/deutsch (dir ----rwed); only in B System:Locale/Catalogs/deutsch/Starfield_btd.catalog (710 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
