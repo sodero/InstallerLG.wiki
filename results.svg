@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
-<title id="t">Test results, 2026-12-22 16:22</title>
-<desc id="d">Novice: 4,823 PASS, 0 FAIL, 17 N/A, 266 Unknown. Average: 4,561 PASS, 0 FAIL, 15 N/A, 530 Unknown. Expert: 4,432 PASS, 0 FAIL, 15 N/A, 659 Unknown. Explorative: 4,444 PASS, 0 FAIL, 0 N/A, 662 Unknown. Update: 3,595 PASS, 0 FAIL, 0 N/A, 1,511 Unknown. Pretend: 3,414 PASS, 0 FAIL, 93 N/A, 1,599 Unknown. 163 tests/h (down from 214), success rate 100% (unchanged), 1 hour to 2026-12-22 16:20.</desc>
+<title id="t">Test results, 2026-12-22 16:23</title>
+<desc id="d">Novice: 4,823 PASS, 0 FAIL, 17 N/A, 266 Unknown. Average: 4,561 PASS, 0 FAIL, 15 N/A, 530 Unknown. Expert: 4,432 PASS, 0 FAIL, 15 N/A, 659 Unknown. Explorative: 4,444 PASS, 0 FAIL, 0 N/A, 662 Unknown. Update: 3,595 PASS, 0 FAIL, 0 N/A, 1,511 Unknown. Pretend: 3,414 PASS, 0 FAIL, 94 N/A, 1,598 Unknown. 163 tests/h (down from 214), success rate 100% (unchanged), 1 hour to 2026-12-22 16:20.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -21,7 +21,7 @@
 </style>
 <rect x="0.5" y="0.5" width="779" height="387" rx="8" class="card"/>
 <text x="20" y="36" font-size="16" font-weight="600" class="ink">Test results</text>
-<text x="20" y="56" font-size="12" class="ink2">2026-12-22 16:22</text>
+<text x="20" y="56" font-size="12" class="ink2">2026-12-22 16:23</text>
 <line x1="20" y1="74.5" x2="760" y2="74.5" class="rule"/>
 <rect x="750.5" y="29.5" width="9.0" height="2" rx="1" class="NA"/>
 <text x="745" y="36" font-size="16" font-weight="600" text-anchor="end" class="num ink">100%</text>
@@ -88,11 +88,11 @@
 <text x="20" y="358.5" font-size="13" class="ink">Pretend</text>
 <rect x="116.0" y="340" width="214.6" height="28" rx="4.0" class="PASS"/>
 <text x="124.0" y="358.5" font-size="12" font-weight="600" class="num on-PASS">67%</text>
-<rect x="332.6" y="340" width="5.8" height="28" rx="2.9" class="NA"/>
+<rect x="332.6" y="340" width="5.9" height="28" rx="3.0" class="NA"/>
 <rect x="340.5" y="340" width="100.5" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="348.5" y="358.5" font-size="12" font-weight="600" class="num on-UNKNOWN">31%</text>
 <text x="520" y="358.5" font-size="13" text-anchor="end" class="num ink">3,414</text>
 <text x="593" y="358.5" font-size="13" text-anchor="end" class="num ink2">0</text>
-<text x="663" y="358.5" font-size="13" text-anchor="end" class="num ink">93</text>
-<text x="760" y="358.5" font-size="13" text-anchor="end" class="num ink">1,599</text>
+<text x="663" y="358.5" font-size="13" text-anchor="end" class="num ink">94</text>
+<text x="760" y="358.5" font-size="13" text-anchor="end" class="num ink">1,598</text>
 </svg>
