@@ -916,6 +916,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Textra116/Textra Installer, InstallerLG a4205c5. Both end alike with nothing installed. Not counted, known differences (the user, 2026-12-08): System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
 
+### <a name="text-edit-textra16-pretend"></a>Textra16 · Pretend
+
+Textra116/Textra Installer, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-texturestudio-update"></a>TextureStudio · Update
 
 Install, InstallerLG a4205c5. Both end alike with nothing installed.
