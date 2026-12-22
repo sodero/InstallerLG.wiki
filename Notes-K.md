@@ -436,6 +436,10 @@ Install.KENO, InstallerLG 1cb8f13. Both end alike and leave the same results. Th
 
 Install.KENO, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "KENO-DEMO-FRANCAIS" in both runs.
 
+### <a name="util-boot-kesc-pretend"></a>kesc · Pretend
+
+kesc1_273/install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-kl3up-novice"></a>kl3up · Novice
 
 klondike_update/Klondike_Update_Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 18.".
