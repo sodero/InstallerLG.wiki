@@ -216,6 +216,10 @@ MCC_BWin/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 MCC_BetterBalance/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_betterbala-pretend"></a>MCC_BetterBala · Pretend
+
+MCC_BetterBalance/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_betterstring-11-36-update"></a>MCC_BetterString-11.36 · Update
 
 MCC_BetterString/Install-MCC, InstallerLG 4f89436. Both end alike with nothing installed.
