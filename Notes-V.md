@@ -244,6 +244,10 @@ VersCheckGUI/Install, InstallerLG 94b9733. Both finish (rc 0) but leave differen
 
 VersCheckGUI/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-cli-verscheckgui-pretend"></a>VersCheckGUI · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-cli-verscheckv2-novice"></a>VersCheckV2 · Novice
 
 VersCheckV2/VersCheckInstallScript, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
