@@ -176,6 +176,10 @@ LJ4Boost/LJ4Boost-Install, InstallerLG 1cb8f13. Both end alike with nothing inst
 
 LK V1.06/SOURCES/Installation, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rig:pkg/LK V1.06/SOURCES/ICONS/lkDir.info" in line 401.".
 
+### <a name="dev-misc-lk_v1-06-pretend"></a>LK_V1.06 · Pretend
+
+LK V1.06/SOURCES/Installation, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-lmchat-explorative"></a>LMChat · Explorative
 
 LMChat/Install-LMChat, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
