@@ -556,6 +556,10 @@ uGet-1.8.2/Install, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 uGet-1.8.2/Install, InstallerLG 94b9733. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="uget-update"></a>uget · Update
+
+uGet-1.8.2/Install, InstallerLG a4205c5. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-misc-ui120-novice"></a>ui120 · Novice
 
 UI120/UI-installer, InstallerLG 4f89436. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
