@@ -3736,6 +3736,10 @@ Studio_Update_V221/Install-StudioUpdate, InstallerLG ce697ad. Both end alike and
 
 Studio_Update_V221/Install-StudioUpdate, InstallerLG 94b9733. Both end alike and leave the same results. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="driver-print-studioupv221-update"></a>StudioUpV221 · Update
+
+Studio_Update_V221/Install-StudioUpdate, InstallerLG c065813. Both end alike and leave the same results. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="super-play-v1-02-update"></a>Super Play v1.02 · Update
 
 Install SPlay, InstallerLG c065813. Both end alike with nothing installed.
