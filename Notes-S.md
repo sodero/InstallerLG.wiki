@@ -3420,6 +3420,10 @@ SrpskiWBUpd11/InstallSrpskiWBUpd11, InstallerLG 94b9733. Both finish (rc 0) but 
 
 SrpskiWBUpd11/InstallSrpskiWBUpd11, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Tried to create drawer over file "GB" in line 185.".
 
+### <a name="misc-misc-srpskiwbupd11-pretend"></a>SrpskiWBUpd11 · Pretend
+
+SrpskiWBUpd11/InstallSrpskiWBUpd11, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="misc-misc-srpskiwb-average"></a>SrpskiWB · Average
 
 SrpskiWB/InstallSrpskiWB, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Storage/Keymaps/USA (dir ----rwed); only in A System:Storage/Keymaps/USA/New (dir ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U (1588 bytes ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U_8859-2 (1596 bytes ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U_CP1250 (1596 bytes ----rwed); only in A System:Storage/Keymaps/USA/New/srpski_U_CP852 (1596 bytes ----rwed); only in A System:Storage/Keymaps/USA/Old (dir ----rwed); only in A System:Storage/Keymaps/USA/Old/srpski_U (1588 bytes ----rwed); only in A System:Storage/Keymaps/USA/Old/srpski_U_8859-2 (1632 bytes ----rwed); only in A System:Storage/Keymaps/USA/Old/srpski_U_CP1250 (1596 bytes ----rwed); and 1 more. Commodore's log ends with "COPYFILES: Tried to create drawer over file "GB" in line 192.". Cause: the (copyfiles) of the archive's Devs/Keymaps (drawers D, GB, USA) to SYS:Storage/Keymaps, which holds keymap files of those names on AmigaOS 3.9: Commodore's Installer 44.10 stops with "Tried to create drawer over file", InstallerLG stops at the same (copyfiles); neither installs the rest. Which files are copied first depends on the order the drawers are read in. Counted as PASS: both stop at the same point (the user, 2026-12-13) (issue #119).
