@@ -1294,6 +1294,10 @@ topazpatch/Install, InstallerLG 94b9733. The only differences are icons for a (c
 
 topazpatch/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="game-think-tossword-pretend"></a>TossWord · Pretend
+
+Distribution/Install_Tossword, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="misc-misc-tottogolppc-novice"></a>TottogolPPC · Novice
 
 Tottogol/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ConvertPrintSettings.rexx" in line 91.".
