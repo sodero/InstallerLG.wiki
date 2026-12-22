@@ -68,6 +68,10 @@ jkffdisp113/JKFFDisp-Install, InstallerLG 4f89436. Both end alike with nothing i
 
 JLE/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-misc-jle-pretend"></a>JLE · Pretend
+
+JLE/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-conv-jpeg-box-update"></a>JPEG-Box · Update
 
 JPEG-BoxEL/Install_JPEG-Box, InstallerLG 4f89436. Both end alike with nothing installed.
