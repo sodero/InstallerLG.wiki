@@ -2994,6 +2994,10 @@ parserutils/Install-OS4, InstallerLG 4f89436. Both end alike with nothing instal
 
 pasmo-0.6.0/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-cross-pasmo-pretend"></a>pasmo · Pretend
+
+pasmo-0.6.0/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mebbs-pathid100-novice"></a>pathid100 · Novice
 
 PathID/Install_PathID, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PathID" in line 17.".
