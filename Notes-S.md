@@ -4708,6 +4708,10 @@ SiedlerBoot/Install/SiedlerBoot.install, InstallerLG e9b6b94. Both end alike wit
 
 Installiere_Silver, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-role-silver_1-update"></a>silver_1 · Update
+
+Installiere_Silver, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="simplesmbfsgui-update"></a>simplesmbfsgui · Update
 
 SimpleSMBFSGUI/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
