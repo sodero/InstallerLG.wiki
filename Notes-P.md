@@ -1264,6 +1264,10 @@ Install-ParNFS, InstallerLG d20775f. Both finish (rc 0) but leave different resu
 
 Install-ParNFS, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "SELECT: Selection value out of range in line 35.".
 
+### <a name="comm-net-parnfs-pretend"></a>ParNFS · Pretend
+
+Install-ParNFS, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "ASKCHOICE: No choices selected in line 25.".
+
 ### <a name="game-actio-paybackupdate7-novice"></a>PaybackUpdate7 · Novice
 
 PaybackUpdate7/UpdatePayback-English, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after the welcome page the script loops until the chosen drawer holds Payback.exe; at Novice level neither Installer shows the loop's (askdir) or (message), the default RAM: never holds it, so the loop never ends. Commodore's shows its working page, InstallerLG's leaves its welcome page drawn. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
