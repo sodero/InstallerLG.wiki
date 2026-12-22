@@ -4688,6 +4688,10 @@ swosedit/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 swosedit/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="game-edit-swoseditorv152-pretend"></a>SwosEditorv152 · Pretend
+
+swosedit/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="dev-amos-symbase-update"></a>SymBase · Update
 
 SBv0.94/Install_SymBase, InstallerLG 884c3e9. Both end alike with nothing installed.
