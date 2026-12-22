@@ -2302,6 +2302,10 @@ PathID/Install_PathID, InstallerLG d20775f. Both end alike with nothing installe
 
 PathID/Install_PathID, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PathID" in line 17.". The rig cancelled the request for volume "MEBBSNet" in both runs.
 
+### <a name="comm-mebbs-pathid100-update"></a>pathid100 · Update
+
+PathID/Install_PathID, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PathID" in line 17.". The rig cancelled the request for volume "MEBBSNet" in both runs.
+
 ### <a name="misc-emu-pcxdemo21-novice"></a>pcxdemo21 · Novice
 
 InstallerScript, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.".
