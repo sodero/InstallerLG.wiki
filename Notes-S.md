@@ -1948,6 +1948,10 @@ ScriptMaker/InstallScriptMaker, InstallerLG ce697ad. The only differences are ic
 
 ScriptMaker/InstallScriptMaker, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-misc-scriptmaker20-pretend"></a>ScriptMaker20 · Pretend
+
+ScriptMaker/InstallScriptMaker, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="util-dtype-script_dt-update"></a>Script_dt · Update
 
 Script_dt/Install, InstallerLG c065813. Both end alike with nothing installed.
