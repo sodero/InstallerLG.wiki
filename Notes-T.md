@@ -1954,6 +1954,10 @@ MCHECK/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 trsi-sam/disk1/HD-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Disk #1 of 'S.A.M.' in any drive.", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-154003-pkg-commodore and 20261210-154408-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="util-virus-trsivw69-update"></a>trsivw69 · Update
+
+VirusWorkshop/Install VirusWorkshop, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/VirusWorkShop/Prefs/VirusWorkshop.info" in line 240.".
+
 ### <a name="text-font-ts25a-novice"></a>ts25a · Novice
 
 2.5aUpdate/Install-TypeSmith2.5a, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
