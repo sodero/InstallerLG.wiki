@@ -288,6 +288,10 @@ MCC_TabGroup/MCC-Install, InstallerLG 4f89436. Both end alike with nothing insta
 
 MCC_TearOff/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: both install the same classes and images, then the script starts its TearOff demo (default Yes), whose window covers the button of both Installers' last page, so the driver cannot press it. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="dev-mui-mcc_tearoff-update"></a>MCC_TearOff · Update
+
+MCC_TearOff/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_thebar-26-22-novice"></a>MCC_TheBar-26.22 · Novice
 
 MCC_TheBar/Install-MCC, InstallerLG 0092bb1. Both end alike with nothing installed.
