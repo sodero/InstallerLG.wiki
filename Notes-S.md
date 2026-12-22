@@ -5252,6 +5252,10 @@ Installiere_Silver, InstallerLG 0092bb1. Both end alike with nothing installed. 
 
 Installiere_Silver, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-role-silver_1-pretend"></a>silver_1 · Pretend
+
+Installiere_Silver, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 767.".
+
 ### <a name="util-dir-simplefind3-update"></a>simplefind3 · Update
 
 SimpleFind3/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
