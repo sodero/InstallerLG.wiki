@@ -1222,6 +1222,10 @@ Install_RQ, InstallerLG 94b9733. The script copies into Work:Explore New, a draw
 
 Install_RQ, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-think-romanikquiz-pretend"></a>Romanikquiz · Pretend
+
+Install_RQ, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-misc-rudemouser-update"></a>RudeMouser · Update
 
 mouser/Install_Mouser, InstallerLG 4f89436. Both end alike with nothing installed.
