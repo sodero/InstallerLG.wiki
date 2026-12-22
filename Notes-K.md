@@ -84,6 +84,10 @@ KRSNAke/Install KRSNAke, InstallerLG 1cb8f13. Both end alike and leave the same 
 
 KRSNAke/Install KRSNAke, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "DOpus5" in Commodore's run.
 
+### <a name="misc-emu-kvicer1-update"></a>KVICEr1 · Update
+
+KVICE/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-shoot-kens-labyrinth-novice"></a>Kens-Labyrinth · Novice
 
 Kens-Labyrinth/Install, InstallerLG 570290d. Both end alike and leave the same results.
