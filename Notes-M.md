@@ -728,6 +728,10 @@ MLogBook/Install/Install_MLogBook, InstallerLG 4f89436. Both end alike with noth
 
 MLogBook/Install/Install_MLogBook, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="comm-misc-mlogbook_lt-pretend"></a>MLogBook_lt · Pretend
+
+MLogBook/Install/Install_MLogBook, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-debug-mms1_0-novice"></a>MMS1_0 · Novice
 
 MMS/MMS-Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MMS.info" in line 46.".
