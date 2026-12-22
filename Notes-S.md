@@ -1190,6 +1190,10 @@ SavePage/Install SavePage, InstallerLG ce697ad. The script copies into pkg:SaveP
 
 SavePage/Install SavePage, InstallerLG 4f89436. The script copies into pkg:SavePage/Plugins, which the rig does not have. Commodore's Installer 44.10 neither creates nor copies into them, with no error, and ends; InstallerLG creates them and installs there. Those drawers and what is in them are all that differ (only in B pkg:SavePage/Plugins (dir ----rwed); only in B pkg:SavePage/Plugins.info (2811 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.awebrx (13704 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.awebrx.info (1873 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme (537 bytes ----rwed); only in B pkg:SavePage/Plugins/SavePage.readme.info (1430 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07, which holds when Commodore's says nothing too: AF-ArTKanoidSkin, 2026-12-14).
 
+### <a name="comm-net-savvy-update"></a>Savvy · Update
+
+Savvy.install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="scala-infochannel-ic400-v48-3-novice"></a>Scala InfoChannel IC400 v48.3 · Novice
 
 Both stop at the same point and change nothing (the user, 2026-12-13: both stop at the same point = PASS). Commodore's Installer 44.10 refuses the script before it runs (Can't use statement/parameter/function as data item, line 673: back, new in 44.10, used as a name). InstallerLG e467770 and Installer 43.3, which runs the script, both time out at 200 s at Novice with nothing written: the script's destination prompt repeats until the answer is a drawer, at Novice it takes the default Work:, a volume, and its message is not shown at that level, so the loop never ends. Average or Expert would let the user pick a drawer.
