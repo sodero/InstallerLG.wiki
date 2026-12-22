@@ -200,6 +200,10 @@ sgrab1.18iso/Install, InstallerLG 94b9733. The script copies into System:Locale/
 
 sgrab1.18iso/Install, InstallerLG 4f89436. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "sgrab.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/sgrab.catalog (1358 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-wb-sgrab1-18iso-pretend"></a>SGrab1.18ISO · Pretend
+
+sgrab1.18iso/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-wb-sgrab1-18pl-novice"></a>SGrab1.18PL · Novice
 
 sgrab1.18pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "sgrab.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/sgrab.catalog (1358 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
