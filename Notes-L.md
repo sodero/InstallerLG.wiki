@@ -1603,3 +1603,7 @@ LZip/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 ### <a name="util-libs-lzma_lib-update"></a>lzma_lib · Update
 
 lzma_lib/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
+### <a name="util-libs-lzma_lib-pretend"></a>lzma_lib · Pretend
+
+lzma_lib/Install, InstallerLG 4f89436. Both end alike with nothing installed.
