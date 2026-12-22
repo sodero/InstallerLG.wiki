@@ -1936,6 +1936,10 @@ manual/Man.install, InstallerLG 4655a72. The only differences are icons for a (c
 
 manual/Man.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-cli-man_mw-pretend"></a>Man_mw · Pretend
+
+manual/Man.install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="maple-v-r3-novice"></a>Maple V r3 · Novice
 
 Install_MapleVR3, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
