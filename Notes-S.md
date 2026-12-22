@@ -5788,6 +5788,10 @@ Spidersoft_Utilities/Install_Utils, InstallerLG a4205c5. Both end alike with not
 
 St2IFF/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="gfx-conv-st2iff-i386-aros-pretend"></a>st2iff.i386-aros · Pretend
+
+St2IFF/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="stardict-novice"></a>stardict · Novice
 
 StarDict-3.0.0r3/Install, InstallerLG 43e727d. Both end alike with nothing installed.
