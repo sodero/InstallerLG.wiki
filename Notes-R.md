@@ -182,6 +182,10 @@ RTInstall/RTInstall/Install_R-Type, InstallerLG 94b9733. Both end alike and leav
 
 RTInstall/RTInstall/Install_R-Type, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-701-800-ff732-rtracker-update"></a>RTracker-ff732 · Update
+
+RTracker/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="driver-video-radeongl-novice"></a>RadeonGL · Novice
 
 RadeonGL/Install, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
