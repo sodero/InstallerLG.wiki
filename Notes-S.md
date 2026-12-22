@@ -2756,6 +2756,10 @@ SkyMoveBin1_5/Installation, InstallerLG 94b9733. Both end alike with nothing ins
 
 SkyMoveBin1_5/Installation, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Prometheus:SkyTools/SkyMoveBin" in line 18.". The rig cancelled the request for volume "Prometheus" in both runs.
 
+### <a name="comm-bbs-skymovebin-pretend"></a>SkyMoveBin · Pretend
+
+SkyMoveBin1_5/Installation, InstallerLG 884c3e9. Both end alike with nothing installed. The rig cancelled the request for volume "Prometheus" in Commodore's run.
+
 ### <a name="comm-bbs-skypollkosten-novice"></a>SkyPollKosten · Novice
 
 SkyPollKosten/Installation, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "prometheus:SkyTools" in line 19.".
