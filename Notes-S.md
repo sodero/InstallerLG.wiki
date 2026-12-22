@@ -3728,6 +3728,10 @@ stopmenuinstall/Install, InstallerLG a4205c5. Both end alike with nothing instal
 
 StopMenuInstall/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-wb-stopmenu_free-pretend"></a>StopMenu_free · Pretend
+
+StopMenuInstall/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-misc-stopper1_0-explorative"></a>Stopper1_0 · Explorative
 
 stopper/Install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Fonts/XenPL.font (784 bytes ----rwed). Cause: the script copies XenPL.font to FONTS: with (copylib) when it is not there (line 61); the font file has no version. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
