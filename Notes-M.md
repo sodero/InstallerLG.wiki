@@ -2784,6 +2784,10 @@ Install-Montage, InstallerLG 4f89436. Commodore's Installer ran the script with 
 
 Moods/Install Moods, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-net-moonlight-amiga-update"></a>Moonlight-Amiga · Update
+
+Moonlight/Install/Install-En, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="moonlight-amiga-os3-0-3-38-novice"></a>Moonlight-Amiga.OS3.0.3.38 · Novice
 
 Moonlight/Install/Install-En, InstallerLG 3705439. Both end alike and leave the same results.
