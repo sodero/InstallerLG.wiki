@@ -2724,6 +2724,10 @@ MinBar121/install, InstallerLG ddd9643. The only differences are icons for a (co
 
 MinBar121/install, InstallerLG 4655a72. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "minBarGti" in line 41.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/wbstart.library (4056 bytes ----rwed); only in B Work:Explore Dir.info (2811 bytes ----rwed); only in B Work:Explore Dir/MinBar.prefs (4744 bytes ----rwed); only in B Work:Explore Dir/MinBar.prefs.Comms (5928 bytes ----rwed); only in B Work:Explore Dir/MinBar.prefs.prefs (13624 bytes ----rwed); only in B Work:Explore Dir/MinBar.prefs.Tools (3560 bytes ----rwed); only in B Work:Explore Dir/MinBar.prefs.Utils (5336 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); and 6 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-wb-minbar121-update"></a>MinBar121 · Update
+
+MinBar121/install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-think-mine-update"></a>Mine · Update
 
 Mine/InstallMine, InstallerLG 4f89436. Both end alike with nothing installed.
