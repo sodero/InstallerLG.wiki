@@ -276,6 +276,10 @@ UcodeTopaz8/Install-UcodeTopaz8, InstallerLG ce697ad. Both end alike with nothin
 
 UcodeTopaz8/Install-UcodeTopaz8, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-show-ucodetopaz8-update"></a>UcodeTopaz8 · Update
+
+UcodeTopaz8/Install-UcodeTopaz8, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-patch-umuttarlalari-novice"></a>UmutTarlalari · Novice
 
 UmutTarlalari Install/Install, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
