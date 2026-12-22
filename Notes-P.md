@@ -1414,6 +1414,10 @@ PhoneList/install-pl, InstallerLG 91b22c0. Both end alike with nothing installed
 
 PhoneList/install-pl, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "phonelist" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff862-phonelist-pretend"></a>PhoneList-ff862 · Pretend
+
+PhoneList/install-pl, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "phonelist" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="biz-dbase-phonemaster-update"></a>Phonemaster · Update
 
 PM5/Install_PM5, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 118.".
