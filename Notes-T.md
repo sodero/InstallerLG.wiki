@@ -1138,6 +1138,10 @@ Trasfondo/Instalar, InstallerLG a4205c5. The differences are the ones of the Nov
 
 Trasfondo/Instalar, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Trasfondo.info" in line 68.".
 
+### <a name="trasfondo-os3-2-9-5-update"></a>Trasfondo.OS3.2.9.5 · Update
+
+Trasfondo/Instalar, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-wb-trashman-novice"></a>Trashman · Novice
 
 Trashman/Install-Trashman, InstallerLG d6bb9f9. PASS by design. Lines 53-55 are (if (= @language "italiano") ( )), an empty block. Commodore's Installer 43.3 refuses the script before it runs ("Unable to compile script. ERROR: empty clause not allowed on line 54") and installs nothing; InstallerLG accepts the empty block and runs the script to the end: Trashman with its icon, guides and catalog sources into SYS:Utilities, and the catalogs into LOCALE: (norsk into System:Locale; italiano and polski into System:System/MUI/Locale, the only directory of the multi-assign that has those drawers). InstallerLG lets an empty block pass when @strict is off, on purpose (decision 2026-12-06).
