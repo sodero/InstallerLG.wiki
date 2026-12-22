@@ -1192,6 +1192,10 @@ Lyra3Tool/Install, InstallerLG ddd9643. The only differences are icons for a (co
 
 Lyra3Tool/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="driver-input-lyra3tool-pretend"></a>Lyra3Tool · Pretend
+
+Lyra3Tool/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-moni-lastalert2-update"></a>lastalert2 · Update
 
 LastAlert2/Install-script, InstallerLG 4f89436. Both end alike with nothing installed.
