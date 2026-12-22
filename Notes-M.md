@@ -3440,6 +3440,10 @@ Moonbases.RUS/Setup, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Moonlight/Install/Install-En, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-net-moonlight-amiga-pretend"></a>Moonlight-Amiga · Pretend
+
+Moonlight/Install/Install-En, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-net-moonlight-amiga-src-update"></a>Moonlight-Amiga-src · Update
 
 Moonlight-Amiga-src/release-files/Install/Install-En, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/Moonlight" in line 28.".
