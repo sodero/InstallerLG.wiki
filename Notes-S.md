@@ -3288,6 +3288,10 @@ StreamLineOS2/Install, InstallerLG c065813. Both end alike with nothing installe
 
 Stroke/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-cdity-stroke-update"></a>Stroke · Update
+
+Stroke/Install, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="studio-printer-utility-v1-0-novice"></a>Studio Printer Utility v1.0 · Novice
 
 Install-Studio, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing the program and its printer driver, the script starts the system's printer preferences, which wait for their user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
