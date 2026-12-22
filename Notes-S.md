@@ -5116,6 +5116,10 @@ SummertimeGuard/Install-SummertimeGuard, InstallerLG 94b9733. The only differenc
 
 SummertimeGuard/Install-SummertimeGuard, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="util-time-sguard-pretend"></a>sguard · Pretend
+
+SummertimeGuard/Install-SummertimeGuard, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-mebbs-shellid100-novice"></a>shellid100 · Novice
 
 ShellID/Install_ShellID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:ShellID" in line 53.".
