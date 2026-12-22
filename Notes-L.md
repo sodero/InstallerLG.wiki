@@ -280,6 +280,10 @@ LaTeX-Hilfe/Install-LaTeX-Hilfe, InstallerLG d108431. Both end alike with nothin
 
 LaTeX-Hilfe/Install-LaTeX-Hilfe, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TEX:help" in line 39.". The rig cancelled the request for volume "TEX" in both runs.
 
+### <a name="text-tex-latex-hilfe-pretend"></a>LaTeX-Hilfe · Pretend
+
+LaTeX-Hilfe/Install-LaTeX-Hilfe, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "TEX" in Commodore's run.
+
 ### <a name="text-print-labeldes1_2-update"></a>LabelDes1_2 · Update
 
 Install/LD-Install, InstallerLG 4f89436. Both end alike with nothing installed.
