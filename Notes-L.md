@@ -1252,6 +1252,10 @@ Install.LOTO, InstallerLG ddd9643. Both end alike and leave the same results.
 
 Install.LOTO, InstallerLG 1cb8f13. Both end alike and leave the same results. The rig cancelled the request for volume "LOTOA1200(demo)" in both runs.
 
+### <a name="misc-misc-loto-francais-update"></a>loto-francais · Update
+
+Install.LOTO, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "LOTOA1200(demo)" in both runs.
+
 ### <a name="biz-dbase-lsdbase-expert"></a>lsdbase · Expert
 
 lsdBase/Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
