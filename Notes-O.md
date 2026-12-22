@@ -1,5 +1,9 @@
 Notes for the [O](O) table.
 
+### <a name="util-wb-obworkbench-update"></a>OBWorkbench · Update
+
+OBWorkbench/Install Workbench, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-misc-oc413pro-novice"></a>OC413pro · Novice
 
 ONline_Check413/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.".
