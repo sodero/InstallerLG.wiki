@@ -1788,6 +1788,10 @@ mailfilter/Install_MailFilter_MD, InstallerLG ddd9643. The only differences are 
 
 mailfilter/Install_MailFilter_MD, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-misc-mailfilter_114-pretend"></a>MailFilter_114 · Pretend
+
+mailfilter/Install_MailFilter_MD, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mail-mailwatch-explorative"></a>MailWatch · Explorative
 
 MailWatch/Install_MailWatch, InstallerLG 4655a72. The script copies into System:Prefs/Env-Archive/MailWatch, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "New.info" in line 156.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Prefs/Env-Archive/MailWatch (dir ----rwed); only in B System:Prefs/Env-Archive/MailWatch/Icons (dir ----rwed); only in B System:Prefs/Env-Archive/MailWatch/Icons/New.info (1356 bytes ----rwed); only in B System:Prefs/Env-Archive/MailWatch/Icons/None.info (1322 bytes ----rwed); only in B System:Prefs/Env-Archive/MailWatch/Icons/Old.info (1343 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
