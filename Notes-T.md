@@ -1678,6 +1678,10 @@ Disk/Install TurboText 2.0, InstallerLG ce697ad. Both end alike with nothing ins
 
 Disk/Install TurboText 2.0, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:TurboText/TTX" in line 2383.".
 
+### <a name="text-edit-turbotext20-pretend"></a>TurboText20 · Pretend
+
+Disk/Install TurboText 2.0, InstallerLG ad8c211. Both end alike with nothing installed. The rig cancelled the request for volume "TurboText" in Commodore's run.
+
 ### <a name="comm-bbs-turbotop11-novice"></a>TurboTop11 · Novice
 
 TurboTop/TurboTop_Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TurboTop" in line 57.".
