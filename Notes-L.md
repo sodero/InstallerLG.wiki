@@ -204,6 +204,10 @@ LOS_ED/Instaluj na HD, InstallerLG 1cb8f13. The script copies into Work:Explore 
 
 LOS_ED/Instaluj na HD, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-edit-los_ed-pretend"></a>LOS_ED · Pretend
+
+LOS_ED/Instaluj na HD, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-lw4up060-novice"></a>LW4UP060 · Novice
 
 LW4UP060 Install/Install-LW4UP060, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
