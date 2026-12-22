@@ -1152,6 +1152,10 @@ Lupa-1.1.9/Install, InstallerLG ddd9643. The differences are the ones of the Ave
 
 Lupa-1.1.9/Install, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:WBStartup/Lupa.vol/Rig-D8B614A7.idx (content 1160 -> 2548 bytes); changed System:WBStartup/Lupa.vol/Rig-D8B614A7.sdx (content 26372 -> 40032 bytes); changed System:WBStartup/Lupa.vol/System-0031986A.idx (content 42068 -> 42068 bytes); changed System:WBStartup/Lupa.vol/Work-AE3498C8.idx (content 104668 -> 104668 bytes). Cause: the only differences are Lupa's own files in SYS:WBStartup/Lupa.vol (its indexes), which Lupa writes while it runs (the script installs it into SYS:WBStartup), not files the script installs, so not a difference between the installers. Counted as PASS, as at Novice and as Lupa 1.1.12 (the user's decisions, 2026-12-09 and 2026-12-13).
 
+### <a name="lupa-os3-1-1-9-pretend"></a>Lupa.OS3.1.1.9 · Pretend
+
+Lupa-1.1.9/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-lupe1-9pl-novice"></a>Lupe1.9PL · Novice
 
 lupe1.9pl/Install, InstallerLG 75ed5d2. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "lupe.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/lupe.catalog (2058 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
