@@ -1738,6 +1738,10 @@ timepiece/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 titlebar_ic/Install, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Classes/Images/titlebar.image (content 7272 -> 8004 bytes). Cause: 44.10's (copylib) skips titlebar.image 40.18, which has no $VER and its RomTag at 7864 of 8004 bytes, after the code (Commodore's log has no line for it); InstallerLG installs it over the rig's 40.11. Counted as PASS (issue #83: "PASS with a note."; issue #120).
 
+### <a name="dev-gui-titlebar_ic-update"></a>titlebar_ic · Update
+
+titlebar_ic/Install, InstallerLG a4205c5. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Classes/Images/titlebar.image (content 7272 -> 8004 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="topapp-novice"></a>topapp · Novice
 
 TopApp/Install TopApp, InstallerLG 43e727d. Both end alike with nothing installed.
