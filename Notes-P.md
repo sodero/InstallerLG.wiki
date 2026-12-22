@@ -4534,6 +4534,10 @@ ProTris/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 V42Printer/V42PrinterInstall, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-print-prt42_50-pretend"></a>prt42_50 · Pretend
+
+V42Printer/V42PrinterInstall, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-print-prtman39-update"></a>prtman39 · Update
 
 PrintManager39/Install, InstallerLG 4f89436. Both end alike with nothing installed.
