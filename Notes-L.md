@@ -136,6 +136,10 @@ LK V1.06/SOURCES/Installation, InstallerLG 4f89436. Both end alike with nothing 
 
 LMChat/Install-LMChat, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-tcp-lmchat-update"></a>LMChat · Update
+
+LMChat/Install-LMChat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-edit-los_ed-explorative"></a>LOS_ED · Explorative
 
 LOS_ED/Instaluj na HD, InstallerLG 1cb8f13. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "LOS_ED.info" in line 36.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/LOS_ED (dir ----rwed); only in B Work:Explore New/Sub/LOS_ED.info (1990 bytes ----rwed); only in B Work:Explore New/Sub/LOS_ED/LOS_ED.exe (96708 bytes ----rwed); only in B Work:Explore New/Sub/LOS_ED/LOS_ED.exe.info (2486 bytes ----rwed); only in B Work:Explore New/Sub/LOS_ED/LOS_ED.guide (16568 bytes ----rwed); only in B Work:Explore New/Sub/LOS_ED/LOS_ED.guide.info (1432 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
