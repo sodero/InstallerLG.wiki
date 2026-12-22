@@ -1642,6 +1642,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 picconvert/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-conv-picconvert-pretend"></a>PicConvert · Pretend
+
+picconvert/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-show-picshow-expert"></a>PicShow · Expert
 
 PicShow/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
