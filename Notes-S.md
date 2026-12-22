@@ -1886,6 +1886,10 @@ Install-SFC, InstallerLG c065813. Both end alike with nothing installed.
 
 Install-SFC, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="siegfried-copy-v2-0-update"></a>Siegfried-Copy v2.0 · Update
+
+Install-SFD, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-arc-sigarc11-novice"></a>SigArc11 · Novice
 
 signarch/InstallSignArch, InstallerLG de3896e. Commodore's Installer ran the script with line 46: (set @user-level 2 ) -> (user 2); line 55: (set @user-level defuser ) -> (user defuser); line 65: (set @user-level 2 ) -> (user 2); line 84: (set @user-level defuser ) -> (user defuser); line 109: (set @user-level 2 ) -> (user 2); line 224: (set @user-level defuser ) -> (user defuser); line 289: (set @user-level 2 ) -> (user 2); line 325: (set @user-level defuser ) -> (user defuser); line 385: (set @user-level defuser ) -> (user defuser); line 438: (set @user-level 1 ) -> (user 1); line 474: (set @user-level defuser ) -> (user defuser); line 481: (set @user-level 2 ) -> (user 2); line 503: (set @user-level defuser ) -> (user defuser); line 662: (set @user-level defuser ) -> (user defuser); line 806: (set @user-level defuser ) -> (user defuser); line 986: (set @user-level 1 ) -> (user 1); line 1062: (set @user-level defuser ) -> (user defuser), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
