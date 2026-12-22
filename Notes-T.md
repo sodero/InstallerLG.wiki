@@ -1370,6 +1370,10 @@ Install_TragicWB, InstallerLG 9493985. Both end alike with nothing installed. Co
 
 Install_TragicWB, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 10.".
 
+### <a name="util-boot-tragicwb-1-3-pretend"></a>TragicWB-1.3 · Pretend
+
+Install_TragicWB, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="game-misc-traindriver3-novice"></a>TrainDriver3 · Novice
 
 td3/Install-HD, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TD2:Routes" in line 95.".
