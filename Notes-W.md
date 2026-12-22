@@ -4,6 +4,10 @@ Notes for the [W](W) table.
 
 Install_W-INFO_e, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Explore New/Sub" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/Install_W-INFO_d (681 bytes ----rwed); only in B Work:Explore New/Sub/Install_W-Info_d.info (9475 bytes ----rwed); only in B Work:Explore New/Sub/Install_W-INFO_e (687 bytes ----rwed); only in B Work:Explore New/Sub/Install_W-Info_e.info (9475 bytes ----rwed); only in B Work:Explore New/Sub/W-Info (514 bytes ----rwed); only in B Work:Explore New/Sub/w-info.guide (22857 bytes ----rwed); only in B Work:Explore New/Sub/W-Info.guide.info (9366 bytes ----rwed); only in B Work:Explore New/Sub/W-Info.info (9350 bytes ----rwed); and 1 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="misc-misc-w-info1-update"></a>W-Info1 · Update
+
+Install_W-INFO_e, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="util-wb-wbchanger-novice"></a>WBChanger · Novice
 
 WBCHANGER/Install_WBChanger, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
