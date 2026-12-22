@@ -452,6 +452,10 @@ Companion_Release/InstallMe, InstallerLG 91b22c0. Both end alike with nothing in
 
 Companion_Release/InstallMe, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmigaScreen.gio" in line 128.". The rig cancelled the request for volume "Photogenics" in both runs.
 
+### <a name="platoterm-v0-1-update"></a>PLATOTerm v0.1 · Update
+
+Install PLATOTerm, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-amiex-plog-novice"></a>PLog · Novice
 
 PLog/AmiTCP-Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "PLogStart" in line 47.".
