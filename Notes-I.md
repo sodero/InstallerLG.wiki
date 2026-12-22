@@ -1664,7 +1664,7 @@ i2cHost/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-misc-igame-pretend"></a>iGame · Pretend
 
-iGame-v2.6.1/Install-iGame, InstallerLG b69c34a. Both end alike with nothing installed.
+iGame-v2.6.1/Install-iGame, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="biz-dbase-icdb-novice"></a>icdb · Novice
 
