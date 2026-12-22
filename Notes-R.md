@@ -990,6 +990,10 @@ V1.0/Install, InstallerLG ce697ad. The only differences are icons for a (copyfil
 
 V1.0/Install, InstallerLG 4f89436. The script copies into System:Radder, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Sys:Radder/" in line 9.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Radder (dir ----rwed); only in B System:Radder.info (2811 bytes ----rwed); only in B System:Radder/Install (357 bytes ----rwed); only in B System:Radder/Install.info (688 bytes ----rwed); only in B System:Radder/Radder (36964 bytes ----rwed); only in B System:Radder/Radder.info (397 bytes ----rwed); only in B System:Radder/Readme (482 bytes ----rwed); only in B System:Radder/Readme.info (689 bytes ----rwed); only in B System:Radder/reset (1152 bytes ----rwed); only in B System:Radder/shutdown.brs (694 bytes ----rwed); and 53 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="dev-cross-rasm_os4-update"></a>rasm_os4 · Update
+
+RASM/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-raystorm_exam-novice"></a>raystorm_exam · Novice
 
 Install_Examples, InstallerLG 0092bb1. Both end alike with nothing installed.
