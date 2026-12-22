@@ -620,6 +620,10 @@ UMS/Install/Install_UMSZCo, InstallerLG 94b9733. Both end alike with nothing ins
 
 UMS/Install/Install_UMSZCo, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-wb-uninstall1_61-update"></a>uninstall1_61 · Update
+
+v1.6/Install/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="driver-input-unipad-novice"></a>unipad · Novice
 
 unipad/Install, InstallerLG de3896e. Both end alike with nothing installed.
