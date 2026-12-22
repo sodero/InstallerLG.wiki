@@ -1842,6 +1842,10 @@ dRE!NEW_PUB/Install/Weektop.install, InstallerLG ce697ad. Both end alike with no
 
 dRE!NEW_PUB/Install/Weektop.install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/DRE.library (5624 bytes ----rwed); only in B System:Libs/FAME.library (8096 bytes ----rwed); only in B Work:Explore Dir/dRE!NEW/dRE!NEW (10008 bytes ----rwed); only in B Work:Explore Dir/dRE!NEW/dRE!NEW.header (1084 bytes ----rwed); only in B Work:Explore Dir/dRE!NEW/dRE!NEW.info (1649 bytes ----rwed); only in B Work:Explore Dir/dRE!NEW/Guides/dRE!NEW.guide (13569 bytes ----rwed); only in B Work:Explore Dir/dRE!NEW/Guides/dRE!NEW.guide.info (1189 bytes ----rwed). Commodore's log ends with "COPYFILES: No help text specified in line 87.". Cause: line 87's (copyfiles ... (confirm)) has no (help); Commodore's Installer 44.10 stops with "No help text specified", InstallerLG asks, copies and goes on. The same script as d_new310 (dRE!NEW v3.1), which the user passed on issue #170; PASS by the user on issue #206 (IRC 2026-12-21: "206: pass").
 
+### <a name="comm-bbs-trsi-dn3-update"></a>trsi-dn3 · Update
+
+dRE!NEW_PUB/Install/Weektop.install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!NEW" in line 84.". The rig cancelled the request for volume "DOORS" in both runs.
+
 ### <a name="comm-bbs-trsi-dw2-novice"></a>trsi-dw2 · Novice
 
 dRE!WEEk_PUB/Install/Weektop.install, InstallerLG d4ad6bc. Both end alike with nothing installed.
