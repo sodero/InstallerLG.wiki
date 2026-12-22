@@ -1186,6 +1186,10 @@ Update STFax, InstallerLG 94b9733. Both end alike with nothing installed. The sc
 
 Update STFax, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-stfax38upd-pretend"></a>STFax38Upd · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="comm-misc-stfax41upd-novice"></a>STFax41Upd · Novice
 
 Update STFax, InstallerLG 7c4dce4. Both end alike with nothing installed.
