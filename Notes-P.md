@@ -1926,6 +1926,10 @@ Plumage/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Plumage/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="plumage-os3-0-48-preview-pretend"></a>Plumage.OS3.0.48-preview · Pretend
+
+Plumage/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-plumage_68k_0-50-update"></a>Plumage_68k_0.50 · Update
 
 Plumage/Install, InstallerLG 4f89436. Both end alike with nothing installed.
