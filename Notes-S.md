@@ -344,6 +344,10 @@ Olympic-GL_PPC/Olympic-Script, InstallerLG ce697ad. Both end alike with nothing 
 
 Olympic-GL_PPC/Olympic-Script, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-libs-sm_olympic_ppc-update"></a>SM_Olympic_PPC · Update
+
+Olympic-GL_PPC/Olympic-Script, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-libs-sm_wave_68k-novice"></a>SM_Wave_68k · Novice
 
 Both stop at the same point and leave the same results (the same 5 files, alike in both): at its end the script runs the Wave demo it installed (with (execute)), which stops with a Software Failure, error #8000000B (a line-F trap, as from an FPU instruction; the rig's 68030 has no FPU), under both Installers, until the rig's timeout.
