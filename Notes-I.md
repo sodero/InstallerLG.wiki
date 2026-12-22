@@ -1986,6 +1986,10 @@ ign-AddOn-ODS/ods-install-english, InstallerLG 4f89436. Both end alike with noth
 
 ignition-Installation, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:ignition/ignition.info (content 872 -> 871 bytes). Cause: the (tooltype) at lines 369-378 makes several (settooltype) changes, in (if) branches of two each, such as ((settooltype "FONTS") (settooltype "(FONTS" "<dir>)")). Commodore's Installer 43.3 applies the (settooltype)s of one (tooltype) last first, and a tool type it empties is overwritten by the next new one; a model of its code in that order gives its icon of 872 bytes exactly. InstallerLG applies them in script order (871 bytes). Counted as PASS (the user's decision, 2026-12-09; the cause corrected 2026-12-12).
 
+### <a name="biz-spread-ignition-pretend"></a>ignition · Pretend
+
+ignitionOS4-Installation/ignition-install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-imagdx241-update"></a>imagdx241 · Update
 
 Install_ImageDex, InstallerLG 4f89436. Both end alike with nothing installed.
