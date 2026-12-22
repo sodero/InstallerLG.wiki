@@ -540,6 +540,10 @@ LockEye/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Lorraine/Third-Party/WHDLoad/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="lorraine-morphos-1-5-14112026-update"></a>Lorraine.MorphOS.1.5-14112026 · Update
+
+Lorraine/Third-Party/WHDLoad/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-blitz-lotanlibs-novice"></a>LotanLibs · Novice
 
 LotanLibs/Libs.install, InstallerLG d20775f. Both end alike with nothing installed.
