@@ -3676,6 +3676,10 @@ Installation/Install-MFax, InstallerLG 4655a72. The Explorative seed answered a 
 
 Installation/Install-MFax, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="multi-fax-professional-v4-0-pretend"></a>Multi Fax Professional v4.0 · Pretend
+
+Installation/Install-MFax, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="multi-fax-professional-v4-0-1995-tkr-disk-1-of-3-wb-novice"></a>Multi Fax Professional v4.0 1995 TKR Disk 1 of 3 WB · Novice
 
 Installation/Install-MFax, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for its second disk, which the rig does not have (the package is the set's first disk); Commodore's asks again after every Proceed, InstallerLG's request waits, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
