@@ -2604,6 +2604,10 @@ MegaView/Install MegaView, InstallerLG 4655a72. The script copies into Work:Expl
 
 MegaView/Install MegaView, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff908-megaview-pretend"></a>MegaView-ff908 · Pretend
+
+MegaView/Install MegaView, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="megalosound-v1-35-average"></a>MegaloSound v1.35 · Average
 
 HDInstall, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:C/.info (2811 bytes ----rwed); only in B Work:Megalosound/Bonus/.info (35 bytes ----rwed); only in B Work:Megalosound/Extras/.info (30 bytes ----rwed); only in B Work:Megalosound/Samples/.info (26 bytes ----rwed). Cause: a (copyfiles ... (pattern "#?") (infos)) of a drawer that holds a file named .info: InstallerLG copies it, Commodore's Installer 44.10 leaves it out here (it copied one in the probe of 2026-12-13); the other .info files only in A are destination icons as written (the .info rule, 2026-12-14). Counted as PASS: "#? is #?" (the user on issue #109, 2026-12-19; no InstallerLG change).
