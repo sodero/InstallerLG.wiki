@@ -552,6 +552,10 @@ LumiDTPrefs/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 LumiFTP/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-tcp-lumiftp-update"></a>LumiFTP · Update
+
+LumiFTP/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dtype-lumigif-update"></a>LumiGIF · Update
 
 LumiGIF/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
