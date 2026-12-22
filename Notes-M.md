@@ -3704,6 +3704,10 @@ MuMu/Install MuMu, InstallerLG 4655a72. Both end alike with nothing installed. T
 
 MuMu/Install MuMu, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-misc-mumu10-pretend"></a>MuMu10 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff895-muchmore-novice"></a>MuchMore-ff895 · Novice
 
 MuchMore/Install_MuchMore, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
