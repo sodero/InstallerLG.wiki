@@ -908,6 +908,10 @@ muiexchangepl/Install, InstallerLG 4f89436. The script copies into System:Locale
 
 MUIFFR/Install/Install_MUIFFR, InstallerLG 43e727d. Both end alike and leave the same results.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff993-muiffr-update"></a>MUIFFR-ff993 · Update
+
+MUIFFR/Install/Install_MUIFFR, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-dtp-muifontcatalog-novice"></a>MUIFontCatalog · Novice
 
 MUIFontCatalog/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIFontCatalog" in line 75.". The rig cancelled the request for volume "PageStream" in both runs.
