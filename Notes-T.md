@@ -956,6 +956,10 @@ TheBoss/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 TheBoss/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-wb-theboss-pretend"></a>TheBoss · Pretend
+
+TheBoss/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-thor-thorger2_4-novice"></a>ThorGer2_4 · Novice
 
 THORdeutsch/InstallLocales, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
