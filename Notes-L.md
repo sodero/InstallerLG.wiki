@@ -1208,6 +1208,10 @@ LastAlert2/Install-script, InstallerLG 4f89436. Both end alike with nothing inst
 
 lazymines/install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-think-lazymines-pretend"></a>lazymines · Pretend
+
+lazymines/install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-think-lazymines_mos-update"></a>lazymines_mos · Update
 
 lazymines/install, InstallerLG 4f89436. Both end alike with nothing installed.
