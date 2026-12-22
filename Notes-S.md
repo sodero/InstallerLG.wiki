@@ -5624,6 +5624,10 @@ SoundMon/Install, InstallerLG ce697ad. The script copies into RAM:players, a dra
 
 SoundMon/Install, InstallerLG e9b6b94. The script copies into RAM:players, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "soundmon.player.elf" in line 33.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B RAM:players (dir ----rwed); only in B RAM:players/soundmon.player.elf (7212 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="mus-play-soundmonplay-pretend"></a>soundmonplay · Pretend
+
+SoundMon/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="dev-misc-spatch-i386-aros-syntax"></a>spatch.i386-aros · Syntax
 
 Install line 35: the closing quote of the last (message) text is escaped, so the string runs to the end of the file. The parser of the Commodore Installer 43.3 rejects the script too ("Unterminated string or comment"), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
