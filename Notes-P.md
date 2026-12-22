@@ -46,7 +46,7 @@ Install_P96_SVD, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="misc-emu-p96_svd_14-pretend"></a>P96_SVD_14 · Pretend
 
-Install_P96_SVD, InstallerLG dfc324e. Both end alike with nothing installed.
+Install_P96_SVD, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="game-demo-pbdemoup01-novice"></a>PBDemoUp01 · Novice
 
