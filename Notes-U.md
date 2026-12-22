@@ -188,6 +188,10 @@ UMS/UMS-Install, InstallerLG 94b9733. Both end alike and leave the same results.
 
 UMS/UMS-Install, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "AmiTCP" in Commodore's run.
 
+### <a name="comm-ums-ums11_9_beta-pretend"></a>UMS11_9_beta · Pretend
+
+UMS/UMS-Install, InstallerLG ad8c211. Both end alike with nothing installed. The rig cancelled the request for volume "AmiTCP" in Commodore's run.
+
 ### <a name="util-arc-unpacker21-update"></a>UNPacker21 · Update
 
 UNPacker_v2.1/Install, InstallerLG a4205c5. Both end alike with nothing installed.
