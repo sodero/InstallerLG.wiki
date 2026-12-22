@@ -888,6 +888,10 @@ VisualPrefs/Install, InstallerLG 033fa42. Both end alike with nothing installed.
 
 VisualPrefs_HU/VisualPrefs Magyar, InstallerLG 033fa42. Both end alike with nothing installed.
 
+### <a name="comm-misc-vitalconnect-update"></a>VitalConnect · Update
+
+InstallVC, InstallerLG 033fa42. Both end alike with nothing installed.
+
 ### <a name="util-misc-voiceshell-novice"></a>VoiceShell · Novice
 
 Install, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 93.".
