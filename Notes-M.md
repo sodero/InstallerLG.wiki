@@ -2728,6 +2728,10 @@ MetaTool_install, InstallerLG 4655a72. Both end alike and leave the same results
 
 MetaTool_install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Can't open file "AmiTCP:.EMailAddr" in line 146.". The rig cancelled the request for volume "amitcp" and volume "AmiTCP" in both runs.
 
+### <a name="comm-mail-metainstall16a-pretend"></a>MetaInstall16a · Pretend
+
+MetaTool_install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "AmiTCP" in Commodore's run.
+
 ### <a name="gfx-conv-metaviewitacat-update"></a>MetaViewItaCat · Update
 
 MetaViewItaCat/Install_MetaViewItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
