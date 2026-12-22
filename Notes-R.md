@@ -70,6 +70,10 @@ Uncommented naked 'else'.
 
 RDB-Salv/Install, InstallerLG 7f58a2b. Commodore's Installer 43.3 does not finish: the script asks for the device (askstring, default scsi.device) in an (until) loop (line 804) that ends only when (getversion devicename (resident)) is not 0 (line 813). On the test machine Commodore's gives 0 for scsi.device, InstallerLG's 40.12, the A1200 ROM's driver (probe runs 20261209-224028 and 20261209-224033). At NOVICE the loop's (message) is not shown, so Commodore's loops with "Working on installation" on the screen until the timeout, having made only Work:RDB-Salv (run 20261209-223446-pkg-commodore). InstallerLG does what the script asks for with scsi.device 40.12 at NOVICE: Work:RDB-Salv and its icon; RDB-Salv, RDB-Salv.info, rdbtools-debug and registerscript; the english docs, the archive's only language; and the tool types DEVICE=scsi.device and UNIT=0 (already in the icon) plus NOGETGEOMETRY, which the script sets for scsi.device V36-40 (runs 20261209-223629 and 20261209-224039-pkg-installerlg). Counted as PASS: the result is plausible (the user's decision, 2026-12-09: when Commodore's Installer hangs, judge InstallerLG's run on its own).
 
+### <a name="disk-salv-rdbsalv-update"></a>RDBSalv · Update
+
+RDB-Salv/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-redd_txt-novice"></a>REDD_Txt · Novice
 
 REDD_Txt/Install, InstallerLG 75ed5d2. The script copies into Work:StarBase, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "REDD.Text" in line 26.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:StarBase (dir ----rwed); only in B Work:StarBase/Data (dir ----rwed); only in B Work:StarBase/Data/REDD.Text (56840 bytes ----rwed); only in B Work:StarBase/Run_REDD (32 bytes ----rwed); only in B Work:StarBase/Run_REDD.info (1554 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
