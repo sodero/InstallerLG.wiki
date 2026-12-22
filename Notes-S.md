@@ -5888,6 +5888,10 @@ StartMem/StartMem_Install, InstallerLG d20775f. Both Installers stop at the same
 
 StartMem/StartMem_Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="dev-c-statemachineppc-pretend"></a>statemachineppc · Pretend
+
+StateMachine.install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FSMDefn.fsm" in line 148.".
+
 ### <a name="mus-edit-stonefree2-novice"></a>stonefree2 · Novice
 
 Install-StoneTracker, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StoneTracker.Disk1:StoneTracker" in line 399.".
