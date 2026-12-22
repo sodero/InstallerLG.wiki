@@ -4564,6 +4564,10 @@ UXFormats/Install_UXFormats, InstallerLG 94b9733. The differences are the ones o
 
 UXFormats/Install_UXFormats, InstallerLG c065813. The differences are the ones of the Average cell, the same files the same way, with Commodore's log ending "DEST: String argument expected in line 47." there too, and that cell is PASS by the user's decision (see its note): only in B pkg:UXFormats/svobjects (dir ----rwed); only in B pkg:UXFormats/svobjects/UtahRLE.svobject (24392 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="gfx-misc-svii-ux-pretend"></a>SvII-UX · Pretend
+
+UXFormats/Install_UXFormats, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "DEST: String argument expected in line 47.".
+
 ### <a name="gfx-misc-sviv-1-novice"></a>SvIV-1 · Novice
 
 SViewIV/Install_SViewIV, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:install_log_file (372 bytes ----rwed); only in A Work:install_log_file.info (528 bytes ----rwed). Cause: the only difference is that log file, the default log of the Commodore Installer the script runs for its libraries ((run) of IPROGDIR:Installer, an assign to the running Installer's own drawer). That library script stops at its first copy, whose files are in the -2 archive, and installs nothing. Commodore's Installer writes a log file by default when started without LOGFILE; InstallerLG writes one only when the user asks for it. Log files need not match: PASS (the user, 2026-12-12; set by the user 2026-12-14).
