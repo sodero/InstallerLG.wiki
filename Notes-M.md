@@ -2008,6 +2008,10 @@ MatrixStorm/Install-MatrixStorm, InstallerLG ddd9643. Both end alike with nothin
 
 MatrixStorm/Install-MatrixStorm, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-blank-matrixstorm-pretend"></a>MatrixStorm · Pretend
+
+MatrixStorm/Install-MatrixStorm, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="maxdos-v2-0-update"></a>MaxDOS v2.0 · Update
 
 Install MaxDOS, InstallerLG 4f89436. Both end alike with nothing installed.
