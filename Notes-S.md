@@ -1488,6 +1488,10 @@ SavePage/Install SavePage, InstallerLG 4f89436. The script copies into pkg:SaveP
 
 Savvy.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-net-savvy-pretend"></a>Savvy · Pretend
+
+Savvy.install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="scala-infochannel-ic400-v48-3-novice"></a>Scala InfoChannel IC400 v48.3 · Novice
 
 Both stop at the same point and change nothing (the user, 2026-12-13: both stop at the same point = PASS). Commodore's Installer 44.10 refuses the script before it runs (Can't use statement/parameter/function as data item, line 673: back, new in 44.10, used as a name). InstallerLG e467770 and Installer 43.3, which runs the script, both time out at 200 s at Novice with nothing written: the script's destination prompt repeats until the answer is a drawer, at Novice it takes the default Work:, a volume, and its message is not shown at that level, so the loop never ends. Average or Expert would let the user pick a drawer.
