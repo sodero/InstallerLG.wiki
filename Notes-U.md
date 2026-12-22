@@ -492,6 +492,10 @@ UpRate/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
 UpToDate/Install English, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="biz-misc-uptodate2demo-pretend"></a>UpToDate2DEMO · Pretend
+
+UpToDate/Install English, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="util-wb-updatenicon1-0-novice"></a>UpdateNIcon1.0 · Novice
 
 UpdateNewIcon_V1.0/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 2: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
