@@ -3156,6 +3156,10 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-misc-mintscan-pretend"></a>MintSCAN · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-misc-misc-update"></a>Misc · Update
 
 Misc/Install-Misc, InstallerLG 4f89436. Both end alike with nothing installed.
