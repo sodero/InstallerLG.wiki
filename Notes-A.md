@@ -7508,7 +7508,7 @@ adm-fw-fax/Install_ADM-FW-FAX, InstallerLG ce697ad. Both end alike with nothing 
 
 ### <a name="text-hyper-adoc-novice"></a>adoc · Novice
 
-ADoc/InstallADoc, InstallerLG d6bb9f9. Both end alike and leave the same results.
+ADoc/InstallADoc, InstallerLG 4f89436. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Utilities/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Utilities/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
 ### <a name="text-hyper-adoc-average"></a>adoc · Average
 
