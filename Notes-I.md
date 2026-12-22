@@ -1000,6 +1000,10 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ImpProRelease/Install-ImpPro, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="game-role-imppr620-pretend"></a>ImpPr620 · Pretend
+
+ImpProRelease/Install-ImpPro, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="disk-misc-inbootitacat-update"></a>InBootItaCat · Update
 
 InBootItaCat/Install_InBootItaCat, InstallerLG 9bb0b8a. Both end alike with nothing installed.
