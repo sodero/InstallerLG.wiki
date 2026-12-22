@@ -1786,6 +1786,10 @@ Roland.JV80/Install, InstallerLG c065813. Both end alike with nothing installed.
 
 root-handler/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="disk-misc-root-handler-pretend"></a>root-handler · Pretend
+
+root-handler/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="comm-net-rsguiitacat-update"></a>rsGUIItaCat · Update
 
 rsGUIItaCat/Install_rsGUIItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
