@@ -536,6 +536,10 @@ localizer/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 LockEye/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-emu-lorraine-update"></a>Lorraine · Update
+
+Lorraine/Third-Party/WHDLoad/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-blitz-lotanlibs-novice"></a>LotanLibs · Novice
 
 LotanLibs/Libs.install, InstallerLG d20775f. Both end alike with nothing installed.
