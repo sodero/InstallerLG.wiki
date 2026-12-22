@@ -1304,6 +1304,10 @@ Lhx/Install, InstallerLG 1cb8f13. The script copies into System:Documentation, a
 
 Lhx/Install, InstallerLG 4f89436. The script copies into System:Documentation, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Lhx.manual.doc.txt" in line 27.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Documentation (dir ----rwed); only in B System:Documentation/Lhx (dir ----rwed); only in B System:Documentation/Lhx/Lhx.manual.doc.txt (14062 bytes ----rwed); only in B System:Documentation/Lhx/Lhx.manual.doc.txt.info (3032 bytes ----rwed); only in B System:Documentation/Lhx/Lhx.readme (7148 bytes ----rwed); only in B System:Documentation/Lhx/Lhx.readme.info (15544 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="lhx-pretend"></a>lhx · Pretend
+
+Lhx/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-lib-libffi_os4-novice"></a>libffi_os4 · Novice
 
 libffi/Install-OS4, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
