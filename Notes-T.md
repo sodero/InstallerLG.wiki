@@ -1914,6 +1914,10 @@ UpdateTwist2, InstallerLG a4205c5. Both end alike with nothing installed. The ri
 
 UpdateTwist2, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for a volume in Commodore's run.
 
+### <a name="util-conv-txttohtml-pretend"></a>TxtToHTML · Pretend
+
+TxtToHTMLv1.8/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-libs-type1engine-update"></a>Type1Engine · Update
 
 Type1Engine/Install, InstallerLG a4205c5. Both end alike with nothing installed.
