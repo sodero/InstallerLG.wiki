@@ -460,6 +460,10 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig can
 
 Nostalgia/Install_English, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-emu-nostalgia-pretend"></a>Nostalgia · Pretend
+
+Nostalgia/Install_English, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-think-noughts-update"></a>Noughts · Update
 
 NoughtsAndCrossesDeluxe/NoughtsAndCrosses.install, InstallerLG 4f89436. Both end alike with nothing installed.
