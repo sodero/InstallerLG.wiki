@@ -4726,6 +4726,10 @@ MUI-TransAmiga-Cfg Instal, InstallerLG 236e30a. Both end alike with nothing inst
 
 MUI-TransAmiga-Cfg Instal, InstallerLG 4655a72. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "MUITACfg.info" in line 17.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/MUITACfg (29904 bytes ----rwed); only in B Work:Explore New/Sub/MUITACfg.info (831 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-bbs-muita-update"></a>muita · Update
+
+MUI-TransAmiga-Cfg Instal, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUITACfg.info" in line 17.". The rig cancelled the request for volume "BBS" in both runs.
+
 ### <a name="text-show-mumo40-average"></a>mumo40 · Average
 
 MuchMore/Install_MuchMore, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
