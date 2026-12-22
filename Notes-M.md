@@ -588,6 +588,10 @@ MCP133b1/MCP-Install.english, InstallerLG 1cb8f13. The differences are the ones 
 
 MCP133b1/MCP-Install.english, InstallerLG 4f89436. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "Script aborted in line 0." there too, and that cell is PASS by the user's decision (see its note): changed RAM:T/fred/data (content 509 -> 509 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-cdity-mcp133b1-pretend"></a>MCP133b1 · Pretend
+
+MCP133b1/MCP-Install.english, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-misc-mcppreload-update"></a>MCPPReload · Update
 
 MCPPReload/Install, InstallerLG 4f89436. Both end alike with nothing installed.
