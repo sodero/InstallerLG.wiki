@@ -64,6 +64,10 @@ OS4Emu/Install, InstallerLG 91b22c0. The differences are the ones of the Novice 
 
 OS4Emu/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-emu-os4emu-pretend"></a>OS4Emu · Pretend
+
+OS4Emu/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="oberon-v3-2-syntax"></a>Oberon v3.2 · Syntax
 
 Install-Oberon lines 15-21: one (set) of several names and values, with a stray character after its first name, so the names and values are out of step and a value stands where a name must be; InstallerLG rejects the statement (it reports line 21). Commodore's Installer 44.10 stops at the same statement when run ("SET: Symbol name expected in line 16", the test machine). Neither installer can run the script; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-14).
