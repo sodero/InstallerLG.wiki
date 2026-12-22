@@ -4452,6 +4452,10 @@ superplay-lib/Install_Libs.script, InstallerLG a4205c5. Both end alike with noth
 
 DemoSuperToto/SuperToto_Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="misc-misc-supertoto_new-pretend"></a>SuperToto_New · Pretend
+
+DemoSuperToto/SuperToto_Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-misc-supertoto_new-update"></a>SuperToto_New · Update
 
 SuperToto/SuperToto_Install, InstallerLG c065813. Both end alike with nothing installed.
