@@ -626,7 +626,7 @@ Beam68/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Comm
 
 ### <a name="beam68-os3-0-4-novice"></a>Beam68.OS3.0.4 · Novice
 
-Beam68/Install, InstallerLG e0927c1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:Utilities/Beam68/Beam68.index (content 5696 -> 5696 bytes). Cause: the Beam68.index files are written by Beam68 itself, which the script starts at the end, not by the installer, as in Beam68 (PASS, 2026-12-09). Counted as PASS (the user's decision, 2026-12-12).
+Beam68/Install, InstallerLG 4f89436. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Utilities/Beam68/Beam68.index (content 15355 -> 15355 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
 ### <a name="beam68-os3-0-4-average"></a>Beam68.OS3.0.4 · Average
 
