@@ -4340,6 +4340,10 @@ mauddt41/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 mbench/Install-MBench, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "WorkSpace" in line 334.".
 
+### <a name="util-wb-mbench-pretend"></a>mbench · Pretend
+
+mbench/Install-MBench, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-mcdplay-novice"></a>mcdplay · Novice
 
 Naked 'nofail' and 'force'.
