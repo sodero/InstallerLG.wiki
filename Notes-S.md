@@ -5608,6 +5608,10 @@ SPlayer/Install_SPlayer, InstallerLG a4205c5. Both end alike with nothing instal
 
 sprite_dt/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="util-dtype-sprite_dt-pretend"></a>sprite_dt · Pretend
+
+sprite_dt/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="game-patch-spyvsspyinstal-update"></a>spyvsspyinstal · Update
 
 Install/Spy_Vs_Spy.install, InstallerLG 884c3e9. Both end alike with nothing installed.
