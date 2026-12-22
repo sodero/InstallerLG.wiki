@@ -1650,6 +1650,10 @@ Interplay4.1/Interplay.Install, InstallerLG 4f89436. Both end alike with nothing
 
 Install_INTRA, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="biz-dbase-intra2_17-pretend"></a>Intra2_17 · Pretend
+
+Install_INTRA, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-intuidex22-novice"></a>IntuiDex22 · Novice
 
 IntuiDex/Install_IntuiDex, InstallerLG d4ad6bc. Both end alike with nothing installed.
