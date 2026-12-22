@@ -4238,6 +4238,10 @@ MP3-2-HTML/Install_Deutsch, InstallerLG d20775f. Both end alike with nothing ins
 
 MP3-2-HTML/Install_Deutsch, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 20.". The rig cancelled the request for volume "Workbench" in both runs.
 
+### <a name="mus-misc-mp32html_deu-update"></a>mp32html_deu · Update
+
+MP3-2-HTML/Install_Deutsch, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:Utilities/MP3-2-HTML/" in line 20.". The rig cancelled the request for volume "Workbench" in both runs.
+
 ### <a name="util-dopus-mpega_update-novice"></a>mpega_update · Novice
 
 player-setup/Player-Setup, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing changed): with no MPEG card on the rig the player is MPEGA, and the (until (= FLAG_1 1)) loop at line 330 asks with (askfile (default "MPEGA.020")), which the rig does not have, and with an (askbool) without a default, which says no; at Novice neither is shown, so the loop never ends. Commodore's shows "Working on installation...", InstallerLG's user-level page stays drawn without its text while it loops, and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
