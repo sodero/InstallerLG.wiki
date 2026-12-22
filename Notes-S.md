@@ -4908,6 +4908,10 @@ SCR2GIF/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 scr_dt/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="util-dtype-scr_dt-pretend"></a>scr_dt · Pretend
+
+scr_dt/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-cdity-scrwiz11-update"></a>scrwiz11 · Update
 
 ScreenWizard/Install ScreenWizard, InstallerLG 884c3e9. Both end alike with nothing installed.
