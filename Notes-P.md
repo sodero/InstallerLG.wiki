@@ -4542,6 +4542,10 @@ prism2v2/Install, InstallerLG d20775f. Both end alike and leave the same results
 
 prism2v2/Install, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="driver-net-prism2v2-pretend"></a>prism2v2 · Pretend
+
+prism2v2/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-asm-proasm174-update"></a>proasm174 · Update
 
 ProAsm/install, InstallerLG 4f89436. Both end alike with nothing installed.
