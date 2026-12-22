@@ -1736,6 +1736,10 @@ ScanTrax/Install.bat, InstallerLG 884c3e9. Both end alike with nothing installed
 
 ScanWWW/Install ScanWWW, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="comm-www-scanwww-pretend"></a>ScanWWW · Pretend
+
+ScanWWW/Install ScanWWW, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-scatterbrain11-update"></a>Scatterbrain11 · Update
 
 Scatterbrain/Install, InstallerLG c065813. Both end alike with nothing installed.
