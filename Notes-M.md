@@ -2696,6 +2696,10 @@ MicroBase_en/Install-MicroBase, InstallerLG 4f89436. Both end alike with nothing
 
 MicroChart/Install-MicroChart, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-misc-mimeprefsitacat-update"></a>MimePrefsItaCat · Update
+
+MimePrefsItaCat/Install_MimePrefsItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-minbar121-average"></a>MinBar121 · Average
 
 MinBar121/install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info; System:Prefs/Env-Archive/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
