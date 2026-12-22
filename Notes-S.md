@@ -3440,6 +3440,10 @@ SrpskiWB/InstallSrpskiWB, InstallerLG 94b9733. The differences are the ones of t
 
 SrpskiWB/InstallSrpskiWB, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Tried to create drawer over file "GB" in line 192.".
 
+### <a name="misc-misc-srpskiwb-pretend"></a>SrpskiWB · Pretend
+
+SrpskiWB/InstallSrpskiWB, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-boot-stackattack-explorative"></a>StackAttack · Explorative
 
 StackAttack/Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
