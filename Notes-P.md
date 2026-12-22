@@ -500,6 +500,10 @@ PNG-BoxEL/Install_PNG-Box, InstallerLG 91b22c0. The script copies into Work:Expl
 
 PNG-BoxEL/Install_PNG-Box, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-png_dt-update"></a>PNG_dt · Update
+
+PNG_dt/Install-PNG, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-ppaint-pp71b_68020-novice"></a>PP71B_68020 · Novice
 
 PP71B_68020/Install, InstallerLG 994aa38. Both end alike with nothing installed.
