@@ -930,6 +930,10 @@ AImonc/AImonc-Install.inst, InstallerLG c7cbab5. Commodore's Installer ran the s
 
 AImonc/AImonc-Install.inst, InstallerLG d108431. Commodore's Installer ran the script with line 5: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Explore Dir/AImonc/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Explore Dir/AImonc/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-tcp-aimonc-update"></a>AImonc · Update
+
+AImonc/AImonc-Install.inst, InstallerLG a4205c5. Commodore's Installer ran the script with line 5: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. The rig cancelled the request for a volume in both runs.
+
 ### <a name="comm-tcp-aimonc-pretend"></a>AImonc · Pretend
 
 AImonc/AImonc-Install.inst, InstallerLG 236e30a. Commodore's Installer ran the script with line 5: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
