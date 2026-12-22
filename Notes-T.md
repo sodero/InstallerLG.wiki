@@ -1866,6 +1866,10 @@ dRE!WEEk_PUB/Install/Weektop.install, InstallerLG ce697ad. Both end alike with n
 
 dRE!WEEk_PUB/Install/Weektop.install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Fonts/warez (dir ----rwed); only in B System:Fonts/warez.font (264 bytes ----rwed); only in B System:Fonts/warez/8 (2616 bytes ----rwed); only in B System:Libs/DRE.library (5572 bytes ----rwed); only in B System:Libs/FAME.library (8096 bytes ----rwed); only in B Work:dRE!WEEk-CFG (31140 bytes ----rwed); only in B Work:dRE!WEEk-CFG.info (1657 bytes ----rwed); only in B Work:Explore Dir/dRE!WEEk/dRE!WEEk (17724 bytes ----rwed); only in B Work:Explore Dir/dRE!WEEk/dRE!WEEk.header (718 bytes ----rwed); only in B Work:Explore Dir/dRE!WEEk/dRE!WEEk1.header (831 bytes ----rwed); and 7 more. The rig cancelled the request for volume "FAME" in InstallerLG's run. Cause: line 103's (copyfiles ... (confirm)) has no (help); Commodore's Installer 44.10 stops with "No help text specified", InstallerLG asks, copies and goes on. The same kind as d_new310, d_top10 and d_who120 (the same author), which the user passed on issue #170; PASS by the user on issue #206 (IRC 2026-12-21: "206: pass").
 
+### <a name="comm-bbs-trsi-dw2-update"></a>trsi-dw2 · Update
+
+dRE!WEEk_PUB/Install/Weektop.install, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "DOORS" in both runs.
+
 ### <a name="comm-misc-trsi-m34-novice"></a>trsi-m34 · Novice
 
 mEGA-vIEW/INSTALL, InstallerLG 0092bb1. Commodore's Installer ran the script with line 23: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
