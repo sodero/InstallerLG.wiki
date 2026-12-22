@@ -480,6 +480,10 @@ PGPgoesMUI20/Install/Install, InstallerLG 91b22c0. The only differences are icon
 
 PGPgoesMUI20/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-crypt-pgpgoesmui20-pretend"></a>PGPgoesMUI20 · Pretend
+
+PGPgoesMUI20/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-dtp-pgs3id1-novice"></a>PGS3ID1 · Novice
 
 3.0iUpdate/Install-PageStream3.0i, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
