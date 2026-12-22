@@ -2586,6 +2586,10 @@ TRX2X/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
 2.5aUpdate/Install-TypeSmith2.5a, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-font-ts25a-pretend"></a>ts25a · Pretend
+
+2.5aUpdate/Install-TypeSmith2.5a, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-font-ts25b-novice"></a>ts25b · Novice
 
 2.5bUpdate/Install-TypeSmith2.5b, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
