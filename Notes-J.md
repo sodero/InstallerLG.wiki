@@ -312,6 +312,10 @@ jst_dev/Install-Script, InstallerLG 4f89436. Both end alike with nothing install
 
 jst_usr/Install-Script, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-patch-jst-pretend"></a>jst · Pretend
+
+jst_usr/Install-Script, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-patch-jst_dev-update"></a>jst_dev · Update
 
 jst_dev/Install-Script, InstallerLG 4f89436. Both end alike with nothing installed.
