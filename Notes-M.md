@@ -3100,6 +3100,10 @@ Mine/InstallMine, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Mine/InstallMine, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff941-mine-pretend"></a>Mine-ff941 · Pretend
+
+Mine/InstallMine, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-patch-minerva_v2_0-novice"></a>Minerva_V2_0 · Novice
 
 minerva-update/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: a full-screen picture of the program the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-130103-pkg-commodore and 20261210-130245-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
