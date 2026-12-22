@@ -5744,6 +5744,10 @@ ssh2fs/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 ssh2fs/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="disk-misc-ssh2fs-m68k-amigaos-pretend"></a>ssh2fs.m68k-amigaos · Pretend
+
+ssh2fs/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-misc-ssutils-novice"></a>ssutils · Novice
 
 Spidersoft_Utilities/Install_Utils, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Spidersoft_Utilities:" in line 39.".
