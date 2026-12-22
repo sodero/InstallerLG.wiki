@@ -324,6 +324,10 @@ Install_VT_4.04, InstallerLG 94b9733. Both end alike and leave the same results.
 
 Install_VT_4.04, InstallerLG a4205c5. Both end alike and leave the same results. The rig cancelled the request for volume "Flyer_CD_4.0" in both runs.
 
+### <a name="videobackupsystem-update"></a>VideoBackupSystem · Update
+
+VBS-Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff940-videomaxe-novice"></a>VideoMaxe-ff940 · Novice
 
 VideoMaxe/InstallVM, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:VideoMaxe" in line 227.".
