@@ -3554,6 +3554,10 @@ PopupMenuDeveloper/Install, InstallerLG 94b9733. The Explorative seed answered a
 
 PopupMenuDeveloper/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-libs-pmuser-update"></a>pmuser · Update
+
+PopupMenuUser/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dtype-pnm_dt-novice"></a>pnm_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/PNM ASCII.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/PNM Binary.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
