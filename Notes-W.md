@@ -424,6 +424,10 @@ WinZoom/WinZoomInstall, InstallerLG ad8c211. Both end alike with nothing install
 
 WindowDaemon/Install, InstallerLG 43e727d. Both end alike and leave the same results.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff984-windowdaemon-update"></a>WindowDaemon-ff984 · Update
+
+WindowDaemon/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="game-patch-wol_hd-novice"></a>WoL_HD · Novice
 
 WorldsOfLegend/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
