@@ -5002,6 +5002,10 @@ MTool/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 MTrainer 1.3/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-sci-mtrainer13-pretend"></a>mtrainer13 · Pretend
+
+MTrainer 1.3/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-edit-mtrs_v2_demo-update"></a>mtrs_v2_demo · Update
 
 MTRS_V2_DEMO/Install_MTRS_V2E_DEMO, InstallerLG 4f89436. Both end alike with nothing installed.
