@@ -4126,6 +4126,10 @@ meautostart/Install, InstallerLG ddd9643. Commodore's Installer ran the script w
 
 meautostart/Install, InstallerLG 4655a72. Commodore's Installer ran the script with line 13: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-cdity-meautostart-update"></a>meautostart · Update
+
+meautostart/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 13: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-libs-medplayer_lib-update"></a>medplayer_lib · Update
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
