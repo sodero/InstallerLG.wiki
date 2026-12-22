@@ -6392,6 +6392,10 @@ AminetHDFind-Install/AminetHDFind-Install, InstallerLG d20775f. Both end alike a
 
 AminetHDFind-Install/AminetHDFind-Install, InstallerLG d20775f. Both end alike and leave the same results.
 
+### <a name="util-misc-aminethdfind-explorative"></a>AminetHDFind · Explorative
+
+Both time out at the same point: both ask for the Aminet CDs one after the other (copy from the CD or skip it), and the disks are the same. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="util-misc-aminethdfind-update"></a>AminetHDFind · Update
 
 AminetHDFind-Install/AminetHDFind-Install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "AMINET_0794" in both runs.
