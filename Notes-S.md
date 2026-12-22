@@ -4132,6 +4132,10 @@ Install-Script, InstallerLG 884c3e9. Both end alike with nothing installed.
 
 SCR2GIF/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="util-dtype-scr_dt-update"></a>scr_dt · Update
+
+scr_dt/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="sdl_mixer-so-novice"></a>sdl_mixer.so · Novice
 
 SDL_mixer/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 29.".
