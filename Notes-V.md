@@ -980,6 +980,10 @@ v2eth/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
 vahunz/Vahunz-Tschak, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at its end the script opens the names file it made in the editor (Ed, as EDITOR is not set), which waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="dev-c-vbcc_bin_amigaos68k-update"></a>vbcc_bin_amigaos68k · Update
+
+vbcc_bin_amigaos68k/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="dev-c-vbcc_bin_powerup-novice"></a>vbcc_bin_powerup · Novice
 
 vbcc_bin_powerup/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
