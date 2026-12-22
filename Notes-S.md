@@ -4588,6 +4588,10 @@ SViewIV/Install_SViewIV, InstallerLG 94b9733. The Explorative seed answered a dr
 
 SViewIV/Install_SViewIV, InstallerLG c065813. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d). Cause, as SvII-1: ENV:mui/INSTALLERLG.2.prefs holds the MUI settings, in RAM, of the second InstallerLG the script starts with (run) of IPROGDIR:Installer for its libraries (the nested Commodore Installer's default log is already on the tree the base install left, the same on both sides). Counted as PASS: log files need not match (the user, 2026-12-12, 2026-12-14) (issue #119).
 
+### <a name="gfx-misc-sviv-1-pretend"></a>SvIV-1 · Pretend
+
+SViewIV/Install_SViewIV, InstallerLG a4205c5. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:install_log_file (372 bytes ----rwed); only in A Work:install_log_file.info (528 bytes ----rwed); only in B ENV:mui/INSTALLERLG.2.prefs (90 bytes ----rw-d).
+
 ### <a name="gfx-misc-sviv-6-update"></a>SvIV-6 · Update
 
 SViewIV/SuperViewLibrary/SQ-Operators/Install_SQOp, InstallerLG c065813. Both end alike with nothing installed.
