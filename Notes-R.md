@@ -1897,3 +1897,7 @@ RequestString427/Install, InstallerLG ce697ad. The only differences are icons fo
 ### <a name="util-wb-rzreqstring427-update"></a>rzreqstring427 · Update
 
 RequestString427/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
+### <a name="util-wb-rzreqstring427-pretend"></a>rzreqstring427 · Pretend
+
+RequestString427/Install, InstallerLG c065813. Both end alike with nothing installed.
