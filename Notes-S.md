@@ -5732,6 +5732,10 @@ SRec-2.6/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
 ssh2fs/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="disk-misc-ssh2fs-i386-aros-pretend"></a>ssh2fs.i386-aros · Pretend
+
+ssh2fs/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="disk-misc-ssh2fs-m68k-amigaos-update"></a>ssh2fs.m68k-amigaos · Update
 
 ssh2fs/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
