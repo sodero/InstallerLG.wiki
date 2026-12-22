@@ -526,6 +526,10 @@ SN_CallStats/Install_CallStats, InstallerLG ce697ad. Both end alike and leave th
 
 SN_CallStats/Install_CallStats, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:CallStats" in line 31.". The rig cancelled the request for volume "PFiles" in both runs.
 
+### <a name="comm-cnet-sn_cst11-pretend"></a>SN_CSt11 · Pretend
+
+SN_CallStats/Install_CallStats, InstallerLG c065813. Both end alike with nothing installed. The rig cancelled the request for volume "PFiles" in Commodore's run.
+
 ### <a name="comm-cnet-sn_dmn10-novice"></a>SN_DMn10 · Novice
 
 SN_DoorMenu/Install_DoorMenu, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:DoorMenu" in line 22.".
