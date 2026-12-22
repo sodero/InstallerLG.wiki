@@ -2714,6 +2714,10 @@ AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 45635d4. Both end alike with nothing 
 
 AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 9910756. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-net-aminetxduo-1-0-0-beta8-pretend"></a>AmiNetXDuo-1.0.0-beta8 · Pretend
+
+Both time out at the same point: the (askoptions) for network devices has nothing ticked by default, the script says to select at least one and asks again, and both Installers go round that loop until the time limit, with the same disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="comm-net-aminetxduo-1-0-0-rc1-novice"></a>AmiNetXDuo-1.0.0-rc1 · Novice
 
 AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
