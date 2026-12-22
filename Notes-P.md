@@ -4246,6 +4246,10 @@ PopupMenuDeveloper/Install, InstallerLG 94b9733. The Explorative seed answered a
 
 PopupMenuDeveloper/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-gui-pmdev-pretend"></a>pmdev · Pretend
+
+PopupMenuDeveloper/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-libs-pmuser-update"></a>pmuser · Update
 
 PopupMenuUser/Install, InstallerLG 4f89436. Both end alike with nothing installed.
