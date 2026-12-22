@@ -212,6 +212,10 @@ QuickFile/Installation, InstallerLG 94b9733. Both end alike with nothing install
 
 QuickFile/Installation, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="biz-dbase-quickfile_3-27-pretend"></a>QuickFile_3.27 · Pretend
+
+QuickFile/Installation, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-edit-quicknote-update"></a>QuickNote · Update
 
 QuickNote/QuickNote-Install, InstallerLG 4f89436. Both end alike with nothing installed.
