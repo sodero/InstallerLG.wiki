@@ -1772,6 +1772,10 @@ Scion508/InstallScion, InstallerLG c065813. Commodore's Installer ran the script
 
 ScionDT/InstallDT, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-sciondt-pretend"></a>ScionDT · Pretend
+
+ScionDT/InstallDT, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="game-demo-scionspreview2-update"></a>ScionsPreview2 · Update
 
 ScionsPreview2/Install_Scions, InstallerLG 4f89436. Both end alike with nothing installed.
