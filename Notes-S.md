@@ -3052,6 +3052,10 @@ SoundBox/Install, InstallerLG 94b9733. The only differences are icons for a (cop
 
 SoundBox/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="mus-misc-soundbox-pretend"></a>SoundBox · Pretend
+
+SoundBox/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="mus-misc-soundbox_fr-update"></a>SoundBox_FR · Update
 
 SoundBox_FR/Install_Catalog, InstallerLG c065813. Both end alike with nothing installed.
