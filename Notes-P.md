@@ -3946,6 +3946,10 @@ Install-Fonts3.0b, InstallerLG ce697ad. Both end alike with nothing installed. C
 
 Install-Fonts3.0b, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-dtp-ps3b2-update"></a>ps3b2 · Update
+
+Install-Fonts3.0b, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-dtp-ps3b3-novice"></a>ps3b3 · Novice
 
 Install-Help3.0b, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
