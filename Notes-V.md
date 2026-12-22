@@ -1392,6 +1392,10 @@ Vim7-AmigaOS4/Install, InstallerLG ce697ad. Both end alike with nothing installe
 
 Vim7-AmigaOS4/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="text-edit-vim-bin-update"></a>vim-bin · Update
+
+Vim7-AmigaOS4/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="util-libs-virtualmemory-novice"></a>virtualmemory · Novice
 
 VirtualMemory/Install, InstallerLG b69c34a. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
