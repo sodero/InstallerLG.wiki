@@ -4416,6 +4416,10 @@ SubTitlerDemo/HD_Install, InstallerLG a4205c5. Both end alike with nothing insta
 
 InstallLot, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="util-misc-sullotrng-pretend"></a>SullotRNG · Pretend
+
+InstallLot, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-dtype-sunaudt-update"></a>SunAUdt · Update
 
 SunAUdt/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
