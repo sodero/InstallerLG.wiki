@@ -1638,6 +1638,10 @@ SetDST-1.9/Install-SetDST, InstallerLG c065813. Both end alike with nothing inst
 
 Setup LaserJet/Setup LaserJet, InstallerLG d130bf7. Both Installers stop at the same point and leave the same disk: after writing its configuration to RAM:, the script sends it to the printer with copy to PAR:, and the rig has no printer, so both wait at "Sending configuration to the printer." until the time limit (InstallerLG did so since #124, which runs the script's copy commands as 44.10 does). PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="game-demo-shadowoftimed-update"></a>ShadowofTimeD · Update
+
+ShadowofTimeDemo/Install_ISOT, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-wb-shellbench-novice"></a>ShellBench · Novice
 
 ShellBench/ShellBench.install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 25: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
