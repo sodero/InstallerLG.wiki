@@ -4596,6 +4596,10 @@ show_opus5/Install, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 show_opus5/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-show_opus5-update"></a>show_opus5 · Update
+
+show_opus5/Install, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-www-showurl-explorative"></a>showurl · Explorative
 
 showurl/Install, InstallerLG 94b9733. Both end alike with nothing installed.
