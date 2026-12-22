@@ -786,6 +786,10 @@ newtrashcan/install/install_2.1+/english, InstallerLG 145bf72. The only differen
 
 newtrashcan/install/install_2.1+/english, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-nucleus-update"></a>nucleus · Update
+
+Install_Nucleus, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-c-nuqneh-novice"></a>nuqneh · Novice
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "nuqneH" in line 21.".
