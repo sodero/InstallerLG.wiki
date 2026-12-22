@@ -324,6 +324,10 @@ NewCommandSet_V1.90/Install, InstallerLG 4f89436. Both end alike with nothing in
 
 NewEXT/Install_NewExt, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-batch-newext-pretend"></a>NewEXT · Pretend
+
+NewEXT/Install_NewExt, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cdity-newedit116-explorative"></a>NewEdit116 · Explorative
 
 Install, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:Explore Dir/NewEdit.info (content 1022 -> 1024 bytes). Cause: the seeded (asknumber) gives 127, and the script writes the tool type CLIPUNIT with ("%s" unit), a number through %s; Commodore's Installer 44.10 writes CLIPUNIT= followed by one byte (0x5E), InstallerLG writes CLIPUNIT=127: the two bytes of the difference (a probe on a RAM copy of the icon, 2026-12-21). Counted as PASS: InstallerLG does the right thing (the user's decision on issue #148, format strings with a number for %s).
