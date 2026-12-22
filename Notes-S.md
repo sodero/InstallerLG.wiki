@@ -1484,6 +1484,10 @@ SamClock2.0/Install_SamClock, InstallerLG ce697ad. Both finish (rc 0) but leave 
 
 SamClock2.0/Install_SamClock, InstallerLG 4f89436. The differences are the ones of the Expert cell, the same files the same way, with Commodore's log ending "COPYFILES: File or drawer "" doesn't exist in line 22." there too, and that cell is PASS by the user's decision (see its note): only in B System:fonts.info (2811 bytes ----rwed); only in B System:Fonts/samfont1 (dir ----rwed); only in B System:Fonts/Samfont1.font (264 bytes ----rwed); only in B System:Fonts/Samfont1.font.info (4158 bytes ----rwed); only in B System:Fonts/samfont1.info (1892 bytes ----rwed); only in B System:Fonts/samfont1/44 (14292 bytes ----rwed); only in B System:Fonts/samfont1/44.info (5814 bytes ----rwed); only in B System:Fonts/samfont2 (dir ----rwed); only in B System:Fonts/Samfont2.font (264 bytes ----rwed); only in B System:Fonts/Samfont2.font.info (4158 bytes ----rwed); and 15 more. PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-time-samclock_2-0-pretend"></a>SamClock_2.0 · Pretend
+
+SamClock2.0/Install_SamClock, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 22.".
+
 ### <a name="mus-midi-samx26-explorative"></a>SamX26 · Explorative
 
 Sample-X/Install_Sample-X, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
