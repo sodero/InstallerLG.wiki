@@ -1286,6 +1286,10 @@ TurboTop/TurboTop_Install, InstallerLG ce697ad. Both end alike with nothing inst
 
 TurboTop/TurboTop_Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TurboTop" in line 57.". The rig cancelled the request for volume "BBS" in both runs.
 
+### <a name="disk-cache-turboval-update"></a>TurboVal · Update
+
+TurboVal/InstallTurboVal, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="twist-v1-10-novice"></a>Twist v1.10 · Novice
 
 INSTALL-MaxonTWIST-HD, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MuchMore" in line 167.".
