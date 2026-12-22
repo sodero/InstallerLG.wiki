@@ -1514,6 +1514,10 @@ Rebound_Arena/Install-to-HD, InstallerLG c065813. Both end alike with nothing in
 
 RecentDock/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:AmiDock.amiga.com.xml" in line 72.".
 
+### <a name="recentdock-pretend"></a>recentdock · Pretend
+
+RecentDock/Install, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:AmiDock.amiga.com.xml" in line 72.".
+
 ### <a name="redeth-update"></a>redeth · Update
 
 Redeth1.6/Install-RedEth, InstallerLG 4f89436. Both end alike with nothing installed.
