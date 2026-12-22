@@ -552,6 +552,10 @@ Tabulator/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 Tachyon/Instalar, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-www-tachyon-pretend"></a>Tachyon · Pretend
+
+Tachyon/Instalar, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-tag11-novice"></a>Tag11 · Novice
 
 the guide's askdir default is AmigaGuide:, which the rig does not have; the "Please insert volume AmigaGuide" requester is answered with Cancel. Both install C:Tag and stop with an error on the guide's copyfiles in line 42 (Commodore's Installer 43.3: "Couldn't copy file Tag.guide"; InstallerLG: "Could not create directory 'AmigaGuide:'"); same results.
