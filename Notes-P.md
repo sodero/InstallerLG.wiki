@@ -812,6 +812,10 @@ PPaint7_Update/Install, InstallerLG 91b22c0. Both end alike with nothing install
 
 PPaint7_Update/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-ppaint-ppaint7_update-pretend"></a>PPaint7_Update · Pretend
+
+PPaint7_Update/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-misc-ppitch12-update"></a>PPitch12 · Update
 
 PPitch/install_PPitch, InstallerLG 4f89436. Both end alike with nothing installed.
