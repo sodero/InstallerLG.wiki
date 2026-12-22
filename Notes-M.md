@@ -3824,6 +3824,10 @@ markdown_dt/Install-markdown_dt, InstallerLG 63f3e10. Both end alike with nothin
 
 markdown_dt/Install-markdown_dt, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-math-mathx132-update"></a>mathx132 · Update
+
+mathX/mathX-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="disk-cdrom-mcdplay-novice"></a>mcdplay · Novice
 
 Naked 'nofail' and 'force'.
