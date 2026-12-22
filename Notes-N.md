@@ -288,6 +288,10 @@ NetworkSnooperItaCat/Install_NetworkSnoopItaCat, InstallerLG 4f89436. Both end a
 
 NetworkSnooperItaCat/Install_NetworkSnoopItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-think-nevermind-pretend"></a>NeverMind · Pretend
+
+NeverMind/NeverMind.Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cdity-newchange13-update"></a>NewChange13 · Update
 
 NewChange/Install, InstallerLG 4f89436. Both end alike with nothing installed.
