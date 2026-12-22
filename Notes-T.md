@@ -2554,6 +2554,10 @@ trsi-sam/disk1/HD-Install, InstallerLG 7c4dce4. Both Installers stop at the same
 
 VirusWorkshop/Install VirusWorkshop, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/VirusWorkShop/Prefs/VirusWorkshop.info" in line 240.".
 
+### <a name="util-virus-trsivw69-pretend"></a>trsivw69 · Pretend
+
+VirusWorkshop/Install VirusWorkshop, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/VirusWorkShop/Prefs/VirusWorkshop.info" in line 240.".
+
 ### <a name="misc-emu-trx2x-i386-aros-update"></a>trx2x.i386-aros · Update
 
 TRX2X/Install, InstallerLG a4205c5. Both end alike with nothing installed.
