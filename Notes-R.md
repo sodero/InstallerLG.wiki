@@ -1470,6 +1470,10 @@ Install_RayStorm, InstallerLG 4f89436. Both end alike with nothing installed.
 
 RCFTPd/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-tcp-rc-ftpd-pretend"></a>rc-ftpd · Pretend
+
+RCFTPd/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="game-shoot-rdogz-expert"></a>rdogz · Expert
 
 R_Dogz/HD-Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:R_Dogz/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:R_Dogz/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
