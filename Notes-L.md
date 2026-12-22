@@ -1296,6 +1296,10 @@ LTris-1.0.9+/Install_LTris+, InstallerLG ddd9643. Both end alike with nothing in
 
 LTris-1.0.9+/Install_LTris+, InstallerLG 1cb8f13. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-think-ltris-update"></a>ltris · Update
+
+LTris-1.0.9+/Install_LTris+, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-arc-lzd-1-2-i386-aros-update"></a>lzd-1.2.i386-aros · Update
 
 Lzd/Install, InstallerLG 4f89436. Both end alike with nothing installed.
