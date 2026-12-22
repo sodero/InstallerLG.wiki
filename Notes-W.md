@@ -484,6 +484,10 @@ InstallerLG d130bf7. Commodore's Installer 44.10 resets the Amiga while the scri
 
 Install-Ww5, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="wordworth-v7-0-update"></a>Wordworth v7.0 · Update
+
+Install Wordworth 7, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="wordworth-v7-0-1998-digita-international-cr-fth-disk-1-of-4-novice"></a>Wordworth v7.0 1998 Digita International cr FTH Disk 1 of 4 · Novice
 
 Install Wordworth 7, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing the files of its first disk, the script asks with (askdisk) for its second disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
