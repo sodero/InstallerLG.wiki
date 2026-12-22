@@ -4994,6 +4994,10 @@ MTool/Install, InstallerLG 4655a72. The script copies into Work:Explore New, a d
 
 MTool/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dir-mtool22-pretend"></a>mtool22 · Pretend
+
+MTool/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-sci-mtrainer13-update"></a>mtrainer13 · Update
 
 MTrainer 1.3/Install, InstallerLG 4f89436. Both end alike with nothing installed.
