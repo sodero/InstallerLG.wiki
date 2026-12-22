@@ -1922,6 +1922,10 @@ MCHECK/Install, InstallerLG ce697ad. The only differences are icons for a (copyf
 
 MCHECK/Install, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "mULTI-cHECK" in line 50.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/mULTI-cHECK (11348 bytes ----rwed); only in B Work:Explore New/Sub/mULTI-cHECK.guide (28505 bytes ----rwed); only in B Work:Explore New/Sub/mULTI-cHECK.guide.info (1392 bytes ----rwed); only in B Work:Explore New/Sub/mULTI-cHECK.history (4783 bytes ----rwed); only in B Work:Explore New/Sub/mULTI-cHECK.history.info (1392 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-bbs-trsi-mcheck16-update"></a>trsi-mcheck16 · Update
+
+MCHECK/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="mus-misc-trsi-sam-novice"></a>trsi-sam · Novice
 
 trsi-sam/disk1/HD-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Disk #1 of 'S.A.M.' in any drive.", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-154003-pkg-commodore and 20261210-154408-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
