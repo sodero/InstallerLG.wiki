@@ -740,6 +740,10 @@ Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MPRender.020.inf" in line 468.".
 
+### <a name="comm-misc-mpackmui-update"></a>MPackMUI · Update
+
+MPackMUI/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="disk-bakup-mrbackup114c-novice"></a>MRBackup114c · Novice
 
 Install-MRBackup, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating System:MRBackup, the script asks with (askdisk) for the disk "MRBackup Professional", which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
