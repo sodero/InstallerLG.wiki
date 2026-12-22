@@ -1826,6 +1826,10 @@ TT/ShowDVI1/ShowDVI1.install, InstallerLG ce697ad. Both end alike with nothing i
 
 TT/ShowDVI1/ShowDVI1.install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-tex-showdvi1-update"></a>ShowDVI1 · Update
+
+TT/ShowDVI1/ShowDVI1.install, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-play-sid4amiga-update"></a>Sid4Amiga · Update
 
 Sid4Amiga/Install_Sid4Amiga, InstallerLG c065813. Both end alike with nothing installed.
