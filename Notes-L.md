@@ -666,7 +666,7 @@ LumiPCX/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
 
 ### <a name="util-dtype-lumipng-update"></a>LumiPNG · Update
 
-LumiPNG/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+LumiPNG/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-dtype-lumipsd-update"></a>LumiPSD · Update
 
