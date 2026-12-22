@@ -4096,6 +4096,10 @@ Install-6.3-Patch, InstallerLG 7c4dce4. Both Installers stop at the same point: 
 
 Install-6.3-Patch, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SASC_6.0_Disk_1:more" in line 1297.". The rig cancelled the request for volume "SASC_6.0_Disk_1" in both runs.
 
+### <a name="util-misc-scheduler_1-3-update"></a>scheduler_1.3 · Update
+
+Install-Script, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="sdl_mixer-so-novice"></a>sdl_mixer.so · Novice
 
 SDL_mixer/Install, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 29.".
