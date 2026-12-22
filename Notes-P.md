@@ -856,6 +856,10 @@ Install-PageStream3, InstallerLG 91b22c0. Both end alike with nothing installed.
 
 Install-PageStream3, InstallerLG 91b22c0. Both end alike and leave the same results. Commodore's log ends with "Select either Proceed or Abort to exit.". The rig cancelled the request for volume "PageStream3" and volume "softlogik" in both runs.
 
+### <a name="pagestream-3-v3-2-update"></a>PageStream 3 v3.2 · Update
+
+Install-PageStream3, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="pagesetter-iii-v3-1-1992-gold-disk-inc-aga-disk-3-of-3-install-novice"></a>Pagesetter III v3.1 1992 Gold Disk Inc. AGA Disk 3 of 3 Install · Novice
 
 Hard_Drive_Installation, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing a library, a settings file, an assign in S:user-startup and the clip art from this disk (the same 66 changes, user-startup byte for byte the same), the script asks with (askdisk) for another of its disks, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
