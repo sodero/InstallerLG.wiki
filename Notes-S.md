@@ -5936,6 +5936,10 @@ install, InstallerLG 94b9733. Both end alike with nothing installed. The rig can
 
 install, InstallerLG e9b6b94. Both end alike with nothing installed. The rig cancelled the request for volume "CD0" in both runs.
 
+### <a name="biz-misc-stp96pch-pretend"></a>stp96pch · Pretend
+
+install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-www-strange68k-update"></a>strange68K · Update
 
 strange/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
