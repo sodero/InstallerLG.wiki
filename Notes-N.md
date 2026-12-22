@@ -84,6 +84,10 @@ NSDPatch/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 NSDPatch/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-misc-nsx_190u-pretend"></a>NSX_190U · Pretend
+
+NSX-install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-misc-nameday-update"></a>NameDay · Update
 
 NameDay/NameDay.install, InstallerLG 4f89436. Both end alike with nothing installed.
