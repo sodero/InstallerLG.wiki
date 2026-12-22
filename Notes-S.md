@@ -4116,6 +4116,10 @@ Install-Studio, InstallerLG a4205c5. Both end alike with nothing installed. Comm
 
 Install-Studio, InstallerLG d20775f. Both Installers stop at the same point (22% done) and leave the disk as it was: a program the script starts asks for a serial number and waits for its user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="studio-professional-v2-08-pretend"></a>Studio Professional v2.08 · Pretend
+
+Install-Studio, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="studio-professional-v2-10-novice"></a>Studio Professional v2.10 · Novice
 
 Install-Studio, InstallerLG d20775f. Both Installers stop at the same point (22% done) and leave the disk as it was: a program the script starts asks for a serial number and waits for its user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
