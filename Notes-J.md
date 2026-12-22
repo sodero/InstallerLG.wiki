@@ -336,6 +336,10 @@ jng_dt/Install, InstallerLG 1cb8f13. Both end alike and leave the same results. 
 
 jng_dt/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "SObjs" in both runs.
 
+### <a name="util-dtype-jng_dt-pretend"></a>jng_dt · Pretend
+
+jng_dt/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "SObjs" in Commodore's run.
+
 ### <a name="util-dtype-jpeg2000_dtc-update"></a>jpeg2000_dtc · Update
 
 jpeg2000_dtc-53.2/Install, InstallerLG 4f89436. Both end alike with nothing installed.
