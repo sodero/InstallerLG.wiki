@@ -2274,6 +2274,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 IRComRemote/IRComRemote.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="driver-other-ircomremote-pretend"></a>ircomremote · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="comm-mail-iris-average"></a>iris · Average
 
 Iris/Install-Iris, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
