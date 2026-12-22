@@ -4972,6 +4972,10 @@ SDL_mixer/Install, InstallerLG a4205c5. Both end alike with nothing installed. T
 
 Install-SecondSpin/Install-SecondSpin, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="mus-misc-secondspin_218-pretend"></a>secondspin_218 · Pretend
+
+Install-SecondSpin/Install-SecondSpin, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-cli-select18-update"></a>select18 · Update
 
 Install Select, InstallerLG 884c3e9. Both end alike with nothing installed.
