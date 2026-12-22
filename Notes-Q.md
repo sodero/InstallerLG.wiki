@@ -220,6 +220,10 @@ QuickFile/Installation, InstallerLG 4f89436. Both end alike with nothing install
 
 QuickNote/QuickNote-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-edit-quicknote-pretend"></a>QuickNote · Pretend
+
+QuickNote/QuickNote-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-think-quid1-0-update"></a>Quid1.0 · Update
 
 QUID/Install-QuidENG, InstallerLG 4f89436. Both end alike with nothing installed.
