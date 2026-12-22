@@ -704,6 +704,10 @@ LocalePL_OS3.9/Instalacja, InstallerLG 4f89436. Both end alike with nothing inst
 
 Localizer/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-misc-localizer1-38-pretend"></a>Localizer1.38 · Pretend
+
+Localizer/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-misc-localizer1-41-update"></a>Localizer1.41 · Update
 
 localizer/Install, InstallerLG 4f89436. Both end alike with nothing installed.
