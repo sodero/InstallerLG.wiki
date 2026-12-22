@@ -116,6 +116,10 @@ UFT-Istec/Install, InstallerLG 94b9733. The only differences are icons for a (co
 
 UFT-Istec/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-misc-uft-istec_usr-pretend"></a>UFT-Istec_usr · Pretend
+
+UFT-Istec/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="comm-ums-ums109_1-novice"></a>UMS109_1 · Novice
 
 Install-UMS, InstallerLG e0927c1. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Work:user/libs/amigaguide.library" in line 146.".
