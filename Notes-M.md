@@ -64,6 +64,10 @@ MAB_Patch103/Install-Patch, InstallerLG d108431. Both end alike with nothing ins
 
 MAB_Patch103/Install-Patch, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "MABroadcast" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gfx-edit-mabpatch103fix-update"></a>MABPatch103FIX · Update
+
+MAB_Patch103/Install-Patch, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "MABroadcast" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-edit-mabpatch104-novice"></a>MABPatch104 · Novice
 
 MAB_Patch104/Install-Patch, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
