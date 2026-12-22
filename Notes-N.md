@@ -1158,6 +1158,10 @@ Programy/NVControl/InstallEng, InstallerLG 91b22c0. The only differences are ico
 
 Programy/NVControl/InstallEng, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-nvcontrol-pretend"></a>nvcontrol · Pretend
+
+Programy/NVControl/InstallEng, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-news-nzbget-amigaos-update"></a>nzbGet-amigaos · Update
 
 amigaos3/nzbGet/Install, InstallerLG 4f89436. Both end alike with nothing installed.
