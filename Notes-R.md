@@ -766,6 +766,10 @@ RemusItaCat/Install_RemusItaCat, InstallerLG c065813. Both end alike with nothin
 
 RemusItaCat/Install_RemusItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-misc-remusitacat-pretend"></a>RemusItaCat · Pretend
+
+RemusItaCat/Install_RemusItaCat, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="misc-os-remus_fr-update"></a>Remus_FR · Update
 
 Remus_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
