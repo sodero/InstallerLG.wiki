@@ -1480,6 +1480,10 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 InstallMacro68, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="macro68-v3-165-pretend"></a>Macro68 v3.165 · Pretend
+
+InstallMacro68, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: All, Pattern and Choices are mutually exclusive in line 852.".
+
 ### <a name="util-blank-madhouse260-average"></a>Madhouse260 · Average
 
 Madhouse/Install&Remove/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Rig:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Rig:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
