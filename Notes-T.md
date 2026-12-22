@@ -1522,6 +1522,10 @@ TuneFinderMUI/Install_TuneFinder, InstallerLG a4205c5. Both end alike with nothi
 
 TuneFinderMUI/Install_TuneFinder, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="tunefindermui_0-2beta-pretend"></a>TuneFinderMUI_0.2beta · Pretend
+
+TuneFinderMUI/Install_TuneFinder, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="tunefindermui_0-6beta-update"></a>TuneFinderMUI_0.6beta · Update
 
 TuneFinderMUI/Install_TuneFinder, InstallerLG a4205c5. Both end alike with nothing installed.
