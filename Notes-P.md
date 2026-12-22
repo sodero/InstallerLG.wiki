@@ -4070,6 +4070,10 @@ pio_icon/Install, InstallerLG ce697ad. Both end alike with nothing installed. Co
 
 pio_icon/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "personal_icon_io.library" in line 53.". The rig cancelled the request for volume "PPAINT" in both runs.
 
+### <a name="gfx-ppaint-pio_icon-pretend"></a>pio_icon · Pretend
+
+pio_icon/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PPAINT" in both runs.
+
 ### <a name="pioneerstrategygame-update"></a>pioneerstrategygame · Update
 
 Install-PioneerStrategyGame, InstallerLG 4f89436. Both end alike with nothing installed.
