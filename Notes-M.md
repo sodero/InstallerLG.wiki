@@ -252,6 +252,10 @@ MCC_Calendar/Install, InstallerLG 4f89436. Both end alike with nothing installed
 
 MCC_CompactWindow/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_compactwin-pretend"></a>MCC_CompactWin · Pretend
+
+MCC_CompactWindow/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_datestring-update"></a>MCC_DateString · Update
 
 MCC_DateString/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
