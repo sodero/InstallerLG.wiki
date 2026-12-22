@@ -4470,6 +4470,10 @@ MspDT/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commo
 
 MTool/Install, InstallerLG 4655a72. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "MTool" in line 756.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Prefs/Env-Archive/MTool (dir ----rwed); only in B System:Prefs/Env-Archive/MTool/MTool.Prefs (3180 bytes ----rwed); only in B System:Prefs/MTool (40068 bytes ----rwed); only in B System:Prefs/MTool.info (533 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/MTool (97108 bytes ----rwed); only in B Work:Explore New/Sub/MTool.info (450 bytes ----rwed); only in B ENV:MTool (dir ----rwed); and 1 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-dir-mtool22-update"></a>mtool22 · Update
+
+MTool/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-mubackdrop10-explorative"></a>muBackdrop10 · Explorative
 
 muBackdrop/Install, InstallerLG 4655a72. The Explorative seed answered a drawer that does not exist, Work:Explore New/Sub (Rig:explore.txt). Commodore's Installer 44.10 cannot make it or copy into it and stops (line 148: "COPYFILES: Couldn't copy file "muBackdrop" in line 148."). InstallerLG makes it, installs into it and goes on with the script: only in B System:Libs/matrix.library (45532 bytes ----rwed); changed System:S/user-startup (content 896 -> 991 bytes); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/muBackdrop (4204 bytes ----rwed). PASS under the rule for a destination drawer that Commodore's Installer cannot make or copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13).
