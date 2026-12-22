@@ -2286,6 +2286,10 @@ PreludeSoftwareBundleV4/Install Prelude Bundle, InstallerLG 4f89436. Both end al
 
 PrintTools/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-misc-printtools-pretend"></a>PrintTools · Pretend
+
+PrintTools/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-print-printerspooler-explorative"></a>PrinterSpooler · Explorative
 
 PrinterSpooler/Install, InstallerLG 91b22c0. The script copies into System:Locale/Catalogs/magyar, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "printerspooler.catalog" in line 387.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/gtlayout.library (105964 bytes ----rwed); only in B System:Libs/screennotify.library (2608 bytes ----rwed); only in B System:Locale/Catalogs/magyar (dir ----rwed); only in B System:Locale/Catalogs/magyar/printerspooler.catalog (3948 bytes ----rwed); only in B Work:Explore Dir/PrinterSpooler_Blank.cd (10982 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
