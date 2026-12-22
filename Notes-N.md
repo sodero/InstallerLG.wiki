@@ -404,6 +404,10 @@ NewMasterMind_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothi
 
 newmode/NewMode-Install2, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-cdity-newmode_v39-pretend"></a>NewMode_V39 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-wb-newpointers-explorative"></a>NewPointers · Explorative
 
 Pointers/Installer, InstallerLG 145bf72. Both end alike and leave the same results. The rig cancelled the request for a volume in both runs.
