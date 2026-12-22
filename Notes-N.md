@@ -288,6 +288,10 @@ NewTool/Install NewTool, InstallerLG 4f89436. Both end alike with nothing instal
 
 NewTool/Install NewTool, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-news-newscoaster_fr-update"></a>NewsCoaster_FR · Update
+
+NewsCoaster_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-news-newsrogdemo-explorative"></a>NewsRogDemo · Explorative
 
 NewsRog/Install/Install-NewsRog, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
