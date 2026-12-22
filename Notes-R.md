@@ -12,6 +12,10 @@ RADManagerItaCat/Install_RADManagerItaCat, InstallerLG 4f89436. Both end alike w
 
 RAWBInfo/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-sys-rawbinfo-pretend"></a>RAWBInfo · Pretend
+
+RAWBInfo/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-shell-rcon-novice"></a>RCON · Novice
 
 RCON/Install RCON, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "RCON.guide" in line 78.".
