@@ -3148,6 +3148,10 @@ MicroChart/Install-MicroChart, InstallerLG 4f89436. Both end alike with nothing 
 
 MicroChart/Install-MicroChart, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-midi-miditracker-pretend"></a>MidiTracker · Pretend
+
+MidiTracker/Install/Installerscript, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "RAM:MidiTracker/Synth" in line 568.".
+
 ### <a name="comm-misc-mimeprefsitacat-update"></a>MimePrefsItaCat · Update
 
 MimePrefsItaCat/Install_MimePrefsItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
