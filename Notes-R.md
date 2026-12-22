@@ -1558,6 +1558,10 @@ Ref3install, InstallerLG 94b9733. Both end alike and leave the same results. Com
 
 Ref3install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Demo1:lhex" in line 99.". The rig cancelled the request for volume "Demo1" in both runs.
 
+### <a name="gfx-3d-refdemo1-pretend"></a>refdemo1 · Pretend
+
+Ref3install, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Demo1:lhex" in line 99.". The rig cancelled the request for volume "REF3" and volume "Demo1" in Commodore's run; for volume "Demo1" in InstallerLG's run.
+
 ### <a name="dev-c-remote-update"></a>remote · Update
 
 remote/Install, InstallerLG 4f89436. Both end alike with nothing installed.
