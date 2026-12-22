@@ -624,6 +624,10 @@ MCXPrefs/Install_MCXPrefs, InstallerLG 1cb8f13. The script copies into System:Lo
 
 MCXPrefs/Install_MCXPrefs, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-cdity-mcxprefs-pretend"></a>MCXPrefs · Pretend
+
+MCXPrefs/Install_MCXPrefs, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cli-mcomms-1-4-update"></a>MComms-1.4 · Update
 
 Install/Install MCommands, InstallerLG 4f89436. Both end alike with nothing installed.
