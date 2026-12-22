@@ -415,3 +415,7 @@ Flut!/Install_English, InstallerLG 94b9733. Both end alike and leave the same re
 ### <a name="comm-cnet-qwe_flut4-update"></a>qwe_flut4 · Update
 
 Flut!/Install_English, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Pfiles:Flut!" in line 155.". The rig cancelled the request for volume "Pfiles" in both runs.
+
+### <a name="comm-cnet-qwe_flut4-pretend"></a>qwe_flut4 · Pretend
+
+Flut!/Install_English, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Which translation would you like to be copied as online help?". The rig cancelled the request for volume "Pfiles" and volume "PFiles" in Commodore's run.
