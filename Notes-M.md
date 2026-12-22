@@ -1,5 +1,9 @@
 Notes for the [M](M) table.
 
+### <a name="util-wb-m2i5_73-update"></a>M2I5_73 · Update
+
+M2I5_73/InstallM2I, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-m2iupd76-novice"></a>M2IUpd76 · Novice
 
 M2IUPD5_76/UpDateM2I, InstallerLG 75ed5d2. Both end alike with nothing installed.
