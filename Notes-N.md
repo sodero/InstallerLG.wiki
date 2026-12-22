@@ -240,6 +240,10 @@ NewIconsV4/Install/Install_NewIcons, InstallerLG 75ed5d2. Both finish (rc 0) but
 
 NewIconsV4/Install/Install_NewIcons, InstallerLG 236e30a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info; System:Prefs/Env-Archive/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-wb-newicons46-update"></a>NewIcons46 · Update
+
+NewIconsV4/Install/Install_NewIcons, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Libs/newicon.library (content 4752 -> 3588 bytes).
+
 ### <a name="util-wb-newinstaller17-novice"></a>NewInstaller17 · Novice
 
 NewInstaller1_7/Install, InstallerLG 75ed5d2. Both stop at the same point and leave the same results (the same 95 files and drawers, alike in both): at 80% of the copies, with Commodore's Installer showing Libs/render.library being copied to System:Libs and InstallerLG showing the next file, neither goes on until the rig's timeout (200 s). The rig stalled once on InstallerLG's run and ran it again; only the second run counts. Counted as PASS: both stop at the same point (the user, 2026-12-10).
