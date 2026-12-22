@@ -5342,6 +5342,10 @@ MuchMore/Install_MuchMore, InstallerLG 4f89436. Both end alike with nothing inst
 
 MuchMore/Install_MuchMore, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-misc-musiker_aw-pretend"></a>musiker_aw · Pretend
+
+Musiker/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-mv-m132-novice"></a>mv-m132 · Novice
 
 MVMail_install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DayDream:Utils" in line 77.".
