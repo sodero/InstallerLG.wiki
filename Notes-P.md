@@ -2618,6 +2618,10 @@ Promotor/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Install ProperGrammar_II, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="proper-grammer-2-0-pretend"></a>Proper Grammer 2.0 · Pretend
+
+Install ProperGrammar_II, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="protext-v6-10-novice"></a>Protext v6.10 · Novice
 
 Install_Protext, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing from all four disks, the script starts the program's configuration tool as its last step, and that tool waits for its user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
