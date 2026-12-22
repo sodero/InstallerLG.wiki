@@ -190,6 +190,10 @@ RGFX-DT/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 RIPcomm.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-term-ripcommf21-pretend"></a>RIPCOMMF21 · Pretend
+
+RIPcomm.install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-ripgraf-update"></a>RIPGRAF · Update
 
 RIPgraf.install, InstallerLG 4f89436. Both end alike with nothing installed.
