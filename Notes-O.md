@@ -28,6 +28,10 @@ ONline_Check413/Install, InstallerLG 91b22c0. Both end alike with nothing instal
 
 ONline_Check413/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.".
 
+### <a name="comm-misc-oc413pro-pretend"></a>OC413pro · Pretend
+
+ONline_Check413/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.".
+
 ### <a name="comm-misc-olga_v1-23-update"></a>OLGA_v1-23 · Update
 
 olga/Install-Olga, InstallerLG 4f89436. Both end alike with nothing installed.
