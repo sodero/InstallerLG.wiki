@@ -734,6 +734,10 @@ Remind1.71/Remind-Install, InstallerLG ce697ad. The only differences are icons f
 
 Remind1.71/Remind-Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-cdity-remind1-71-pretend"></a>Remind1.71 · Pretend
+
+Remind1.71/Remind-Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-misc-reminder-1-20-average"></a>Reminder-1.20 · Average
 
 Reminder/Install-Reminder, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Utilities/Reminder.info (content 830 -> 843 bytes); changed System:WBStartup/ReminderCheck.info (content 643 -> 656 bytes). Cause: (askfile ... (default "S:Reminder.data")), written as a tool type into both icons: 44.10 gives "S:", InstallerLG the default (13 bytes longer). Counted as PASS: 44.10's (askfile) splits a default at its last '/' (without one the name after ':' is lost, "S:Startup-Sequence" -> "S:"; "X:/name" -> "X:name"; the test machine's probe tests/probes/askfile-split), a quirk the user considers a 44.10 bug; InstallerLG returns the default as given (the user on issue #118, 2026-12-19).
