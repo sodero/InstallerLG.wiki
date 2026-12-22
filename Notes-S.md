@@ -5332,6 +5332,10 @@ Sylpheed-3.7.0/Install, InstallerLG ce697ad. Both end alike with nothing install
 
 Sylpheed-3.7.0/Install, InstallerLG 94b9733. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-mail-sylpheed-update"></a>sylpheed · Update
+
+Sylpheed-3.7.0/Install, InstallerLG e9b6b94. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-bbs-systeminfo1_2-novice"></a>systeminfo1_2 · Novice
 
 Install.script, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "systeminfo" in line 44.".
