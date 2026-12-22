@@ -2000,6 +2000,10 @@ SerPrefs/SerPrefs-Install, InstallerLG ce697ad. The only differences are icons f
 
 SerialMouseD/Install-SerialMouse, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="driver-input-serialmoused-pretend"></a>SerialMouseD · Pretend
+
+SerialMouseD/Install-SerialMouse, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-sys-serialprefs292-update"></a>SerialPrefs292 · Update
 
 serialprefs_2.9.2/Install_Eng, InstallerLG c065813. Both end alike with nothing installed.
