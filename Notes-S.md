@@ -1700,6 +1700,10 @@ Install_DEUTSCH, InstallerLG 94b9733. The script copies into Work:Explore New, a
 
 Install_DEUTSCH, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="gfx-misc-scancenter-pretend"></a>ScanCenter · Pretend
+
+Install_DEUTSCH, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="driver-other-scanquix5itacat-update"></a>ScanQuix5ItaCat · Update
 
 ScanQuix5ItaCat/Install_ScanQuix5ItaCat, InstallerLG c065813. Both end alike with nothing installed.
