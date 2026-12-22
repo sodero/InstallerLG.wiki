@@ -1638,6 +1638,10 @@ Interplay4.1/Interplay.Install, InstallerLG 1cb8f13. The only differences are ic
 
 Interplay4.1/Interplay.Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-interplay41-pretend"></a>Interplay41 · Pretend
+
+Interplay4.1/Interplay.Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-intra2_17-update"></a>Intra2_17 · Update
 
 Install_INTRA, InstallerLG 4f89436. Both end alike with nothing installed.
