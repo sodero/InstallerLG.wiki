@@ -4366,6 +4366,10 @@ MCDP/MCDP_Install, InstallerLG 4655a72. The only differences are icons for a (co
 
 MCDP/MCDP_Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-mcdplay-pretend"></a>mcdplay · Pretend
+
+MCDP/MCDP_Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cdity-mcxp335-update"></a>mcxp335 · Update
 
 MCXP335/Install_MUI_MCX_Prefs, InstallerLG 4f89436. Both end alike with nothing installed.
