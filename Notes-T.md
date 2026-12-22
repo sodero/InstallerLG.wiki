@@ -424,6 +424,10 @@ Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "TSMorph" in line 155.".
 
+### <a name="gfx-edit-tsmorph32s-pretend"></a>TSMorph32s · Pretend
+
+Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="disk-optim-tso-ii-v2-2-update"></a>TSO-II-V2.2 · Update
 
 TSO/Install-TSO, InstallerLG a4205c5. Both end alike with nothing installed.
