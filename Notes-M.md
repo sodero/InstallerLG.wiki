@@ -1212,6 +1212,10 @@ MUI-Vim/Install, InstallerLG de3896e. Both finish (rc 0) but leave different res
 
 MUI-Vim/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-edit-mui-vim-x86_64-aros-pretend"></a>MUI-Vim-x86_64-aros · Pretend
+
+MUI-Vim/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-misc-muibank1-62-novice"></a>MUIBank1-62 · Novice
 
 MUIBank1.62/Installation, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/MUIBank.68020" in line 146.".
