@@ -4134,6 +4134,10 @@ ptable/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ptable/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-libs-ptable-v20261127-update"></a>ptable.v20261127 · Update
+
+ptable/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-play-ptplay_tnplug-novice"></a>ptplay_tnplug · Novice
 
 TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins in the package's drawer and copy TN_PTPlay.tnplug there; same results (the rig compares the package drawer too).
