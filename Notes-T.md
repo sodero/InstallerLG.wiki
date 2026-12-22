@@ -918,6 +918,10 @@ ToolPaket01/MaReg_V1.1/Install, InstallerLG ce697ad. Both end alike with nothing
 
 ToolPaket01/MaReg_V1.1/Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-ambos-toolpaket_01-update"></a>ToolPaket_01 · Update
+
+ToolPaket01/MaReg_V1.1/Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MagicRequest.mdRexx" in line 69.". The rig cancelled the request for volume "MD" in both runs.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff934-tooltype-novice"></a>ToolType-ff934 · Novice
 
 ToolType/Install_ToolType, InstallerLG 43e727d. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
