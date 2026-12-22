@@ -396,6 +396,10 @@ Install, InstallerLG d108431. Both end alike with nothing installed.
 
 Install, InstallerLG 1cb8f13. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "TN_Klystrack.tnplug" in line 12.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/TN_Klystrack.tnplug (71604 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="mus-play-klystrack_tnplug-update"></a>klystrack_tnplug · Update
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-ums-kms20-novice"></a>kms20 · Novice
 
 KMS/KMS-Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:KMS/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A System:KMS/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
