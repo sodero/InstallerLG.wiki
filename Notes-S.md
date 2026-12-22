@@ -2020,6 +2020,10 @@ SearchGuide/Install/Install_SearchGuide, InstallerLG ce697ad. The only differenc
 
 SearchGuide/Install/Install_SearchGuide, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="text-hyper-searchguide-pretend"></a>SearchGuide · Pretend
+
+SearchGuide/Install/Install_SearchGuide, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="secal-v1-0-update"></a>Secal v1.0 · Update
 
 Install-Secal, InstallerLG c065813. Both end alike with nothing installed.
