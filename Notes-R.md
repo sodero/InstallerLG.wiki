@@ -1590,6 +1590,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-play-resid_tnplug-pretend"></a>resid_tnplug · Pretend
+
+Install, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 29.".
+
 ### <a name="util-virus-resident260296-update"></a>resident260296 · Update
 
 RESI_260296/Install, InstallerLG 4f89436. Both end alike with nothing installed.
