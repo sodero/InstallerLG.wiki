@@ -104,6 +104,10 @@ Boards/Install, InstallerLG ce697ad. Both end alike with nothing installed. Comm
 
 Boards/Install, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Boards.doc" in line 59.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/identify.library (19320 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/Boards (dir ----rwed); only in B Work:Explore New/Sub/Boards/Boards.doc (4991 bytes ----rwed); only in B Work:Explore New/Sub/Boards/Boards.doc.info (1852 bytes ----rwed); only in B Work:Explore New/Sub/Boards/boards.exe (58896 bytes ----rwed); only in B Work:Explore New/Sub/Boards/TBoards.guide (6150 bytes ----rwed); only in B Work:Explore New/Sub/Boards/TBoards.guide.info (1857 bytes ----rwed); only in B Work:Explore New/Sub/Boards/TBoards.rexx (2700 bytes ----rwed); and 3 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-cnet-tboards20f-update"></a>TBoards20f · Update
+
+Boards/Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Boards.doc" in line 59.". The rig cancelled the request for volume "PFiles" in both runs.
+
 ### <a name="comm-tcp-tcphelp120nolb-novice"></a>TCPHelp120NoLb · Novice
 
 amitcphelperv1.20/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's message "I cannot find the HOME: assign...", shown again after each Proceed (the test machine has no AmiTCP). Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-153058-pkg-commodore and 20261210-153241-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
