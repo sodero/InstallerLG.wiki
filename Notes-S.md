@@ -2322,6 +2322,10 @@ SnapshotF1GP/Install_SnapshotF1GP, InstallerLG c065813. Both end alike with noth
 
 Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="gfx-show-softcinema-update"></a>SoftCinema · Update
+
+SoftCinema/Install_SoftCinema, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SoftCinema_English.guide" in line 342.".
+
 ### <a name="util-libs-softieee-explorative"></a>SoftIEEE · Explorative
 
 SoftIEEE/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
