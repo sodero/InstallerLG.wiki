@@ -3746,6 +3746,10 @@ meexchange/Install, InstallerLG ddd9643. Commodore's Installer ran the script wi
 
 meexchange/Install, InstallerLG 4655a72. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Docs/English/MEExchange.guide" in line 141.".
 
+### <a name="util-cdity-meexchange-update"></a>meexchange · Update
+
+meexchange/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="dev-misc-memake-novice"></a>memake · Novice
 
 memake/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
