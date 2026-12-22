@@ -3808,6 +3808,10 @@ SysPic-4.00free/Install SysPic, InstallerLG 94b9733. The only differences are ic
 
 SysSpeedItaCat/Install_SysSpeedItaCat, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-moni-sysspeed_fr-update"></a>SysSpeed_FR · Update
+
+SysSpeed_FR/Install_Catalog, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-moni-sysstat-sbar-update"></a>SysStat-sbar · Update
 
 SysStat-sbar/Install-SysStat, InstallerLG 63f3e10. Both end alike with nothing installed.
