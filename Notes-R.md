@@ -366,6 +366,10 @@ Rainboot3/RainbootInstallation, InstallerLG 94b9733. Both finish (rc 0) but leav
 
 Rainboot3/RainbootInstallation, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-boot-rainboot3-pretend"></a>Rainboot3 · Pretend
+
+Rainboot3/RainbootInstallation, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-think-ralepitz-explorative"></a>RalePitz · Explorative
 
 RalePitz/Install-HD, InstallerLG 94b9733. Both end alike with nothing installed.
