@@ -3620,6 +3620,10 @@ MCHECK/Install, InstallerLG ddd9643. The only differences are icons for a (copyf
 
 MCHECK/Install, InstallerLG 4655a72. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "mULTI-cHECK" in line 48.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/mULTI-cHECK (8496 bytes ----rwed); only in B Work:Explore New/Sub/mULTI-cHECK.guide (27385 bytes ----rwed); only in B Work:Explore New/Sub/mULTI-cHECK.guide.info (1396 bytes ----rwed); only in B Work:Explore New/Sub/mULTI-cHECK.history (2260 bytes ----rwed); only in B Work:Explore New/Sub/mULTI-cHECK.history.info (1392 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-amiex-multi-check-update"></a>mULTI-cHECK · Update
+
+MCHECK/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="driver-input-mackbd-novice"></a>mackbd · Novice
 
 MacKbd/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the keymaps, the script runs SYS:Prefs/Input so that the user can pick the Mac keymap and save, and Input Preferences waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
