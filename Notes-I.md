@@ -1570,6 +1570,10 @@ INSTALL INTERTALK, InstallerLG 1cb8f13. Both finish (rc 0) but leave different r
 
 INSTALL INTERTALK, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 28.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="intertalk-v1-04-pretend"></a>InterTalk v1.04 · Pretend
+
+INSTALL INTERTALK, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 28.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-obero-interfaces3_6-novice"></a>Interfaces3_6 · Novice
 
 compile_all, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "OBERON:sym" in line 289.".
