@@ -3672,6 +3672,10 @@ stellwerk/Stellwerk_Install, InstallerLG 94b9733. Commodore's Installer ran the 
 
 stellwerk/Stellwerk_Install, InstallerLG c065813. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="game-misc-stellwerk-pretend"></a>Stellwerk · Pretend
+
+stellwerk/Stellwerk_Install, InstallerLG a4205c5. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Stellwerk" in line 61.".
+
 ### <a name="stereoscopic-v2-4e-update"></a>StereoScopic v2.4E · Update
 
 Install-SS, InstallerLG c065813. Both end alike with nothing installed.
