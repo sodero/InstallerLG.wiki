@@ -1666,6 +1666,10 @@ Install TurboText 2.0, InstallerLG ce697ad. Both end alike with nothing installe
 
 Install TurboText 2.0, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="turbotext-v2-0-pretend"></a>TurboText v2.0 · Pretend
+
+Install TurboText 2.0, InstallerLG ad8c211. Both end alike with nothing installed. The rig cancelled the request for volume "TurboText" in Commodore's run.
+
 ### <a name="text-edit-turbotext20-expert"></a>TurboText20 · Expert
 
 Disk/Install TurboText 2.0, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TurboText:Support" in line 2469.". The rig cancelled the request for volume "TurboText" in both runs.
