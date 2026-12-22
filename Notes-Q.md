@@ -302,7 +302,7 @@ Quip/Install Quip, InstallerLG ce697ad. The only differences are icons for a (co
 
 ### <a name="util-cli-quip7e-update"></a>quip7e · Update
 
-Quip/Install Quip, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Utilities/Quip.info (content 1729 -> 1729 bytes).
+Quip/Install Quip, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Utilities/Quip.info (content 1729 -> 1729 bytes). Cause, as at Novice: line 2 of the script is (set @pretend 1). Commodore's Installer 44.10 ignores a set of @pretend and runs for real, so on the tree its base install left it copies Quip and rewrites its icon's tooltypes (with (noposition)) again; InstallerLG honours it, as the script asks, runs the whole script in pretend mode and changes nothing. PASS under the rule for a script's (set @pretend) (the user, 2026-12-09: InstallerLG does the right thing here).
 
 ### <a name="misc-edu-quizzometro08b-average"></a>quizzometro08b · Average
 
