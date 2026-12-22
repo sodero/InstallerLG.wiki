@@ -1794,6 +1794,10 @@ root-handler/Install, InstallerLG c065813. Both end alike with nothing installed
 
 rsGUIItaCat/Install_rsGUIItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-net-rsguiitacat-pretend"></a>rsGUIItaCat · Pretend
+
+rsGUIItaCat/Install_rsGUIItaCat, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-conv-rtf-riddle-i386-aros-update"></a>rtf-riddle.i386-aros · Update
 
 RTF-Riddle/Install, InstallerLG 4f89436. Both end alike with nothing installed.
