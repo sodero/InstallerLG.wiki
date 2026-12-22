@@ -1804,6 +1804,10 @@ InstallScreamerNet, InstallerLG d20775f. Both Installers stop at the same point 
 
 InstallScreamerNet, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-misc-screenfool30-pretend"></a>ScreenFool30 · Pretend
+
+ScreenFool/Install-ScreenFool, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Catalogs" in line 186.".
+
 ### <a name="util-wb-screenmaster-novice"></a>ScreenMaster · Novice
 
 ScreenMaster/ScreenMaster.install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 45: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
