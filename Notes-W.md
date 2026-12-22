@@ -460,6 +460,10 @@ WorldsOfLegend/Install, InstallerLG ce697ad. Both end alike with nothing install
 
 WorldsOfLegend/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-patch-wol_hd-update"></a>WoL_HD · Update
+
+WorldsOfLegend/Install, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-irc-wookiechat2-11_mos-novice"></a>WookieChat2.11_MOS · Novice
 
 WookieChat2.11_MOS_Installer/Install, InstallerLG 65fa058. Commodore's Installer 44.10 stops at line 212, the (copylib) of the first MUI class (BetterString.mcc, version 11.15, which it reads right) to SYS:Classes/mui/, a drawer the rig does not have: "COPYFILES: Couldn't copy file "BetterString.mcc" in line 212" (Unable to locate a file or drawer), and installs nothing. InstallerLG makes the drawer and installs the program. With SYS:Classes/mui made first, Commodore's Installer installs the same files (the only other difference, System:.info, is the .info rule). Counted as PASS: InstallerLG creates a destination drawer that Commodore's Installer does not (the user's decision, 2026-12-07).
