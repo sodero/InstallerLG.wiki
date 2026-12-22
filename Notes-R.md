@@ -1182,6 +1182,10 @@ RexxNet/Install-RexxNet, InstallerLG 94b9733. Commodore's Installer ran the scri
 
 RexxNet/Install-RexxNet, InstallerLG 4f89436. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "Can't open file "Work:db/services" in line 219.".
 
+### <a name="comm-net-rexxnet-pretend"></a>RexxNet · Pretend
+
+RexxNet/Install-RexxNet, InstallerLG c065813. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-rexx-rexxreqtools-update"></a>RexxReqTools · Update
 
 RexxReqTools/Install, InstallerLG 4f89436. Both end alike with nothing installed.
