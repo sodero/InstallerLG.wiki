@@ -324,6 +324,10 @@ MCC_Urltext/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 MCC_Wheel/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-edit-mced-1-2-update"></a>MCEd-1.2 · Update
+
+Install MCEd, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-irc-mcf4amirc-novice"></a>MCF4AmIRC · Novice
 
 MCF4AmIRC/Install_MCF, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 211.".
