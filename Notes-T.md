@@ -2726,6 +2726,10 @@ TVprogram/Install_TV, InstallerLG 94b9733. Both end alike with nothing installed
 
 TVprogram/Install_TV, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Copy file "import/html-wp-online.ust" to "tvprog:import/".".
 
+### <a name="comm-misc-tv-prog-pretend"></a>tv-prog · Pretend
+
+TVprogram/Install_TV, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "Copy file "import/html-wp-online.ust" to "tvprog:import/".".
+
 ### <a name="util-wb-tv-prog-explorative"></a>tv-prog · Explorative
 
 tvprogram/Install_TV, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TV" in line 502.". The rig cancelled the request for volume "Tvprog" in both runs.
