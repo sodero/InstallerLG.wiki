@@ -124,6 +124,10 @@ napalmpl/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 NeochromeDT/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-neochromedt-pretend"></a>NeochromeDT · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-misc-nerveex1_0-update"></a>NerveEX1_0 · Update
 
 NerveEX/InstallNerveEX, InstallerLG 4f89436. Both end alike with nothing installed.
