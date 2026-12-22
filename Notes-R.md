@@ -1698,6 +1698,10 @@ ProRexxCD/Install_RexxCD, InstallerLG 94b9733. Both end alike with nothing insta
 
 ProRexxCD/Install_RexxCD, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Catalogs" in line 78.".
 
+### <a name="disk-cdrom-rexxcd-pretend"></a>rexxcd · Pretend
+
+ProRexxCD/Install_RexxCD, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Catalogs" in line 78.".
+
 ### <a name="text-misc-rman-3-3-i386-aros-update"></a>rman-3.3.i386-aros · Update
 
 RMan/Install, InstallerLG 4f89436. Both end alike with nothing installed.
