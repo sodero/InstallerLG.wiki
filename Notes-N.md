@@ -84,6 +84,10 @@ NetCall20c/Install_NetCall, InstallerLG 4f89436. Both end alike with nothing ins
 
 NetFS/Install, InstallerLG 4655a72. The script copies into System:Explore/Prefs/Presets, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "def_Disk.info" in line 1058.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Explore/Prefs/Presets (dir ----rwed); only in B System:Explore/Prefs/Presets/NetFS (dir ----rwed); only in B System:Explore/Prefs/Presets/NetFS/banner.dtpic (12720 bytes ----rw-d); only in B System:Explore/Prefs/Presets/NetFS/def_Disk.info (1569 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-net-netfs-revised-update"></a>NetFS · Update
+
+NetFS/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-net-netgat13-novice"></a>NetGat13 · Novice
 
 NetGate/Install/Workbench2.1+/Install.installer, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NetGate" in line 182.".
