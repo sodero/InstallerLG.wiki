@@ -3432,6 +3432,10 @@ Moods/Install Moods, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Moods/Install Moods, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-patch-moonbases_rus-pretend"></a>Moonbases_RUS · Pretend
+
+Moonbases.RUS/Setup, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-net-moonlight-amiga-update"></a>Moonlight-Amiga · Update
 
 Moonlight/Install/Install-En, InstallerLG 4f89436. Both end alike with nothing installed.
