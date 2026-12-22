@@ -1708,6 +1708,10 @@ Install_DEUTSCH, InstallerLG 884c3e9. Both end alike with nothing installed.
 
 ScanQuix5ItaCat/Install_ScanQuix5ItaCat, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="driver-other-scanquix5itacat-pretend"></a>ScanQuix5ItaCat · Pretend
+
+ScanQuix5ItaCat/Install_ScanQuix5ItaCat, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="driver-other-scantek4_6-update"></a>ScanTek4_6 · Update
 
 ScanTek/ScanTek-Install, InstallerLG c065813. Both end alike with nothing installed.
