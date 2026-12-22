@@ -3602,6 +3602,10 @@ pnmview_grf/Install, InstallerLG ce697ad. Commodore's Installer ran the script w
 
 pnmview_grf/Install, InstallerLG 94b9733. Commodore's Installer ran the script with line 9: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="gfx-show-pnmview_grf-update"></a>pnmview_grf · Update
+
+pnmview_grf/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 9: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GFX:STIMP" in line 62.". The rig cancelled the request for volume "GFX" in both runs.
+
 ### <a name="misc-sci-polyfit-update"></a>polyfit · Update
 
 PolyFit/Install_with_Installer, InstallerLG 4f89436. Both end alike with nothing installed.
