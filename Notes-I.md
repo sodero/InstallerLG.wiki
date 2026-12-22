@@ -2054,6 +2054,10 @@ ImageFX45_OS4/Install, InstallerLG 1cb8f13. Both end alike with nothing installe
 
 ImageFX45_OS4/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="os4depot-net-share-graphics-edit-imagefx45-pretend"></a>imagefx45 · Pretend
+
+ImageFX45_OS4/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-imdb-imdb3_5_bin-update"></a>imdb3_5_bin · Update
 
 imdb3_5/MDB-Install, InstallerLG 4f89436. Both end alike with nothing installed.
