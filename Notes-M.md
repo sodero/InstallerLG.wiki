@@ -3136,6 +3136,10 @@ MicroBase_de/Install-MicroBase, InstallerLG 4f89436. Both end alike with nothing
 
 MicroBase_en/Install-MicroBase, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="biz-dbase-microbase504en-pretend"></a>MicroBase504en · Pretend
+
+MicroBase_en/Install-MicroBase, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-misc-microchart100-update"></a>MicroChart100 · Update
 
 MicroChart/Install-MicroChart, InstallerLG 4f89436. Both end alike with nothing installed.
