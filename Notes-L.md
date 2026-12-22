@@ -1204,6 +1204,10 @@ LightsOff110/Install_LightsOff, InstallerLG d108431. The only differences are ic
 
 LightsOff110/Install_LightsOff, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-wb-limpidclock-update"></a>limpidclock · Update
+
+LimpidClock/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mebbs-lineid100-novice"></a>lineid100 · Novice
 
 LineID/Install_LineID, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:LineID" in line 106.".
