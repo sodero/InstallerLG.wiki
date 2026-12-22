@@ -3476,6 +3476,10 @@ StarAm Plan/Installieren, InstallerLG 94b9733. Both end alike with nothing insta
 
 StarAm Plan/Installieren, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="biz-spread-staram_plan881-pretend"></a>StarAm_Plan881 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="biz-spread-staram_plan-expert"></a>StarAm_Plan · Expert
 
 StarAm Plan/Installieren, InstallerLG ce697ad. Both end alike with nothing installed.
