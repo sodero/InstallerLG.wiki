@@ -404,6 +404,10 @@ PFS3/Install, InstallerLG 7128ffa. Both end alike with nothing installed. Commod
 
 PFS3/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:tools/pfs3" in line 158.". The rig cancelled the request for volume "Workbench" in both runs.
 
+### <a name="disk-misc-pfs3_53-pretend"></a>PFS3_53 · Pretend
+
+PFS3/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "data/eng/fs/PFS3ds" in line 43.". The rig cancelled the request for volume "Workbench" in Commodore's run.
+
 ### <a name="disk-salv-pfssalv2_fr-update"></a>PFSSalv2_FR · Update
 
 PFSSalv2_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
