@@ -4518,6 +4518,10 @@ PreferencesLib/Install, InstallerLG ce697ad. Both end alike and leave the same r
 
 PrintFractal/Install/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gfx-fract-printfrac-pretend"></a>printfrac · Pretend
+
+PrintFractal/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="driver-net-prism2-update"></a>prism2 · Update
 
 prism2/Install, InstallerLG 4f89436. Both end alike with nothing installed.
