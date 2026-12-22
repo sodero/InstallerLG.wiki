@@ -956,6 +956,10 @@ Univ_of_Agr_Install_PL/Univ_of_Agr_Install, InstallerLG 94b9733. Commodore's Ins
 
 Univ_of_Agr_Install_PL/Univ_of_Agr_Install, InstallerLG a4205c5. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="game-gag-univ_apl-pretend"></a>univ_apl · Pretend
+
+Univ_of_Agr_Install_PL/Univ_of_Agr_Install, InstallerLG ad8c211. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-arc-unlzx-2-16-i386-aros-update"></a>unlzx-2.16.i386-aros · Update
 
 UnLZX/Install, InstallerLG a4205c5. Both end alike with nothing installed.
