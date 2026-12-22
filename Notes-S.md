@@ -1824,6 +1824,10 @@ ScreenMaster/ScreenMaster.install, InstallerLG 94b9733. Commodore's Installer ra
 
 ScreenMaster/ScreenMaster.install, InstallerLG 4f89436. Commodore's Installer ran the script with line 45: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="util-wb-screenmaster-pretend"></a>ScreenMaster · Pretend
+
+ScreenMaster/ScreenMaster.install, InstallerLG 2fc85c2. Commodore's Installer ran the script with line 45: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="gfx-misc-screenmugshot-explorative"></a>ScreenMugShot · Explorative
 
 ScreenMugShot/Install, InstallerLG 94b9733. The script copies into System:Locale/Catalogs/magyar, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "screenmugshot.catalog" in line 387.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/gtlayout.library (105964 bytes ----rwed); only in B System:Libs/screennotify.library (2608 bytes ----rwed); only in B System:Locale/Catalogs/magyar (dir ----rwed); only in B System:Locale/Catalogs/magyar/screenmugshot.catalog (3884 bytes ----rwed); only in B Work:Explore Dir/ScreenMugShot_Blank.cd (10919 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
