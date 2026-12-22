@@ -5228,6 +5228,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 Side_1.2/Install_Side, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="game-think-side12-pretend"></a>side12 · Pretend
+
+Side_1.2/Install_Side, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="game-patch-siedlerboot-update"></a>siedlerboot · Update
 
 SiedlerBoot/Install/SiedlerBoot.install, InstallerLG e9b6b94. Both end alike with nothing installed.
