@@ -2082,6 +2082,10 @@ ttviewer/Viewer.install, InstallerLG ce697ad. Commodore's Installer ran the scri
 
 ttviewer/Viewer.install, InstallerLG 94b9733. Commodore's Installer ran the script with line 45: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gfx-show-ttviewer-update"></a>ttviewer · Update
+
+ttviewer/Viewer.install, InstallerLG a4205c5. Commodore's Installer ran the script with line 45: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-edit-ttxdemo-average"></a>ttxdemo · Average
 
 Install TurboText 2.0, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "TurboText:Support" in line 1020.".
