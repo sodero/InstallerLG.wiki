@@ -1470,6 +1470,10 @@ Trasfondo/Instalar, InstallerLG ce697ad. The differences are the ones of the Nov
 
 Trasfondo/Instalar, InstallerLG a4205c5. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed ENV:Trasfondo.registro (content 273 -> 273 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-moni-trasfondo-pretend"></a>Trasfondo · Pretend
+
+Trasfondo/Instalar, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SYS:Utilities/Trasfondo/Arranque/Trasfondo.info" in line 176.".
+
 ### <a name="trasfondo-os3-2-9-13-update"></a>Trasfondo.OS3.2.9.13 · Update
 
 Trasfondo/Instalar, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Trasfondo.info" in line 68.".
