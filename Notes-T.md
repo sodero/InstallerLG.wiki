@@ -2322,6 +2322,10 @@ TitleShadow/InstallData/TitleShadow.Install, InstallerLG ad8c211. Both end alike
 
 tmaker/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="misc-edu-tmaker-pretend"></a>tmaker · Pretend
+
+tmaker/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="dev-c-tooltypeseditorppc-update"></a>tooltypeseditorppc · Update
 
 ToolTypesEditor.install, InstallerLG a4205c5. Both end alike with nothing installed.
