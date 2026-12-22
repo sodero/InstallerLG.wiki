@@ -4672,6 +4672,10 @@ SysPic-4.00free/Install SysPic, InstallerLG 884c3e9. Both end alike with nothing
 
 SysSpeedItaCat/Install_SysSpeedItaCat, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-moni-sysspeeditacat-pretend"></a>SysSpeedItaCat · Pretend
+
+SysSpeedItaCat/Install_SysSpeedItaCat, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-moni-sysspeed_fr-update"></a>SysSpeed_FR · Update
 
 SysSpeed_FR/Install_Catalog, InstallerLG c065813. Both end alike with nothing installed.
