@@ -204,6 +204,10 @@ TrapListPrefs/Install_TrapListPrefs, InstallerLG ce697ad. Commodore's Installer 
 
 TrapListPrefs/Install_TrapListPrefs, InstallerLG 94b9733. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-fido-tlprefs12-update"></a>TLPrefs12 · Update
+
+TrapListPrefs/Install_TrapListPrefs, InstallerLG a4205c5. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="comm-misc-tnet-avon-average"></a>TNet-Avon · Average
 
 TNet-Avon/Install-Lib/Install, InstallerLG d20775f. Both end alike with nothing installed.
