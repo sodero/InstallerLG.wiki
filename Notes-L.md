@@ -292,6 +292,10 @@ LaTeX-Hilfe/Install-LaTeX-Hilfe, InstallerLG 4f89436. Both end alike with nothin
 
 Install/LD-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-print-labeldes1_2-pretend"></a>LabelDes1_2 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="game-patch-lalesavascilari-novice"></a>LaleSavascilari · Novice
 
 LaleSavascilari Install/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
