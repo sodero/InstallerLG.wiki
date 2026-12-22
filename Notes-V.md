@@ -948,6 +948,10 @@ Voimariini/Install, InstallerLG ad8c211. Both end alike with nothing installed. 
 
 Voyager-270-USA/Install_Voyager, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Explore Dir/Voyager/rexx/Still_Empty (0 bytes ----rwed); only in B Work:Explore Dir/Voyager/Submissions/Still_Empty (0 bytes ----rwed). Cause: the script copies each file of its rexx and Submissions drawers with (copylib) (lines 382 and 396); each holds only an empty Still_Empty file, which has no version, and the destination drawers are new. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
+### <a name="comm-www-voyager-update"></a>Voyager · Update
+
+Voyager-270-USA/Install_Voyager, InstallerLG ad8c211. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:Voyager-270-USA/Voyager/rexx/Still_Empty (0 bytes ----rwed); only in B pkg:Voyager-270-USA/Voyager/Submissions/Still_Empty (0 bytes ----rwed).
+
 ### <a name="dev-misc-vahunz-novice"></a>vahunz · Novice
 
 vahunz/Vahunz-Tschak, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at its end the script opens the names file it made in the editor (Ed, as EDITOR is not set), which waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
