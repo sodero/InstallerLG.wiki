@@ -582,6 +582,10 @@ install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's
 
 Recall/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-c-recallsource-pretend"></a>RecallSource · Pretend
+
+Recall/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-cdity-recallv30-update"></a>RecallV30 · Update
 
 Recall/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
