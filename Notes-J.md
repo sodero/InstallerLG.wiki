@@ -40,6 +40,10 @@ jfifdt44.19/Install, InstallerLG 1cb8f13. The only differences are icons for a (
 
 jfifdt44.19/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-jfifdt44-pretend"></a>JFIFdt44 · Pretend
+
+jfifdt44.19/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-sys-jkffdisp-average"></a>JKFFDisp · Average
 
 jkffdisp113/JKFFDisp-Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
