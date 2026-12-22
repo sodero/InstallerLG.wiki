@@ -494,6 +494,10 @@ SMenu/SMenu.install, InstallerLG 94b9733. The only differences are icons for a (
 
 SMenu/SMenu.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-cdity-smenu11-pretend"></a>SMenu11 · Pretend
+
+SMenu/SMenu.install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="comm-cnet-sn_bul21-novice"></a>SN_Bul21 · Novice
 
 SN_Bulletins/Install_Bulletins, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:Bulls" in line 31.".
