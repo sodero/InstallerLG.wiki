@@ -1522,6 +1522,10 @@ Install-PowerPlayer, InstallerLG d20775f. The only differences are icons for a (
 
 Install-PowerPlayer, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="mus-play-popl4_1-update"></a>PoPl4_1 · Update
+
+Install-PowerPlayer, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-wb-pointereyes4-4-novice"></a>PointerEyes4.4 · Novice
 
 PointerEyesV4.4&3.12/PointerEyes4.4/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PointerEyes.guide" in line 95.".
