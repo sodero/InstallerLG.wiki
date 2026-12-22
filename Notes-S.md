@@ -5348,6 +5348,10 @@ smb2fs/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 smb2fs/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="disk-misc-smb2fs-m68k-amigaos-pretend"></a>smb2fs.m68k-amigaos · Pretend
+
+smb2fs/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="disk-misc-smb2fs-x86_64-aros-update"></a>smb2fs.x86_64-aros · Update
 
 smb2fs/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
