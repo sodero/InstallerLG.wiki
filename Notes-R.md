@@ -1718,6 +1718,10 @@ RMan/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 RMan/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-rexx-rmh-pretend"></a>rmh · Pretend
+
+RMH/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="dev-misc-robodocbuilder-update"></a>robodocbuilder · Update
 
 RoboDocBuilder.install, InstallerLG 4f89436. Both end alike with nothing installed.
