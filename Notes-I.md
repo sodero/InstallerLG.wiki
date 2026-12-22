@@ -2002,6 +2002,10 @@ ImperiumHD/Install_Imperium, InstallerLG 7c4dce4. Both Installers stop at the sa
 
 ImpSmMailsYam/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-yam-impsmmailsyam-pretend"></a>impsmmailsyam · Pretend
+
+ImpSmMailsYam/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mail-impthmailssm-update"></a>impthmailssm · Update
 
 ImpThMailsSm/Install, InstallerLG 4f89436. Both end alike with nothing installed.
