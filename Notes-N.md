@@ -308,6 +308,10 @@ NewsCoaster/install_newscoaster, InstallerLG 4f89436. Both end alike with nothin
 
 NewsRog/Install/Install-NewsRog, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-news-newsrogdemo-update"></a>NewsRogDemo · Update
+
+NewsRog/Install/Install-NewsRog, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-misc-norwegian-novice"></a>Norwegian · Novice
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed.
