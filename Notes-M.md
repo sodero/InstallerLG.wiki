@@ -660,6 +660,10 @@ Install_MEDUtils, InstallerLG ddd9643. The only differences are icons for a (cop
 
 Install_MEDUtils, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-misc-medutils-pretend"></a>MEDUtils · Pretend
+
+Install_MEDUtils, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 33.".
+
 ### <a name="mus-midi-midimaestro-update"></a>MIDIMaestro · Update
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
