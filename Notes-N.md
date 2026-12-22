@@ -80,6 +80,10 @@ NSDPatch/Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
 NSDPatch/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="disk-misc-nsdpatch43_20-pretend"></a>NSDPatch43_20 · Pretend
+
+NSDPatch/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-misc-nameday-update"></a>NameDay · Update
 
 NameDay/NameDay.install, InstallerLG 4f89436. Both end alike with nothing installed.
