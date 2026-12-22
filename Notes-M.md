@@ -1032,6 +1032,10 @@ Install-MPImage, InstallerLG 1cb8f13. Both end alike with nothing installed. Com
 
 Install-MPImage, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 211.".
 
+### <a name="gfx-conv-mpimage82s-pretend"></a>MPImage82s · Pretend
+
+Install-MPImage, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "libs/MPGui.library" in line 211.".
+
 ### <a name="gfx-edit-mpmorph4x-update"></a>MPMorph4x · Update
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
