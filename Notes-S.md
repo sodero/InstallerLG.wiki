@@ -4720,6 +4720,10 @@ Installiere_Silver, InstallerLG 0092bb1. Both end alike with nothing installed. 
 
 Installiere_Silver, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dir-simplefind3-update"></a>simplefind3 · Update
+
+SimpleFind3/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="simplesmbfsgui-update"></a>simplesmbfsgui · Update
 
 SimpleSMBFSGUI/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
