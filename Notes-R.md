@@ -1342,6 +1342,10 @@ Install-Release-2-Patch, InstallerLG c065813. Both end alike with nothing instal
 
 R/r.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-cli-r-pretend"></a>r · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-libs-ra-explorative"></a>ra · Explorative
 
 ra/Install, InstallerLG 94b9733. Both end alike with nothing installed.
