@@ -875,3 +875,7 @@ Instalace, InstallerLG ce697ad. Both end alike and leave the same results. Commo
 ### <a name="game-board-uzemicz1-explorative"></a>uzemicz1 · Explorative
 
 Instalace, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Uzemi_A:Ramos" in line 29.". The rig cancelled the request for volume "Uzemi_A" in both runs.
+
+### <a name="game-board-uzemicz1-update"></a>uzemicz1 · Update
+
+Instalace, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Uzemi_A:Ramos" in line 29.". The rig cancelled the request for volume "Uzemi_A" in both runs.
