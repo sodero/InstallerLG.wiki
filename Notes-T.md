@@ -132,6 +132,10 @@ Boards/Install, InstallerLG 94b9733. The script copies into Work:Explore New, a 
 
 Boards/Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Boards.doc" in line 59.". The rig cancelled the request for volume "PFiles" in both runs.
 
+### <a name="comm-cnet-tboards20f-pretend"></a>TBoards20f · Pretend
+
+Boards/Install, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "PFiles" in Commodore's run.
+
 ### <a name="comm-tcp-tcphelp120nolb-novice"></a>TCPHelp120NoLb · Novice
 
 amitcphelperv1.20/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's message "I cannot find the HOME: assign...", shown again after each Proceed (the test machine has no AmiTCP). Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-153058-pkg-commodore and 20261210-153241-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
