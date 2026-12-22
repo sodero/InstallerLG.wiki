@@ -1756,6 +1756,10 @@ Scion508/InstallScion, InstallerLG 94b9733. Commodore's Installer ran the script
 
 Scion508/InstallScion, InstallerLG 4f89436. Commodore's Installer ran the script with line 33: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="biz-dbase-scion508-pretend"></a>Scion508 · Pretend
+
+Scion508/InstallScion, InstallerLG c065813. Commodore's Installer ran the script with line 33: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-dtype-sciondt-update"></a>ScionDT · Update
 
 ScionDT/InstallDT, InstallerLG 4f89436. Both end alike with nothing installed.
