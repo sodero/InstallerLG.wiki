@@ -3966,6 +3966,10 @@ SX/SX_Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 The script ends by starting the BBS: (run "DayDream:DayDream n1 lc") (line 136) opens the node's own screen and waits for a caller ("Display Mode [1]-4 or H)elp:"), and the Amiga then stops answering the rig. Both Installers stop at that point with the same changes (L/fifo-handler, Libs/DreamDoor.library, Libs/fifo.library, S/user-startup); only DayDream/Logfiles/DayDream1.Log, written by the BBS, differs. Both stop at the same point: PASS (the user, 2026-12-10).
 
+### <a name="comm-bbs-ddbbs130b4-expert"></a>ddbbs130b4 · Expert
+
+DayDream/InstallDD, InstallerLG a4205c5. Both stop at the same point: after installing, the script starts the DayDream BBS node, which waits on its own screen for a display mode ("Display Mode [1]-4 or H)elp") until the time limit; both screens are the same, and both leave the same 5 changes apart from DayDream1.Log, the BBS program's own log with its start time (109 bytes on both sides). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13); log files need not match (the user, 2026-12-12, 2026-12-14).
+
 ### <a name="comm-bbs-ddbbs130b4-pretend"></a>ddbbs130b4 · Pretend
 
 DayDream/InstallDD, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "DayDream:l/fifo-handler" in line 41.". The rig cancelled the request for volume "DayDream" in both runs.
