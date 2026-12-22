@@ -168,6 +168,10 @@ PCD-DT35/Install, InstallerLG 91b22c0. The only differences are icons for a (cop
 
 PCD-DT35/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-pcd-dt35-pretend"></a>PCD-DT35 · Pretend
+
+PCD-DT35/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dtype-pcd-dt-update"></a>PCD-DT · Update
 
 PCD-DT/Install, InstallerLG 4f89436. Both end alike with nothing installed.
