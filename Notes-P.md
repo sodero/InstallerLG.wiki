@@ -3838,6 +3838,10 @@ ProTris/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 V42Printer/V42PrinterInstall, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="text-print-prtman39-update"></a>prtman39 · Update
+
+PrintManager39/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-print-prtman39_gr-novice"></a>prtman39_gr · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PrintManager" in line 80.".
