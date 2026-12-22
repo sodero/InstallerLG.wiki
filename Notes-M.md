@@ -2752,6 +2752,10 @@ Install-Montage, InstallerLG ddd9643. Commodore's Installer ran the script with 
 
 Install-Montage, InstallerLG 4f89436. Commodore's Installer ran the script with line 7: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="util-wb-moods10-update"></a>Moods10 · Update
+
+Moods/Install Moods, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="moonlight-amiga-os3-0-3-38-novice"></a>Moonlight-Amiga.OS3.0.3.38 · Novice
 
 Moonlight/Install/Install-En, InstallerLG 3705439. Both end alike and leave the same results.
