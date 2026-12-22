@@ -550,6 +550,10 @@ Reminder/Install-Reminder, InstallerLG d20775f. Both finish (rc 0) but leave dif
 
 Reminder/Install-Reminder, InstallerLG ce697ad. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Utilities/Reminder.info (content 830 -> 843 bytes); changed System:WBStartup/ReminderCheck.info (content 643 -> 656 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="reportplus-os4_73-update"></a>ReportPlus-OS4_73 · Update
+
+ReportPlus/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-libs-reqtoolsusr-novice"></a>ReqToolsUsr · Novice
 
 ReqTools/RexxReqTools/Install, InstallerLG d6bb9f9. Both end alike with nothing installed.
