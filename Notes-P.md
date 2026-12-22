@@ -2482,6 +2482,10 @@ Install.engl, InstallerLG 94b9733. Commodore's Installer ran the script with lin
 
 Install.engl, InstallerLG 4f89436. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="protracker-v3-55-pretend"></a>ProTracker v3.55 · Pretend
+
+Install.engl, InstallerLG 4f89436. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="protracker-v3-58-novice"></a>ProTracker v3.58 · Novice
 
 protracker358/Install.engl, InstallerLG 3de4d57. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
