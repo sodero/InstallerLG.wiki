@@ -2112,6 +2112,10 @@ Both stop at the same point and leave the same results: the script's P_ReplaceIn
 
 MathX_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-math-mathx_fr-pretend"></a>MathX_FR · Pretend
+
+MathX_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-math-mathadorv1-1-update"></a>MathadorV1.1 · Update
 
 MathInstall/Install_Mathador, InstallerLG 4f89436. Both end alike with nothing installed.
