@@ -4428,6 +4428,10 @@ InstallLot, InstallerLG a4205c5. Both end alike with nothing installed.
 
 SunAUdt/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="util-dtype-sunaudt-pretend"></a>SunAUdt · Pretend
+
+SunAUdt/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="super-dms-v2-001-update"></a>Super DMS v2.001 · Update
 
 InstallSDMS, InstallerLG 884c3e9. Both end alike with nothing installed.
