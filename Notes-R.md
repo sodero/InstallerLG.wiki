@@ -290,6 +290,10 @@ Install_HD, InstallerLG ce697ad. Both end alike and leave the same results. Comm
 
 Install_HD, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rashumon_Installer:Rashumon_Drawer" in line 47.". The rig cancelled the request for volume "Rashumon_Installer" in both runs.
 
+### <a name="text-dtp-rashumon3demo-update"></a>Rashumon3Demo · Update
+
+Install_HD, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rashumon_Installer:Rashumon_Drawer" in line 47.". The rig cancelled the request for volume "Rashumon_Installer" in both runs.
+
 ### <a name="text-bfont-rattyfont-novice"></a>RattyFont · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order); changed System:Fonts/RattyM.font (content 1304 -> 1304 bytes; known: the same font sizes in another order); changed System:Fonts/RattyP.font (content 1304 -> 1304 bytes; known: the same font sizes in another order).
