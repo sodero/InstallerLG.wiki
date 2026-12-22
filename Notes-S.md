@@ -4972,6 +4972,10 @@ SFTPHandler/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 SFTPHandler/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="sftphandler-pretend"></a>sftphandler · Pretend
+
+SFTPHandler/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="sfx-bin_20-novice"></a>sfx-bin_20 · Novice
 
 Commodore's Installer 44.10 stops at line 1122, "STRLEN: String argument expected" (Error not trapped). InstallerLG goes on to the end of the script; the unattended run timed out there, because a drawer window the script opens covers its last button. Counted as PASS: Commodore's Installer stops on an error and InstallerLG goes on (the user's decision, 2026-12-17).
