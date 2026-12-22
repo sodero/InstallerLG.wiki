@@ -1330,6 +1330,10 @@ Install-Release-2-Patch, InstallerLG 94b9733. Both end alike with nothing instal
 
 Install-Release-2-Patch, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Changes.doc" in line 111.". The rig cancelled the request for volume "rush_release_1" and volume "Rush_release_1" in both runs.
 
+### <a name="util-dir-rushpch2-pretend"></a>RushPch2 · Pretend
+
+Install-Release-2-Patch, InstallerLG c065813. Both end alike with nothing installed. The rig cancelled the request for volume "Rush_release_1" in Commodore's run.
+
 ### <a name="util-cli-r-update"></a>r · Update
 
 R/r.install, InstallerLG 4f89436. Both end alike with nothing installed.
