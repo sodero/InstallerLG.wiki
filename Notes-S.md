@@ -1730,6 +1730,10 @@ sherman-update/Install_Sherman, InstallerLG 94b9733. The only differences are ic
 
 sherman-update/Install_Sherman, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gfx/graphics" in line 64.".
 
+### <a name="game-demo-shooter-update"></a>Shooter · Update
+
+Shooter/Install.Shooter, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-arc-shortqtg-novice"></a>ShortQtG · Novice
 
 install/Deutsch.ins, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/files/ShortQt" in line 55.".
