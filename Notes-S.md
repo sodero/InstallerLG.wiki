@@ -5620,6 +5620,10 @@ sprite_dt/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 Install/Spy_Vs_Spy.install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="game-patch-spyvsspyinstal-pretend"></a>spyvsspyinstal · Pretend
+
+Install/Spy_Vs_Spy.install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="driver-media-sq101105-novice"></a>sq101105 · Novice
 
 SquirrelSCSI_1.01-1.05/SquirrelUpdate_1.01-1.05, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
