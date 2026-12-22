@@ -4074,6 +4074,10 @@ MicroDot1_16/Install-MicroDot, InstallerLG 4f89436. The only differences are dra
 
 Install mirror, InstallerLG 4655a72. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-cli-mirror-update"></a>mirror · Update
+
+Install mirror, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-net-mlink132-explorative"></a>mlink132 · Explorative
 
 MultiLink/MLink_Install, InstallerLG 4655a72. Both end alike with nothing installed.
