@@ -128,6 +128,10 @@ ValCalc/InstallValCalc, InstallerLG ce697ad. Both end alike with nothing install
 
 ValCalc/InstallValCalc, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ValCalc" in line 52.". The rig cancelled the request for volume "Workbench" in both runs.
 
+### <a name="misc-math-valcalc-pretend"></a>ValCalc · Pretend
+
+ValCalc/InstallValCalc, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="driver-other-variousr-novice"></a>VarIOUsr · Novice
 
 Install VarIO, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
