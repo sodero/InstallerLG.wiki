@@ -1286,6 +1286,10 @@ Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) d
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-misc-stfax4-pretend"></a>STFax4 · Pretend
+
+Install, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "STFaxInstall:STFax" in line 283.". The rig cancelled the request for volume "STFaxInstall" in both runs.
+
 ### <a name="gfx-pbm-stimp_geom-novice"></a>STIMP_geom · Novice
 
 STIMP_geom/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GFX:STIMP" in line 61.".
