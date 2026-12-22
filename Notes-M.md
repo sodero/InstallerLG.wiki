@@ -5118,6 +5118,10 @@ Install English, InstallerLG ddd9643. The only differences are icons for a (copy
 
 Install English, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-wb-mui_game-pretend"></a>mui_game · Pretend
+
+Install English, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-muibwmiamipane-novice"></a>muibwmiamipane · Novice
 
 MUI_BW.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI_BW.MiamiPanel" in line 94.".
