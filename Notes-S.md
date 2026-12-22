@@ -1238,6 +1238,10 @@ STFaxPatch40-45/Update STFax, InstallerLG 94b9733. Both end alike with nothing i
 
 STFaxPatch40-45/Update STFax, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-stfax45upd-pretend"></a>STFax45Upd · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="comm-misc-stfax4demo-novice"></a>STFax4Demo · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/STFax.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
