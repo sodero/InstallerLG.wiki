@@ -400,6 +400,10 @@ NewsRog/Install/Install-NewsRog, InstallerLG 4f89436. Both end alike with nothin
 
 Nintendo64/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-hint-nintendo64-pretend"></a>Nintendo64 · Pretend
+
+Nintendo64/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-misc-noiseconverteritacat-update"></a>NoiseConverterItaCat · Update
 
 NoiseConverterItaCat/Install_NoiseConverterItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
