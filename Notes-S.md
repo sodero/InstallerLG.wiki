@@ -1720,6 +1720,10 @@ Schlachtfeld/Installieren, InstallerLG 94b9733. Commodore's Installer ran the sc
 
 Schlachtfeld/Installieren, InstallerLG 4f89436. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="game-strat-schlachtfeld-pretend"></a>Schlachtfeld · Pretend
+
+Schlachtfeld/Installieren, InstallerLG c065813. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="schreibmaschine-v2-0-update"></a>Schreibmaschine v2.0 · Update
 
 HD-Installation, InstallerLG 4f89436. Both end alike with nothing installed.
