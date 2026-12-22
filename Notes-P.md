@@ -4822,6 +4822,10 @@ PasTeX_1.4/Install.HD, InstallerLG 4f89436. Both end alike with nothing installe
 
 ptable/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="ptable-os3-v20261115-pretend"></a>ptable.OS3.v20261115 · Pretend
+
+ptable/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="ptable-v20261115-os3-update"></a>ptable.v20261115.OS3 · Update
 
 ptable/Install, InstallerLG 4f89436. Both end alike with nothing installed.
