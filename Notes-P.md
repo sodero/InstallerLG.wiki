@@ -2790,6 +2790,10 @@ PureBasic_Update1.43/Install, InstallerLG 94b9733. The only differences are icon
 
 PureBasic_Update1.43/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
 
+### <a name="dev-basic-purebasicu1-43-pretend"></a>PureBasicU1.43 · Pretend
+
+PureBasic_Update1.43/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
+
 ### <a name="dev-basic-purebasicupd-novice"></a>PureBasicUpd · Novice
 
 PureBasic_Update_2.33/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
