@@ -2094,6 +2094,10 @@ TeleTerm/Install-TeleTerm, InstallerLG 94b9733. The script copies into Work:Expl
 
 TeleTerm/Install-TeleTerm, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-term-teleterm22-pretend"></a>teleterm22 · Pretend
+
+TeleTerm/Install-TeleTerm, InstallerLG 033fa42. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-telnet-update"></a>telnet · Update
 
 Telnet/Install, InstallerLG a4205c5. Both end alike with nothing installed.
