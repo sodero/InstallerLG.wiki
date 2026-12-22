@@ -3100,6 +3100,10 @@ SoundConvertItaCat/Install_SoundConvertItaCat, InstallerLG e9b6b94. Both end ali
 
 soundconvert/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="mus-edit-soundconvert-pretend"></a>SoundConvert · Pretend
+
+soundconvert/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="mus-midi-soundpalette-update"></a>SoundPalette · Update
 
 SoundPaletteInstall/Install_SoundPalette, InstallerLG c065813. Both end alike with nothing installed.
