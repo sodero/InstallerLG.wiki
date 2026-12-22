@@ -356,6 +356,10 @@ PGPgoesMUI104/Install_PGPgoesMUI, InstallerLG c4cd559. The only differences are 
 
 PGPgoesMUI104/Install_PGPgoesMUI, InstallerLG 91b22c0. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-crypt-pgpgoesmui104-update"></a>PGPgoesMUI104 · Update
+
+PGPgoesMUI104/Install_PGPgoesMUI, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-crypt-pgpgoesmui20-expert"></a>PGPgoesMUI20 · Expert
 
 PGPgoesMUI20/Install/Install, InstallerLG c4cd559. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
