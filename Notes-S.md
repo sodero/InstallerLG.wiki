@@ -3098,7 +3098,7 @@ stopper/Install, InstallerLG 94b9733. Both finish (rc 0) but leave different res
 
 ### <a name="util-misc-stopper1_0-update"></a>Stopper1_0 · Update
 
-stopper/Install, InstallerLG c065813. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Fonts/XenPL.font (784 bytes ----rwed).
+stopper/Install, InstallerLG c065813. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Fonts/XenPL.font (784 bytes ----rwed). Cause: line 61 copies Fonts/XenPL.font with (copylib) when FONTS: has none; a .font file has no version, and Commodore's Installer 44.10 skips it without a log line or a question, in its base install and again here; InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
 ### <a name="storm-c-v1-0-novice"></a>Storm C v1.0 · Novice
 
