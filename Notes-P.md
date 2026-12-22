@@ -100,6 +100,10 @@ PC2Am/Install, InstallerLG 91b22c0. The only differences are icons for a (copyfi
 
 PCD-DT35/Install, InstallerLG 91b22c0. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-dtype-pcd-dt35-update"></a>PCD-DT35 · Update
+
+PCD-DT35/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="pcx-the-professional-x86-emulator-v1-0-novice"></a>PCx - The Professional x86 Emulator v1.0 · Novice
 
 InstallerScript, InstallerLG 63f3e10. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.". The rig cancelled the request for volume "OurPC" in both runs.
