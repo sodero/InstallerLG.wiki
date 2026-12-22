@@ -120,6 +120,10 @@ LDBA Install Script, InstallerLG d108431. Both end alike with nothing installed.
 
 LDBA Install Script, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 26.". The rig cancelled the request for volume "DOSBox" in both runs.
 
+### <a name="misc-emu-ldba1-30-pretend"></a>LDBA1.30 · Pretend
+
+LDBA Install Script, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-arc-lharchie-novice"></a>LHArchie · Novice
 
 lharchie/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B pkg:lharchie/LHArchie.catalog (2354 bytes ----rwed). Commodore's log ends with "DEST: String argument expected in line 121.". Cause: the script sets its destination drawers only in its blocks for the Average and Expert user levels (lines 50-103), so at Novice #helpdest is never set, and line 121 is (dest #helpdest). InstallerLG's one extra file, the German catalog in the package's drawer, comes from line 131, whose destination (#deutsch) is unset too. Nothing before line 121 differs. Counted as PASS: an unset variable where Commodore's Installer wants a value; it stops there, InstallerLG goes on (the user's decisions of 2026-12-08, 2026-12-12 and 2026-12-13; set by the user 2026-12-14).
