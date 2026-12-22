@@ -3680,6 +3680,10 @@ stellwerk/Stellwerk_Install, InstallerLG a4205c5. Commodore's Installer ran the 
 
 Install-SS, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="stereoscopic-v2-4e-pretend"></a>StereoScopic v2.4E · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-wb-stopmenuupd-novice"></a>StopMenuUpd · Novice
 
 StopMenuUpdate/Update, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
