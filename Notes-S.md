@@ -3220,6 +3220,10 @@ SpamFryerSMRX/Install, InstallerLG ce697ad. The only differences are icons for a
 
 SpamFryerSMRX/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="comm-mail-spamfryersmrx-pretend"></a>SpamFryerSMRX · Pretend
+
+SpamFryerSMRX/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="comm-mail-spamfryerthor-novice"></a>SpamFryerTHOR · Novice
 
 SpamFryerTHOR/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
