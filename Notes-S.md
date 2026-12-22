@@ -4400,6 +4400,10 @@ Stumpfsinn/InstallHD, InstallerLG a4205c5. Both end alike with nothing installed
 
 SubTitlerDemo/HD_Install, InstallerLG 2fc85c2. Both end alike with nothing installed.
 
+### <a name="gfx-show-subtitler-pretend"></a>SubTitler · Pretend
+
+SubTitlerDemo/HD_Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-misc-sullotrng-update"></a>SullotRNG · Update
 
 InstallLot, InstallerLG 884c3e9. Both end alike with nothing installed.
