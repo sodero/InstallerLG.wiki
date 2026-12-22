@@ -5944,6 +5944,10 @@ install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 strange/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="comm-www-strange68k-pretend"></a>strange68K · Pretend
+
+strange/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-www-strangemos-update"></a>strangeMOS · Update
 
 strange/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
