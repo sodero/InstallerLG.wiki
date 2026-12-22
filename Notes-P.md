@@ -824,6 +824,10 @@ Install-WWfilter, InstallerLG 4f89436. Both end alike with nothing installed. Co
 
 Install-PageStream3, InstallerLG 91b22c0. Both end alike and leave the same results. Commodore's log ends with "Select either Proceed or Abort to exit.". The rig cancelled the request for volume "PageStream3" and volume "softlogik" in both runs.
 
+### <a name="pagestream-3-v1-0-update"></a>PageStream 3 v1.0 · Update
+
+Install-PageStream3, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="pagestream-3-v1-0a-novice"></a>PageStream 3 v1.0a · Novice
 
 Install-PageStream3, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing from the first two disks (35% done), the script asks with (askdisk) for its third disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
