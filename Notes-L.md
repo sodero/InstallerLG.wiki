@@ -128,6 +128,10 @@ LHArchiver/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 LHArchiver/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-arc-lharchiver_os3-pretend"></a>LHArchiver_OS3 · Pretend
+
+LHArchiver/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-arc-lharchiver_os3_fpu-update"></a>LHArchiver_OS3_FPU · Update
 
 LHArchiver/Install, InstallerLG 4f89436. Both end alike with nothing installed.
