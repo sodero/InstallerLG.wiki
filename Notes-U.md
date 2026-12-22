@@ -52,6 +52,10 @@ UFOInstall/Install, InstallerLG 94b9733. Both end alike with nothing installed. 
 
 UFOInstall/Install, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "UFOSAV" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-patch-ufoquicksav-pretend"></a>UFOquicksav · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="whdload-de-games-ufs-novice"></a>UFS · Novice
 
 UFSHD/Install, InstallerLG 3705439. Cannot be compared on the rig: a WHDLoad game installer. The script runs Which WHDLoad and aborts when WHDLoad is not found, which the rig has not got; with it, the game's disks would be asked for next, which the rig has not got either. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
