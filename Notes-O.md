@@ -104,6 +104,10 @@ ObjectArchive/Install-ObjectArchive, InstallerLG 91b22c0. The only differences a
 
 ObjectArchive/Install-ObjectArchive, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-arc-objectarchive-pretend"></a>ObjectArchive · Pretend
+
+ObjectArchive/Install-ObjectArchive, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-misc-objectview210-update"></a>ObjectView210 · Update
 
 ObjectView/InstallOV, InstallerLG 4f89436. Both end alike with nothing installed.
