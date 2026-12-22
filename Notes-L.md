@@ -1248,6 +1248,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 LControl200/install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-lcontrol200-pretend"></a>lcontrol200 · Pretend
+
+LControl200/install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="text-misc-lexicon-multi-novice"></a>lexicon-multi · Novice
 
 LeXiCoN/Install-Lexicon, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Vent.AMIRX" in line 109.".
