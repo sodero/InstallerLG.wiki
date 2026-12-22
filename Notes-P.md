@@ -4418,6 +4418,10 @@ PPA/Install-PPA, InstallerLG 4f89436. Both end alike with nothing installed.
 
 PPA/Install-PPA, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-libs-ppclibemu-pretend"></a>ppclibemu · Pretend
+
+Installer_Script, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-crypt-ppcrack-i386-aros-update"></a>ppcrack.i386-aros · Update
 
 PPCrack/Install, InstallerLG 4f89436. Both end alike with nothing installed.
