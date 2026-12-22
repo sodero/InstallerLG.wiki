@@ -4924,6 +4924,10 @@ install-ScreenSurf, InstallerLG a4205c5. Both end alike with nothing installed.
 
 ScreenWizard/Install ScreenWizard, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="util-cdity-scrwiz11-pretend"></a>scrwiz11 · Pretend
+
+ScreenWizard/Install ScreenWizard, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-boot-sdate10-update"></a>sdate10 · Update
 
 Install StartupDate, InstallerLG 884c3e9. Both end alike with nothing installed.
