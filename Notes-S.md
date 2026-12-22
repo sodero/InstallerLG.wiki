@@ -6,7 +6,7 @@ HD-Install, InstallerLG d20775f. Both Installers stop at the same point and leav
 
 ### <a name="comm-net-sana2meter-novice"></a>SANA2Meter · Novice
 
-SANA2Meter/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:SANA2Meter" in line 248.".
+SANA2Meter/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:SANA2Meter" in line 248.". The rig cancelled the request for volume "AMITCP" in both runs.
 
 ### <a name="comm-net-sana2meter-average"></a>SANA2Meter · Average
 
