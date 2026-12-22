@@ -2498,6 +2498,10 @@ Hard_Drive_Installation, InstallerLG d20775f. Both Installers stop at the same p
 
 Hard_Drive_Installation, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:prospool" in line 422.".
 
+### <a name="professional-page-v4-0a-pretend"></a>Professional Page v4.0a · Pretend
+
+Hard_Drive_Installation, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:prospool" in line 438.".
+
 ### <a name="professional-page-v4-1-update-novice"></a>Professional Page v4.1 Update · Novice
 
 PPage4.1 Upgrade, InstallerLG 3de4d57. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
