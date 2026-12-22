@@ -1924,7 +1924,7 @@ install_pdraw, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="professional-page-v4-0-update"></a>Professional Page v4.0 · Update
 
-Hard_Drive_Installation, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/GDArexxSupport.library (9484 bytes ----rwed).
+Hard_Drive_Installation, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/GDArexxSupport.library (9484 bytes ----rwed). Cause: the script unpacks the package's libraries to RAM: and puts each in LIBS: with (copylib); this one has no "$VER:", and its RomTag's name and ID strings lie outside its first hunk. Commodore's Installer 44.10 skips it without a log line or a question, in its base install and again here, though none is installed; InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
 ### <a name="professional-page-v4-0-1993-gold-disk-disk-1-of-4-hd-novice"></a>Professional Page v4.0 1993 Gold Disk Disk 1 of 4 HD · Novice
 
