@@ -308,6 +308,10 @@ UmutTarlalari Install/Install, InstallerLG a4205c5. Both end alike with nothing 
 
 UmutTarlalari Install/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-arc-unrar_fr-update"></a>UnRAR_FR · Update
+
+UnRAR_FR/Install_Catalog, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="dev-misc-univtrnsltr-explorative"></a>UnivTrnsltr · Explorative
 
 UniversalTranslator/Install, InstallerLG 94b9733. The script copies into System:Locale/Catalogs/magyar, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "universaltranslator.catalog" in line 387.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Explore/UniversalTranslator_Blank.cd (15978 bytes ----rwed); only in B System:Libs/gtlayout.library (105964 bytes ----rwed); only in B System:Libs/screennotify.library (2608 bytes ----rwed); only in B System:Locale/Catalogs/magyar (dir ----rwed); only in B System:Locale/Catalogs/magyar/universaltranslator.catalog (6820 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
