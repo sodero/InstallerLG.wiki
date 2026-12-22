@@ -347,3 +347,7 @@ installers/Millenium/WarlockAvenger/Install-WarlockAvenger, InstallerLG 1cb8f13.
 ### <a name="game-patch-jst_hdinstalls-update"></a>jst_hdinstalls · Update
 
 installers/Millenium/WarlockAvenger/Install-WarlockAvenger, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
+### <a name="game-patch-jst_hdinstalls-pretend"></a>jst_hdinstalls · Pretend
+
+installers/Millenium/WarlockAvenger/Install-WarlockAvenger, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
