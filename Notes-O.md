@@ -643,3 +643,7 @@ InstallerLG leaves System:Devs/Printers/Generic as it was; Commodore's Installer
 ### <a name="biz-misc-organize-update"></a>organize · Update
 
 OrganiserInstall/Install Organiser, InstallerLG 4f89436. Both end alike with nothing installed.
+
+### <a name="biz-misc-organize-pretend"></a>organize · Pretend
+
+OrganiserInstall/Install Organiser, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "OrganiserInstall" in both runs. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
