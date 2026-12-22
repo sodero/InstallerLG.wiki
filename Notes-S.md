@@ -5712,6 +5712,10 @@ Squirrel_1.05-1.07/SquirrelUpdate_1.05-1.07, InstallerLG 94b9733. Both end alike
 
 Squirrel_1.05-1.07/SquirrelUpdate_1.05-1.07, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="driver-media-sq105107-pretend"></a>sq105107 · Pretend
+
+Squirrel_1.05-1.07/SquirrelUpdate_1.05-1.07, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-misc-srec-update"></a>srec · Update
 
 SRec-2.6/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
