@@ -3084,6 +3084,10 @@ SoundBox_FR/Install_Catalog, InstallerLG e9b6b94. Both end alike with nothing in
 
 SoundConvertItaCat/Install_SoundConvertItaCat, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="mus-edit-soundconvertitacat-pretend"></a>SoundConvertItaCat · Pretend
+
+SoundConvertItaCat/Install_SoundConvertItaCat, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="mus-edit-soundconvert-update"></a>SoundConvert · Update
 
 soundconvert/Install, InstallerLG c065813. Both end alike with nothing installed.
