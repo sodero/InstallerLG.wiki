@@ -436,6 +436,10 @@ MCC_TearOff/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 MCC_TextEditor/Install-MCC, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_texteditor-15-56-pretend"></a>MCC_TextEditor-15.56 · Pretend
+
+MCC_TextEditor/Install-MCC, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_textinput-update"></a>MCC_TextInput · Update
 
 MCC_Textinput/Install_Textinput, InstallerLG 4f89436. Both end alike with nothing installed.
