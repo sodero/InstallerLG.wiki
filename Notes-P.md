@@ -2354,6 +2354,10 @@ InstallerScript, InstallerLG ce697ad. Both end alike and leave the same results.
 
 InstallerScript, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.". The rig cancelled the request for volume "OurPC" in both runs.
 
+### <a name="misc-emu-pcxdemo21-update"></a>pcxdemo21 · Update
+
+InstallerScript, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "OurPC:PC_EMU/libs/" in line 121.". The rig cancelled the request for volume "OurPC" in both runs.
+
 ### <a name="util-dtype-pcxdt-novice"></a>pcxdt · Novice
 
 PcxDT/Install, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
