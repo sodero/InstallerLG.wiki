@@ -176,6 +176,10 @@ tgm-demo/Install-TGM_DEMO, InstallerLG a4205c5. Both end alike with nothing inst
 
 TGest2free/Installa TGest2free, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="biz-misc-tgest2free-pretend"></a>TGest2free · Pretend
+
+TGest2free/Installa TGest2free, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-tguestbook-novice"></a>TGuestbook · Novice
 
 TGuestbook/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "guestbook" in line 70.".
