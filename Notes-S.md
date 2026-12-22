@@ -2404,6 +2404,10 @@ Install-AWAC, InstallerLG 884c3e9. Both end alike with nothing installed.
 
 Install-AWAC, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 57.".
 
+### <a name="siegfried-awac-v1-2-pretend"></a>Siegfried AWAC v1.2 · Pretend
+
+Install-AWAC, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 57.".
+
 ### <a name="siegfried-alpha-v1-0-average"></a>Siegfried Alpha v1.0 · Average
 
 Install-ALPHA, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:SF_Tools/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:SF_Tools/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
