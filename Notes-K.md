@@ -172,6 +172,10 @@ Kickdown/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 Kickdown/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-edit-kickdown-pretend"></a>Kickdown · Pretend
+
+Kickdown/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-www-kidhtml1_26-update"></a>KidHTML1_26 · Update
 
 KidHTML/Install_KidHTML, InstallerLG 4f89436. Both end alike with nothing installed.
