@@ -698,7 +698,7 @@ LumiGram/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-dtype-lumiilbm-update"></a>LumiILBM · Update
 
-LumiILBM/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+LumiILBM/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-dtype-lumijpeg-update"></a>LumiJPEG · Update
 
