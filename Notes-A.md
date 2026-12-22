@@ -4338,6 +4338,10 @@ AmigaOhm/Installer, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Nothing to install: a Common Lisp package without an installer script (the syntax test skips Lisp sources). On 43.3 the test machine ran the 0.12.0 archive's lib/quicklisp-install.lisp, a Lisp source, under both Installers: Commodore's parser refused it, InstallerLG installed nothing. N/A (the user's decision, 2026-12-13; again for the 0.13.0 upload, 2026-12-15).
 
+### <a name="comm-net-amisync-update"></a>amisync · Update
+
+Both time out at the same point: soon after the script starts, the rig's screen capture gets no reply on either side (the machine stops answering), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="comm-net-amisync-pretend"></a>amisync · Pretend
 
 Amisync/Install, InstallerLG ce697ad. Both end alike with nothing installed.
