@@ -2060,6 +2060,10 @@ Setup LaserJet/Setup LaserJet, InstallerLG 2fc85c2. Both end alike and leave the
 
 ShadowofTimeDemo/Install_ISOT, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="game-demo-shadowoftimed-pretend"></a>ShadowofTimeD · Pretend
+
+ShadowofTimeDemo/Install_ISOT, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="game-demo-shadowoftime_d-update"></a>ShadowofTime_D · Update
 
 ShadowofTimeDemo/Install_ISOT, InstallerLG c065813. Both end alike with nothing installed.
