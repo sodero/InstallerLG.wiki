@@ -4028,6 +4028,10 @@ strategoprefs/Install, InstallerLG a4205c5. Both end alike with nothing installe
 
 Streamer2ItaCat/Install_Streamer2ItaCat, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="comm-www-streamer2itacat-pretend"></a>Streamer2ItaCat · Pretend
+
+Streamer2ItaCat/Install_Streamer2ItaCat, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-boot-streamlineos2-update"></a>StreamlineOS2 · Update
 
 StreamLineOS2/Install, InstallerLG c065813. Both end alike with nothing installed.
