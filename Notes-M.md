@@ -4248,6 +4248,10 @@ mapPlug142/install/Install_mapPlug, InstallerLG 4655a72. The only differences ar
 
 mapPlug142/install/Install_mapPlug, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-www-mapplugv142-pretend"></a>mapPlugv142 · Pretend
+
+mapPlug142/install/Install_mapPlug, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-patch-marble2hd-novice"></a>marble2hd · Novice
 
 MarbleMadness2/Install_MarbleMadness, InstallerLG 2e47acd. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MarbleMadness!:" in line 44.".
