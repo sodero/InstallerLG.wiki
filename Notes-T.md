@@ -176,6 +176,10 @@ TCalcStats2c/Install_Tcalcstats2c, InstallerLG ce697ad. The only differences are
 
 TCalcStats2c/Install_Tcalcstats2c, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="misc-math-tcalcstats2c-pretend"></a>TCalcStats2c · Pretend
+
+TCalcStats2c/Install_Tcalcstats2c, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="dev-misc-tds_212-update"></a>TDS_212 · Update
 
 TDS/Install-TDS, InstallerLG a4205c5. Both end alike with nothing installed.
