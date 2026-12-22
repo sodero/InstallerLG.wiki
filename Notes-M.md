@@ -1772,6 +1772,10 @@ INSTALL-MaxonC++, InstallerLG 4f89436. Commodore's Installer 44.10 stops with "S
 
 Install-Cinema4D, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="maxon-cinema-4d-professional-v2-1-1995-maxon-computer-de-update"></a>Maxon Cinema 4D Professional v2.1 (1995)(MAXON Computer)(DE) · Update
+
+Install-CINEMA-HD, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="maxon-cinema-4d-professional-v2-1-demo-1995-maxon-computer-novice"></a>Maxon Cinema 4D Professional v2.1 (demo) (1995)(MAXON Computer) · Novice
 
 Install-Cinema4D-Demo, InstallerLG 7373e1d. Commodore's Installer ran the script with line 97: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
