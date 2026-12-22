@@ -828,6 +828,10 @@ MUI-Vim/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 MUI-Vim/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
+### <a name="text-edit-mui-vim-m68k-amigaos-update"></a>MUI-Vim-m68k-amigaos · Update
+
+MUI-Vim/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-edit-mui-vim-ppc-morphos-novice"></a>MUI-Vim-ppc-morphos · Novice
 
 MUI-Vim/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed Work:Vim.info (content 564 -> 2548 bytes; protection ----rw-d -> ----rwed). Cause: the package's drawer icon, MUI-Vim.info, is a PNG icon (AROS, MorphOS), which the rig's AmigaOS 3.1 icon.library can't read; after the copy with (infos), Commodore's Installer 43.3 finds no icon it can read for Work:Vim and writes the default drawer icon over it, InstallerLG keeps the package's icon. A package for another platform; counted as PASS (the user's decision, 2026-12-12).
