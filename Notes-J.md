@@ -152,6 +152,10 @@ Join2Stereo/Install, InstallerLG d108431. The only differences are icons for a (
 
 Join2Stereo/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-edit-join2stereo-pretend"></a>Join2Stereo · Pretend
+
+Join2Stereo/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-edu-jonglv46-update"></a>Jonglv46 · Update
 
 JonglV46/Install_Jongl, InstallerLG 4f89436. Both end alike with nothing installed.
