@@ -1590,6 +1590,10 @@ TaskBar/install_TaskBar6, InstallerLG 94b9733. The script copies into Work:Explo
 
 TaskBar/install_TaskBar6, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-time-taxsched12-update"></a>taxSched12 · Update
+
+taxScheduler/Install taxScheduler, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="gfx-show-tdmplayergui-update"></a>tdmplayergui · Update
 
 TDmplayerGUI/Install, InstallerLG a4205c5. Both end alike with nothing installed.
