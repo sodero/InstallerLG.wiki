@@ -436,6 +436,10 @@ PGPAmiga/PGP-Installer-Script, InstallerLG c4cd559. Both end alike with nothing 
 
 PGPAmiga/PGP-Installer-Script, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-crypt-pgpami26ui-pretend"></a>PGPAmi26ui · Pretend
+
+PGPAmiga/PGP-Installer-Script, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-crypt-pgpgoesmui104-average"></a>PGPgoesMUI104 · Average
 
 PGPgoesMUI104/Install_PGPgoesMUI, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
