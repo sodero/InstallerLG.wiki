@@ -5160,6 +5160,10 @@ ShellID/Install_ShellID, InstallerLG a4205c5. Both end alike with nothing instal
 
 WordMania/Install, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SHOAH.Guide" in line 53.".
 
+### <a name="text-misc-shh-wdma-pretend"></a>shh-wdma · Pretend
+
+WordMania/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-dopus-show_opus5-novice"></a>show_opus5 · Novice
 
 show_opus5/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
