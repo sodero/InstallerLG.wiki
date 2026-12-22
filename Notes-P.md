@@ -3698,6 +3698,10 @@ PowerUP_OS4/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 PPA/Install-PPA, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-crypt-ppcrack-i386-aros-update"></a>ppcrack.i386-aros · Update
+
+PPCrack/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-pbm-ppmtoscr-novice"></a>ppmtoscr · Novice
 
 ppmtoscr/Install ppmtoscr, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
