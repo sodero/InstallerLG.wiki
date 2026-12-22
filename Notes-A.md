@@ -3024,7 +3024,7 @@ Install_AmiTCP, InstallerLG 1cb8f13. Both end alike and leave the same results. 
 
 ### <a name="amitcp-ip-v4-1-novice"></a>AmiTCP-IP v4.1 · Novice
 
-Install_AmiTCP, InstallerLG 9493985. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
+Install_AmiTCP, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="amitcp-ip-v4-1-update"></a>AmiTCP-IP v4.1 · Update
 
