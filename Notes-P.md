@@ -3298,6 +3298,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 pinfo_hdtc/DT-Install, InstallerLG 5f12afb. Both end alike and leave the same results. Not counted, known differences (the user, 2026-12-08): System:Datatypes/Misc/Install/Options.info (content 1924 -> 1924 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-dtype-pinfo_hdtc-update"></a>pinfo_hdtc · Update
+
+pinfo_hdtc/DT-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-ppaint-pio_icon-novice"></a>pio_icon · Novice
 
 pio_icon/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "personal_icon_io.library" in line 53.".
