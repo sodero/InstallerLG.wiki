@@ -2432,6 +2432,10 @@ Install-ALPHA, InstallerLG 884c3e9. Both end alike with nothing installed. The r
 
 Install-SFAP, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="siegfried-antivirus-professional-v1-0-pretend"></a>Siegfried Antivirus Professional v1.0 · Pretend
+
+Install-SFAP, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="siegfried-antivirus-professional-v1-4-update"></a>Siegfried Antivirus Professional v1.4 · Update
 
 Install-SFAP, InstallerLG c065813. Both end alike with nothing installed.
