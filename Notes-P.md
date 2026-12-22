@@ -4550,6 +4550,10 @@ prism2v2/Install, InstallerLG 4f89436. Both end alike with nothing installed. Co
 
 ProAsm/install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-asm-proasm174-pretend"></a>proasm174 · Pretend
+
+ProAsm/install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-asm-proasm192-update"></a>proasm192 · Update
 
 ProAsm/install, InstallerLG 4f89436. Both end alike with nothing installed.
