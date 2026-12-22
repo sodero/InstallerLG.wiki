@@ -1224,6 +1224,10 @@ LeXiCoN/Install-Lexicon, InstallerLG ddd9643. Both end alike and leave the same 
 
 LeXiCoN/Install-Lexicon, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Vent.AMIRX" in line 109.". The rig cancelled the request for volume "AmIRC" in both runs.
 
+### <a name="text-misc-lexicon-multi-pretend"></a>lexicon-multi · Pretend
+
+LeXiCoN/Install-Lexicon, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-sys-lfsb20-average"></a>lfsb20 · Average
 
 LFSystemBinder2.0/Install_LFSystemBinder20, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
