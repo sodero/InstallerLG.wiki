@@ -1132,6 +1132,10 @@ Install-PageStream3, InstallerLG 91b22c0. Both end alike with nothing installed.
 
 Install-PageStream3, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 170.".
 
+### <a name="pagestream-3-v3-0i-pretend"></a>PageStream 3 v3.0i · Pretend
+
+Install-PageStream3, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 245.".
+
 ### <a name="pagestream-3-v3-2-explorative"></a>PageStream 3 v3.2 · Explorative
 
 Install-PageStream3, InstallerLG 91b22c0. Both end alike and leave the same results. Commodore's log ends with "Select either Proceed or Abort to exit.". The rig cancelled the request for volume "PageStream3" and volume "softlogik" in both runs.
