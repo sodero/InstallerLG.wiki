@@ -1066,6 +1066,10 @@ ntfs3g/Install, InstallerLG 7c4dce4. Both end alike and leave the same results.
 
 ntfs3g/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="disk-misc-ntfs3g-m68k-amigaos-pretend"></a>ntfs3g.m68k-amigaos · Pretend
+
+ntfs3g/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="disk-misc-ntfs3g-x86_64-aros-update"></a>ntfs3g.x86_64-aros · Update
 
 ntfs3g/Install, InstallerLG 4f89436. Both end alike with nothing installed.
