@@ -830,6 +830,10 @@ RunBar/Install, InstallerLG d20775f. The only differences are icons for a (copyf
 
 RunBar/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-wb-runbar31-update"></a>RunBar31 · Update
+
+RunBar/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-runner12-novice"></a>Runner12 · Novice
 
 Both stop at the same point with the same files. At its end the script starts the program it installed, (run "Runner") (line 306), which stays running (its screen title "Runner Waiting..."), so neither Installer gets to the end before the run times out (100 s).
