@@ -4876,6 +4876,10 @@ Spidersoft_Utilities/Install_Utils, InstallerLG ce697ad. Both end alike with not
 
 Spidersoft_Utilities/Install_Utils, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Spidersoft_Utilities:" in line 39.". The rig cancelled the request for volume "Spidersoft_Utilities" in both runs.
 
+### <a name="util-misc-ssutils-update"></a>ssutils · Update
+
+Spidersoft_Utilities/Install_Utils, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Spidersoft_Utilities:" in line 39.". The rig cancelled the request for volume "Spidersoft_Utilities" in both runs.
+
 ### <a name="stardict-novice"></a>stardict · Novice
 
 StarDict-3.0.0r3/Install, InstallerLG 43e727d. Both end alike with nothing installed.
