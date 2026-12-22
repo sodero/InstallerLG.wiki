@@ -730,7 +730,7 @@ LumiJXL/Install, InstallerLG b69c34a. Both end alike with nothing installed. Com
 
 ### <a name="util-dtype-lumipcx-update"></a>LumiPCX · Update
 
-LumiPCX/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+LumiPCX/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-dtype-lumipng-update"></a>LumiPNG · Update
 
