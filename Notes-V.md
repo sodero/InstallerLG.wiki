@@ -480,6 +480,10 @@ Vim/Vim installer, InstallerLG d20775f. Both end alike with nothing installed. C
 
 Vim/Vim installer, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "CHANGELOG.MorphOS.txt" in line 31.".
 
+### <a name="vim_8-1-ppc-morphos_812146-update"></a>Vim_8.1-ppc-morphos_812146 · Update
+
+Vim/Vim installer, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-misc-viperdaemon-novice"></a>ViperDaemon · Novice
 
 ViperDaemon-Install/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
