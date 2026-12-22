@@ -1080,6 +1080,10 @@ Install-TrueType, InstallerLG 91b22c0. Both end alike with nothing installed. Co
 
 Install-TrueType, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="pagestream-3-truetype-font-engine-pretend"></a>PageStream 3 - TrueType Font Engine · Pretend
+
+Install-TrueType, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="pagestream-3-wordsworth-filter-v1-0a-novice"></a>PageStream 3 - WordsWorth Filter v1.0a · Novice
 
 Install-WWfilter, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
