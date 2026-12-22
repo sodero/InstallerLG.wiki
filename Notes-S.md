@@ -1138,6 +1138,10 @@ SamClock2.0/Install_SamClock, InstallerLG 4f89436. The differences are the ones 
 
 Sample-X/Install_Sample-X, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="mus-midi-samx26-update"></a>SamX26 · Update
+
+Sample-X/Install_Sample-X, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-edit-samplee-novice"></a>SampleE · Novice
 
 SampleE_V4.08/Install/Install_SampleE, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
