@@ -1146,6 +1146,10 @@ Trasfondo/Instalar, InstallerLG a4205c5. Both end alike with nothing installed.
 
 TrashIt103/Install TrashIt, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-app-trashmngr095-update"></a>TrashMngr095 · Update
+
+TrashManager0.95/Install/TrashManager-Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-wb-trashman-novice"></a>Trashman · Novice
 
 Trashman/Install-Trashman, InstallerLG d6bb9f9. PASS by design. Lines 53-55 are (if (= @language "italiano") ( )), an empty block. Commodore's Installer 43.3 refuses the script before it runs ("Unable to compile script. ERROR: empty clause not allowed on line 54") and installs nothing; InstallerLG accepts the empty block and runs the script to the end: Trashman with its icon, guides and catalog sources into SYS:Utilities, and the catalogs into LOCALE: (norsk into System:Locale; italiano and polski into System:System/MUI/Locale, the only directory of the multi-assign that has those drawers). InstallerLG lets an empty block pass when @strict is off, on purpose (decision 2026-12-06).
