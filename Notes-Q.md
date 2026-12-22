@@ -324,6 +324,10 @@ quarterback_src/v6.01/Hard Drive Install, InstallerLG ce697ad. Both end alike wi
 
 quarterback_src/v6.01/Hard Drive Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="quarterback_src-pretend"></a>quarterback_src · Pretend
+
+quarterback_src/v6.01/Hard Drive Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="quickstarter-novice"></a>quickstarter · Novice
 
 QuickStarter/Install QuickStarter, InstallerLG 43e727d. Both end alike with nothing installed.
