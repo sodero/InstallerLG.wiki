@@ -664,6 +664,10 @@ Ling/Install, InstallerLG 1cb8f13. Both end alike and leave the same results. Co
 
 Ling/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NList.mcc" in line 194.". The rig cancelled the request for volume "MOSSYS" in both runs.
 
+### <a name="util-misc-ling-pretend"></a>Ling · Pretend
+
+Ling/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "MOSSYS" in both runs.
+
 ### <a name="misc-misc-localecs_main-novice"></a>LocaleCS_main · Novice
 
 LocaleCS/Instalace, InstallerLG d20775f. Commodore's Installer 44.10 hangs on this package in most runs (7 of 9 since 2026-12-14): at 90% done, while copying, its window closes and Rig:run never ends (last screen: an empty Workbench). InstallerLG finishes in 58 s, and what it leaves is the same as Commodore's one recent run that finished (2026-12-18 03:48, the same settings and system), apart from its MUI settings file in ENV:, which is not counted. InstallerLG's earlier timeouts here were the user-level page layout bug that PR #102 fixed. PASS under the rule for packages where Commodore's Installer hangs (the user, 2026-12-10).
