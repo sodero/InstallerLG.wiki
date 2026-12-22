@@ -452,6 +452,10 @@ SN_DoorMenu/Install_DoorMenu, InstallerLG ce697ad. Both end alike with nothing i
 
 SN_DoorMenu/Install_DoorMenu, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:DoorMenu" in line 22.". The rig cancelled the request for volume "PFiles" in both runs.
 
+### <a name="comm-cnet-sn_dmn10-pretend"></a>SN_DMn10 · Pretend
+
+SN_DoorMenu/Install_DoorMenu, InstallerLG c065813. Both end alike with nothing installed. The rig cancelled the request for volume "PFiles" in Commodore's run.
+
 ### <a name="comm-cnet-sn_lfg33-novice"></a>SN_LFg33 · Novice
 
 SN_LogFig/Install_LogFig, InstallerLG 9bb0b8a. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "LOGIN" in line 52.". The rig cancelled the request for volume "SysText" in both runs.
