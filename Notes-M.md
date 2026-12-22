@@ -5202,6 +5202,10 @@ MUINList.MiamiPanel/Install, InstallerLG 4655a72. Both finish (rc 0) but leave d
 
 MUINList.MiamiPanel/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUINList.MiamiPanel" in line 94.". The rig cancelled the request for volume "MIAMI" in both runs.
 
+### <a name="comm-tcp-muinlpanel-pretend"></a>muinlpanel · Pretend
+
+MUINList.MiamiPanel/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "MIAMI" in both runs.
+
 ### <a name="comm-tcp-muipanelmos-novice"></a>muipanelMOS · Novice
 
 MUI.MiamiPanel/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 95.".
