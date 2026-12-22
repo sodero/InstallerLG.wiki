@@ -5912,6 +5912,10 @@ Install-StoneTracker, InstallerLG 94b9733. Both end alike with nothing installed
 
 Install-StoneTracker, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StoneTracker.Disk1:StoneTracker" in line 399.". The rig cancelled the request for volume "StoneTracker.Disk1" in both runs.
 
+### <a name="mus-edit-stonefree2-pretend"></a>stonefree2 · Pretend
+
+Install-StoneTracker, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StoneTracker.Disk1:StoneTracker" in line 399.". The rig cancelled the request for volume "StoneTracker.Disk1" in both runs.
+
 ### <a name="biz-misc-stp96pch-novice"></a>stp96pch · Novice
 
 install, InstallerLG 5f12afb. Both end alike with nothing installed.
