@@ -4432,6 +4432,10 @@ superplay-lib/Install_Libs.script, InstallerLG 94b9733. Both end alike with noth
 
 superplay-lib/Install_Libs.script, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
 
+### <a name="mus-play-superplaylib31-pretend"></a>SuperPlayLib31 · Pretend
+
+superplay-lib/Install_Libs.script, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file ":superplay-Library/libs/superplay.library" in line 5.".
+
 ### <a name="misc-misc-supertoto_new-update"></a>SuperToto_New · Update
 
 DemoSuperToto/SuperToto_Install, InstallerLG c065813. Both end alike with nothing installed.
