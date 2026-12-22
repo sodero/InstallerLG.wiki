@@ -245,7 +245,7 @@
 | Speedup v3.00 | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-13</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<sup>[*](Notes-S#speedup-v3-00-explorative)</sup><br><sub>2026-12-21</sub> | PASS<br><sub>2026-12-22</sub> | Unknown | Unknown |
 | Speedup v4.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
 | Speedup v5.00 | PASS<br><sub>2026-12-10</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
-| [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | 0.33 |
+| [Spitfire](http://aminet.net/driver/other/Spitfire.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-14</sub> | PASS<br><sub>2020-10-04</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | PASS<sup>[*](Notes-S#driver-other-spitfire-update)</sup><br><sub>2026-12-22</sub> | Unknown | 0.33 |
 | Spot v1.2d | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-21</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
 | [Spot1_3b](http://aminet.net/comm/fido/Spot1_3b.lha) | PASS<br><sub>2026-12-06</sub> | PASS<br><sub>2026-12-10</sub> | PASS<br><sub>2026-12-19</sub> | PASS<br><sub>2026-12-20</sub> | PASS<br><sub>2026-12-21</sub> | Unknown | Unknown | Unknown |
 | Squirrel Jaz Tools v1.53 | PASS<br><sub>2026-12-10</sub> | PASS<sup>[*](Notes-S#squirrel-jaz-tools-v1-53-novice)</sup><br><sub>2026-12-13</sub> | Unknown | Unknown | Unknown | Unknown | Unknown | Unknown |
