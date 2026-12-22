@@ -1332,6 +1332,10 @@ MUIFuzzyShadows/Install, InstallerLG 1cb8f13. Both end alike with nothing instal
 
 MUIFuzzyShadows/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PageStream:Scripts/MUIFuzzyShadows" in line 75.". The rig cancelled the request for volume "PageStream" in both runs.
 
+### <a name="text-dtp-muifuzzyshadow-pretend"></a>MUIFuzzyShadow · Pretend
+
+MUIFuzzyShadows/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-sci-muimapparium_fr-update"></a>MUIMapparium_FR · Update
 
 MUIMapparium_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
