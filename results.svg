@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-22 04:44</title>
-<desc id="d">Novice: 4,825 PASS, 0 FAIL, 17 N/A, 264 Unknown. Average: 4,563 PASS, 0 FAIL, 15 N/A, 528 Unknown. Expert: 4,433 PASS, 0 FAIL, 15 N/A, 658 Unknown. Explorative: 4,446 PASS, 0 FAIL, 0 N/A, 660 Unknown. Update: 2,499 PASS, 0 FAIL, 0 N/A, 2,607 Unknown. Pretend: 2,392 PASS, 0 FAIL, 53 N/A, 2,661 Unknown. 168 tests/h (down from 179), success rate 100% (unchanged), 1 hour to 2026-12-22 04:43.</desc>
+<desc id="d">Novice: 4,825 PASS, 0 FAIL, 17 N/A, 264 Unknown. Average: 4,563 PASS, 0 FAIL, 15 N/A, 528 Unknown. Expert: 4,433 PASS, 0 FAIL, 15 N/A, 658 Unknown. Explorative: 4,446 PASS, 0 FAIL, 0 N/A, 660 Unknown. Update: 2,499 PASS, 0 FAIL, 0 N/A, 2,607 Unknown. Pretend: 2,393 PASS, 0 FAIL, 53 N/A, 2,660 Unknown. 168 tests/h (down from 179), success rate 100% (unchanged), 1 hour to 2026-12-22 04:43.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -89,10 +89,10 @@
 <rect x="116.0" y="340" width="150.4" height="28" rx="4.0" class="PASS"/>
 <text x="124.0" y="358.5" font-size="12" font-weight="600" class="num on-PASS">47%</text>
 <rect x="268.4" y="340" width="3.3" height="28" rx="1.7" class="NA"/>
-<rect x="273.7" y="340" width="167.3" height="28" rx="4.0" class="UNKNOWN"/>
-<text x="281.7" y="358.5" font-size="12" font-weight="600" class="num on-UNKNOWN">52%</text>
-<text x="520" y="358.5" font-size="13" text-anchor="end" class="num ink">2,392</text>
+<rect x="273.8" y="340" width="167.2" height="28" rx="4.0" class="UNKNOWN"/>
+<text x="281.8" y="358.5" font-size="12" font-weight="600" class="num on-UNKNOWN">52%</text>
+<text x="520" y="358.5" font-size="13" text-anchor="end" class="num ink">2,393</text>
 <text x="593" y="358.5" font-size="13" text-anchor="end" class="num ink2">0</text>
 <text x="663" y="358.5" font-size="13" text-anchor="end" class="num ink">53</text>
-<text x="760" y="358.5" font-size="13" text-anchor="end" class="num ink">2,661</text>
+<text x="760" y="358.5" font-size="13" text-anchor="end" class="num ink">2,660</text>
 </svg>

@@ -124,6 +124,10 @@ MAX-FileGuide1.0/Install, InstallerLG 1cb8f13. The only differences are icons fo
 
 MAX-FileGuide1.0/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-maxs-max-fileguide-pretend"></a>MAX-FileGuide · Pretend
+
+MAX-FileGuide1.0/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-blank-mblank-novice"></a>MBlank · Novice
 
 MBlank.install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after the welcome page the script loops on an (askdir) until the chosen drawer exists; at Novice level the (askdir) is not shown and returns its default "Select a path:", which does not exist, so the loop never ends. Commodore's leaves its welcome page ghosted, InstallerLG's leaves it drawn. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
