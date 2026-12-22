@@ -1728,6 +1728,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 ScanTrax/Install.bat, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="driver-other-scantrax-pretend"></a>ScanTrax · Pretend
+
+ScanTrax/Install.bat, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 313.".
+
 ### <a name="comm-www-scanwww-update"></a>ScanWWW · Update
 
 ScanWWW/Install ScanWWW, InstallerLG c065813. Both end alike with nothing installed.
