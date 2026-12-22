@@ -1928,6 +1928,10 @@ MediaPoint_Install, InstallerLG 4f89436. The only differences are icons for a (c
 
 Medication/Install_Medication, InstallerLG 4655a72. Both end alike and leave the same results. The rig cancelled the request for volume "Medication" in Commodore's run.
 
+### <a name="driver-other-medication-update"></a>Medication · Update
+
+Medication/Install_Medication, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dir-megacd-expert"></a>MegaCD · Expert
 
 megacd_v1.2/Install_MegaCD, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
