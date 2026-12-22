@@ -3806,6 +3806,10 @@ ProPoint/Install, InstallerLG ce697ad. Both end alike with nothing installed. Co
 
 ProPoint/Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-bbs-ppoint29-update"></a>ppoint29 · Update
+
+ProPoint/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ProPoint" in line 26.". The rig cancelled the request for volume "Prometheus" in both runs.
+
 ### <a name="util-libs-preferences-expert"></a>preferences · Expert
 
 PreferencesLib/Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "preferences.doc" in line 100.". The rig cancelled the request for volume "Autodoc" in both runs.
