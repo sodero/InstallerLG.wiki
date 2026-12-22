@@ -336,6 +336,10 @@ MCC_Time/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed
 
 MCC_TipOfDay/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_transferan-update"></a>MCC_TransferAn · Update
+
+mcc_transferanim/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_urltextmos-novice"></a>MCC_UrltextMOS · Novice
 
 MCC_Urltext/Install, InstallerLG 75ed5d2. The script copies into System:Classes/MUI, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Urltext.mcc" in line 43.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Classes/MUI (dir ----rwed); only in B System:Classes/MUI/Urltext.mcc (20484 bytes ----rwed); only in B System:Classes/MUI/Urltext.mcp (24300 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
