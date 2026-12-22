@@ -4612,6 +4612,10 @@ SvIV-PPC/Install_PPC-Plugins, InstallerLG a4205c5. Both end alike with nothing i
 
 Swapper/Install/InstallScript, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="game-think-swapper-pretend"></a>Swapper · Pretend
+
+Swapper/Install/InstallScript, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-blank-swazblanker240-update"></a>SwazBlanker240 · Update
 
 SwazBlanker/Install, InstallerLG 2fc85c2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
