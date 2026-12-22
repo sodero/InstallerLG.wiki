@@ -492,6 +492,10 @@ Install_Nucleus, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Install_Nucleus, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="nucleus-menu-designer-v1-1a-pretend"></a>Nucleus Menu Designer v1.1a · Pretend
+
+Install_Nucleus, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-misc-nvmdiz-update"></a>nVmDIZ · Update
 
 nVmDIZ/nVmDIZ_Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Ask Choice: User selected "#1: 10 lines".".
