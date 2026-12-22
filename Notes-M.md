@@ -5096,7 +5096,7 @@ mui36loc/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-libs-mui36loc-pretend"></a>mui36loc · Pretend
 
-mui36loc/Install, InstallerLG dfc324e. Both end alike with nothing installed.
+mui36loc/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="util-libs-mui38usr-update"></a>mui38usr · Update
 
