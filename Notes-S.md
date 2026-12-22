@@ -1416,6 +1416,10 @@ Sample-X/Install_Sample-X, InstallerLG 94b9733. Both end alike and leave the sam
 
 Sample-X/Install_Sample-X, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-midi-samx26-pretend"></a>SamX26 · Pretend
+
+Sample-X/Install_Sample-X, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="mus-edit-samplee-novice"></a>SampleE · Novice
 
 SampleE_V4.08/Install/Install_SampleE, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
