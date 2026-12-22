@@ -3044,6 +3044,10 @@ StopMenuUpdate/Update, InstallerLG ce697ad. Both end alike with nothing installe
 
 StopMenuUpdate/Update, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="util-wb-stopmenuupd-update"></a>StopMenuUpd · Update
+
+StopMenuUpdate/Update, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="util-wb-stopmenu-novice"></a>StopMenu · Novice
 
 stopmenuinstall/Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Libs/newicon.library (content 4756 -> 3588 bytes). Cause: line 182's (copylib) of the package's libs/newicon.library ("newicon high-end 40.1 (25.6.97)", 4,756 bytes) to LIBS:. 44.10's (copylib) put it over the rig's own newicon.library 45.0 (3,588 bytes; its version in the RomTag's ID string, no "$VER:"); 44.10's own (getversion) reads 45.0 from the rig's file, as InstallerLG does, which keeps the rig's file. Counted as PASS: a version bug of Commodore's Installer 44.10, which reads a version it can't find as 0; InstallerLG reads it and keeps the newer file, which is what (copylib) is for (as NewIcons46; set by the user 2026-12-14).
