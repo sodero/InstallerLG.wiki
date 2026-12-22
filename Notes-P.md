@@ -28,6 +28,10 @@ P96Speed_1.2pl/Instalacja, InstallerLG 4f89436. Both end alike with nothing inst
 
 P96SpeedItaCat/Install_P96SpeedItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-p96speeditacat-pretend"></a>P96SpeedItaCat · Pretend
+
+P96SpeedItaCat/Install_P96SpeedItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-misc-p96speed-explorative"></a>P96Speed · Explorative
 
 P96Speed/InstallP96Speed, InstallerLG dfc324e. Both end alike with nothing installed.
