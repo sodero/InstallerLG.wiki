@@ -1970,6 +1970,10 @@ Install-PowerPlayer, InstallerLG ce697ad. The only differences are icons for a (
 
 Install-PowerPlayer, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="mus-play-popl4_1-pretend"></a>PoPl4_1 · Pretend
+
+Install-PowerPlayer, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-show-pointrideruiitacat-update"></a>PointRiderUIItaCat · Update
 
 PointRiderUIItaCat/Install_PointRiderUIItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
