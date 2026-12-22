@@ -440,6 +440,10 @@ opusmpega.sports/Install, InstallerLG 91b22c0. Both end alike with nothing insta
 
 opusmpega.sports/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.sports" in line 105.". The rig cancelled the request for volume "DOpus5" in both runs.
 
+### <a name="util-dopus-opusmpega_spor-pretend"></a>OpusMPEGA_spor · Pretend
+
+opusmpega.sports/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "OpusMPEGA_image.sports" in line 105.". The rig cancelled the request for volume "DOpus5" in both runs.
+
 ### <a name="disk-optim-ordermaker-update"></a>OrderMaker · Update
 
 OrderMaker/Instalacja_HD, InstallerLG 4f89436. Both end alike with nothing installed.
