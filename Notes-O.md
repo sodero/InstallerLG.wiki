@@ -552,6 +552,10 @@ onEscapeeRTGpatch/Install_OnEscapee_Rtg, InstallerLG 7128ffa. Both end alike wit
 
 onEscapeeRTGpatch/Install_OnEscapee_Rtg, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Start" in line 62.". The rig cancelled the request for volume "Games_Collection" in both runs.
 
+### <a name="game-patch-onescaprtg-pretend"></a>onEscapRTG · Pretend
+
+onEscapeeRTGpatch/Install_OnEscapee_Rtg, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="driver-net-openpci-rtl8029-novice"></a>openpci-rtl8029 · Novice
 
 openpci-rtl8029/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
