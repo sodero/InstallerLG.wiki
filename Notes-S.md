@@ -4152,6 +4152,10 @@ Install-Studio, InstallerLG d20775f. Both Installers stop at the same point and 
 
 Install-Studio, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="text-print-studioappdriv4-pretend"></a>StudioAppDriv4 · Pretend
+
+Studio_PGS_ImageFX/Install-StudioUpdate, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="driver-print-studioup213-ii-novice"></a>StudioUp213-II · Novice
 
 StudioV2.13_Part_II/Install-StudioUpdate, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StudioDisk_1:lx" in line 332.".
