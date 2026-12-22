@@ -4082,6 +4082,10 @@ pio_icon/Install, InstallerLG 4f89436. Both end alike with nothing installed. Th
 
 Install-PioneerStrategyGame, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="pioneerstrategygame-pretend"></a>pioneerstrategygame · Pretend
+
+Install-PioneerStrategyGame, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-libs-pixman_lib-update"></a>pixman_lib · Update
 
 pixman_lib-53.4/Install, InstallerLG 4f89436. Both end alike with nothing installed.
