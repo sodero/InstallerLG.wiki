@@ -844,6 +844,10 @@ testhd1.5pl/Install, InstallerLG a4205c5. The script copies into System:Locale/C
 
 testhd1.5pl/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-wb-textloaderng-pretend"></a>TextloaderNG · Pretend
+
+TextLoaderNG/Install_TLNG, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:TextLoaderNG/Fonts" in line 450.".
+
 ### <a name="text-edit-textloader-novice"></a>Textloader · Novice
 
 Textloader83/Install_TextloaderHD, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
