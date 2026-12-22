@@ -900,6 +900,10 @@ PalmBackup/Install/Install, InstallerLG 4f89436. Both end alike with nothing ins
 
 PalmMail/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-show-palomafe-update"></a>PalomaFE · Update
+
+InstallPFE, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PalomaFE" in both runs.
+
 ### <a name="gfx-3d-paperbox-novice"></a>PaperBox · Novice
 
 PaperBox Setup/Setup, InstallerLG 75ed5d2. Both end alike with nothing installed.
