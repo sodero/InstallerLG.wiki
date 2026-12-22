@@ -636,6 +636,10 @@ Install-TalkBoard, InstallerLG 94b9733. The only differences are icons for a (co
 
 Install-TalkBoard, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="mus-misc-talkboard-adf-pretend"></a>TalkBoard.adf · Pretend
+
+Install-TalkBoard, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-tango-novice"></a>Tango · Novice
 
 tango/Install_Tango, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Samba:Tango" in line 8.".
