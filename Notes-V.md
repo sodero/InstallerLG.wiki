@@ -104,6 +104,10 @@ Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodo
 
 Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 70.". The rig cancelled the request for volume "Guide" in both runs.
 
+### <a name="misc-edu-vtrainer_v42-pretend"></a>VTrainer_v42 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="misc-sci-vworlds30-update"></a>VWorlds30 · Update
 
 VWorlds30_Install/Install, InstallerLG a4205c5. Both end alike with nothing installed.
