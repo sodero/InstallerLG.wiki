@@ -1530,6 +1530,10 @@ RecentDock/Install, InstallerLG c065813. Both end alike with nothing installed. 
 
 Redeth1.6/Install-RedEth, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="redeth-pretend"></a>redeth · Pretend
+
+Redeth1.6/Install-RedEth, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-refdemo1-novice"></a>refdemo1 · Novice
 
 Ref3install, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Demo1:lhex" in line 99.".
