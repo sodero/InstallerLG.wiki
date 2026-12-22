@@ -1766,6 +1766,10 @@ TitleShadow/InstallData/TitleShadow.Install, InstallerLG a4205c5. Both end alike
 
 tmaker/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="dev-c-tooltypeseditorppc-update"></a>tooltypeseditorppc · Update
+
+ToolTypesEditor.install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="topapp-novice"></a>topapp · Novice
 
 TopApp/Install TopApp, InstallerLG 43e727d. Both end alike with nothing installed.
