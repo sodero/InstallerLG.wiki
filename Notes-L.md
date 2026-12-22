@@ -420,6 +420,10 @@ Liga2003-04/Instalar, InstallerLG d20775f. Both end alike with nothing installed
 
 Liga2003-04/Instalar, InstallerLG d108431. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TEAM.035" in line 58.".
 
+### <a name="game-data-liga2003-04-update"></a>Liga2003-04 · Update
+
+Liga2003-04/Instalar, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TEAM.035" in line 58.". The rig cancelled the request for a volume in both runs.
+
 ### <a name="lightrave-v3-1-novice"></a>LightRAVE v3.1 · Novice
 
 install-lightrave, InstallerLG 9493985. Both stop at the same point with nothing installed: the script asks with (askdisk) for the program's own disk, which the package's disk set does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
