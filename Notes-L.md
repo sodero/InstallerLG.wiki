@@ -300,6 +300,10 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig can
 
 launchpadv52/LaunchPadInstall, InstallerLG 1cb8f13. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "LaunchPad" in line 94.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:L/WBStart-Handler (2628 bytes ----rwed); only in B System:Prefs/Env-Archive/LaunchPad.prefs (61 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/LaunchPad (59668 bytes ----rwed); only in B Work:Explore New/Sub/LaunchPad.info (4671 bytes ----rwed); only in B ENV:LaunchPad.prefs (61 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-boot-launchpadv52-update"></a>LaunchPadV52 · Update
+
+launchpadv52/LaunchPadInstall, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-role-legendelvesupd-novice"></a>LegendElvesUpd · Novice
 
 EricUpdate1.5/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
