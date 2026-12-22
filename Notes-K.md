@@ -92,6 +92,10 @@ KVICE/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 KVICE/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-emu-kvicer4-update"></a>KVICEr4 · Update
+
+KVICE/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-shoot-kens-labyrinth-novice"></a>Kens-Labyrinth · Novice
 
 Kens-Labyrinth/Install, InstallerLG 570290d. Both end alike and leave the same results.
