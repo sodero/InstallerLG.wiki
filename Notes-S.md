@@ -4744,6 +4744,10 @@ SysPic-4.00free/Install SysPic, InstallerLG 94b9733. The only differences are ic
 
 SysPic-4.00free/Install SysPic, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="util-boot-syspic400free-pretend"></a>SysPic400free · Pretend
+
+SysPic-4.00free/Install SysPic, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-moni-sysspeeditacat-update"></a>SysSpeedItaCat · Update
 
 SysSpeedItaCat/Install_SysSpeedItaCat, InstallerLG c065813. Both end alike with nothing installed.
