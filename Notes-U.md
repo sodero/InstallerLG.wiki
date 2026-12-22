@@ -436,6 +436,10 @@ urltools/Install_UrlTools, InstallerLG ce697ad. Commodore's Installer ran the sc
 
 urltools/Install_UrlTools, InstallerLG 94b9733. Commodore's Installer ran the script with line 4: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The script copies into System:Fonts/UrlTools, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "8" in line 124.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Fonts/UrlTools (dir ----rwed); only in B System:Fonts/UrlTools/8 (2440 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-www-urltools-update"></a>UrlTools · Update
+
+urltools/Install_UrlTools, InstallerLG a4205c5. Commodore's Installer ran the script with line 4: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The script copies into System:Fonts/UrlTools, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "8" in line 124.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Fonts/UrlTools (dir ----rwed); only in B System:Fonts/UrlTools/8 (2440 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
+
 ### <a name="misc-emu-uae-app_015-novice"></a>uae-app_015 · Novice
 
 uae-app/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
