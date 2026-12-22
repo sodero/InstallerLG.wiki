@@ -432,6 +432,10 @@ WindowDaemon/Install, InstallerLG 43e727d. Both end alike and leave the same res
 
 WindowDaemon/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="util-boot-windowdaemon19-update"></a>WindowDaemon19 · Update
+
+WindowDaemon/Install, InstallerLG a5d8f6b. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="game-patch-wol_hd-novice"></a>WoL_HD · Novice
 
 WorldsOfLegend/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
