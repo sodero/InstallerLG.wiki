@@ -722,7 +722,7 @@ LumiJXL/Install, InstallerLG dfc324e. Both end alike with nothing installed. Com
 
 ### <a name="util-dtype-lumijxl-update"></a>LumiJXL · Update
 
-LumiJXL/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+LumiJXL/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="util-dtype-lumijxl-pretend"></a>LumiJXL · Pretend
 
