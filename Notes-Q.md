@@ -28,6 +28,10 @@ QBox/Install, InstallerLG 94b9733. The only differences are icons for a (copyfil
 
 QBox/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-midi-qed098-update"></a>QED098 · Update
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-misc-qmaster-novice"></a>QMaster · Novice
 
 QMaster/QMInstall, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "QMaster" in line 48.".
