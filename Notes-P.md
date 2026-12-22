@@ -1176,6 +1176,10 @@ PalmBackup/Install/Install, InstallerLG 4f89436. Both end alike with nothing ins
 
 PalmMail/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-misc-palmmail-pretend"></a>PalmMail · Pretend
+
+PalmMail/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-show-palomafe-update"></a>PalomaFE · Update
 
 InstallPFE, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PalomaFE" in both runs.
