@@ -3672,6 +3672,10 @@ MAME/Install Mame, InstallerLG 7c4dce4. Both Installers stop at the same point: 
 
 MAME/Install Mame, InstallerLG 7c4dce4. Both Installers stop at the same point: the full-screen display of the program the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-132522-pkg-commodore and 20261210-132907-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="mame2016_core-update"></a>mame2016_core · Update
+
+Mame2016_Core_4x/RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-misc-man3801-explorative"></a>man3801 · Explorative
 
 Man3.801/Install, InstallerLG 4655a72. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Man.man" in line 148.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/Dir.man (2867 bytes ----rwed); only in B Work:Explore New/Sub/DT2IFF.man (2006 bytes ----rwed); only in B Work:Explore New/Sub/List.man (5373 bytes ----rwed); only in B Work:Explore New/Sub/Man.man (1964 bytes ----rwed); only in B Work:Explore New/Sub/Size.man (1244 bytes ----rwed); only in B Work:Explore New/Sub/Wait.man (1002 bytes ----rwed); only in B Work:Explore New/Sub/Which.man (1355 bytes ----rwed); only in B Work:Explore New/Sub/Why.man (1097 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
