@@ -316,6 +316,10 @@ MCC_Urltext/Install, InstallerLG 4f89436. The script copies into System:Classes/
 
 MCC_Urltext/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_wheel-update"></a>MCC_Wheel · Update
+
+MCC_Wheel/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-irc-mcf4amirc-novice"></a>MCF4AmIRC · Novice
 
 MCF4AmIRC/Install_MCF, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 211.".
