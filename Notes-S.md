@@ -2334,6 +2334,10 @@ SoftCinema/Install_SoftCinema, InstallerLG c065813. Both end alike with nothing 
 
 SoftIEEE/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-wb-solohalma-update"></a>Solohalma · Update
+
+solohalma_v1.1/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="sound-probe-v1-72-explorative"></a>Sound Probe v1.72 · Explorative
 
 Install-SoundProbe, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed Work:SoundProbe/Audio/AHI.spadlibrary (content 4940 -> 4940 bytes); changed Work:SoundProbe/Audio/Amiga.spadlibrary (content 5820 -> 5820 bytes); changed Work:SoundProbe/Audio/Amiga12bit.spadlibrary (content 6064 -> 6064 bytes); changed Work:SoundProbe/Audio/Amiga14bit.spadlibrary (content 6064 -> 6064 bytes); changed Work:SoundProbe/Audio/Amiga28k.spadlibrary (content 6000 -> 6000 bytes); changed Work:SoundProbe/Audio/AmigaFast.spadlibrary (content 5920 -> 5920 bytes); changed Work:SoundProbe/Audio/AmigaFast2.spadlibrary (content 5908 -> 5908 bytes); changed Work:SoundProbe/Audio/Aura.spadlibrary (content 5992 -> 5992 bytes); changed Work:SoundProbe/Audio/Clarity16.spadlibrary (content 6120 -> 6120 bytes); changed Work:SoundProbe/Audio/FastAmiga28k.spadlibrary (content 5952 -> 5952 bytes); and 3 more. Cause: the files are unpacked by an archiver the script starts in the background, while the script only waits for some of them to appear; on a rerun (2026-12-21, slot 16) Commodore's Installer against itself and against InstallerLG gave the same results. Counted as PASS: files written by a program the script runs (the user's decision, 2026-12-09).
