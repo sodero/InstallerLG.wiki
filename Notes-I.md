@@ -2342,6 +2342,10 @@ Installa ItaCats, InstallerLG 1cb8f13. Both end alike and leave the same results
 
 Installa ItaCats, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "CT:" in line 135.". The rig cancelled the request for volume "CT" in both runs.
 
+### <a name="util-misc-itacats-pretend"></a>itacats · Pretend
+
+Installa ItaCats, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-ivdemo-novice"></a>ivdemo · Novice
 
 Install_IV, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "IV_Install_1.0:Fonts" in line 70.".
