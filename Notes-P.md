@@ -3966,6 +3966,10 @@ Install-TuneUp3, InstallerLG 4f89436. Both end alike with nothing installed. Com
 
 Install_PicCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-misc-piccat-pretend"></a>piccat · Pretend
+
+Install_PicCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="pidgin-novice"></a>pidgin · Novice
 
 Pidgin-2.13.0r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
