@@ -3084,6 +3084,10 @@ MinBar121/install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Mine/InstallMine, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-think-mine-pretend"></a>Mine · Pretend
+
+Mine/InstallMine, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff941-mine-update"></a>Mine-ff941 · Update
 
 Mine/InstallMine, InstallerLG 4f89436. Both end alike with nothing installed.
