@@ -4200,6 +4200,10 @@ Mame2016_Core_4x/RetroArch_Installer, InstallerLG 4f89436. Both end alike with n
 
 Both time out at the same point: the script's MAME slide show waits on screen, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="misc-emu-mameppc36b8-novice"></a>mameppc36b8 · Novice
+
+Both time out at the same point: the script's MAME slide show waits on screen, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="util-misc-man3801-explorative"></a>man3801 · Explorative
 
 Man3.801/Install, InstallerLG 4655a72. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Man.man" in line 148.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/Dir.man (2867 bytes ----rwed); only in B Work:Explore New/Sub/DT2IFF.man (2006 bytes ----rwed); only in B Work:Explore New/Sub/List.man (5373 bytes ----rwed); only in B Work:Explore New/Sub/Man.man (1964 bytes ----rwed); only in B Work:Explore New/Sub/Size.man (1244 bytes ----rwed); only in B Work:Explore New/Sub/Wait.man (1002 bytes ----rwed); only in B Work:Explore New/Sub/Which.man (1355 bytes ----rwed); only in B Work:Explore New/Sub/Why.man (1097 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
