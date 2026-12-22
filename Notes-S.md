@@ -4768,6 +4768,10 @@ HDInstall, InstallerLG a4205c5. Both end alike with nothing installed.
 
 Sound2Motion/Install, InstallerLG c065813. Both end alike with nothing installed. The rig cancelled the request for volume "PPaint" in both runs.
 
+### <a name="gfx-show-s2m1_21-pretend"></a>s2m1_21 · Pretend
+
+Sound2Motion/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-misc-s3host-update"></a>s3host · Update
 
 Install_S3Host, InstallerLG c065813. Both end alike with nothing installed.
