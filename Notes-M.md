@@ -364,6 +364,10 @@ MCC_SpeedBar/Install, InstallerLG ddd9643. Both end alike with nothing installed
 
 MCC_SpeedBar/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "SpeedBar.mcc" in line 33.". The rig cancelled the request for volume "MOSSYS" in both runs.
 
+### <a name="dev-mui-mcc_speedbarmos-pretend"></a>MCC_SpeedBarMOS · Pretend
+
+MCC_SpeedBar/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "MOSSYS" in both runs.
+
 ### <a name="dev-mui-mcc_speedbar-update"></a>MCC_SpeedBar · Update
 
 MCC_SpeedBar/Install, InstallerLG 4f89436. Both end alike with nothing installed.
