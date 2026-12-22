@@ -1020,6 +1020,10 @@ Tickle85/Install Tickle85, InstallerLG a4205c5. Both end alike with nothing inst
 
 Tickle92/Install Tickle92, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-misc-tickle92-pretend"></a>Tickle92 · Pretend
+
+Tickle92/Install Tickle92, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-misc-timeconnect-novice"></a>TimeConnect · Novice
 
 TC/Install/Install_TC, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:TC" in line 297.".
