@@ -160,6 +160,10 @@ TCP-IP-Master/Install_Master, InstallerLG ce697ad. Both end alike with nothing i
 
 TCP-IP-Master/Install_Master, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:TCP-IP-Master" in line 30.". The rig cancelled the request for volume "AmiTCP" in both runs.
 
+### <a name="comm-tcp-tcpip-master15-pretend"></a>TCPIP-Master15 · Pretend
+
+TCP-IP-Master/Install_Master, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="misc-math-tcalcstats2c-average"></a>TCalcStats2c · Average
 
 TCalcStats2c/Install_Tcalcstats2c, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
