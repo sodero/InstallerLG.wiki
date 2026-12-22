@@ -2138,6 +2138,10 @@ PowerGuide/AMINET15, InstallerLG 91b22c0. Both end alike with nothing installed.
 
 PowerGuide/AMINET15, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PowerGuide" in line 27.". The rig cancelled the request for volume "AMINET15" in both runs.
 
+### <a name="text-hyper-powerguide-upd-pretend"></a>PowerGuide-Upd · Pretend
+
+PowerGuide/AMINET15, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:PowerGuide/" in line 27.".
+
 ### <a name="util-cdity-powerpalette-update"></a>PowerPalette · Update
 
 PowerPalette/Install_PowerPalette, InstallerLG 4f89436. Both end alike with nothing installed.
