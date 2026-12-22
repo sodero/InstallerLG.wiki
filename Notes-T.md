@@ -882,6 +882,10 @@ Install-Toolkit, InstallerLG ce697ad. The differences are the ones of the Novice
 
 Install-Toolkit, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Explore/ToasterToolkit/ToasterSequenceEditor/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Explore/ToasterToolkit/ToasterSequenceEditor/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="toaster-toolkit-4000-update"></a>Toaster Toolkit 4000 · Update
+
+Install-Toolkit, InstallerLG a4205c5. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "COPYFILES: Couldn't copy file "Config.info" in line 30." there too, and that cell is PASS by the user's decision (see its note): changed pkg:ToasterToolkit.info (content 632 -> 628 bytes); only in B assign TTKTPE2: TTK1:ToasterToolkit/ToasterProjectEditor; only in B assign TTKTPE1: TTK1:ToasterToolkit/ToasterProjectEditor. PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-wb-toolmanagerbin-novice"></a>ToolManagerBin · Novice
 
 ToolManager/Install/Install_ToolManager, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
