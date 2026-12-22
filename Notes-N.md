@@ -320,6 +320,10 @@ NewsRog/Install/Install-NewsRog, InstallerLG 4655a72. Both end alike with nothin
 
 NewsRog/Install/Install-NewsRog, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-hint-nintendo64-update"></a>Nintendo64 · Update
+
+Nintendo64/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-misc-norwegian-novice"></a>Norwegian · Novice
 
 Install, InstallerLG 2e47acd. Both end alike with nothing installed.
