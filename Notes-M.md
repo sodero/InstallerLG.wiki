@@ -4638,6 +4638,10 @@ MUI.MiamiPanel/Install, InstallerLG fcdba66. Both end alike with nothing install
 
 MUI.MiamiPanel/Install, InstallerLG 4655a72. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Explore/BWin.mcc (17560 bytes ----rwed); only in B System:Explore/BWin.mcp (12912 bytes ----rwed); only in B System:Explore/lamp.mcc (7856 bytes ----rwed); only in B System:Explore/lamp.mcp (8204 bytes ----rwed); only in B System:Explore/TheBar.mcc (69908 bytes ----rwed); only in B System:Explore/TheBar.mcp (65932 bytes ----rwed); only in B System:Explore/TheBar.mcp.info (831 bytes ----rwed); only in B System:Explore/TheBarVirt.mcc (69776 bytes ----rwed); only in B System:Explore/TheButton.mcc (51632 bytes ----rwed); only in B System:Explore/Urltext.mcc (20484 bytes ----rwed); and 3 more. Commodore's log ends with "COPYFILES: Couldn't create directory "MIAMI:LIBS/Pics" in line 101.". The rig cancelled the request for volume "MIAMI" in both runs. Cause: the script copies its Pics drawer to MIAMI:LIBS/Pics with (optional nofail), and there is no MIAMI: on the rig; Commodore's Installer 44.10 stops with "Couldn't create directory" despite the nofail, InstallerLG goes on and installs the rest. PASS under the rule of issue #190 (the user, 2026-12-21: "Pass. Nofail means no fail.").
 
+### <a name="comm-tcp-muipanelmos-update"></a>muipanelMOS · Update
+
+MUI.MiamiPanel/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 95.". The rig cancelled the request for volume "MIAMI" in both runs.
+
 ### <a name="comm-tcp-muipanel-novice"></a>muipanel · Novice
 
 MUI.MiamiPanel/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "MUI.MiamiPanel" in line 95.".
