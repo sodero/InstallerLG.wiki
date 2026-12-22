@@ -634,6 +634,10 @@ NG-nfs-handler/Source/dist/Install-NG-nfs-handler, InstallerLG d20775f. Both Ins
 
 nodelistviewer/install/Install_2.1+, InstallerLG 236e30a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-fido-nlv103-update"></a>nlv103 · Update
+
+nodelistviewer/install/Install_2.1+, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-amos-nlw_source-novice"></a>nlw_source · Novice
 
 nlw_source/NL_Merge, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the NL_Winner disks in DF0: and DF1:, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
