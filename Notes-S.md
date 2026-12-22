@@ -4376,6 +4376,10 @@ Studio_Update_V221/Install-StudioUpdate, InstallerLG 94b9733. Both end alike and
 
 Studio_Update_V221/Install-StudioUpdate, InstallerLG c065813. Both end alike and leave the same results. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="driver-print-studioupv221-pretend"></a>StudioUpV221 · Pretend
+
+Studio_Update_V221/Install-StudioUpdate, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-think-stumpf19-update"></a>Stumpf19 · Update
 
 Stumpfsinn/InstallHD, InstallerLG 2fc85c2. Both end alike with nothing installed.
