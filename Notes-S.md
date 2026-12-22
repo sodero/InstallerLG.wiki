@@ -1952,6 +1952,10 @@ SeqGen_Dist/Install-SeqGen, InstallerLG c065813. Both end alike with nothing ins
 
 Install-Sequencer, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="sequencer-32-professional-pretend"></a>Sequencer 32 Professional · Pretend
+
+Install-Sequencer, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="sernet-novice"></a>SerNet · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "df0:s" in line 50.".
