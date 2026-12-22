@@ -448,6 +448,10 @@ Install, InstallerLG 4655a72. Both end alike with nothing installed. The rig can
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
 
+### <a name="text-misc-norwegian-pretend"></a>Norwegian · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
+
 ### <a name="misc-emu-nostalgia-update"></a>Nostalgia · Update
 
 Nostalgia/Install_English, InstallerLG 4f89436. Both end alike with nothing installed.
