@@ -4128,6 +4128,10 @@ Install_MesaDemos, InstallerLG a4205c5. Both end alike with nothing installed.
 
 StormMesa/Install_StormMesa, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-libs-stormmesa_libs68k-pretend"></a>StormMesa_Libs68K · Pretend
+
+StormMesa/Install_StormMesa, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-libs-stormmesa_libsppc-update"></a>StormMesa_LibsPPC · Update
 
 StormMesa/Install_StormMesa, InstallerLG c065813. Both end alike with nothing installed.
