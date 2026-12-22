@@ -1256,6 +1256,10 @@ mailfilter/Install_MailFilter_MD, InstallerLG 4f89436. Both end alike with nothi
 
 MailWatch/Install_MailWatch, InstallerLG 4655a72. The script copies into System:Prefs/Env-Archive/MailWatch, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "New.info" in line 156.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Prefs/Env-Archive/MailWatch (dir ----rwed); only in B System:Prefs/Env-Archive/MailWatch/Icons (dir ----rwed); only in B System:Prefs/Env-Archive/MailWatch/Icons/New.info (1356 bytes ----rwed); only in B System:Prefs/Env-Archive/MailWatch/Icons/None.info (1322 bytes ----rwed); only in B System:Prefs/Env-Archive/MailWatch/Icons/Old.info (1343 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="comm-mail-mailwatch-update"></a>MailWatch · Update
+
+MailWatch/Install_MailWatch, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mainactor-broadcast-v1-00-novice"></a>MainActor Broadcast v1.00 · Novice
 
 Install-MAB, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the script loops around an (askdir) for the destination and an (askbool) asking whether to install there, with the default no. At Novice neither is shown and the askbool gives no, so neither Installer leaves the loop: Commodore's Installer 44.10 shows "Working on installation..." at 10%, InstallerLG still its welcome page, where Proceed no longer reacts, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
