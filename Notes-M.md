@@ -3120,6 +3120,10 @@ MiamiSSL_Install/Install_MiamiSSL, InstallerLG 4655a72. Both end alike with noth
 
 MiamiSSL_Install/Install_MiamiSSL, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "Miami" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-tcp-miamissl221-pretend"></a>MiamiSSL221 · Pretend
+
+MiamiSSL_Install/Install_MiamiSSL, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "Miami" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="biz-dbase-microbase504de-update"></a>MicroBase504de · Update
 
 MicroBase_de/Install-MicroBase, InstallerLG 4f89436. Both end alike with nothing installed.
