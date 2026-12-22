@@ -4980,6 +4980,10 @@ Install-SecondSpin/Install-SecondSpin, InstallerLG a4205c5. Both end alike with 
 
 Install Select, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="util-cli-select18-pretend"></a>select18 · Pretend
+
+Install Select, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="dev-gui-select_gc-update"></a>select_gc · Update
 
 select_gc/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
