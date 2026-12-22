@@ -2000,6 +2000,10 @@ search1.2pl/Install, InstallerLG 94b9733. The script copies into System:Locale/C
 
 search1.2pl/Install, InstallerLG c065813. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Search.catalog" in line 21.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/Search.catalog (648 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-cli-search1-2pl-pretend"></a>Search1.2PL · Pretend
+
+search1.2pl/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="text-hyper-searchguide-average"></a>SearchGuide · Average
 
 SearchGuide/Install/Install_SearchGuide, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
