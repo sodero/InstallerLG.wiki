@@ -218,6 +218,10 @@ InstallerScript, InstallerLG 94b9733. Both end alike with nothing installed. Com
 
 InstallerScript, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 40.". The rig cancelled the request for volume "RPGBBS Install" in both runs.
 
+### <a name="comm-bbs-rpgbbsd1-pretend"></a>RPGBBSD1 · Pretend
+
+InstallerScript, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 40.". The rig cancelled the request for volume "RPGBBS Install" in both runs.
+
 ### <a name="comm-net-rsgui_fr-update"></a>RSGui_FR · Update
 
 RSGui_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
