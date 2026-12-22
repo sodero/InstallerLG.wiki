@@ -412,6 +412,10 @@ UmutTarlalari Install/Install, InstallerLG ad8c211. Both end alike with nothing 
 
 UnRAR_FR/Install_Catalog, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-arc-unrar_fr-pretend"></a>UnRAR_FR · Pretend
+
+UnRAR_FR/Install_Catalog, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="util-sys-uniview-update"></a>UniView · Update
 
 UniView/Install, InstallerLG a4205c5. Both end alike with nothing installed.
