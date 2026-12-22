@@ -4214,6 +4214,10 @@ Polyglot/Install, InstallerLG ce697ad. The only differences are icons for a (cop
 
 Polyglot/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-edu-polyglot-pretend"></a>polyglot · Pretend
+
+Polyglot/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-patch-populoushd-novice"></a>populoushd · Novice
 
 Populous/Install, InstallerLG 0812e2e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Populous:" in line 275.".
