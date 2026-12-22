@@ -1022,6 +1022,10 @@ Install_Examples, InstallerLG d20775f. Both end alike with nothing installed.
 
 Install_Examples, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="gfx-3d-raystorm_exam-update"></a>raystorm_exam · Update
+
+Install_Examples, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-raystorm_patch-novice"></a>raystorm_patch · Novice
 
 raystorm_2.22/Patch, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "t:raystorm.library" in line 117.".
