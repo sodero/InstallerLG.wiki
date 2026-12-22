@@ -3664,6 +3664,10 @@ install-movieshop, InstallerLG 4655a72. The script copies into Work:Explore New,
 
 install-movieshop, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="movieshop-v4-2-pretend"></a>MovieShop v4.2 · Pretend
+
+install-movieshop, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ENVARC:MovieShopPath" in line 426.".
+
 ### <a name="biz-dbase-msqllib-average"></a>MsqlLib · Average
 
 MsqlLib/install_script, InstallerLG d20775f. Both end alike and leave the same results.
