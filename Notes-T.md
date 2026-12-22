@@ -216,6 +216,10 @@ TGuestbook/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 T.H.E%2e/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="util-wb-the2-pretend"></a>THE2 · Pretend
+
+T.H.E%2e/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-wb-the-novice"></a>THE · Novice
 
 T.H.E%2e/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
