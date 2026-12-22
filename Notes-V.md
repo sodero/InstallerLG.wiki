@@ -288,6 +288,10 @@ ViNCUpdate/Install/Install_VNC, InstallerLG 94b9733. Both end alike with nothing
 
 ViNCUpdate/Install/Install_VNC, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "..VNC..:LOCALE/catalogs/Français/VNC" in line 85.".
 
+### <a name="misc-emu-viaduct_fr-update"></a>Viaduct_FR · Update
+
+Viaduct_FR/Install_Catalog, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="video-toaster-v4-04-novice"></a>Video Toaster v4.04 · Novice
 
 Install_VT_4.04, InstallerLG 75ed5d2. Both end alike and leave the same results.
