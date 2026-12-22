@@ -4274,6 +4274,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 pnm_dt/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-pnm_dt-pretend"></a>pnm_dt · Pretend
+
+pnm_dt/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-show-pnmview_grf-novice"></a>pnmview_grf · Novice
 
 pnmview_grf/Install, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 9: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GFX:STIMP" in line 62.".
