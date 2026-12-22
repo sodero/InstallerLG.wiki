@@ -104,6 +104,10 @@ HD_Install, Commodore's Installer 44.10 and InstallerLG e467770. Both stop at th
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-misc-octocontrolspeak_en-update"></a>OctoControlSpeak_EN · Update
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-misc-offset-update"></a>Offset · Update
 
 Offset/Install, InstallerLG 4f89436. Both end alike with nothing installed.
