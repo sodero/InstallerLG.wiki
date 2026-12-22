@@ -4526,6 +4526,10 @@ PrintFractal/Install/Install, InstallerLG 4f89436. Both end alike with nothing i
 
 prism2/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="driver-net-prism2-pretend"></a>prism2 · Pretend
+
+prism2/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="driver-net-prism2v2-novice"></a>prism2v2 · Novice
 
 prism2v2/Install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
