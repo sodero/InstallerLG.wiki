@@ -4098,6 +4098,10 @@ Install-Help3.0b, InstallerLG 4f89436. Both end alike with nothing installed. Co
 
 3.0dUpdate/Install-PageStream3.0d, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-dtp-ps3d-update"></a>ps3d · Update
+
+3.0dUpdate/Install-PageStream3.0d, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="mus-play-ptplay_tnplug-novice"></a>ptplay_tnplug · Novice
 
 TuneNet is not installed, so the askdir default is the relative "Plugins": both Installers create Plugins in the package's drawer and copy TN_PTPlay.tnplug there; same results (the rig compares the package drawer too).
