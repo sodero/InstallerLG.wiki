@@ -3096,6 +3096,10 @@ StopMenuInstall/Install, InstallerLG c065813. Both end alike with nothing instal
 
 stopper/Install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Fonts/XenPL.font (784 bytes ----rwed). Cause: the script copies XenPL.font to FONTS: with (copylib) when it is not there (line 61); the font file has no version. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
+### <a name="util-misc-stopper1_0-update"></a>Stopper1_0 · Update
+
+stopper/Install, InstallerLG c065813. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Fonts/XenPL.font (784 bytes ----rwed).
+
 ### <a name="storm-c-v1-0-novice"></a>Storm C v1.0 · Novice
 
 StormC Install-Script, InstallerLG d20775f. Both Installers stop at the same point and leave the disk as it was: the script raises the user level and asks with (askdir) for the drawer to install into, offering a default drawer that does not exist; it answers that with a message that the choice is not a valid drawer and asks again. The rig takes the default each time, so both Installers go round this loop until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
