@@ -1752,6 +1752,10 @@ MailArchiver/InstallMailArchiver, InstallerLG 1cb8f13. The only differences are 
 
 MailArchiver/InstallMailArchiver, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-mail-mailarchiv38_3-pretend"></a>MailArchiv38_3 · Pretend
+
+MailArchiver/InstallMailArchiver, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mail-maildemon4_11-novice"></a>MailDemon4_11 · Novice
 
 MailDemon/Install&Update, InstallerLG de3896e. The script asks for the install mode in a (while (= 1 1)) loop that ends only on its last choice; at NOVICE (askchoice) takes the default, a full install, every time, so both Installers install again and again until the timeout (400 s), each in the middle of the same copy. Same files on disk. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
