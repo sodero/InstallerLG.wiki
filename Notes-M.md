@@ -268,6 +268,10 @@ MCC_Lamp/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed
 
 MCC_Mailtext/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_mailtext-pretend"></a>MCC_Mailtext · Pretend
+
+MCC_Mailtext/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_mathstring-update"></a>MCC_MathString · Update
 
 MCC_MathString/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
