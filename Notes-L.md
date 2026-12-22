@@ -1396,6 +1396,10 @@ libjpeg-8b/Install-OS4, InstallerLG 4f89436. Both end alike with nothing install
 
 LibraryMaker.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-c-librarymaker-pretend"></a>librarymaker · Pretend
+
+LibraryMaker.install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-lib-libsps-novice"></a>libsps · Novice
 
 sps/Install, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "sps_exception.cpp" in line 106.".
