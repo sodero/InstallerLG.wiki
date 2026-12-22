@@ -5010,6 +5010,10 @@ MTrainer 1.3/Install, InstallerLG 4f89436. Both end alike with nothing installed
 
 MTRS_V2_DEMO/Install_MTRS_V2E_DEMO, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-edit-mtrs_v2_demo-pretend"></a>mtrs_v2_demo · Pretend
+
+MTRS_V2_DEMO/Install_MTRS_V2E_DEMO, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-mubackdrop10-explorative"></a>muBackdrop10 · Explorative
 
 muBackdrop/Install, InstallerLG 4655a72. The Explorative seed answered a drawer that does not exist, Work:Explore New/Sub (Rig:explore.txt). Commodore's Installer 44.10 cannot make it or copy into it and stops (line 148: "COPYFILES: Couldn't copy file "muBackdrop" in line 148."). InstallerLG makes it, installs into it and goes on with the script: only in B System:Libs/matrix.library (45532 bytes ----rwed); changed System:S/user-startup (content 896 -> 991 bytes); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/muBackdrop (4204 bytes ----rwed). PASS under the rule for a destination drawer that Commodore's Installer cannot make or copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13).
