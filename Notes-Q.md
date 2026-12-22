@@ -148,6 +148,10 @@ Hard Drive Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Hard Drive Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="quarterback-v6-0-pretend"></a>Quarterback v6.0 · Pretend
+
+Hard Drive Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-hyper-quickbrowser-novice"></a>QuickBrowser · Novice
 
 quickbrowser/install/English, InstallerLG 75ed5d2. Both end alike with nothing installed.
