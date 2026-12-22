@@ -1262,6 +1262,10 @@ STFax/Install, InstallerLG 94b9733. The only differences are icons for a (copyfi
 
 STFax/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-misc-stfax4demo-pretend"></a>STFax4Demo · Pretend
+
+STFax/Install, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "STFaxInstall:STFax" in line 257.". The rig cancelled the request for volume "STFaxInstall" in both runs.
+
 ### <a name="comm-misc-stfax4-novice"></a>STFax4 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/STFax.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
