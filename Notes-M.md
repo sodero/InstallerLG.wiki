@@ -2264,6 +2264,10 @@ Install-CINEMA-HD, InstallerLG 4655a72. Both end alike with nothing installed. C
 
 Install-CINEMA-HD, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "C4D" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="maxon-cinema-4d-professional-v3-0-pretend"></a>Maxon Cinema 4D Professional v3.0 · Pretend
+
+Install-CINEMA-HD, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "C4D" in Commodore's run. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="maxon-cinema-4d-professional-v3-1-novice"></a>Maxon Cinema 4D Professional v3.1 · Novice
 
 Install-CINEMA-HD, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
