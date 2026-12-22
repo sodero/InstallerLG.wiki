@@ -216,6 +216,10 @@ OneLine14/Install_OneLine, InstallerLG 91b22c0. Both end alike with nothing inst
 
 OneLine14/Install_OneLine, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:OneLine14/OneLine" in line 72.".
 
+### <a name="text-misc-oneline_mui-pretend"></a>OneLine_MUI · Pretend
+
+OneLine14/Install_OneLine, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RAM:OneLine14/OneLine" in line 72.".
+
 ### <a name="util-cdity-opaque2-4-explorative"></a>Opaque2.4 · Explorative
 
 OpaqueMove/Install/Install-OpaqueMove, InstallerLG 91b22c0. The script copies into Work:Explore New/Sub/Opaque2.4, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Explore New/Sub/Opaque2.4" in line 146.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Prefs/Env-Archive/OpaqueMove (dir ----rwed); only in B System:Prefs/Env-Archive/OpaqueMove/OM-Dir (20 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/Opaque2.4 (dir ----rwed); only in B Work:Explore New/Sub/Opaque2.4.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/Opaque2.4/Brushes (dir ----rwed); only in B Work:Explore New/Sub/Opaque2.4/Brushes.info (2657 bytes ----rwed); only in B Work:Explore New/Sub/Opaque2.4/Brushes/Flat (dir ----rwed); only in B Work:Explore New/Sub/Opaque2.4/Brushes/Flat.info (2657 bytes ----rwed); and 115 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
