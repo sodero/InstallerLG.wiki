@@ -1240,6 +1240,10 @@ MagicMenu/MM_SI.install, InstallerLG ddd9643. The script copies into System:Loca
 
 MagicMenu/MM_SI.install, InstallerLG 4655a72. The script copies into System:Locale/Catalogs/slovensko, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "magicmenu.catalog" in line 48.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/slovensko (dir ----rwed); only in B System:Locale/Catalogs/slovensko/magicmenu.catalog (2478 bytes ----rwed); only in B Work:MagicMenu_SI.guide (26693 bytes ----rwed); only in B Work:MagicMenu_SI.guide.info (1871 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="game-think-magicnumbers-update"></a>MagicNumbers · Update
+
+MagicNumbers/Install/InstallScript, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mail-magicreader-novice"></a>MagicReader · Novice
 
 MagicReader/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Norsk (N/A)" in line 97.".
