@@ -998,6 +998,10 @@ PetitChimiste_V2.1/Install-PetitChimiste, InstallerLG ce697ad. Both end alike wi
 
 PetitChimiste_V2.1/Install-PetitChimiste, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-sci-petitchimiste-update"></a>PetitChimiste · Update
+
+PetitChimiste_V2.1/Install-PetitChimiste, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="biz-dbase-phonelist-novice"></a>PhoneList · Novice
 
 PhoneList/install-pl, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
