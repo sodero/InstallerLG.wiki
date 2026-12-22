@@ -5264,6 +5264,10 @@ chamber.csv is not an installer script: a table of settings (comma-separated val
 
 SLIPCall/Install_SLIPCall, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="comm-tcp-slipcall4-pretend"></a>slipcall4 · Pretend
+
+SLIPCall/Install_SLIPCall, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-mail-smail2-novice"></a>smail2 · Novice
 
 SMail/install-smail, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "smail" in line 201.".
