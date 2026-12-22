@@ -732,6 +732,10 @@ LogicSim/Install-LogicSim, InstallerLG 4f89436. Both end alike with nothing inst
 
 Lorraine/Third-Party/WHDLoad/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-emu-lorraine-pretend"></a>Lorraine · Pretend
+
+Lorraine/Third-Party/WHDLoad/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="lorraine-morphos-1-5-14112026-update"></a>Lorraine.MorphOS.1.5-14112026 · Update
 
 Lorraine/Third-Party/WHDLoad/Install, InstallerLG 4f89436. Both end alike with nothing installed.
