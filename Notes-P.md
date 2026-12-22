@@ -1714,6 +1714,10 @@ InstalacjaHD, InstallerLG ce697ad. The only differences are icons for a (copyfil
 
 InstalacjaHD, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="pisarz-v3-0-pretend"></a>Pisarz v3.0 · Pretend
+
+InstalacjaHD, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="pixel-3d-professional-v2-0-update"></a>Pixel 3D Professional v2.0 · Update
 
 InstallPP2, InstallerLG 4f89436. Both end alike with nothing installed.
