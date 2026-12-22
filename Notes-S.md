@@ -5548,6 +5548,10 @@ sofa/install, InstallerLG a4205c5. Both end alike with nothing installed. Commod
 
 sokomond/install/Sokomond-Installation, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="game-think-sokomond-pretend"></a>sokomond · Pretend
+
+sokomond/install/Sokomond-Installation, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-sys-sort1_80-novice"></a>sort1_80 · Novice
 
 sort1.80e/English/Install_Sort, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "sort.guide" in line 99.".
