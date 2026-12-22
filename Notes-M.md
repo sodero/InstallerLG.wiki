@@ -488,6 +488,10 @@ MCC_TheBar/Install-MCC, InstallerLG 4f89436. Both end alike with nothing install
 
 MCC_TimeString/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_timestring-pretend"></a>MCC_TimeString · Pretend
+
+MCC_TimeString/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_timetext-update"></a>MCC_TimeText · Update
 
 MCC_TimeText/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
