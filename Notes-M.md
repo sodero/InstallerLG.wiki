@@ -1952,6 +1952,10 @@ Install_MapleVR3, InstallerLG ddd9643. Both end alike and leave the same results
 
 Install_MapleVR3, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="maple-v-r3-pretend"></a>Maple V r3 · Pretend
+
+Install_MapleVR3, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Work:Maple/libs/asl.library" in line 835.".
+
 ### <a name="game-think-marryampic-update"></a>Marryampic · Update
 
 marryampic/Install, InstallerLG 4f89436. Both end alike with nothing installed.
