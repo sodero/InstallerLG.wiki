@@ -3546,6 +3546,10 @@ PopupMenuDeveloper/Install, InstallerLG ce697ad. Both end alike and leave the sa
 
 PopupMenuDeveloper/Install, InstallerLG 94b9733. The Explorative seed answered a drawer that does not exist, Work:Explore New/Sub (Rig:explore.txt). Commodore's Installer 44.10 cannot make it or copy into it and stops (line 115: "COPYFILES: Couldn't create directory "Work:Explore New/Sub" in line 115."). InstallerLG makes it, installs into it and goes on with the script: only in B Work:Explore Dir/BGUIPopping.e (8185 bytes ----rwed); only in B Work:Explore Dir/BigMenu.c (3321 bytes ----rwed); only in B Work:Explore Dir/BigMenu.e (5994 bytes ----rwed); only in B Work:Explore Dir/Demo.c (5330 bytes ----rwed); only in B Work:Explore Dir/Demo.e (9434 bytes ----rwed); only in B Work:Explore Dir/Disable.c (2912 bytes ----rwed); only in B Work:Explore Dir/Disable.e (4909 bytes ----rwed); only in B Work:Explore Dir/Dynamic.c (6237 bytes ----rwed); only in B Work:Explore Dir/Dynamic.e (8387 bytes ----rwed); only in B Work:Explore Dir/EndlessMenu.c (4720 bytes ----rwed); and 31 more. PASS under the rule for a destination drawer that Commodore's Installer cannot make or copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13).
 
+### <a name="dev-gui-pmdev-update"></a>pmdev · Update
+
+PopupMenuDeveloper/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dtype-pnm_dt-novice"></a>pnm_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/PNM ASCII.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/PNM Binary.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
