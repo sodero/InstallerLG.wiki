@@ -1682,6 +1682,10 @@ Disk/Install TurboText 2.0, InstallerLG a4205c5. Both end alike with nothing ins
 
 Disk/Install TurboText 2.0, InstallerLG ad8c211. Both end alike with nothing installed. The rig cancelled the request for volume "TurboText" in Commodore's run.
 
+### <a name="game-demo-turbotomatodemo-adf-pretend"></a>TurboTomatoDemo.adf · Pretend
+
+Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-turbotop11-novice"></a>TurboTop11 · Novice
 
 TurboTop/TurboTop_Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TurboTop" in line 57.".
