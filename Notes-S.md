@@ -1790,6 +1790,10 @@ TT/ShowDVI1/ShowDVI1.install, InstallerLG 94b9733. Both end alike with nothing i
 
 Sid4Amiga/Install_Sid4Amiga, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="siegfried-awac-v1-0-update"></a>Siegfried AWAC v1.0 · Update
+
+Install-AWAC, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="siegfried-alpha-v1-0-average"></a>Siegfried Alpha v1.0 · Average
 
 Install-ALPHA, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:SF_Tools/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:SF_Tools/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
