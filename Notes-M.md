@@ -4490,6 +4490,10 @@ messplus/InstallMESS+, InstallerLG ddd9643. Both end alike and leave the same re
 
 messplus/InstallMESS+, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-messplus-pretend"></a>messplus · Pretend
+
+messplus/InstallMESS+, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-www-metalweb-update"></a>metalweb · Update
 
 MetalWEB 3.0/MetalWEB_Install, InstallerLG 4f89436. Both end alike with nothing installed.
