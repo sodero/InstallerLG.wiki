@@ -3020,6 +3020,10 @@ Install-Soundprobe, Commodore's Installer 44.10 and InstallerLG 75ed5d2. The scr
 
 Sound2Motion/Install, InstallerLG c065813. Both end alike with nothing installed. The rig cancelled the request for volume "PPaint" in both runs.
 
+### <a name="gfx-show-sound2motion-pretend"></a>Sound2Motion · Pretend
+
+Sound2Motion/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="mus-misc-soundboxitacat-update"></a>SoundBoxItaCat · Update
 
 SoundBoxItaCat/Install_SounBoxItaCat, InstallerLG c065813. Both end alike with nothing installed.
