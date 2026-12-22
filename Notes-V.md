@@ -592,6 +592,10 @@ Vim/Vim installer, InstallerLG a4205c5. Both end alike with nothing installed.
 
 Vim/Vim installer, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="vim_8-2-i386-aros_822121-update"></a>Vim_8.2-i386-aros_822121 · Update
+
+Vim/Vim installer, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="text-show-vinci26-update"></a>Vinci26 · Update
 
 Vinci/Install, InstallerLG a4205c5. Both end alike with nothing installed.
