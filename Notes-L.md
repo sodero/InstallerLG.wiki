@@ -1648,6 +1648,10 @@ lucyplay/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Lupe/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-wb-lupe-pretend"></a>Lupe · Pretend
+
+Lupe/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-arc-lunzip-1-12-i386-aros-update"></a>lunzip-1.12.i386-aros · Update
 
 LUnZip/Install, InstallerLG 4f89436. Both end alike with nothing installed.
