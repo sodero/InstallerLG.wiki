@@ -308,6 +308,10 @@ MCC_MiniMailer/Install, InstallerLG 4f89436. Both end alike with nothing install
 
 MCC_MonthNavigator/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_monthnavi-pretend"></a>MCC_MonthNavi · Pretend
+
+MCC_MonthNavigator/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_nlist-0-128-update"></a>MCC_NList-0.128 · Update
 
 MCC_NList/Install-MCC, InstallerLG 4f89436. Both end alike with nothing installed.
