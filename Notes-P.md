@@ -3162,6 +3162,10 @@ PDHFIC_3.0/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 PDHFIC_3.3_AROS/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-conv-pdhfic_aros-pretend"></a>pdhfic_aros · Pretend
+
+PDHFIC_3.3_AROS/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-conv-pdhfic_os4-update"></a>pdhfic_os4 · Update
 
 PDHFIC_3.2_OS4/Install, InstallerLG 4f89436. Both end alike with nothing installed.
