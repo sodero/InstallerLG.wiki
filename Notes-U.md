@@ -556,6 +556,10 @@ UpdateNewIcon_V1.2/Install, InstallerLG ad8c211. Commodore's Installer ran the s
 
 Install/Install Upper Disk Tools, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="upper-disk-tools-v1-00-pretend"></a>Upper Disk Tools v1.00 · Pretend
+
+Install/Install Upper Disk Tools, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="upper-disk-tools-v1-01-update"></a>Upper Disk Tools v1.01 · Update
 
 Install/Install Upper Disk Tools, InstallerLG a4205c5. Both end alike with nothing installed.
