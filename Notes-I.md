@@ -1946,6 +1946,10 @@ ign-AddOn-XLSX/xlsx-install-english, InstallerLG 1cb8f13. Both end alike with no
 
 ign-AddOn-XLSX/xlsx-install-english, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="biz-spread-ign-addon-xlsx-pretend"></a>ign-AddOn-XLSX · Pretend
+
+ign-AddOn-XLSX/xlsx-install-english, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-spread-ign-addon-ods-novice"></a>ign-addon-ods · Novice
 
 Both end alike with nothing installed.
