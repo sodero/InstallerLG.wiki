@@ -224,6 +224,10 @@ NetMail/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 NetPrinterItaCat/Install_NetPrinterItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-tcp-netprinteritacat-pretend"></a>NetPrinterItaCat · Pretend
+
+NetPrinterItaCat/Install_NetPrinterItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-netprinter_fr-update"></a>NetPrinter_FR · Update
 
 NetPrinter_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
