@@ -4782,6 +4782,10 @@ mpegadt/Install, InstallerLG 4655a72. The only differences are icons for a (copy
 
 mpegadt/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dtype-mpegadt-pretend"></a>mpegadt · Pretend
+
+mpegadt/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dopus-mpegau_update-novice"></a>mpegau_update · Novice
 
 player-setup/Player-Setup, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing changed): with no MPEG card on the rig the player is MPEGA, and the (until (= FLAG_1 1)) loop at line 346 asks with (askfile (default "MPEGA.020")), which the rig does not have, and with an (askbool) without a default, which says no; at Novice neither is shown, so the loop never ends. Commodore's shows "Working on installation...", InstallerLG's user-level page stays drawn without its text while it loops, and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
