@@ -584,6 +584,10 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 boops!_v1.0/BOops!_Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-boot-ops-boot-pretend"></a>ops-boot · Pretend
+
+boops!_v1.0/BOops!_Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-patch-opstealthhd-novice"></a>opstealthhd · Novice
 
 OperationStealthHD/Install_Stealth, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Opération Stealth disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-134751-pkg-commodore and 20261210-134934-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
