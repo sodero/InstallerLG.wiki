@@ -416,6 +416,10 @@ PFS3/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commod
 
 PFSSalv2_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="disk-salv-pfssalv2_fr-pretend"></a>PFSSalv2_FR · Pretend
+
+PFSSalv2_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-crypt-pgpami26ui-average"></a>PGPAmi26ui · Average
 
 PGPAmiga/PGP-Installer-Script, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
