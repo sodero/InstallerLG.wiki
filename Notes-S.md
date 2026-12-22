@@ -3896,6 +3896,10 @@ programy/SystemReset/InstallEng, InstallerLG 94b9733. The only differences are i
 
 programy/SystemReset/InstallEng, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-wb-systemsettings-update"></a>SystemSettings · Update
+
+SystemSettings/SystemSettings.install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-sfilter-novice"></a>sFilter · Novice
 
 sFilter/install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "C4D:sFilter" in line 113.".
