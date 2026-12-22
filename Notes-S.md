@@ -2952,6 +2952,10 @@ SmartInfo/Install, InstallerLG e9b6b94. Both end alike with nothing installed. C
 
 Smartass/Install Smartass, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-misc-smartass_bin-pretend"></a>Smartass_bin · Pretend
+
+Smartass/Install Smartass, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="text-edit-smartindent-novice"></a>Smartindent · Novice
 
 Smartindent/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
