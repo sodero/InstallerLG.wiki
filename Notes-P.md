@@ -460,6 +460,10 @@ Install.PMU, InstallerLG 7128ffa. Both end alike and leave the same results. The
 
 Install.PMU, InstallerLG 91b22c0. Both end alike and leave the same results. The rig cancelled the request for volume "PMUA1200" in both runs.
 
+### <a name="misc-misc-pmu-update"></a>PMU · Update
+
+Install.PMU, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PMUA1200" in both runs.
+
 ### <a name="dev-misc-pmanager-novice"></a>PManager · Novice
 
 PManager_Install/Install, InstallerLG 75ed5d2. Both end alike and leave the same results.
