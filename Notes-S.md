@@ -2620,6 +2620,10 @@ Spitfire!/SpitfireInstall, InstallerLG c065813. Both end alike with nothing inst
 
 Install/Workbench_2.1+/Install Spot, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "//Spot" in line 680.".
 
+### <a name="comm-fido-spot1_3b-update"></a>Spot1_3b · Update
+
+Spot/Install/Workbench_2.1+/Install Spot, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "//README" in line 712.".
+
 ### <a name="squirrel-jaz-tools-v1-53-novice"></a>Squirrel Jaz Tools v1.53 · Novice
 
 Jaz-Install, InstallerLG 75ed5d2. Both stop at the same point with nothing installed: the script asks for the name of the SCSI device (the rig has no Squirrel interface), the rig answers with Proceed and the default, which is empty, and the script asks again, in both Installers, until the rig's timeout (200 s). Counted as PASS: both stop at the same point, in the same loop (the user, 2026-12-10 and 2026-12-13).
