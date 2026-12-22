@@ -1760,6 +1760,10 @@ Scheduler1.20/Install_Scheduler, InstallerLG 94b9733. The only differences are i
 
 Scheduler1.20/Install_Scheduler, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="biz-misc-sched120-pretend"></a>Sched120 · Pretend
+
+Scheduler1.20/Install_Scheduler, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="game-strat-schlachtfeld-novice"></a>Schlachtfeld · Novice
 
 Schlachtfeld/Installieren, InstallerLG 0092bb1. Commodore's Installer ran the script with line 12: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
