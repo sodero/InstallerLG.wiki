@@ -1502,6 +1502,10 @@ ScriptMaker/InstallScriptMaker, InstallerLG ce697ad. The only differences are ic
 
 ScriptMaker/InstallScriptMaker, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-dtype-script_dt-update"></a>Script_dt · Update
+
+Script_dt/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="morphos-storage-net-id-1715242-average"></a>SDL 2 · Average
 
 Fixed failure (getversion).
