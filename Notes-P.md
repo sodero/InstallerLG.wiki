@@ -1288,6 +1288,10 @@ Install PcdGui, InstallerLG 4f89436. The differences are the ones of the Novice 
 
 PegaseItaCat/Install_PegaseItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-misc-pegaseitacat-pretend"></a>PegaseItaCat · Pretend
+
+PegaseItaCat/Install_PegaseItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="personal-paint-v6-3-1994-cloanto-novice"></a>Personal Paint v6.3 (1994)(Cloanto) · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
