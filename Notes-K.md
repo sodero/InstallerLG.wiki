@@ -180,6 +180,10 @@ Kickdown/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 KidHTML/Install_KidHTML, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-www-kidhtml1_26-pretend"></a>KidHTML1_26 · Pretend
+
+KidHTML/Install_KidHTML, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-dbase-kingfisher226-novice"></a>KingFisher226 · Novice
 
 KingFisher-Distribution/Install-KingFisher, InstallerLG 570290d. Both end alike and leave the same results.
