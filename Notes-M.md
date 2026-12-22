@@ -4316,6 +4316,10 @@ markdown_dt/Install-markdown_dt, InstallerLG 63f3e10. Both end alike with nothin
 
 mathX/mathX-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-math-mathx132-pretend"></a>mathx132 · Pretend
+
+mathX/mathX-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dtype-maud_dt-update"></a>maud_dt · Update
 
 maud_dt/Install, InstallerLG 4f89436. Both end alike with nothing installed.
