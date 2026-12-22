@@ -4810,6 +4810,10 @@ PSXPort.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 PasTeX_1.4/Install.HD, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-tex-pt14l-pretend"></a>pt14l · Pretend
+
+PasTeX_1.4/Install.HD, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="ptable-os3-v20261115-update"></a>ptable.OS3.v20261115 · Update
 
 ptable/Install, InstallerLG 4f89436. Both end alike with nothing installed.
