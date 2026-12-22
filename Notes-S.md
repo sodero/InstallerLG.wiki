@@ -4044,6 +4044,10 @@ SysPic-4.00/Install SysPic, InstallerLG 884c3e9. Both end alike with nothing ins
 
 SysPic-4.00free/Install SysPic, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-boot-syspic400free-update"></a>SysPic400free · Update
+
+SysPic-4.00free/Install SysPic, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="util-moni-sysspeeditacat-update"></a>SysSpeedItaCat · Update
 
 SysSpeedItaCat/Install_SysSpeedItaCat, InstallerLG c065813. Both end alike with nothing installed.
