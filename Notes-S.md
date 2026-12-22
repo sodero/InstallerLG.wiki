@@ -2216,6 +2216,10 @@ sherman-update/Install_Sherman, InstallerLG 884c3e9. Both end alike with nothing
 
 Shooter/Install.Shooter, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="game-demo-shooter-pretend"></a>Shooter · Pretend
+
+Shooter/Install.Shooter, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="util-arc-shortqtg-novice"></a>ShortQtG · Novice
 
 install/Deutsch.ins, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/files/ShortQt" in line 55.".
