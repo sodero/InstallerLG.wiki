@@ -588,6 +588,10 @@ UMS/Install/Install_UMS-RFC, InstallerLG ce697ad. Both end alike with nothing in
 
 UMS/Install/Install_UMS-RFC, InstallerLG 94b9733. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-ums-umsrfc-update"></a>umsrfc · Update
+
+UMS/Install/Install_UMS-RFC, InstallerLG a4205c5. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-ums-umszco-novice"></a>umszco · Novice
 
 UMS/Install/Install_UMSZCo, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
