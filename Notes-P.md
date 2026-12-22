@@ -292,6 +292,10 @@ Install PEGGER, InstallerLG 91b22c0. The differences are the ones of the Average
 
 Install PEGGER, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="pegger-v1-2-pretend"></a>PEGGER v1.2 · Pretend
+
+Install PEGGER, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="pegger-v2-06-novice"></a>PEGGER v2.06 · Novice
 
 Install PEGGER, Commodore's Installer 44.10 and InstallerLG 3de4d57. The icon Work:PEGGER/PEGGER.info is the same now (3de4d57 keeps one DONOTWAIT, as 44.10 does). The only differences are eight 51200-byte data files (CJPEG_CueList1..2, DJPEG_CueList1..2, PEGGERError1..2, PEGGERSnoop1..2), written by PeggerCreate, which the script runs, not by the Installer. Counted as PASS: files written by a program the script runs (the user's decision of 2026-12-12).
