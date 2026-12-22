@@ -3084,6 +3084,10 @@ Mui-Rechnung/Installation, InstallerLG 4f89436. Both end alike with nothing inst
 
 Installation/Install-MFax, InstallerLG 4655a72. The Explorative seed answered a drawer that does not exist, Work:Explore New/Sub (Rig:explore.txt). Commodore's Installer 44.10 cannot make it or copy into it and stops (line 510: "COPYFILES: Couldn't copy file "multifax.library" in line 510."). InstallerLG makes it, installs into it and goes on with the script: only in B System:Devs/Printers/MultiFaxDriver (9660 bytes ----rwed); changed System:S/user-startup (content 896 -> 971 bytes); changed Work:Explore Dir/MultiFax.info (content 628 -> 628 bytes); only in B Work:Explore Dir/MultiFax/Archive (dir ----rwed); only in B Work:Explore Dir/MultiFax/Archive.info (628 bytes ----rw-d); only in B Work:Explore Dir/MultiFax/Archive/Beispiel.FAX (28120 bytes ----rwed); only in B Work:Explore Dir/MultiFax/Archive/Empfangsbeispiel.FAX (116966 bytes ----rwed); only in B Work:Explore Dir/MultiFax/Archive/Frosch.FAX (122684 bytes ----rwed); only in B Work:Explore Dir/MultiFax/Archive/Kartoffelplatte.FAX (105604 bytes ----rwed); only in B Work:Explore Dir/MultiFax/Catalogs (dir ----rwed); and 117 more. PASS under the rule for a destination drawer that Commodore's Installer cannot make or copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13).
 
+### <a name="multi-fax-professional-v4-0-update"></a>Multi Fax Professional v4.0 · Update
+
+Installation/Install-MFax, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="multi-fax-professional-v4-0-1995-tkr-disk-1-of-3-wb-novice"></a>Multi Fax Professional v4.0 1995 TKR Disk 1 of 3 WB · Novice
 
 Installation/Install-MFax, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for its second disk, which the rig does not have (the package is the set's first disk); Commodore's asks again after every Proceed, InstallerLG's request waits, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
