@@ -1674,6 +1674,10 @@ IntuiDex/Install_IntuiDex, InstallerLG 1cb8f13. Both end alike with nothing inst
 
 IntuiDex/Install_IntuiDex, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="biz-dbase-intuidex22-pretend"></a>IntuiDex22 · Pretend
+
+IntuiDex/Install_IntuiDex, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-pack-intuitivedmsitacat-update"></a>IntuitiveDMSItaCat · Update
 
 IntuitiveDMSItaCat/Install_IntuitiveDMSItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
