@@ -2022,6 +2022,10 @@ Skimmer/Install Skimmer, InstallerLG c065813. Both end alike with nothing instal
 
 SkinPatch/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="skinpatch-os3-1-1-update"></a>SkinPatch.OS3.1.1 · Update
+
+SkinPatch/Install, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="game-wb-skinsartkanoid-explorative"></a>SkinsArTKanoid · Explorative
 
 SkinsArTKanoid/Installer, InstallerLG 94b9733. The script copies into Work:gfx and Work:sfx, which the rig does not have. Commodore's Installer 44.10 neither creates nor copies into them, with no error, and ends; InstallerLG creates them and installs there. Those drawers and what is in them are all that differ (only in B Work:gfx (dir ----rwed); only in B Work:gfx/Anne (dir ----rwed); only in B Work:gfx/Anne/_highscore (8 bytes ----rwed); only in B Work:gfx/Anne/_message (8 bytes ----rwed); only in B Work:gfx/Anne/_status (8 bytes ----rwed); only in B Work:gfx/Anne/background (24279 bytes ----rwed); only in B Work:gfx/Anne/ball (280 bytes ----rwed); only in B Work:gfx/Anne/base (414 bytes ----rwed); only in B Work:gfx/Anne/base_big (402 bytes ----rwed); only in B Work:gfx/Anne/base_gun (448 bytes ----rwed); and 116 more). Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07, which holds when Commodore's says nothing too: AF-ArTKanoidSkin, 2026-12-14).
