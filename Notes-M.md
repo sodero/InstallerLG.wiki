@@ -4682,6 +4682,10 @@ Install mirror, InstallerLG 4f89436. Both end alike with nothing installed.
 
 MultiLink/MLink_Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="comm-net-mlink132-pretend"></a>mlink132 · Pretend
+
+MultiLink/MLink_Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:_old.info" in line 113.".
+
 ### <a name="misc-misc-mm-reader0-9a-update"></a>mm-reader0.9a · Update
 
 Install-MM-Reader, InstallerLG 4f89436. Both end alike with nothing installed.
