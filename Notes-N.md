@@ -288,6 +288,10 @@ Commodore's Installer 44.10 refuses the script (line 17) and installs nothing. I
 
 NewMasterMind_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-cdity-newmode_v39-update"></a>NewMode_V39 · Update
+
+newmode/NewMode-Install2, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-newpointers-explorative"></a>NewPointers · Explorative
 
 Pointers/Installer, InstallerLG 145bf72. Both end alike and leave the same results. The rig cancelled the request for a volume in both runs.
