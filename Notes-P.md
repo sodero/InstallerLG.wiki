@@ -4162,6 +4162,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Install, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "TN_PTPlay.tnplug" in line 12.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/TN_PTPlay.tnplug (10844 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="mus-play-ptplay_tnplug-update"></a>ptplay_tnplug · Update
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-think-puzle_00-novice"></a>puzle_00 · Novice
 
 Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "PUZLE_00:libs/amos.library" in line 109.".
