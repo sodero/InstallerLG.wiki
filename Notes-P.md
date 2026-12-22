@@ -696,6 +696,10 @@ psb/PSB_Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 PSCalc/Install/PSCalc-Install, InstallerLG 91b22c0. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "PSCalc.key_file" in line 252.". The rig cancelled the request for volume "keyfiles" in both runs.
 
+### <a name="util-cdity-pscalc-update"></a>PSCalc · Update
+
+PSCalc/Install/PSCalc-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-pvkat-novice"></a>PVKat · Novice
 
 PVKat/PVKat-Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
