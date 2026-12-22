@@ -4536,7 +4536,7 @@ muchmore46/Install_MuchMore, InstallerLG 4f89436. Both end alike with nothing in
 
 ### <a name="dev-mui-mui20usr-update"></a>mui20usr · Update
 
-MUI/MUI-Install, InstallerLG dfc324e. Both end alike with nothing installed.
+MUI/MUI-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="dev-mui-mui20usr-pretend"></a>mui20usr · Pretend
 
