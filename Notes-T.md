@@ -692,6 +692,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 27.".
 
+### <a name="tapeworm-fs-v1-0-pretend"></a>TapeWorm-FS v1.0 · Pretend
+
+Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Source string argument expected in line 27.".
+
 ### <a name="game-think-taskforce-update"></a>TaskForce · Update
 
 TaskForce/Install_TaskForce, InstallerLG a4205c5. Both end alike with nothing installed.
