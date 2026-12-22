@@ -2102,6 +2102,10 @@ infoDataType/Install, InstallerLG 1cb8f13. The only differences are icons for a 
 
 Info/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-sys-info-pretend"></a>info · Pretend
+
+Info/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-dtype-info_dt-update"></a>info_dt · Update
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
