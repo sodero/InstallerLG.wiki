@@ -1042,6 +1042,10 @@ Ref3install, InstallerLG 94b9733. Both end alike and leave the same results. Com
 
 Ref3install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Demo1:lhex" in line 99.". The rig cancelled the request for volume "Demo1" in both runs.
 
+### <a name="dev-c-remote-update"></a>remote · Update
+
+remote/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="mus-play-resid_tnplug-novice"></a>resid_tnplug · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
