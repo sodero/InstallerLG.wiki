@@ -4696,6 +4696,10 @@ SPlayer/Install_SPlayer, InstallerLG ce697ad. The only differences are icons for
 
 SPlayer/Install_SPlayer, InstallerLG 884c3e9. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Discs" in line 191.".
 
+### <a name="util-dtype-sprite_dt-update"></a>sprite_dt · Update
+
+sprite_dt/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="driver-media-sq101105-novice"></a>sq101105 · Novice
 
 SquirrelSCSI_1.01-1.05/SquirrelUpdate_1.01-1.05, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
