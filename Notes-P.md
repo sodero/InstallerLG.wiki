@@ -4178,6 +4178,10 @@ player3_0opus5/Install, InstallerLG 94b9733. Both end alike with nothing install
 
 player3_0opus5/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dopus-player3_0opus5-pretend"></a>player3_0opus5 · Pretend
+
+player3_0opus5/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-misc-playpac-update"></a>playpac · Update
 
 PlayPac/PlayPac.install, InstallerLG 4f89436. Both end alike with nothing installed.
