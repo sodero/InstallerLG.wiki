@@ -244,6 +244,10 @@ VersCheckV2/VersCheckInstallScript, InstallerLG a4205c5. Both end alike with not
 
 VersionHandler/Install, InstallerLG 94b9733. The script copies into System:Locale/Catalogs/magyar, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "versionhandler.catalog" in line 387.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/gtlayout.library (105964 bytes ----rwed); only in B System:Libs/screennotify.library (2608 bytes ----rwed); only in B System:Locale/Catalogs/magyar (dir ----rwed); only in B System:Locale/Catalogs/magyar/versionhandler.catalog (4620 bytes ----rwed); only in B Work:Explore Dir/VersionHandler_Blank.cd (12612 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="dev-misc-versionhandler-update"></a>VersionHandler · Update
+
+VersionHandler/Install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="vertex-v2-01-1-average"></a>Vertex v2.01.1 · Average
 
 Install_Vertex, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:Vertex/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:Vertex/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
