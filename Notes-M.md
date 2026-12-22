@@ -1212,6 +1212,10 @@ MailArchiver/InstallMailArchiver, InstallerLG ddd9643. The only differences are 
 
 MailArchiver/InstallMailArchiver, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-mail-mailarchiv38_3-update"></a>MailArchiv38_3 · Update
+
+MailArchiver/InstallMailArchiver, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mail-maildemon4_11-novice"></a>MailDemon4_11 · Novice
 
 MailDemon/Install&Update, InstallerLG de3896e. The script asks for the install mode in a (while (= 1 1)) loop that ends only on its last choice; at NOVICE (askchoice) takes the default, a full install, every time, so both Installers install again and again until the timeout (400 s), each in the middle of the same copy. Same files on disk. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
