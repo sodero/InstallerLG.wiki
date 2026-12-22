@@ -1170,6 +1170,10 @@ RunArgs/Install, InstallerLG ce697ad. The differences are the ones of the Averag
 
 RunArgs/Install, InstallerLG 94b9733. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Libs/wbstart.library (1760 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-wb-runargs-update"></a>runargs · Update
+
+RunArgs/Install, InstallerLG 4f89436. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Libs/wbstart.library (1760 bytes ----rwed). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-wb-rzreqstring427-average"></a>rzreqstring427 · Average
 
 RequestString427/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
