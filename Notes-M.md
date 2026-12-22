@@ -2020,6 +2020,10 @@ MegaView/Install MegaView, InstallerLG ddd9643. The only differences are icons f
 
 MegaView/Install MegaView, InstallerLG 4655a72. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "MegaView" in line 20.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:S/FileActions (429 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/MegaView (14480 bytes ----rwed); only in B Work:Explore New/Sub/MegaView.info (705 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff908-megaview-update"></a>MegaView-ff908 · Update
+
+MegaView/Install MegaView, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="megalosound-v1-35-average"></a>MegaloSound v1.35 · Average
 
 HDInstall, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:C/.info (2811 bytes ----rwed); only in B Work:Megalosound/Bonus/.info (35 bytes ----rwed); only in B Work:Megalosound/Extras/.info (30 bytes ----rwed); only in B Work:Megalosound/Samples/.info (26 bytes ----rwed). Cause: a (copyfiles ... (pattern "#?") (infos)) of a drawer that holds a file named .info: InstallerLG copies it, Commodore's Installer 44.10 leaves it out here (it copied one in the probe of 2026-12-13); the other .info files only in A are destination icons as written (the .info rule, 2026-12-14). Counted as PASS: "#? is #?" (the user on issue #109, 2026-12-19; no InstallerLG change).
