@@ -1310,6 +1310,10 @@ STIMP_geom/Install, InstallerLG 94b9733. Commodore's Installer ran the script wi
 
 STIMP_geom/Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GFX:STIMP" in line 61.". The rig cancelled the request for volume "GFX" in both runs.
 
+### <a name="gfx-pbm-stimp_geom-pretend"></a>STIMP_geom · Pretend
+
+STIMP_geom/Install, InstallerLG c065813. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. The rig cancelled the request for volume "GFX" in both runs.
+
 ### <a name="gfx-pbm-stimp_noise-novice"></a>STIMP_noise · Novice
 
 STIMP_noise/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 13: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "GFX:STIMP" in line 64.".
