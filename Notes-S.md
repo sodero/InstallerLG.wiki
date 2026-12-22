@@ -3016,6 +3016,10 @@ smarty2.2/install/English.install, InstallerLG e9b6b94. Both end alike with noth
 
 SmileFonts/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="text-bfont-smilefonts-pretend"></a>SmileFonts · Pretend
+
+SmileFonts/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="util-misc-snapper-update"></a>Snapper · Update
 
 Snapper/Install, InstallerLG c065813. Both end alike with nothing installed.
