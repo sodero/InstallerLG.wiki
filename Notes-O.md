@@ -492,6 +492,10 @@ Origami/install_origami, InstallerLG 4f89436. Both end alike with nothing instal
 
 install obvious, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-data-obvious-pretend"></a>obvious · Pretend
+
+install obvious, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-misc-oc41pro-novice"></a>oc41pro · Novice
 
 ONline_Check41/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 88.".
