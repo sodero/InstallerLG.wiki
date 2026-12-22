@@ -4614,6 +4614,10 @@ MIndicator2.3/Install/InstallMI_E, InstallerLG ddd9643. The only differences are
 
 MIndicator2.3/Install/InstallMI_E, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="text-show-mi23-pretend"></a>mi23 · Pretend
+
+MIndicator2.3/Install/InstallMI_E, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-uucp-microdot1_16-average"></a>microdot1_16 · Average
 
 MicroDot1_16/Install-MicroDot, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info; Work:Rexx/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed); only in B Work:Rexx.info (2811 bytes ----rwed); only in A Work:Rexx/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
