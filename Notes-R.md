@@ -1474,6 +1474,10 @@ Install_RayStorm, InstallerLG c065813. Both end alike with nothing installed.
 
 Install_RayStorm, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-3d-raystorm_060-pretend"></a>raystorm_060 · Pretend
+
+Install_RayStorm, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="gfx-3d-raystorm_881-update"></a>raystorm_881 · Update
 
 Install_RayStorm, InstallerLG 4f89436. Both end alike with nothing installed.
