@@ -156,6 +156,10 @@ MCC-Install/MCC-Install, InstallerLG 1cb8f13. Both end alike with nothing instal
 
 MCC-Install/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc-install-pretend"></a>MCC-Install · Pretend
+
+MCC-Install/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mccicon_1_1-novice"></a>MCCIcon_1_1 · Novice
 
 MCC_Icon/MCC_Icon_Install, InstallerLG 75ed5d2. The script copies into System:System/MUI/Developer, which the rig does not have. Commodore's Installer 44.10 neither creates nor copies into them, with no error, and ends; InstallerLG creates them and installs there. Those drawers and what is in them are all that differ (only in B System:System/MUI/Developer (dir ----rwed); only in B System:System/MUI/Developer/Autodocs (dir ----rwed); only in B System:System/MUI/Developer/Autodocs.info (2811 bytes ----rwed); only in B System:System/MUI/Developer/Autodocs/MCC_Icon.doc (4167 bytes ----rwed); only in B System:System/MUI/Developer/C (dir ----rwed); only in B System:System/MUI/Developer/C/Examples (dir ----rwed); only in B System:System/MUI/Developer/C/Examples.info (2811 bytes ----rwed); only in B System:System/MUI/Developer/C/Examples/Icon-Demo.c (2364 bytes ----rwed); only in B System:System/MUI/Developer/C/Include (dir ----rwed); only in B System:System/MUI/Developer/C/Include/MUI (dir ----rwed); and 2 more). Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07, which holds when Commodore's says nothing too: AF-ArTKanoidSkin, 2026-12-14).
