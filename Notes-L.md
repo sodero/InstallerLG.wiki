@@ -152,6 +152,10 @@ LHArchiver/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 LHArchiver/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-arc-lharchiver_wos-pretend"></a>LHArchiver_WOS · Pretend
+
+LHArchiver/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="lharchiver_wos_1-13-update"></a>LHArchiver_WOS_1.13 · Update
 
 LHArchiver/Install, InstallerLG 4f89436. Both end alike with nothing installed.
