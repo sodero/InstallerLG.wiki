@@ -2288,6 +2288,10 @@ flashmandel1.5pl/Instalacja, InstallerLG 63f3e10. The script copies into System:
 
 flashmandel1.5pl/Instalacja, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="gfx-fract-flashmandelwos-novice"></a>FlashMandelWOS · Novice
+
+flashmandel/Install_FlashMandelWOS, InstallerLG 4f89436. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:FlashMandel/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:FlashMandel/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="gfx-fract-flashmandelwos-average"></a>FlashMandelWOS · Average
 
 Sound isn't supported.
