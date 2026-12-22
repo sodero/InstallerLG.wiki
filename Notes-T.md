@@ -2454,6 +2454,10 @@ DD/INSTALL, InstallerLG 94b9733. Both end alike with nothing installed. Commodor
 
 DD/INSTALL, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-bbs-trsi-dd1-pretend"></a>trsi-dd1 · Pretend
+
+DD/INSTALL, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-bbs-trsi-dn3-novice"></a>trsi-dn3 · Novice
 
 dRE!NEW_PUB/Install/Weektop.install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:dRE!NEW" in line 84.".
