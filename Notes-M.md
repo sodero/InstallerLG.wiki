@@ -1804,6 +1804,10 @@ Install-Cinema4D-Demo, InstallerLG 236e30a. Commodore's Installer ran the script
 
 Install-Cinema4D-Demo, InstallerLG 4655a72. Commodore's Installer ran the script with line 97: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="maxon-cinema-4d-professional-v2-1-demo-1995-maxon-computer-update"></a>Maxon Cinema 4D Professional v2.1 (demo) (1995)(MAXON Computer) · Update
+
+Install-Cinema4D-Demo, InstallerLG 4f89436. Commodore's Installer ran the script with line 97: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="maxon-cinema-4d-professional-v3-0-novice"></a>Maxon Cinema 4D Professional v3.0 · Novice
 
 Install-CINEMA-HD, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
