@@ -224,6 +224,10 @@ qtdtimage/Install, InstallerLG 94b9733. Both end alike with nothing installed. C
 
 qtdtimage/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "libqdt.so" in line 19.". The rig cancelled the request for volume "Qt" in both runs.
 
+### <a name="gfx-misc-qdt-pretend"></a>qdt · Pretend
+
+qtdtimage/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "Qt" in both runs.
+
 ### <a name="game-data-qrdq_amiga-update"></a>qrdq_amiga · Update
 
 QrdQ_Amiga/QrdQ_amiga_setup, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "faq_extensions.txt" in line 288.".
