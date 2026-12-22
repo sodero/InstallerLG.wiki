@@ -2622,6 +2622,10 @@ ttflib/Install-ttflib, InstallerLG 94b9733. The script copies into Work:Explore 
 
 ttflib/Install-ttflib, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Copy file "bitline" to "Work:ttftools".".
 
+### <a name="util-libs-ttflib-pretend"></a>ttflib · Pretend
+
+ttflib/Install-ttflib, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "Copy file "bitline" to "Work:ttftools".".
+
 ### <a name="gfx-show-ttscanner-novice"></a>ttscanner · Novice
 
 t&tscanner/VLabScan.install, InstallerLG 4f89436. Commodore's Installer ran the script with line 19: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
