@@ -1452,6 +1452,10 @@ Install_MapleVR3, InstallerLG ddd9643. Both end alike and leave the same results
 
 Install_MapleVR3, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-think-marryampic-update"></a>Marryampic · Update
+
+marryampic/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="master-virus-killer-professional-the-v3-1378-1993-12-06-bays-ste-novice"></a>Master Virus Killer Professional The v3.1378 1993-12-06 BAYS Ste · Novice
 
 Install_MVK3, InstallerLG 7373e1d. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/PPmore (7316 bytes --p-rwed); only in B System:C/PPshow (4544 bytes ----rwed); only in B System:C/VDC (6404 bytes ----rwed); only in B System:C/VDC.info (219 bytes ----rw-d); only in B System:Libs/MVK.library (22168 bytes ----rw-d); only in B System:Libs/powerpacker.library (8392 bytes ----rwed); only in B System:Libs/req.library (18012 bytes ----rwed); only in B System:S/MVK_Signatures.dat (24448 bytes ----rwed); only in B System:S/MVK_Vectors.cfg (915 bytes ----rwed); only in B Work:MVK3 (dir ----rwed); and 15 more. Commodore's log ends with "CONFIRM: Integer or string argument expected in line 33.". Cause: the script's (makedir) has (confirm AVERAGE), a variable it never sets; Commodore's Installer stops there and, the drawer missing, the script ends quietly; InstallerLG takes the unset value and goes on, installing everything. An unset variable where Commodore's Installer wants a value: PASS by design (the user's decisions, 2026-12-08, 2026-12-12 and 2026-12-13).
