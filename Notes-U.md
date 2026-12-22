@@ -968,6 +968,10 @@ Univ_of_Agr_Install_PL/Univ_of_Agr_Install, InstallerLG ad8c211. Commodore's Ins
 
 UnLZX/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-arc-unlzx-2-16-i386-aros-pretend"></a>unlzx-2.16.i386-aros · Pretend
+
+UnLZX/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-upl121-novice"></a>upl121 · Novice
 
 Upl/Upl_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 49.".
