@@ -312,6 +312,10 @@ Pointers/Installer, InstallerLG 4f89436. Both end alike with nothing installed.
 
 NewTool/Install NewTool, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff947-newtool-pretend"></a>NewTool-ff947 · Pretend
+
+NewTool/Install NewTool, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff985-newtool-novice"></a>NewTool-ff985 · Novice
 
 NewTool/Install NewTool, InstallerLG 43e727d. Both end alike and leave the same results.
