@@ -1836,6 +1836,10 @@ ScreenMugShot/Install, InstallerLG 94b9733. The script copies into System:Locale
 
 ScreenMugShot/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="gfx-misc-screenmugshot-pretend"></a>ScreenMugShot · Pretend
+
+ScreenMugShot/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
+
 ### <a name="util-cdity-screenselect-novice"></a>ScreenSelect · Novice
 
 ScreenSelect/ScreenSelect.Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/suomi (dir ----rwed); only in B System:Locale/suomi/.info (2811 bytes ----rwed); only in B System:Locale/suomi/screenselect.catalog (2876 bytes ----rwed); only in B System:Locale/svenska (dir ----rwed); only in B System:Locale/svenska/.info (2811 bytes ----rwed); only in B System:Locale/svenska/screenselect.catalog (2718 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "screenselect.catalog" in line 296.". Cause: the catalog block (lines 275-318) copies one catalog each into "LOCALE:suomi/" and "LOCALE:svenska/" (the script's own paths, not LOCALE:Catalogs/), drawers the rig does not have. Commodore's Installer 44.10 does not create them and stops at line 296; InstallerLG creates both and copies the catalogs, as for Search1.2PL and Show2.11.6ISO. The suomi/.info and svenska/.info in B are the icon names of InstallerLG 75ed5d2; since 65fa058 they are suomi.info and svenska.info. Counted as PASS: InstallerLG creates a drawer that Commodore's Installer won't (the user's decision of 2026-12-07; set by the user 2026-12-14).
