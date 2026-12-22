@@ -1050,7 +1050,7 @@ Lupa-1.1.13/Install, InstallerLG 63f3e10. Both finish (rc 0) but leave different
 
 ### <a name="util-cdity-lupa-pretend"></a>Lupa · Pretend
 
-Lupa-1.1.13/Install, InstallerLG 63f3e10. Both end alike with nothing installed.
+Lupa-1.1.13/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="lupa-os3-1-1-10-novice"></a>Lupa.OS3.1.1.10 · Novice
 
