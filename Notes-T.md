@@ -2026,6 +2026,10 @@ TRX2X/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 ttflib/Install-ttflib, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "ttfmanager" in line 47.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/bitline (10244 bytes ----rwed); only in B Work:Explore New/Sub/ftview (75208 bytes ----rwed); only in B Work:Explore New/Sub/ttfcp (10564 bytes ----rwed); only in B Work:Explore New/Sub/ttfinstall (70244 bytes ----rwed); only in B Work:Explore New/Sub/ttflib.guide (46383 bytes ----rwed); only in B Work:Explore New/Sub/ttflib.guide.info (503 bytes ----rwed); only in B Work:Explore New/Sub/ttflist (69536 bytes ----rwed); and 2 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-libs-ttflib-update"></a>ttflib · Update
+
+ttflib/Install-ttflib, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Copy file "bitline" to "Work:ttftools".".
+
 ### <a name="gfx-show-ttscanner-novice"></a>ttscanner · Novice
 
 t&tscanner/VLabScan.install, InstallerLG 4f89436. Commodore's Installer ran the script with line 19: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
