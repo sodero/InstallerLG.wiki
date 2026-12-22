@@ -2694,6 +2694,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 Publican/Install_Publican, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-publican-pretend"></a>Publican · Pretend
+
+Publican/Install_Publican, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-misc-pumpkin10-update"></a>Pumpkin10 · Update
 
 Pumpkin/Install, InstallerLG 4f89436. Both end alike with nothing installed.
