@@ -404,6 +404,10 @@ launchpadv52/LaunchPadInstall, InstallerLG 1cb8f13. The script copies into Work:
 
 launchpadv52/LaunchPadInstall, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-boot-launchpadv52-pretend"></a>LaunchPadV52 · Pretend
+
+launchpadv52/LaunchPadInstall, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="game-think-lazymines_fr-update"></a>LazyMines_FR · Update
 
 LazyMines_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
