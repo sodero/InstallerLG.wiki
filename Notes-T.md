@@ -1926,6 +1926,10 @@ TxtToHTMLv1.8/Install, InstallerLG a4205c5. Both end alike with nothing installe
 
 Type1Engine/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-libs-type1engine-pretend"></a>Type1Engine · Pretend
+
+Type1Engine/Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "RAM:type1.library" in line 141.".
+
 ### <a name="typesmith-v1-0-update"></a>TypeSmith v1.0 · Update
 
 Install-TypeSmith, InstallerLG a4205c5. Both end alike with nothing installed.
