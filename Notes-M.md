@@ -5318,6 +5318,10 @@ MUI-TransAmiga-Cfg Instal, InstallerLG 4f89436. Both end alike with nothing inst
 
 multipuzzle/install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="game-think-multipuzzle-pretend"></a>multipuzzle · Pretend
+
+multipuzzle/install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="text-show-mumo40-average"></a>mumo40 · Average
 
 MuchMore/Install_MuchMore, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
