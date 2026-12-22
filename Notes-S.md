@@ -3348,6 +3348,10 @@ SpeedBreak/Install_SpeedBreak, InstallerLG ce697ad. Both end alike with nothing 
 
 SpeedBreak/Install_SpeedBreak, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="game-2play-speedbreak-pretend"></a>SpeedBreak · Pretend
+
+SpeedBreak/Install_SpeedBreak, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="speedup-v3-00-explorative"></a>Speedup v3.00 · Explorative
 
 SPEEDUP-CD&HD Install, InstallerLG 94b9733. Both end alike with nothing installed.
