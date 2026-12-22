@@ -156,6 +156,10 @@ qtdtimage/Install, InstallerLG ce697ad. Both end alike with nothing installed. C
 
 qtdtimage/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "libqdt.so" in line 19.". The rig cancelled the request for volume "Qt" in both runs.
 
+### <a name="gfx-misc-qdt-update"></a>qdt · Update
+
+qtdtimage/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "libqdt.so" in line 19.". The rig cancelled the request for volume "Qt" in both runs.
+
 ### <a name="dev-lib-qscintilla2-novice"></a>qscintilla2 · Novice
 
 QScintilla-gpl-2.6/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Qt:lib/so-installer" in line 14.".
