@@ -952,6 +952,10 @@ ParBENCH/ParNET.Install, InstallerLG ce697ad. The only differences are icons for
 
 ParBENCH/ParNET.Install, InstallerLG 91b22c0. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:ParNET/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:ParNET/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-net-parbench31-update"></a>ParBENCH31 · Update
+
+ParBENCH/ParNET.Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-net-parnfs-average"></a>ParNFS · Average
 
 Install-ParNFS, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:ParNFS/NetworkFileServer (11092 bytes ----rwed); only in B Work:ParNFS/NetworkFileServer.info (733 bytes ----rwed); only in B Work:ParNFS/NetworkFileSystem (11408 bytes ----rwed); only in B Work:ParNFS/NetworkFileSystem.info (668 bytes ----rwed); only in B Work:ParNFS/parnet.device (17328 bytes ----rwed); only in B Work:ParNFS/parnet.device.info (431 bytes ----rwed); only in B Work:ParNFS/QuickSetup (1434 bytes ----rwed). Commodore's log ends with "ASKCHOICE: No choices selected in line 25.". Cause: lines 23-31, an (askchoice) whose (default 2) is past its last choice, on purpose, so that none is selected: Commodore's Installer 44.10 refuses a Proceed with none picked ("No choices selected"); InstallerLG returns the default and installs the rest. A person who picks a choice gets the same install from both. Counted as PASS: less strict on purpose (the user on issue #112, 2026-12-19).
