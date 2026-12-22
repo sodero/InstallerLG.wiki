@@ -988,6 +988,10 @@ LFSystemBinder2.1/Install_LFSystemBinder21, InstallerLG d108431. The only differ
 
 LFSystemBinder2.1/Install_LFSystemBinder21, InstallerLG 1cb8f13. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-wb-lfsystem-update"></a>lfsystem · Update
+
+LFSystemBinder2.1/Install_LFSystemBinder21, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="lhx-novice"></a>lhx · Novice
 
 Lhx/Install, InstallerLG 43e727d. The script copies into System:Documentation, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Lhx.manual.doc.txt" in line 27.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Documentation (dir ----rwed); only in B System:Documentation/Lhx (dir ----rwed); only in B System:Documentation/Lhx/Lhx.manual.doc.txt (14062 bytes ----rwed); only in B System:Documentation/Lhx/Lhx.manual.doc.txt.info (3032 bytes ----rwed); only in B System:Documentation/Lhx/Lhx.readme (7148 bytes ----rwed); only in B System:Documentation/Lhx/Lhx.readme.info (15544 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
