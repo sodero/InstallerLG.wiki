@@ -2014,6 +2014,10 @@ Poseidon/Poseidon-Install, InstallerLG ce697ad. The only differences are icons f
 
 Poseidon/Poseidon-Install, InstallerLG 91b22c0. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Locale/Help/.info (2811 bytes ----rwed); changed System:Prefs/Env-Archive/PsdStackloader (content 824 -> 824 bytes); changed ENV:PsdStackloader (content 824 -> 824 bytes). The rig cancelled the request for volume "MOSSYS" in both runs. Cause: Commodore's Installer 44.10's Locale/Help/.info is a .info named for a destination with a slash (the user's rule of 2026-12-14: "a .info is never a valid icon"); PsdStackloader is saved by Poseidon's own program (Trident NOGUI SAVE), not the Installer, and differs in 3 bytes that look uninitialised (0xAA against 0x00). A second run gave 18 40 40 for 44.10 and AA AA AA for InstallerLG (the first gave AA AA AA and 00 00 00), so the bytes change from run to run. Counted as PASS: files written by a program the script runs (the user's decision, 2026-12-09), and a .info is never a valid icon (the user's decision, 2026-12-14); issue #195.
 
+### <a name="driver-other-poseidonmain-pretend"></a>PoseidonMain · Pretend
+
+Poseidon/Poseidon-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="biz-misc-poswiz_demo-novice"></a>Poswiz_Demo · Novice
 
 Install-Demo, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Poswiz:" in line 24.".
