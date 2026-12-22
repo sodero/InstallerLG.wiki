@@ -376,6 +376,10 @@ MCC_SpeedBar/Install, InstallerLG 4f89436. Both end alike with nothing installed
 
 MCC_SpeedBar/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_speedbar-pretend"></a>MCC_SpeedBar · Pretend
+
+MCC_SpeedBar/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_twfmled-update"></a>MCC_TWFmLED · Update
 
 MCC_TWFmultiLED/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
