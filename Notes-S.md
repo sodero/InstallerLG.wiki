@@ -4752,6 +4752,10 @@ sodipodi-0.34r2/Install, InstallerLG ce697ad. Both end alike with nothing instal
 
 sodipodi-0.34r2/Install, InstallerLG 94b9733. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="sodipodi-update"></a>sodipodi · Update
+
+sodipodi-0.34r2/Install, InstallerLG 884c3e9. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-sys-sort1_80-novice"></a>sort1_80 · Novice
 
 sort1.80e/English/Install_Sort, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "sort.guide" in line 99.".
