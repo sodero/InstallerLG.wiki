@@ -3644,6 +3644,10 @@ INSTALL2_0, InstallerLG 4655a72. Commodore's Installer ran the script with line 
 
 INSTALL2_0, InstallerLG 4f89436. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="movieguide-v3-0-pretend"></a>MovieGuide v3.0 · Pretend
+
+INSTALL2_0, InstallerLG 4f89436. Commodore's Installer ran the script with line 11: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="movieshop-v2-1-update"></a>MovieShop v2.1 · Update
 
 Install-MovieShop, InstallerLG 4f89436. Both end alike with nothing installed.
