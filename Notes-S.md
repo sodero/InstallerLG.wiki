@@ -606,6 +606,10 @@ SN_UoM/Install_UoM, InstallerLG 94b9733. Both end alike and leave the same resul
 
 SN_UoM/Install_UoM, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:UoM" in line 23.". The rig cancelled the request for volume "PFiles" in both runs.
 
+### <a name="comm-cnet-sn_uom13-pretend"></a>SN_UoM13 · Pretend
+
+SN_UoM/Install_UoM, InstallerLG c065813. Both end alike with nothing installed. The rig cancelled the request for volume "PFiles" in Commodore's run.
+
 ### <a name="dev-misc-sp-projectman-update"></a>SP-ProjectMan · Update
 
 SP-ProjectMan/sp-projectman.install, InstallerLG 4f89436. Both end alike with nothing installed.
