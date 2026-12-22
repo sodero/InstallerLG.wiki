@@ -1172,6 +1172,10 @@ lupe1.9pl/Install, InstallerLG 1cb8f13. The script copies into System:Locale/Cat
 
 lupe1.9pl/Install, InstallerLG 4f89436. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "lupe.catalog" in line 20.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/lupe.catalog (2058 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-wb-lupe1-9pl-pretend"></a>Lupe1.9PL · Pretend
+
+lupe1.9pl/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="driver-input-lyra3tool-novice"></a>Lyra3Tool · Novice
 
 Lyra3Tool/Install, InstallerLG 4f89436. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
