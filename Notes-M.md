@@ -1532,6 +1532,10 @@ MaxDOS 2.5 Demo/Install MaxDOS Demo, InstallerLG ddd9643. The only differences a
 
 MaxDOS 2.5 Demo/Install MaxDOS Demo, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="disk-misc-maxdos25demo-update"></a>MaxDOS25Demo · Update
+
+MaxDOS 2.5 Demo/Install MaxDOS Demo, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-maxs-maxmanagerdemo-novice"></a>MaxManagerDemo · Novice
 
 MaxManagerDemo/Install/InstallMaxManager, InstallerLG d4ad6bc. Both end alike with nothing installed.
