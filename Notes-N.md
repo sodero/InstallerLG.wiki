@@ -360,6 +360,10 @@ NewIconsV4/Install/Install_NewIcons, InstallerLG 236e30a. The only differences a
 
 NewIconsV4/Install/Install_NewIcons, InstallerLG 4f89436. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Libs/newicon.library (content 4752 -> 3588 bytes). Cause, as at the other levels: 44.10's (copylib) put the package's older newicon.library (the high-end 40.2, 4,752 bytes) over the rig's own (45.0, 3,588 bytes; its version in the RomTag's ID string, no "$VER:"), with a plain "Copy file" in its log; InstallerLG reads 45.0 and keeps the rig's file, which is what (copylib) is for. (44.10's base install before it had left the rig's file in place.) PASS under the rule for this package (the user, 2026-12-14: a version bug of Commodore's Installer 44.10).
 
+### <a name="util-wb-newicons46-pretend"></a>NewIcons46 · Pretend
+
+NewIconsV4/Install/Install_NewIcons, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-newinstaller17-novice"></a>NewInstaller17 · Novice
 
 NewInstaller1_7/Install, InstallerLG 75ed5d2. Both stop at the same point and leave the same results (the same 95 files and drawers, alike in both): at 80% of the copies, with Commodore's Installer showing Libs/render.library being copied to System:Libs and InstallerLG showing the next file, neither goes on until the rig's timeout (200 s). The rig stalled once on InstallerLG's run and ran it again; only the second run counts. Counted as PASS: both stop at the same point (the user, 2026-12-10).
