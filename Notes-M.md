@@ -872,6 +872,10 @@ MOSNet-Usergroup/Install_Usergroup, InstallerLG 1cb8f13. Both end alike with not
 
 MOSNet-Usergroup/Install_Usergroup, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-tcp-mosnet-usergroup-pretend"></a>MOSNet-Usergroup · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="disk-cdrom-mos_cdplayer-novice"></a>MOS_CDPlayer · Novice
 
 CD Player/Install, InstallerLG 75ed5d2. Both end alike and leave the same results.
