@@ -3792,6 +3792,10 @@ Install-MultiLayer, InstallerLG 4655a72. Commodore's Installer ran the script wi
 
 Install-MultiLayer, InstallerLG 4f89436. Commodore's Installer ran the script with line 5: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 55.".
 
+### <a name="multilayer-v1-730-pretend"></a>MultiLayer v1.730 · Pretend
+
+Install-MultiLayer, InstallerLG 4f89436. Commodore's Installer ran the script with line 5: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Line 4 of the script is (set @pretend 0). The rig picked "Pretend" on both options pages: Commodore's Installer 44.10 keeps the dry run, InstallerLG honours the set and installs for real (changed System:S/user-startup (content 896 -> 1063 bytes); only in B assign MultiLayer: Work:). PASS under the rule for a script that sets @pretend, which InstallerLG honours (the user, 2026-12-09, quip7e: "No, we shall honour @pretend").
+
 ### <a name="util-misc-multiren-update"></a>MultiRen · Update
 
 MultiRen/MultiRen-Install, InstallerLG 4f89436. Both end alike with nothing installed.
