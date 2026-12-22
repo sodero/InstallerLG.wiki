@@ -1680,6 +1680,10 @@ MagicCX/Install-MagicCX/Install-MagicCX, InstallerLG 4f89436. Both end alike wit
 
 MCArchive/MagicClock-Install.eng, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-wb-magicclockv1-1-pretend"></a>MagicClockV1.1 · Pretend
+
+MCArchive/MagicClock-Install.eng, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="util-wb-magicmenu_3-1-update"></a>MagicMenu_3.1 · Update
 
 MagicMenu/Install, InstallerLG 4f89436. Both end alike with nothing installed.
