@@ -732,6 +732,10 @@ Loves/Install-Loves, InstallerLG d20775f. Both Installers stop at the same point
 
 LprItaCat/Install_LprItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-tcp-lpritacat-pretend"></a>LprItaCat · Pretend
+
+LprItaCat/Install_LprItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-www-lubricator-update"></a>Lubricator · Update
 
 Lubricator/Install Lubricator, InstallerLG 4f89436. Both end alike with nothing installed.
