@@ -710,6 +710,10 @@ RetroArchCores_Installer_3x/RetroArch_Installer, InstallerLG 4f89436. Both end a
 
 RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="retroarchwos_1-21r1-update"></a>RetroArchWos_1.21r1 · Update
+
+RetroArchWos_Installer/RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-c-revco10-novice"></a>RevCo10 · Novice
 
 the documentation's askdir default is Docs:, which the rig does not have; the "Please insert volume Docs" requester is answered with Cancel (2 times with Commodore's Installer 43.3, 4 with InstallerLG). Both install C:RevCo and ENVARC:RevCo.prefs and then stop with an error on the guide's copyfiles; same results. Not counted: Commodore's says "COPYFILES: Couldn't copy file RevCo.guide in line 83" (where the call starts) and writes its log to RAM:install.log, InstallerLG "Line 93: Could not create directory 'Docs:'" (where it ends).
