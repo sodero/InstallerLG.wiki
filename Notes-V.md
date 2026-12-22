@@ -560,6 +560,10 @@ Vim/Vim installer, InstallerLG a4205c5. Both end alike with nothing installed.
 
 Vim/Vim installer, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="vim_8-2-i386-aros_821583-update"></a>Vim_8.2-i386-aros_821583 · Update
+
+Vim/Vim installer, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-misc-viperdaemon-novice"></a>ViperDaemon · Novice
 
 ViperDaemon-Install/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
