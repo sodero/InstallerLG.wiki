@@ -1228,6 +1228,10 @@ LineID/Install_LineID, InstallerLG d108431. Both end alike with nothing installe
 
 LineID/Install_LineID, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DOORS:LineID" in line 106.". The rig cancelled the request for volume "DOORS" in both runs.
 
+### <a name="util-crypt-lingmui4-update"></a>lingMUI4 · Update
+
+Ling/install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "MOSMUI" in line 193.".
+
 ### <a name="misc-misc-loto-francais-novice"></a>loto-francais · Novice
 
 Install.LOTO, InstallerLG 9493985. Both end alike and leave the same results.
