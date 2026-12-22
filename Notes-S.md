@@ -2652,6 +2652,10 @@ Skimmer/Install Skimmer, InstallerLG 94b9733. The script copies into Work:Explor
 
 Skimmer/Install Skimmer, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-misc-skimmer-pretend"></a>Skimmer · Pretend
+
+Skimmer/Install Skimmer, InstallerLG e9b6b94. Both end alike with nothing installed.
+
 ### <a name="util-wb-skinpatch-update"></a>SkinPatch · Update
 
 SkinPatch/Install, InstallerLG c065813. Both end alike with nothing installed.
