@@ -2100,6 +2100,10 @@ Install-System, InstallerLG d20775f. Both Installers stop at the same point and 
 
 Install-System, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after its closing message the script's last step opens the package's read-me in the text editor Ed, which waits for its user in both runs until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="driver-other-messie-update"></a>Messie · Update
+
+Messie/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-mail-metainstall16a-novice"></a>MetaInstall16a · Novice
 
 MetaTool_install, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "Can't open file "AmiTCP:.EMailAddr" in line 146.".
