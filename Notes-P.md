@@ -2862,6 +2862,10 @@ PureBasic_Update_2.32/Install, InstallerLG 94b9733. The only differences are ico
 
 PureBasic_Update_2.32/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
 
+### <a name="dev-basic-purebasic_upd2-pretend"></a>PureBasic_Upd2 · Pretend
+
+PureBasic_Update_2.32/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
+
 ### <a name="dev-basic-purebasic_upd-novice"></a>PureBasic_Upd · Novice
 
 PureBasic_Update1.60/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
