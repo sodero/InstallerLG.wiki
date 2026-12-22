@@ -4040,6 +4040,10 @@ Streamer2ItaCat/Install_Streamer2ItaCat, InstallerLG a4205c5. Both end alike wit
 
 StreamLineOS2/Install, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-boot-streamlineos2-pretend"></a>StreamlineOS2 · Pretend
+
+StreamLineOS2/Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Copy file "libs/streamlineos.library" to "LIBS:".".
+
 ### <a name="util-cdity-stroke-novice"></a>Stroke · Novice
 
 Stroke/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
