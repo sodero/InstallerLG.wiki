@@ -2916,6 +2916,10 @@ Monitor/Install, InstallerLG 4f89436. Both end alike with nothing installed. Com
 
 MonitorKiller/MonitorKiller-Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-wb-monitorkiller-update"></a>Monitorkiller · Update
+
+MonitorKiller/MonitorKiller-Install, InstallerLG 4f89436. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="montage-24-aga-novice"></a>Montage 24 AGA · Novice
 
 Install-Montage24, InstallerLG e467770. Commodore's Installer ran the script with line 7: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
