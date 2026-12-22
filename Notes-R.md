@@ -1166,6 +1166,10 @@ ProRexxCD/Install_RexxCD, InstallerLG ce697ad. Both end alike with nothing insta
 
 ProRexxCD/Install_RexxCD, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Catalogs" in line 78.".
 
+### <a name="disk-cdrom-rexxcd-update"></a>rexxcd · Update
+
+ProRexxCD/Install_RexxCD, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Catalogs" in line 78.".
+
 ### <a name="mus-midi-rolandjv1080-novice"></a>rolandjv1080 · Novice
 
 Roland.JV1080/Install, InstallerLG 9bb0b8a. The script copies into Work:PlugIns, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Apache.PlugIn" in line 55.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:PlugIns (dir ----rwed); only in B Work:PlugIns/Roland.JV1080 (dir ----rwed); only in B Work:PlugIns/Roland.JV1080.info (2811 bytes ----rwed); only in B Work:PlugIns/Roland.JV1080/Apache.PlugIn (110 bytes ----rwed); only in B Work:PlugIns/Roland.JV1080/Exp.60's and 70's (3303 bytes ----rwed); only in B Work:PlugIns/Roland.JV1080/Exp.Dance (3299 bytes ----rwed); only in B Work:PlugIns/Roland.JV1080/Exp.Orchestral (2281 bytes ----rwed); only in B Work:PlugIns/Roland.JV1080/Exp.Piano (999 bytes ----rwed); only in B Work:PlugIns/Roland.JV1080/Exp.Pop (2813 bytes ----rwed); only in B Work:PlugIns/Roland.JV1080/Exp.Super Sound Set (3465 bytes ----rwed); and 13 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
