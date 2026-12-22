@@ -2008,6 +2008,10 @@ SerialMouseD/Install-SerialMouse, InstallerLG c065813. Both end alike with nothi
 
 serialprefs_2.9.2/Install_Eng, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="util-sys-serialprefs292-pretend"></a>SerialPrefs292 · Pretend
+
+serialprefs_2.9.2/Install_Eng, InstallerLG c065813. Both end alike with nothing installed.
+
 ### <a name="util-wb-setbuf128-update"></a>SetBuf128 · Update
 
 setbuffers/Install, InstallerLG c065813. Both end alike with nothing installed.
