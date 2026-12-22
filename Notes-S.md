@@ -3368,6 +3368,10 @@ Spitfire!/SpitfireInstall, InstallerLG e9b6b94. Both end alike with nothing inst
 
 Install/Workbench_2.1+/Install Spot, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "//Spot" in line 680.".
 
+### <a name="spot-v1-2d-pretend"></a>Spot v1.2d · Pretend
+
+Install/Workbench_2.1+/Install Spot, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "//Spot" in line 680.".
+
 ### <a name="comm-fido-spot1_3b-update"></a>Spot1_3b · Update
 
 Spot/Install/Workbench_2.1+/Install Spot, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "//README" in line 712.".
