@@ -2102,6 +2102,10 @@ TeleTerm/Install-TeleTerm, InstallerLG 033fa42. Both end alike with nothing inst
 
 Telnet/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-tcp-telnet-pretend"></a>telnet · Pretend
+
+Telnet/Install, InstallerLG 033fa42. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-telser140-novice"></a>telser140 · Novice
 
 telser/telser_install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:bin" in line 151.".
