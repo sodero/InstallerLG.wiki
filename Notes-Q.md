@@ -260,6 +260,10 @@ QuadraComposer/QCInstall2.0, InstallerLG ce697ad. The only differences are icons
 
 QuadraComposer/QCInstall2.0, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="mus-edit-qc20-pretend"></a>qc20 · Pretend
+
+QuadraComposer/QCInstall2.0, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-qdt-novice"></a>qdt · Novice
 
 qtdtimage/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "libqdt.so" in line 19.".
