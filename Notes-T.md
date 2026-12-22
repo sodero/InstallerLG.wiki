@@ -1334,6 +1334,10 @@ Tottogol/Install, InstallerLG a4205c5. Both end alike with nothing installed. Co
 
 Tottogol/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-cdity-tradweb-pretend"></a>TradWeb · Pretend
+
+install-TradWeb, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-boot-tragicwb-1-2-novice"></a>TragicWB-1.2 · Novice
 
 Install_TragicWB, InstallerLG 994aa38. Commodore's Installer ran the script with line 93: (set @user-level 0) -> (user 0), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
