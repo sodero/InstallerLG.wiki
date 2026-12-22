@@ -574,6 +574,10 @@ install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's
 
 install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="real-3d-v3-11-pretend"></a>Real 3D v3.11 · Pretend
+
+install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="dev-c-recallsource-update"></a>RecallSource · Update
 
 Recall/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed.
