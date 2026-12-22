@@ -1478,6 +1478,10 @@ Trasfondo/Instalar, InstallerLG a4205c5. Both end alike with nothing installed. 
 
 Trasfondo/Instalar, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Trasfondo.info" in line 68.".
 
+### <a name="trasfondo-os3-2-9-13-pretend"></a>Trasfondo.OS3.2.9.13 · Pretend
+
+Trasfondo/Instalar, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SYS:Utilities/Trasfondo/Arranque/Trasfondo.info" in line 176.".
+
 ### <a name="trasfondo-os3-2-9-5-update"></a>Trasfondo.OS3.2.9.5 · Update
 
 Trasfondo/Instalar, InstallerLG a4205c5. Both end alike with nothing installed.
