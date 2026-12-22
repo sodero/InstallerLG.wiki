@@ -320,6 +320,10 @@ LaleSavascilari Install/Install, InstallerLG 1cb8f13. Both end alike with nothin
 
 LaleSavascilari Install/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-patch-lalesavascilari-pretend"></a>LaleSavascilari · Pretend
+
+LaleSavascilari Install/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-math-laplacebase-novice"></a>LaplaceBase · Novice
 
 Install_Laplace/Install, InstallerLG 75ed5d2. Commodore's Installer ran the script with line 1420: (set @user-level #defuser-level) -> (user #defuser-level), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
