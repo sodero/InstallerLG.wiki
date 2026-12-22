@@ -2024,6 +2024,10 @@ MatrixStorm/Install-MatrixStorm, InstallerLG 4f89436. Both end alike with nothin
 
 Install MaxDOS, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="maxdos-v2-0-pretend"></a>MaxDOS v2.0 · Pretend
+
+Install MaxDOS, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="disk-misc-maxdos25demo-expert"></a>MaxDOS25Demo · Expert
 
 MaxDOS 2.5 Demo/Install MaxDOS Demo, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:L/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:L/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
