@@ -1056,6 +1056,10 @@ Install-PPD, InstallerLG 91b22c0. Both end alike with nothing installed. Commodo
 
 Install-PPD, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="pagestream-3-postscript-printer-drivers-pretend"></a>PageStream 3 - Postscript Printer Drivers · Pretend
+
+Install-PPD, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="pagestream-3-truetype-font-engine-novice"></a>PageStream 3 - TrueType Font Engine · Novice
 
 Install-TrueType, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
