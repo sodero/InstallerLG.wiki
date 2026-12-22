@@ -668,7 +668,7 @@ RetroArch_68k/RetroArch_Installer, InstallerLG 4f89436. Both end alike with noth
 
 ### <a name="misc-emu-retroarchcores_inst_3x-update"></a>RetroArchCores_Inst_3x · Update
 
-RetroArch_Cores/RetroArch_Installer, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "README.md" in line 589.".
+RetroArch_Cores/RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "README.md" in line 589.".
 
 ### <a name="misc-emu-retroarchcores_inst_3x-pretend"></a>RetroArchCores_Inst_3x · Pretend
 
