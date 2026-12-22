@@ -724,6 +724,10 @@ LockEye/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 LockEye/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-sci-logicsim11-pretend"></a>LogicSim11 · Pretend
+
+LogicSim/Install-LogicSim, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-emu-lorraine-update"></a>Lorraine · Update
 
 Lorraine/Third-Party/WHDLoad/Install, InstallerLG 4f89436. Both end alike with nothing installed.
