@@ -200,6 +200,10 @@ MCC_BetterBalance/MCC-Install, InstallerLG 1cb8f13. Both end alike with nothing 
 
 MCC_BetterBalance/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_bbalance-pretend"></a>MCC_BBalance · Pretend
+
+MCC_BetterBalance/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_bwin-update"></a>MCC_BWin · Update
 
 MCC_BWin/Install, InstallerLG 4f89436. Both end alike with nothing installed.
