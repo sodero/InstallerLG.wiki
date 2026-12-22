@@ -1066,6 +1066,10 @@ td3/Install-HD, InstallerLG a4205c5. Both end alike and leave the same results. 
 
 TrainerMaker/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-sys-translatorprefsitacat-update"></a>TranslatorPrefsItaCat · Update
+
+TranslatorPrefsItaCat/Install_TranslatorPrefsItaCat, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="comm-fido-traplistprefs-novice"></a>TrapListPrefs · Novice
 
 TrapListPrefs/Install_TrapListPrefs, InstallerLG 65fa058. Commodore's Installer ran the script with line 3: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
