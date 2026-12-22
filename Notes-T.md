@@ -278,7 +278,7 @@ InstallerLG d130bf7. Commodore's Installer 44.10 resets the Amiga at line 564: a
 
 ### <a name="gfx-misc-tv-logo-novice"></a>TV-Logo · Novice
 
-TV-Logo/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DF0:" in line 148.".
+TV-Logo/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "DF0:" in line 148.". The rig cancelled the request for a volume in both runs.
 
 ### <a name="gfx-misc-tv-logo-expert"></a>TV-Logo · Expert
 
