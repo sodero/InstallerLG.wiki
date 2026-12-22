@@ -344,6 +344,10 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 NewHomer/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-newhomer-pretend"></a>NewHomer · Pretend
+
+NewHomer/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:Homer" in line 378.".
+
 ### <a name="util-wb-newicons46-novice"></a>NewIcons46 · Novice
 
 NewIconsV4/Install/Install_NewIcons, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:Devs.info (content 2758 -> 2376 bytes); changed System:Devs/DataTypes.info (content 3219 -> 2592 bytes); changed System:Devs/DataTypes/8SVX.info (content 4201 -> 2209 bytes); changed System:Devs/DataTypes/AIFF.info (content 4203 -> 2211 bytes); changed System:Devs/DataTypes/AmigaGuide.info (content 4203 -> 2211 bytes); changed System:Devs/DataTypes/ANIM.info (content 4203 -> 2211 bytes); changed System:Devs/DataTypes/CDXL.info (content 4203 -> 2211 bytes); changed System:Devs/DataTypes/FTXT.info (content 4203 -> 2211 bytes); changed System:Devs/DataTypes/GIF.info (content 4201 -> 2209 bytes); changed System:Devs/DataTypes/ILBM.info (content 4201 -> 2209 bytes); and 219 more. Cause: 44.10's (copylib) put the package's older newicon.library (the high-end 40.2, 4,752 bytes) over the rig's own (45.0, 3,588 bytes; its version in the RomTag's ID string, no "$VER:"), with a plain "Copy file" in its log; 44.10's own (getversion) reads 45.0 from the rig's file, as InstallerLG does, which keeps the rig's file. The changed icons follow from it: the script rewrites them with the package's tool, which uses that library. Counted as PASS: a version bug of Commodore's Installer 44.10, which reads a version it can't find as 0; InstallerLG reads it and keeps the newer file, which is what (copylib) is for (set by the user 2026-12-14).
