@@ -504,6 +504,10 @@ MCC_TimeText/MCC-Install, InstallerLG 4f89436. Both end alike with nothing insta
 
 MCC_Time/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="dev-mui-mcc_time-pretend"></a>MCC_Time · Pretend
+
+MCC_Time/MCC-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-mui-mcc_tipofday-update"></a>MCC_TipOfDay · Update
 
 MCC_TipOfDay/Install, InstallerLG 4f89436. Both end alike with nothing installed.
