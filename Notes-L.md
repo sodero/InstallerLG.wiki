@@ -100,6 +100,10 @@ lcr-i/Install LCR-I, InstallerLG 4f89436. Both end alike with nothing installed.
 
 lcontrol_italiano/INSTALLA, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-lcontrol-ita-pretend"></a>LControl-ita · Pretend
+
+lcontrol_italiano/INSTALLA, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="misc-emu-ldba1-30-novice"></a>LDBA1.30 · Novice
 
 LDBA Install Script, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 26.".
