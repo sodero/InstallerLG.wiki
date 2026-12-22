@@ -2886,6 +2886,10 @@ PureBasic_Update1.60/Install, InstallerLG 94b9733. The only differences are icon
 
 PureBasic_Update1.60/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
 
+### <a name="dev-basic-purebasic_upd-pretend"></a>PureBasic_Upd · Pretend
+
+PureBasic_Update1.60/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
+
 ### <a name="game-demo-puzzlebobs_dem-novice"></a>PuzzleBOBS_Dem · Novice
 
 PuzzleBOBS_DemoUpdate/PuzzleBOBS_Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
