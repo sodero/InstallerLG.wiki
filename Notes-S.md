@@ -20,6 +20,10 @@ SANA2Meter/Install, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 SANA2Meter/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-net-sana2meter-update"></a>SANA2Meter · Update
+
+SANA2Meter/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AMITCP:SANA2Meter" in line 248.". The rig cancelled the request for volume "AMITCP" in both runs.
+
 ### <a name="scsi-tool-disk-v2-2b-1997-01-10-phase-5-de-de-en-novice"></a>SCSI Tool Disk v2.2b (1997-01-10)(Phase 5)(DE)(de-en) · Novice
 
 Install.scsi, InstallerLG 63f3e10. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:SCSI-Tools/AmiCDFS2/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:SCSI-Tools/AmiCDFS2/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
