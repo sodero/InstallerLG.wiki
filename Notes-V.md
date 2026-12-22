@@ -748,6 +748,10 @@ VS/InstallVS, InstallerLG ce697ad. The only differences are icons for a (copyfil
 
 VS/InstallVS, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/removelink.library (10284 bytes ----rwed). Cause: the script copies removelink.library to LIBS: with (copylib) (line 134); the library has no version string, and both Installers read its version as 0 (checked on slot 20, 2026-12-21), and LIBS: has none. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
+### <a name="virusscanner-v2-1-update"></a>VirusScanner v2.1 · Update
+
+VS/InstallVS, InstallerLG 033fa42. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/removelink.library (10284 bytes ----rwed).
+
 ### <a name="virusscanner-v2-4-average"></a>VirusScanner v2.4 · Average
 
 VS/InstallVS, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
