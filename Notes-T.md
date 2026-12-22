@@ -576,6 +576,10 @@ TBASE/TeleBASE.install, InstallerLG ce697ad. The only differences are icons for 
 
 TBASE/TeleBASE.install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-cdity-telebase2-6-update"></a>TeleBase2.6 · Update
+
+TBASE/TeleBASE.install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="telegazeta-v1-39-novice"></a>TeleGazeta v1.39 · Novice
 
 Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
