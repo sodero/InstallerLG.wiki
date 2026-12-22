@@ -5856,6 +5856,10 @@ Install, InstallerLG e9b6b94. Both end alike with nothing installed.
 
 SuperMAN.install, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ENV:TMACDIR" in line 253.".
 
+### <a name="text-misc-supermanppc-pretend"></a>supermanppc · Pretend
+
+SuperMAN.install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ENV:TMACDIR" in line 253.".
+
 ### <a name="dev-debug-sv128e-update"></a>sv128e · Update
 
 SUPERVISOR/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
