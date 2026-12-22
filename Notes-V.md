@@ -224,6 +224,10 @@ Install_VT_4.04, InstallerLG 94b9733. Both end alike and leave the same results.
 
 VideoMaxe/InstallVM, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:VideoMaxe" in line 227.".
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff940-videomaxe-update"></a>VideoMaxe-ff940 · Update
+
+VideoMaxe/InstallVM, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:VideoMaxe" in line 227.".
+
 ### <a name="biz-dbase-videomaxe446-novice"></a>VideoMaxe446 · Novice
 
 videomaxe446/InstallVM, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:VideoMaxe" in line 596.".
