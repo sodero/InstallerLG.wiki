@@ -1534,6 +1534,10 @@ InstallPhotogenics, InstallerLG 4f89436. Both end alike with nothing installed.
 
 InstallPhotogenics, InstallerLG 91b22c0. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="photogenics-v1-1-rev-1-177-pretend"></a>Photogenics v1.1 rev 1.177 · Pretend
+
+InstallPhotogenics, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="photogenics-v1-1-rev-1-177-update-novice"></a>Photogenics v1.1 rev 1.177 Update · Novice
 
 InstallPhotogenics, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing from its first disk, the script asks with (askdisk) for its third disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
