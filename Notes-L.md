@@ -940,6 +940,10 @@ Lyra3Tool/Install, InstallerLG ddd9643. The only differences are icons for a (co
 
 Lyra3Tool/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-moni-lastalert2-update"></a>lastalert2 · Update
+
+LastAlert2/Install-script, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="lbreakout2_net-novice"></a>lbreakout2_net · Novice
 
 LBreakout2_net-2.5.2/Install_LBreakout2, InstallerLG 4f89436. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
