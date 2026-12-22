@@ -132,6 +132,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 NerveEX/InstallNerveEX, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-misc-nerveex1_0-pretend"></a>NerveEX1_0 · Pretend
+
+NerveEX/InstallNerveEX, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-fido-netcall20c-novice"></a>NetCall20c · Novice
 
 NetCall20c/Install_NetCall, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 104.".
