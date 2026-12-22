@@ -1046,6 +1046,10 @@ PhoneList/install-pl, InstallerLG 4f89436. Both end alike with nothing installed
 
 PM5/Install_PM5, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 118.".
 
+### <a name="util-dtype-photocd-dt-update"></a>PhotoCD-DT · Update
+
+PhotoCD-DT-v47.1/Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="gfx-show-photofolio1_2-novice"></a>PhotoFolio1_2 · Novice
 
 photofolio/Install-PhotoFolio, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
