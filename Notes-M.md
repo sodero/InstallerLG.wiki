@@ -4802,6 +4802,10 @@ MVMail_install, InstallerLG d20775f. Both end alike with nothing installed. Comm
 
 MVMail_install, InstallerLG 236e30a. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DayDream:Utils" in line 77.". The rig cancelled the request for volume "DayDream" in both runs.
 
+### <a name="comm-bbs-mv-m132-update"></a>mv-m132 · Update
+
+MVMail_install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "DayDream:Utils" in line 77.". The rig cancelled the request for volume "DayDream" in both runs.
+
 ### <a name="mus-edit-my_sfx_toolbar-novice"></a>my_sfx_toolbar · Novice
 
 MySFXToolbar/Install_MySFXToolbar, InstallerLG d4ad6bc. Both end alike with nothing installed.
