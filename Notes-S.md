@@ -5964,6 +5964,10 @@ streamer/install, InstallerLG 94b9733. The Explorative seed answered a drawer th
 
 streamer/install, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="comm-www-streamer-pretend"></a>streamer · Pretend
+
+streamer/install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="util-libs-streplay_lib-update"></a>streplay_lib · Update
 
 Install, InstallerLG e9b6b94. Both end alike with nothing installed.
