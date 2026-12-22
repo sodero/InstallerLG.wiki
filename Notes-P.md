@@ -2114,6 +2114,10 @@ Install-Protracker/ProtrackerEngl-Install, InstallerLG 94b9733. Commodore's Inst
 
 Install-Protracker/ProtrackerEngl-Install, InstallerLG 4f89436. Commodore's Installer ran the script with line 12: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/mod2smp.library (16544 bytes ----rw-d).
 
+### <a name="util-misc-publican-update"></a>Publican · Update
+
+Publican/Install_Publican, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="dev-basic-purebas_up2-00-novice"></a>PureBas_Up2.00 · Novice
 
 PureBasic_Update_2.00/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. The rig cancelled the request for volume "PureBasic" in both runs.
