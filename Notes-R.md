@@ -190,6 +190,10 @@ RO/Install/RO-Install, InstallerLG 4f89436. Both end alike with nothing installe
 
 RO/Install/RO-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-dir-ro_v125-pretend"></a>RO_v125 · Pretend
+
+RO/Install/RO-Install, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-rpgbbsd1-novice"></a>RPGBBSD1 · Novice
 
 InstallerScript, InstallerLG 9493985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "RPGBBS Install:Fonts/" in line 40.".
