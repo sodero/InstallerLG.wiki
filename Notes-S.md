@@ -3800,6 +3800,10 @@ Install-Extras, InstallerLG 94b9733. Both end alike with nothing installed. Comm
 
 Install-Extras, InstallerLG c065813. Both end alike with nothing installed.
 
+### <a name="stormdj-os3-1-0-pretend"></a>StormDJ.OS3.1.0 · Pretend
+
+Install-Extras, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="stormdj-os3-1-1-novice"></a>StormDJ.OS3.1.1 · Novice
 
 Install-Extras, InstallerLG 75ed5d2. Both end alike with nothing installed.
