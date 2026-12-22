@@ -960,6 +960,10 @@ ParBENCH/ParNET.Install, InstallerLG 4f89436. Both end alike with nothing instal
 
 Install-ParNFS, InstallerLG d20775f. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:ParNFS/NetworkFileServer (11092 bytes ----rwed); only in B Work:ParNFS/NetworkFileServer.info (733 bytes ----rwed); only in B Work:ParNFS/NetworkFileSystem (11408 bytes ----rwed); only in B Work:ParNFS/NetworkFileSystem.info (668 bytes ----rwed); only in B Work:ParNFS/parnet.device (17328 bytes ----rwed); only in B Work:ParNFS/parnet.device.info (431 bytes ----rwed); only in B Work:ParNFS/QuickSetup (1434 bytes ----rwed). Commodore's log ends with "ASKCHOICE: No choices selected in line 25.". Cause: lines 23-31, an (askchoice) whose (default 2) is past its last choice, on purpose, so that none is selected: Commodore's Installer 44.10 refuses a Proceed with none picked ("No choices selected"); InstallerLG returns the default and installs the rest. A person who picks a choice gets the same install from both. Counted as PASS: less strict on purpose (the user on issue #112, 2026-12-19).
 
+### <a name="comm-net-parnfs-update"></a>ParNFS · Update
+
+Install-ParNFS, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "SELECT: Selection value out of range in line 35.".
+
 ### <a name="game-actio-paybackupdate7-novice"></a>PaybackUpdate7 · Novice
 
 PaybackUpdate7/UpdatePayback-English, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after the welcome page the script loops until the chosen drawer holds Payback.exe; at Novice level neither Installer shows the loop's (askdir) or (message), the default RAM: never holds it, so the loop never ends. Commodore's shows its working page, InstallerLG's leaves its welcome page drawn. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
