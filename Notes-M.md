@@ -3972,6 +3972,10 @@ MADS/Install/MADS Install, InstallerLG ddd9643. The differences are the ones of 
 
 MADS/Install/MADS Install, InstallerLG 4f89436. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "COPYFILES: Couldn't create directory "ENVARC:MADS/" in line 135." there too, and that cell is PASS by the user's decision (see its note): only in B System:Prefs/Env-Archive/MADS (dir ----rwed); only in B System:Prefs/Env-Archive/MADS/Version (3 bytes ----rwed); only in A RAM:T/MADS (dir ----rwed); only in A RAM:T/MADS/Version (3 bytes ----rwed); only in B ENV:MADS (dir ----rwed); only in B ENV:MADS/Version (3 bytes ----rwed); only in B pkg:MADS/Install/Docs (dir ----rwed); only in B pkg:MADS/Install/Docs.info (2301 bytes ----rwed); only in B pkg:MADS/Install/Docs/English.Guide (18591 bytes ----rwed); only in B pkg:MADS/Install/Docs/English.Guide.info (3788 bytes ----rwed); and 30 more. PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-arc-mads1_5-pretend"></a>mads1_5 · Pretend
+
+MADS/Install/MADS Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:MADS/" in line 135.".
+
 ### <a name="game-patch-madtvhd-novice"></a>madtvhd · Novice
 
 MadTVHD/Install_Game, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Mad TV disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-130452-pkg-commodore and 20261210-130837-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
