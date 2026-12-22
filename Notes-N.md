@@ -116,6 +116,10 @@ NetGate/Install/Workbench2.1+/Install.installer, InstallerLG d20775f. Both end a
 
 NetGate/Install/Workbench2.1+/Install.installer, InstallerLG 236e30a. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NetGate" in line 182.". The rig cancelled the request for volume "AmiTCP" in both runs.
 
+### <a name="comm-net-netgt13a-update"></a>NetGt13a · Update
+
+NetGate/Install/Workbench2.1+/Install.installer, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "NetGate" in line 182.". The rig cancelled the request for volume "AmiTCP" in both runs.
+
 ### <a name="comm-misc-netface-novice"></a>Netface · Novice
 
 Install-Netface2-5, InstallerLG d4ad6bc. PASS by design. Line 143 is an (askstring) with (default @news-name1), which the script sets with (if @node-name (cat ...)) and no else, so to 0 when there is no node name. Commodore's Installer 43.3 stops there with "DEFAULT: String argument expected in line 143."; InstallerLG takes the number and goes on, so only it installs the rest: C:RX, C:WaitForPort, the drawers in pkg:NetFace and its lines in S:user-startup. InstallerLG takes a number or an unset variable where Commodore's wants a string, on purpose (decision 2026-12-08).
