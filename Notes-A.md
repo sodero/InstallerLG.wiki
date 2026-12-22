@@ -4938,6 +4938,10 @@ AmigaWriter-Filter/Install, InstallerLG ce697ad. Both end alike with nothing ins
 
 AmigaWriter-Filter/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-dtp-aw2-20-demo-explorative"></a>AW2.20-Demo · Explorative
+
+AmigaWriter2Demo/AmigaWriter Install-Script, InstallerLG 033fa42. Both end alike and leave the same results. Commodore's run is 20261222-203001-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="text-dtp-aw2-20-demo-update"></a>AW2.20-Demo · Update
 
 AmigaWriter2Demo/AmigaWriter Install-Script, InstallerLG ce697ad. Both end alike with nothing installed.
