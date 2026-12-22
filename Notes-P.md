@@ -4578,6 +4578,10 @@ Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PrintManager" in line 80.".
 
+### <a name="text-print-prtman39_gr-pretend"></a>prtman39_gr · Pretend
+
+Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PrintManager" in line 80.".
+
 ### <a name="text-dtp-ps3b01-novice"></a>ps3b01 · Novice
 
 3.0bUpdate/Install-PageStream3.0b, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
