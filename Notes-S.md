@@ -5236,6 +5236,10 @@ Side_1.2/Install_Side, InstallerLG a4205c5. Both end alike with nothing installe
 
 SiedlerBoot/Install/SiedlerBoot.install, InstallerLG e9b6b94. Both end alike with nothing installed.
 
+### <a name="game-patch-siedlerboot-pretend"></a>siedlerboot · Pretend
+
+SiedlerBoot/Install/SiedlerBoot.install, InstallerLG a4205c5. Both end alike with nothing installed.
+
 ### <a name="game-role-silver_1-novice"></a>silver_1 · Novice
 
 Installiere_Silver, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
