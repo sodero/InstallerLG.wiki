@@ -1166,7 +1166,7 @@ Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 ### <a name="util-sys-installerlg-i386-aros-pretend"></a>InstallerLG.i386-aros · Pretend
 
-Install, InstallerLG b69c34a. Both end alike with nothing installed.
+Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ### <a name="installerlg-i386-aros_010_alpha_20180928-pretend"></a>InstallerLG.i386-aros_010_alpha_20180928 · Pretend
 
