@@ -5540,6 +5540,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 sofa/install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
+### <a name="dev-lang-sofa-pretend"></a>sofa · Pretend
+
+sofa/install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-think-sokomond-update"></a>sokomond · Update
 
 sokomond/install/Sokomond-Installation, InstallerLG e9b6b94. Both end alike with nothing installed.
