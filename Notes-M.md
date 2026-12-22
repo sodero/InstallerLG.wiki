@@ -3974,6 +3974,10 @@ MD2V/Install_MD2V, InstallerLG ddd9643. Both end alike with nothing installed. T
 
 MD2V/Install_MD2V, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="comm-mail-md2v-update"></a>md2v · Update
+
+MD2V/Install_MD2V, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "Netconnect3" in both runs.
+
 ### <a name="util-cdity-meautostart-novice"></a>meautostart · Novice
 
 meautostart/Install, InstallerLG 0092bb1. Commodore's Installer ran the script with line 13: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
