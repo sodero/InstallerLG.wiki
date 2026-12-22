@@ -968,6 +968,10 @@ Hard_Drive_Installation, InstallerLG ce697ad. The only differences are icons for
 
 Hard_Drive_Installation, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="pagesetter-iii-v3-1-pretend"></a>PageSetter III v3.1 · Pretend
+
+Hard_Drive_Installation, InstallerLG 4f89436. Both end alike with nothing installed.
+
 ### <a name="pagestream-3-gary-s-effects-novice"></a>PageStream 3 - Gary's Effects · Novice
 
 Install-Effects, InstallerLG e467770. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
