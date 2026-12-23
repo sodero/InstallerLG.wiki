@@ -732,6 +732,10 @@ hURL/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 hURL/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-cdity-happydt-update"></a>HappyDT · Update
+
+HappyDT/Install/HappyDT Install, InstallerLG 6945ed4. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="whdload-de-games-harlequin-novice"></a>Harlequin · Novice
 
 Harlequin Install/Install, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
