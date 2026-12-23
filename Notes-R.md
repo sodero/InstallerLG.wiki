@@ -726,6 +726,10 @@ Ref4Demo/Ref4_Demo-Installation, InstallerLG 4f89436. Both end alike with nothin
 
 Ref4Demo/Ref4_Demo-Installation, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "REF4_Demo:AMIGA/lhex" in line 129.". The rig cancelled the request for volume "REF4_Demo" in both runs.
 
+### <a name="comm-fido-reflex10-update"></a>Reflex10 · Update
+
+Reflex/Install/Workbench_2.1+/Install Reflex, InstallerLG 19541c6. Both end alike with nothing installed. The rig cancelled the request for volume "MAIL" in both runs.
+
 ### <a name="comm-fido-reflex10-pretend"></a>Reflex10 · Pretend
 
 Reflex/Install/Workbench_2.1+/Install Reflex, InstallerLG c065813. Both end alike with nothing installed.
