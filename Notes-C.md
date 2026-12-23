@@ -3744,6 +3744,10 @@ CEd35_I/Installa, InstallerLG 94b9733. Both end alike with nothing installed.
 
 CygnusEd_Pro_5-Update2/Update_CygnusEd, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing changed): at Novice the script's (askdir) for the drawer of the already installed program takes its default, finds no program there and asks again in an endless (while) loop, its (message) saying so not being shown at Novice; Commodore's shows "Working on installation...", InstallerLG's welcome page stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="ced_pro-explorative"></a>ced_pro · Explorative
+
+Both time out in the same loop: the update asks for the drawer the program is in, finds no program there and asks again (55 and 53 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-124926-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="cfd-v20261115-os3-20261115-update"></a>cfd.v20261115.OS3.20261115 · Update
 
 cfd/Install, InstallerLG 94b9733. Both end alike with nothing installed.
