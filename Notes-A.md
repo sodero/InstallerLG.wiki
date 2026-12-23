@@ -7530,6 +7530,10 @@ AsteroidsTR_Install/AsteroidsTR.Install, InstallerLG d20775f. Both Installers st
 
 Both time out at the same point: the audio converter the script runs crashes (Software Failure) on both, with the same disk state. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-shoot-asteroidstr-explorative"></a>AsteroidsTR · Explorative
+
+Both time out at the same Software Failure (error #8000000B) in the audio converter the script runs to decompress the sound files, with the same files written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-224308-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-shoot-asteroidstr-pretend"></a>AsteroidsTR · Pretend
 
 AsteroidsTR_Install/AsteroidsTR.Install, InstallerLG ce697ad. Both end alike with nothing installed.
