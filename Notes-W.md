@@ -796,6 +796,10 @@ werbe-maker_Installer, InstallerLG ce697ad. Both end alike and leave the same re
 
 werbe-maker_Installer, InstallerLG 94b9733. Both end alike and leave the same results. The rig cancelled the request for volume "prometheus" in both runs.
 
+### <a name="comm-bbs-werbemaker-update"></a>werbemaker · Update
+
+werbe-maker_Installer, InstallerLG a5d8f6b. Both end alike with nothing installed. The rig cancelled the request for volume "prometheus" in both runs.
+
 ### <a name="util-wb-wet_update-novice"></a>wet_update · Novice
 
 Wet_update/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
