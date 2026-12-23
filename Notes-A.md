@@ -2726,6 +2726,10 @@ AmiMatters/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-net-aminetxduo-1-0-0-beta8-expert"></a>AmiNetXDuo-1.0.0-beta8 · Expert
+
+Both time out in the same loop: the network device choice has none ticked, the script says to select one and asks again; neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-042759-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-net-aminetxduo-1-0-0-beta8-update"></a>AmiNetXDuo-1.0.0-beta8 · Update
 
 AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 9910756. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
