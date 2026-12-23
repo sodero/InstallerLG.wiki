@@ -668,6 +668,10 @@ Install-Ww4SE, InstallerLG 6945ed4. Both end alike and leave the same results. C
 
 Install-Ww5, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="wordworth-v5-0-pretend"></a>Wordworth v5.0 · Pretend
+
+Install-Ww5, InstallerLG 6945ed4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="wordworth-v7-0-update"></a>Wordworth v7.0 · Update
 
 Install Wordworth 7, InstallerLG ad8c211. Both end alike with nothing installed.
