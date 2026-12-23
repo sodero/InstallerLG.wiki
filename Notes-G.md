@@ -268,6 +268,10 @@ GEMImageDT/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
 
+### <a name="util-wb-ghelpdeluxemui-update"></a>GHelpDeluxeMUI · Update
+
+GHelp/Install, InstallerLG 6945ed4. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="util-wb-ghelpdeluxemui-pretend"></a>GHelpDeluxeMUI · Pretend
 
 GHelp/Install, InstallerLG dfc324e. Both end alike with nothing installed.
