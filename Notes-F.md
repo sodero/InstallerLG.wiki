@@ -2404,6 +2404,10 @@ FlowerScreenSaver/Instalador, InstallerLG dfc324e. Both end alike with nothing i
 
 Flyin'High-Patch/Install Patch, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's message "No installation of Flyin'High was found in the selected directory.", shown again after each Proceed. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-103207-pkg-commodore and 20261210-103350-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-patch-flyinhighpatch-pretend"></a>FlyinHighPatch · Pretend
+
+Both time out in the same loop: the patch asks for the drawer the game is in, finds no game there, says so and asks again (63 and 53 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="folioworx-player-average"></a>FolioworX Player · Average
 
 Install-Player, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
