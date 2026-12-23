@@ -440,6 +440,10 @@ werbe-maker_Installer, InstallerLG 6945ed4. Both end alike with nothing installe
 
 WhatIFF4.18/Coverdisk/Top Utils/LimpidClock/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="mags-misc-whatiff4-18-pretend"></a>WhatIFF4.18 · Pretend
+
+WhatIFF4.18/Coverdisk/Top Utils/LimpidClock/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-www-whatsrelated-novice"></a>WhatsRelated · Novice
 
 Install-WhatsRelated, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
