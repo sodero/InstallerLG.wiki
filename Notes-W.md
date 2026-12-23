@@ -252,6 +252,10 @@ Warhammer/HD_Instalacja, InstallerLG 94b9733. Both end alike with nothing instal
 
 Warhammer/HD_Instalacja, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Warhammer:Warhammer" in line 126.". The rig cancelled the request for volume "Warhammer" in both runs.
 
+### <a name="game-role-warhammer-pretend"></a>Warhammer · Pretend
+
+Warhammer/HD_Instalacja, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="driver-video-warp3d-4-0-explorative"></a>Warp3D-4.0 · Explorative
 
 Warp3D/Install_Warp3D, InstallerLG 94b9733. Both end alike with nothing installed.
