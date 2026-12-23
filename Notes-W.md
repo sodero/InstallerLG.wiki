@@ -80,6 +80,10 @@ WBReboot1.10/Install, InstallerLG 6945ed4. Both end alike with nothing installed
 
 Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="util-boot-wbstartup-pretend"></a>WBStartup+ · Pretend
+
+Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-boot-wbstartupplus-novice"></a>WBStartupPlus · Novice
 
 WBStartup+V2.8/Install, InstallerLG 9bb0b8a. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WBStartup+.guide" in line 135.". The rig cancelled the request for volume "AmigaGuide" in both runs.
