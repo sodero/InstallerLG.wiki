@@ -1036,6 +1036,10 @@ webpdt/Install.script, InstallerLG 6945ed4. Both end alike with nothing installe
 
 webpdt/Install.script, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="util-dtype-webpdt-m68k-amigaos-pretend"></a>webpdt.m68k-amigaos · Pretend
+
+webpdt/Install.script, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-dtype-webpdt-ppc-amigaos-novice"></a>webpdt.ppc-amigaos · Novice
 
 webpdt/Install.script, InstallerLG 3e30aac. Both end alike with nothing installed. Commodore's run is 20261217-144542-pkg-commodore, from an earlier round with the same package, settings and rig.
