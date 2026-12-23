@@ -504,6 +504,10 @@ Barkanoid II Demo/Install, InstallerLG 3705439. Both end alike with nothing inst
 
 Barkanoid II Demo/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="game-demo-barkanoid2demo-pretend"></a>Barkanoid2Demo · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="game-2play-battleduel1-7p-novice"></a>BattleDuel1.7P · Novice
 
 battleduel1.7pl/Install, InstallerLG d4ad6bc. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "BattleDuel.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/BattleDuel.catalog (12936 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
