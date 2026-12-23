@@ -936,6 +936,10 @@ webplug_1.45/install/Install_webPlug, InstallerLG 94b9733. The only differences 
 
 webplug_1.45/install/Install_webPlug, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-www-webplugv145-pretend"></a>webPlugv145 · Pretend
+
+webplug_1.45/install/Install_webPlug, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-dtype-webp_dt-novice"></a>webp_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WebP.info (content 8331 -> 8327 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
