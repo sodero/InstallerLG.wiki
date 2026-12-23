@@ -904,6 +904,10 @@ xtr-adf/Install_Tracks, InstallerLG 6945ed4. Both end alike with nothing install
 
 XTRU/Install-XTR_Util, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="game-patch-xtru-pretend"></a>xtru · Pretend
+
+XTRU/Install-XTR_Util, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-xeno-xuucp-novice"></a>xuucp · Novice
 
 uucp/XenolinkUUCP-Install, InstallerLG 3705439. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 1304 bytes); only in B pkg:uucp/XenolinkUUCP/c (dir ----rwed); only in B pkg:uucp/XenolinkUUCP/c.info (2811 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/adj (15552 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/amiuufilter (17412 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/anymail (21812 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/batchnews (28028 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/bms (69060 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/checkuser (13560 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/compress (21888 bytes ----rwed); and 49 more. Cause: the default destination is a volume the rig lacks (Xenolink:); after Cancel the destination is the relative path XenolinkUUCP. Commodore's Installer 44.10 stops at line 65, the first (copyfiles) into it, with "COPYFILES: File or drawer "" doesn't exist" (it fails on a relative destination; the test machine's probe shows it without xuucp); InstallerLG copies and installs the rest. Counted as PASS (the user, 2026-12-16, issue #80).
