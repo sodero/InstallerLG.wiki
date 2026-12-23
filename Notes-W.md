@@ -636,6 +636,10 @@ PASS by the user's decision (2026-12-15, GitHub issue #79: "PASS with a note"). 
 
 InstallerLG d130bf7. Commodore's Installer 44.10 resets the Amiga while the script's own unpacking program runs on the main archive (the (run) at line 1010, the last entry of Commodore's log), as at Novice (issue #79); InstallerLG runs on to the end. Both leave the same 34 changes on System: and Work:. PASS under the rule for Commodore's Installer resetting where InstallerLG goes on (the user, 2026-12-16, issue #82), as at Novice.
 
+### <a name="wordworth-v3-1se-pretend"></a>Wordworth v3.1SE · Pretend
+
+Install-Ww3.1SE, InstallerLG 6945ed4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="wordworth-v5-0-update"></a>Wordworth v5.0 · Update
 
 Install-Ww5, InstallerLG ad8c211. Both end alike with nothing installed.
