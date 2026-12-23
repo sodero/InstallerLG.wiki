@@ -1126,6 +1126,10 @@ TinyMeter/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 talesoftamar_amiga/ToT-Install, InstallerLG 3c5f91b. Both end alike with nothing installed.
 
+### <a name="game-demo-tot_amiga_v0-57-pretend"></a>ToT_Amiga_V0.57 · Pretend
+
+talesoftamar_amiga/ToT-Install, InstallerLG 3c5f91b. Both end alike with nothing installed.
+
 ### <a name="toaster-toolkit-4000-novice"></a>Toaster Toolkit 4000 · Novice
 
 Install-Toolkit, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed pkg:ToasterToolkit.info (content 632 -> 628 bytes); only in B assign TTKTPE2: TTK1:ToasterToolkit/ToasterProjectEditor; only in B assign TTKTPE1: TTK1:ToasterToolkit/ToasterProjectEditor. Commodore's log ends with "COPYFILES: Couldn't copy file "Config.info" in line 30.". Cause (from the script and the comparison): the script copies drawers of its own disk to a destination taken from an environment variable, which here is that disk, so at line 30 source and destination are the same file under the same name. Commodore's Installer opens the destination as a new file while the source is open, which fails, and stops. InstallerLG skips a copy whose source and destination are the same path (on purpose) and goes on: it sets the icon's tool types and makes the two assigns, then stops at a later copy of the same drawer under two assign names. Counted as PASS (the user's decision, 2026-12-14: keep the skip).
