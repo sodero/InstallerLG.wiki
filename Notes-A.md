@@ -2850,6 +2850,10 @@ AmiOwnCloud/Install-AmiOwnCloud, InstallerLG 7373e1d. Both stop at the same poin
 
 Both Installers stop at the same point and leave the same disk: the package's own settings program, which the script starts, waits in front of both for its settings to be entered and saved, which the rig does not do. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="amiowncloud-os3-0-10-expert"></a>AmiOwnCloud.OS3.0.10 · Expert
+
+Both time out at the same point: the program's own settings window, which the script opens, stays up, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-050331-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="amiowncloud-os3-0-10-explorative"></a>AmiOwnCloud.OS3.0.10 · Explorative
 
 AmiOwnCloud/Install-AmiOwnCloud, InstallerLG ddd9643. Both end alike with nothing installed.
