@@ -436,6 +436,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 VBS-Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="videobackupsystem-pretend"></a>VideoBackupSystem · Pretend
+
+VBS-Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff940-videomaxe-novice"></a>VideoMaxe-ff940 · Novice
 
 VideoMaxe/InstallVM, InstallerLG 43e727d. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:VideoMaxe" in line 227.".
