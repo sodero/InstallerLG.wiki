@@ -228,6 +228,10 @@ YGM-2.7/Install-YGM, InstallerLG ce697ad. The only differences are icons for a (
 
 YGM-2.7/Install-YGM, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="comm-tcp-ygm-pretend"></a>YGM · Pretend
+
+YGM-2.7/Install-YGM, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-dtype-yuvndt-update"></a>YUVNdt · Update
 
 YUVNdt/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
