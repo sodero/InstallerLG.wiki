@@ -964,6 +964,10 @@ VW_UnArchived/InstallVW, InstallerLG 94b9733. Both end alike and leave the same 
 
 VW_UnArchived/InstallVW, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="dev-misc-virtualworlds-pretend"></a>VirtualWorlds · Pretend
+
+VW_UnArchived/InstallVW, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="viruschecker-v6-45-average"></a>VirusChecker v6.45 · Average
 
 InstallVC, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
