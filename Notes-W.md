@@ -668,6 +668,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 webp_dt/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="util-libs-webp_lib-update"></a>webp_lib · Update
+
+Install_WebP, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="util-dtype-webpdt-mos-novice"></a>webpdt-MOS · Novice
 
 webpdt/Install.script, InstallerLG de3896e. Both end alike with nothing installed.
