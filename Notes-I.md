@@ -1482,6 +1482,10 @@ Not an installable package: this archive is the source of AROS's Installer (vers
 
 Not an installable package: this archive is the source of AROS's Installer (version 43.3), and its only scripts, Installer/test.script and test.script_simple, are the Installer's own tests (Syntax PASS comes from them). The PASS this cell held (Novice 2026-12-15, Average and Expert 2026-12-19) was util/sys/Installer.lha's, from its Installer/Install, which the test machine unpacked for both links (fixed 2026-12-19, rig 0d30909). N/A set by the user 2026-12-19 (issue #135: "1: N/A").
 
+### <a name="util-sys-installer-update"></a>Installer · Update
+
+The package is an Installer replacement: the Update level's first install puts its own Installer in C:, so on the second run "Commodore's Installer" is that program, which can't open the script ("Unable to open install script"); there is no Commodore's Installer 44.10 to compare. InstallerLG runs the script (rc 0). N/A by the user's decision (IRC 2026-12-23 18:11: "n/a"). Commodore's run is 20261223-175348-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-sys-installer-pretend"></a>Installer · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
