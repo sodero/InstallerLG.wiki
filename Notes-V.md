@@ -1464,6 +1464,10 @@ vbcc_bin_amigaos68k/Install, InstallerLG 6945ed4. Both end alike with nothing in
 
 vbcc_bin_amigaos68k/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="vbcc_bin_amigaos68k_09f-pretend"></a>vbcc_bin_amigaos68k_09f · Pretend
+
+vbcc_bin_amigaos68k/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="vbcc_bin_amigaos68k_09g-update"></a>vbcc_bin_amigaos68k_09g · Update
 
 vbcc_bin_amigaos68k/Install, InstallerLG ad8c211. Both end alike with nothing installed.
