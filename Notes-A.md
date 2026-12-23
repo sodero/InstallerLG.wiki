@@ -970,6 +970,10 @@ Both time out at the (askdisk) for the magazine's disk (both show the page witho
 
 Both time out at the same point: the script asks for a disk (its prompt is empty on both), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="misc-amag-am9211_2-explorative"></a>AM9211_2 · Explorative
+
+Both time out at the (askdisk) for the magazine's disk (both show the page without its prompt text, as with the (askoptions) before it), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="misc-amag-am9211_2-pretend"></a>AM9211_2 · Pretend
 
 MakeCat/Install/install.script, InstallerLG a4205c5. Both stop at the same point with nothing installed (Pretend): the script asks with (askdisk) for a disk of the magazine's, which the rig does not have. Commodore's Installer 44.10 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press. Both wait there until the time limit. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
