@@ -348,6 +348,10 @@ guidelist/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 guidelist/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="comm-bbs-gmc-bbs-262-explorative"></a>GMC-BBS-262 · Explorative
+
+Same results with 900 s (config/slow): at 200 s both Installers timed out partway through the confirmation of each copied file.
+
 ### <a name="comm-bbs-gmc-bbs-262-update"></a>GMC-BBS-262 · Update
 
 GMC-BBS-262/Install, InstallerLG dfc324e. Both end alike with nothing installed.
