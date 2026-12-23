@@ -3084,6 +3084,10 @@ Both stop at the same point with nothing installed. The update asks for the Cybe
 
 Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script starts InstallerFX twice with run to draw a background screen and the Cybermagic logo, which stay in front of the Workbench, so the (welcome) the script reaches next is never seen; both runs end on the same picture. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-blank-cybermagic-pretend"></a>Cybermagic · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="gfx-3d-cycas178_de-average"></a>Cycas178_DE · Average
 
 Cycas1.78_DE_Install/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Fonts/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Fonts/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
