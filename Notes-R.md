@@ -152,7 +152,7 @@ RExpand/Install_RExpand, InstallerLG 94b9733. Both finish (rc 0) but leave diffe
 
 ### <a name="text-misc-rexpand-update"></a>RExpand · Update
 
-RExpand/Install_RExpand, InstallerLG 19541c6. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:WBStartup/RExpand.info (content 1217 -> 1248 bytes). Commodore's log ends with "COPYFILES: Couldn't copy file "RExpand.guide" in line 113.". The rig cancelled the request for a volume in both runs.
+MultiView has RExpand.guide open on the updated system, so the script's (copyfiles (optional nofail)) cannot replace it: Commodore's Installer stops with "object in use", InstallerLG goes on and sets the DATADIR tool type (WBStartup/RExpand.info 1217 -> 1248 bytes). PASS under the rule of issue #190 (the user, 2026-12-20: "Pass. Nofail means no fail.").
 
 ### <a name="comm-fido-rfs275-novice"></a>RFS275 · Novice
 
