@@ -508,6 +508,10 @@ WhizzHD-Install, InstallerLG 94b9733. Both end alike with nothing installed. The
 
 WhizzHD-Install, InstallerLG ad8c211. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-patch-whizz2hd-pretend"></a>Whizz2HD · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="game-patch-whizzhd-novice"></a>WhizzHD · Novice
 
 WhizzHD-Install/WhizzHD-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the message "Please insert the disk labeled 'Whizz 1' in your drive DF0:", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-161851-pkg-commodore and 20261210-162033-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
