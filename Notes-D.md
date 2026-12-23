@@ -2120,6 +2120,10 @@ DefaultTool-Changer/Install, InstallerLG 94b9733. Both end alike with nothing in
 
 Defender-Trainer/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert disk Defender1:", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-094710-pkg-commodore and 20261210-094912-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-patch-defender-train-pretend"></a>Defender-Train · Pretend
+
+Both time out at the same point: the script asks for the game's disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-071532-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-wb-deft_ii_v16-update"></a>Deft_II_v16 · Update
 
 Deft II/Install/Install, InstallerLG 94b9733. Both end alike with nothing installed.
