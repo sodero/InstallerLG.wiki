@@ -3548,6 +3548,10 @@ DragonDaemon107-Install/Install, InstallerLG 94b9733. Both end alike with nothin
 
 DragonTools-Install/Install-DragonTools, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="drawstudio-v1-0-2-explorative"></a>DrawStudio v1.0.2 · Explorative
+
+Cause: the MUI part unpacks a file whose name is one space, and its icon, into a temporary drawer and copies each file there with (copylib) (line 307); neither has a version string, and the destination drawer (the Explorative answer to the (askdir)) is new. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it (probe spname on slot 20, 2026-12-23: the same with a plain name). At Expert the drawer already holds both, and the disks are the same. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
+
 ### <a name="drawstudio-v1-0-2-update"></a>DrawStudio v1.0.2 · Update
 
 Install-MUI, InstallerLG 94b9733. Both end alike with nothing installed.
