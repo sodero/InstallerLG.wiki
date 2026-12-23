@@ -460,6 +460,10 @@ xad_libarchive/Install, InstallerLG 83efb91. Both end alike with nothing install
 
 xad_libarchive/Install, InstallerLG 6945ed4. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-arc-xad_libarchive-pretend"></a>xad_libarchive · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="xad_libarchive_31-update"></a>xad_libarchive_31 · Update
 
 xad_libarchive/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
