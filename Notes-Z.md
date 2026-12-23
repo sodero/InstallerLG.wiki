@@ -208,6 +208,10 @@ Zune68/Install, InstallerLG e25a985. Commodore's Installer ran the script with l
 
 Zune68/Install, InstallerLG 6945ed4. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="zune68-os3-2026116-beta3-pretend"></a>Zune68.OS3.2026116-beta3 · Pretend
+
+Zune68/Install, InstallerLG 6945ed4. Commodore's Installer ran the script with line 11: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-conv-z802tzx-i386-aros-update"></a>z802tzx.i386-aros · Update
 
 z802tzx/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
