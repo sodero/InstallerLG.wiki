@@ -420,6 +420,10 @@ Install_VT_4.04, InstallerLG 94b9733. Both end alike and leave the same results.
 
 Install_VT_4.04, InstallerLG a4205c5. Both end alike and leave the same results. The rig cancelled the request for volume "Flyer_CD_4.0" in both runs.
 
+### <a name="video-toaster-v4-04-pretend"></a>Video Toaster v4.04 · Pretend
+
+Install_VT_4.04, InstallerLG a5d8f6b. Both end alike with nothing installed. The rig cancelled the request for volume "Flyer_CD_4.0" in both runs.
+
 ### <a name="videobackupsystem-update"></a>VideoBackupSystem · Update
 
 VBS-Install, InstallerLG a4205c5. Both end alike with nothing installed.
