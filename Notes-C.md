@@ -3924,6 +3924,10 @@ ConfScan/Install-ConfScan, InstallerLG d20775f. Both end alike with nothing inst
 
 ConfScan/Install-ConfScan, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Commands/BBSCmd" in line 240.". The rig cancelled the request for volume "BBS" in both runs.
 
+### <a name="comm-amiex-confscan26b-pretend"></a>confscan26b · Pretend
+
+Both time out in the same loop: the drawer request for the BBS commands comes back after each Proceed (30 and 36 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-054440-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="misc-math-convertor-update"></a>convertor · Update
 
 Install, InstallerLG 94b9733. Both end alike with nothing installed.
