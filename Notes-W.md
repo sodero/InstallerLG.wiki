@@ -508,6 +508,10 @@ WookieChat2.11_OS4_Installer/Install, InstallerLG d20775f. The only differences 
 
 WookieChat2.11_OS4_Installer/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-irc-wookiechat2-11_os4-update"></a>WookieChat2.11_OS4 · Update
+
+WookieChat2.11_OS4_Installer/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="wordworth-v3-0-novice"></a>Wordworth v3.0 · Novice
 
 PASS by the user's decision (2026-12-15, GitHub issue #79: "PASS with a note"). Run on InstallerLG 3705439 against Commodore's Installer 44.10: Commodore's Installer was reset at about 85%, while the script ran its own unpacking program (7 resets), and never reached the end. InstallerLG ran to the end (102 s). Both left the same 36 changes on System: and Work:, so Commodore's side had done its work there before the reset; RAM: and ENV: could not be compared after the reset.
