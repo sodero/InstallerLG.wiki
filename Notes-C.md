@@ -3064,6 +3064,10 @@ CyberQT/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 CS-Install/CS-Install.english, InstallerLG 7c4dce4. Both Installers stop at the same point: an endless loop the script makes at NOVICE. Its procedure SelectLHAProgram repeats (askfile (default "LhA")) in (while l ...) until (exists lhaProgram), and at NOVICE (askfile) returns "LhA" without asking, which does not exist in the script's drawer. Commodore's Installer 43.3 shows "Working on installation..." meanwhile, InstallerLG its welcome window, where Proceed no longer reacts. Before it both asked for the volume Games (the default (askdir) path), which the rig cancelled. Both time out there (400 s), and the files on disk are the same in both runs (runs 20261210-191954-pkg-commodore and 20261210-192637-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-role-cyberspc-expert"></a>CyberSpc · Expert
+
+Both time out in the same loop: the file request for the LhA program comes back after each Proceed (33 answers on each side), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="cybervision64-install-disk-v1-31-novice"></a>CyberVision64 Install Disk v1.31 · Novice
 
 Install-ENG, InstallerLG 306566d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DF0:Treiber" in line 108.".
