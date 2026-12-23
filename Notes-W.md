@@ -812,6 +812,10 @@ winarrange0.68beta/Install_English, InstallerLG d20775f. Both end alike and leav
 
 winarrange0.68beta/Install_English, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WinArrange_E.dvi" in line 140.". The rig cancelled the request for volume "TEX" in both runs.
 
+### <a name="util-misc-winarng068b-update"></a>winarng068b · Update
+
+winarrange0.68beta/Install_English, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "WinArrange_E.dvi" in line 140.". The rig cancelled the request for volume "TEX" in both runs.
+
 ### <a name="util-cdity-winshuffle-explorative"></a>winshuffle · Explorative
 
 WinShuffle/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 64.".
