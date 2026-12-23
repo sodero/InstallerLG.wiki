@@ -196,6 +196,10 @@ EGSPlus/Install/Install, InstallerLG 94b9733. Both end alike with nothing instal
 
 Both stop at the same point with nothing installed. The script asks with (askdisk) for the master program disk "EasyLedgers_Demo", which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press. Both wait there until the run times out (100 s).
 
+### <a name="biz-misc-elsdemo-pretend"></a>ELSDemo · Pretend
+
+Both time out at the same point: the script asks for the program's master disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="enlan-dfs-v2-0-novice"></a>ENLAN-DFS v2.0 · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script runs Diskcopy, which waits in its Shell for Return to copy from DF0:, until the rig's timeout.
