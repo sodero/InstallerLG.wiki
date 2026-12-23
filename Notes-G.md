@@ -1696,6 +1696,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 Commodore's Installer 44.10 stops at line 31: (copyfiles) can't copy gcp_device.guide to SYS:Documentation/Devs, a drawer the test system lacks (Error not trapped), and installs nothing more. InstallerLG creates the drawer, goes on, and ends in Printer preferences, which the script starts for the user to close; the unattended run timed out there. Counted as PASS: Commodore's Installer stops on an error and InstallerLG goes on (the user's decision, 2026-12-17).
 
+### <a name="driver-print-gcp_device-update"></a>gcp_device · Update
+
+As at Novice: on the base installed by each Installer, Commodore's Installer 44.10 stops again at line 31, where (copyfiles) can't copy gcp_device.guide to SYS:Documentation/Devs, a drawer the test system lacks (Error not trapped), and installs nothing more. InstallerLG creates the drawer, goes on (gcp.device and the guide are the differences), and ends in Printer preferences, which the script starts for the user to close; the unattended run timed out there. Counted as PASS: Commodore's Installer stops on an error and InstallerLG goes on (the user's decision, 2026-12-17).
+
 ### <a name="driver-print-gcp_device-pretend"></a>gcp_device · Pretend
 
 gcp_device/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
