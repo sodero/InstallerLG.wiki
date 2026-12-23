@@ -1,5 +1,9 @@
 Notes for the [X](X) table.
 
+### <a name="util-arc-x-arc-update"></a>X-Arc · Update
+
+X-Arc 1.3/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="x-dve-v3-10-novice"></a>X-DVE v3.10 · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Fonts/DinaB.font (content 784 -> 784 bytes; known: the same font sizes in another order).
