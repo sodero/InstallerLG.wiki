@@ -782,7 +782,7 @@ Both stop at the same point and leave the same disk, PASS under the rule for bot
 
 ### <a name="world-construction-set-v1-092-update"></a>World Construction Set v1.092 · Update
 
-InstallWCS, InstallerLG a5d8f6b. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A assign WCSClasses: System:Classes; only in A assign WCSProg: Work:WCS.
+InstallerLG ends at once (rc 0) and installs nothing, where Commodore's Installer 44.10 runs the script: the package's first install (the Update level's base install) puts the package's own old muimaster.library into System:Libs, ahead of the system's MUI 3.8 in MUI:Libs, so InstallerLG's MUI window cannot open (serial log: muimaster.library, version 19 or newer). Commodore's Installer does not use MUI. PASS by the user (2026-12-22, the Merlin ruling: a package that wrecks MUI is not InstallerLG's fault).
 
 ### <a name="world-construction-set-v1-092-pretend"></a>World Construction Set v1.092 · Pretend
 
