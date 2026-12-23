@@ -468,6 +468,10 @@ ViewDiz-extras/Install, InstallerLG a5d8f6b. Both end alike with nothing install
 
 ViewDiz/Installer, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="disk-misc-viewdiz-pretend"></a>ViewDiz · Pretend
+
+ViewDiz/Installer, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="gfx-show-viewtool-novice"></a>ViewTool · Novice
 
 ViewTool/Install/Install-Script, InstallerLG de3896e. Both end alike with nothing installed.
