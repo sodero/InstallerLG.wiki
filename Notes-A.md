@@ -5378,6 +5378,10 @@ AR.Install, InstallerLG d20775f. Both Installers stop at the same point and leav
 
 Both time out at the same point: both ask for the disk AerialRacers1, which the rig doesn't have, and the disks are the same. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-race-aerialracersa-pretend"></a>AerialRacersA · Pretend
+
+Both time out at the same point: the script asks for a blank disk in DF0:, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="misc-os-afaos4-8-update"></a>AfAOS4.8 · Update
 
 AfA_OS/Install_AfA_OS, InstallerLG ce697ad. Both end alike with nothing installed.
