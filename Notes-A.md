@@ -2676,7 +2676,7 @@ AmiHASS/Install, InstallerLG 320b3f2. Both end alike with nothing installed. Com
 
 ### <a name="comm-mail-amimail-update"></a>AmiMAIL · Update
 
-AmiMAIL Free/Install-AmiMAIL, InstallerLG 1477f4b. Both end alike with nothing installed.
+AmiMAIL Free/Install-AmiMAIL, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 ### <a name="comm-mail-amimail-pretend"></a>AmiMAIL · Pretend
 
