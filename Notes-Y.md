@@ -180,6 +180,10 @@ YGM-2.7/Install-YGM, InstallerLG d20775f. The only differences are icons for a (
 
 YGM-2.7/Install-YGM, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-tcp-ygm-update"></a>YGM · Update
+
+YGM-2.7/Install-YGM, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff912-yak-novice"></a>Yak-ff912 · Novice
 
 Yak/Installation/Install Yak, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
