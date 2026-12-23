@@ -428,6 +428,10 @@ werbe-maker_Installer, InstallerLG ce697ad. Both end alike and leave the same re
 
 werbe-maker_Installer, InstallerLG ad8c211. Both end alike with nothing installed. The rig cancelled the request for volume "prometheus" in both runs.
 
+### <a name="comm-bbs-werbemakerv2-pretend"></a>WerbemakerV2 · Pretend
+
+werbe-maker_Installer, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="mags-misc-whatiff4-18-update"></a>WhatIFF4.18 · Update
 
 WhatIFF4.18/Coverdisk/Top Utils/LimpidClock/Install, InstallerLG ad8c211. Both end alike with nothing installed.
