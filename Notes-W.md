@@ -1392,6 +1392,10 @@ WRITE/WRITE.install, InstallerLG 94b9733. Commodore's Installer ran the script w
 
 WRITE/WRITE.install, InstallerLG a5d8f6b. Commodore's Installer ran the script with line 6: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="text-edit-write_4-144-pretend"></a>write_4.144 · Pretend
+
+WRITE/WRITE.install, InstallerLG 6945ed4. Commodore's Installer ran the script with line 6: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="mus-play-wsr_tnplug-novice"></a>wsr_tnplug · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
