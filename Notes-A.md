@@ -6990,6 +6990,10 @@ Apache-1.3.34_php5/Install_Apache, InstallerLG ce697ad. Both end alike with noth
 
 Apdf/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
+### <a name="gfx-show-apdf_common-expert"></a>Apdf_common · Expert
+
+Both time out in the same loop: the (askdir) for the Type1 fonts drawer asks again after each default answer (27 and 29 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="gfx-show-apdf_common-update"></a>Apdf_common · Update
 
 Apdf/Install, InstallerLG ce697ad. Both end alike with nothing installed.
