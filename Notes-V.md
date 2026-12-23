@@ -1080,6 +1080,10 @@ VirusExecutor/Install_VE, InstallerLG 94b9733. The script copies into Work:Explo
 
 VirusExecutor/Install_VE, InstallerLG 033fa42. Both end alike with nothing installed.
 
+### <a name="util-virus-virusexecutor-pretend"></a>VirusExecutor · Pretend
+
+VirusExecutor/Install_VE, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="virusscanner-v2-1-average"></a>VirusScanner v2.1 · Average
 
 VS/InstallVS, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
