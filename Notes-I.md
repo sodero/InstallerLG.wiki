@@ -140,6 +140,10 @@ ICFDesert_fix/Install_Patch, InstallerLG c7cbab5. Both end alike with nothing in
 
 ICFDesert_fix/Install_Patch, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="game-patch-icfdesert_fix-explorative"></a>ICFDesert_fix · Explorative
+
+Both time out at the same point: the patch asks for the game's second disk (a backup copy), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-053224-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-patch-icfdesert_fix-update"></a>ICFDesert_fix · Update
 
 ICFDesert_fix/Install_Patch, InstallerLG 9bb0b8a. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
