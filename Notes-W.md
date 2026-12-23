@@ -568,6 +568,10 @@ Install, InstallerLG 94b9733. The only differences are icons for a (copyfiles) d
 
 Install, InstallerLG ad8c211. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
+### <a name="util-cdity-winsoundv1-4-pretend"></a>WinSoundv1.4 · Pretend
+
+Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-cdity-wintofront19-explorative"></a>WinToFront19 · Explorative
 
 WindowToFront/Install, InstallerLG 94b9733. Both end alike with nothing installed.
