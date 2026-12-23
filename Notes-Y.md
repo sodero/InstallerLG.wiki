@@ -244,6 +244,10 @@ Yatzy2000/Install, InstallerLG 65fa058. Both end alike with nothing installed. C
 
 Yatzy2000/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Yatzy2000" in line 20.".
 
+### <a name="game-misc-yatzy2000-update"></a>Yatzy2000 · Update
+
+Yatzy2000/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Yatzy2000" in line 20.".
+
 ### <a name="yam_ell-syntax"></a>yam_ell · Syntax
 
 Install-YAM line 796: unexpected end of file. One of the Greek texts set at line 262 lacks its closing ')', so the file ends with a statement still open. The parser of the Commodore Installer 44.10 rejects the script too ("Unexpected end of file"), so neither installer can run it; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
