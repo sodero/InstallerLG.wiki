@@ -6480,6 +6480,10 @@ AmigaCheat-Box1.3/SearchGuide/Install/Install_SearchGuide, InstallerLG ce697ad. 
 
 AmigaCheat-Box1.3/SearchGuide/Install/Install_SearchGuide, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="dev-asm-amigaflight-explorative"></a>AmigaFlight · Explorative
+
+Both time out at the request for the Workbench 3.0 disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-222843-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="dev-asm-amigaflight-update"></a>AmigaFlight · Update
 
 Installation/Flight-Install, InstallerLG ce697ad. Both end alike with nothing installed.
