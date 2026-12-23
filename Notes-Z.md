@@ -216,6 +216,10 @@ Zune68/Install, InstallerLG 6945ed4. Commodore's Installer ran the script with l
 
 z802tzx/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-conv-z802tzx-i386-aros-pretend"></a>z802tzx.i386-aros · Pretend
+
+z802tzx/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-libs-z_lib-i386-aros-update"></a>z_lib.i386-aros · Update
 
 z_lib/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
