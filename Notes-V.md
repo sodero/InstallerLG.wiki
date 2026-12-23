@@ -380,6 +380,10 @@ VBS3.0-Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
 VBS3.0-Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="video-backup-system-v3-0-1995-01-22-lyppens-software-productions-pal-pretend"></a>Video Backup System v3.0 (1995-01-22)(Lyppens Software Productions)(PAL) · Pretend
+
+VBS3.0-Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="video-backup-system-v3-1-update"></a>Video Backup System v3.1 · Update
 
 VBS3.1-Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "VBS.info" in line 81.".
