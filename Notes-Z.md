@@ -280,6 +280,10 @@ zpoint-3.15/Install/ZP-Install, InstallerLG 6945ed4. Both end alike with nothing
 
 8081Utils/speccyfont/Install Spectrum.font, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="misc-emu-zx81utils-pretend"></a>zx81utils · Pretend
+
+8081Utils/speccyfont/Install Spectrum.font, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="mus-play-zxssk_tnplug-novice"></a>zxssk_tnplug · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
