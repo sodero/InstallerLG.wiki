@@ -1864,6 +1864,10 @@ Install_Software, InstallerLG 94b9733. The only differences are icons for a (cop
 
 Install_Software, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "vectorpar.h" in line 203.". The rig cancelled the request for volume "SC" in both runs.
 
+### <a name="driver-other-vc-2_2-pretend"></a>vc-2_2 · Pretend
+
+Install_Software, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-dopus-version-novice"></a>version · Novice
 
 Version/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "version.module" in line 149.".
