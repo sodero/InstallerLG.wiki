@@ -2828,6 +2828,10 @@ INSTALL, InstallerLG 3705439. Both end alike and leave the same results.
 
 INSTALL, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FAME_Install:bin/Server" in line 644.".
 
+### <a name="comm-bbs-fame_install-explorative"></a>fame_install · Explorative
+
+Both time out in the same loop: the question whether to go on with the installation in the Explorative destination comes again after each answer (29 and 28 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="comm-bbs-fame_install-update"></a>fame_install · Update
 
 INSTALL, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "FAME_Install:bin/Server" in line 644.". The rig cancelled the request for volume "FAME_Install" in both runs.
