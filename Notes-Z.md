@@ -40,6 +40,10 @@ ZJTools/Install, InstallerLG 6945ed4. Both end alike with nothing installed. The
 
 ZMoreV0.20/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="text-show-zmorev0-20-pretend"></a>ZMoreV0.20 · Pretend
+
+ZMoreV0.20/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="game-shoot-zaero_installer_68k-update"></a>Zaero_Installer_68k · Update
 
 Zaero_Installer/installer data/Zaero Installer, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:zaero/pak0.pak" in line 58.".
