@@ -3312,6 +3312,10 @@ Install-CED, InstallerLG 94b9733. Both end alike with nothing installed. The rig
 
 CygnusEd_Pro_4_Update/Update_CygnusEd_Pro_4, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at NOVICE the update script's (askdir) for the drawer of an installed CygnusEd takes its default, finds no CED there and asks again in an endless (while) loop, its (message) saying so not being shown at NOVICE; Commodore's shows "Working on installation...", InstallerLG's welcome page stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="text-edit-cygnused_4_upd-average"></a>CygnusEd_4_Upd · Average
+
+Both time out in the same loop: the update asks for the drawer CygnusEd is in, finds no program there and asks again (61 and 59 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="text-edit-cygnused_4_upd-explorative"></a>CygnusEd_4_Upd · Explorative
 
 Both time out in the same loop: the update asks for the drawer CygnusEd is in, finds no program there and asks again (58 and 57 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-123448-pkg-commodore, from an earlier round with the same package, settings and rig.
