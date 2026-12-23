@@ -52,6 +52,10 @@ Both time out at the same point: the patch asks for the game's CD, and neither h
 
 E2140_English_020401/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-patch-e2140_english_020401-average"></a>E2140_English_020401 · Average
+
+Both time out at the (askdisk) for the game's CD, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="game-patch-e2140_english_020401-update"></a>E2140_English_020401 · Update
 
 E2140_English_020401/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
