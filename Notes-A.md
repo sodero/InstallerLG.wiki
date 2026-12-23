@@ -2004,6 +2004,10 @@ Both time out at the (askdisk) for the program's disk, with nothing written. PAS
 
 Both time out at the same point: the script asks for the program's disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="text-misc-aspell-explorative"></a>ASpell · Explorative
+
+Both time out at the (askdisk) for the program's disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-212048-pkg-commodore+, from an earlier round with the same package, settings and rig.
+
 ### <a name="text-misc-aspell-pretend"></a>ASpell · Pretend
 
 Both time out at the same point: both ask for the disk labelled AlphaSpell, which the rig doesn't have, and the disks are the same. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
