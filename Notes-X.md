@@ -92,6 +92,14 @@ Part 1 of 2, XBaze/Add-ons/OpenURL/Install: PASS. Both end alike and leave the s
 
 Part 2 of 2, XBaze/Add-ons/PopupMenuUser/Install: PASS. Both end alike and leave the same results.
 
+### <a name="biz-dbase-xbaze-7-3-update"></a>XBaze-7.3 · Update
+
+This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): XBaze/Add-ons/OpenURL/Install, XBaze/Add-ons/PopupMenuUser/Install. The cell is PASS only when every one is PASS.
+
+Part 1 of 2, XBaze/Add-ons/OpenURL/Install: PASS. XBaze/Add-ons/OpenURL/Install, InstallerLG a5d8f6b. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:Prefs/Env-Archive/OpenURL.prefs (content 4758 -> 4758 bytes); changed ENV:OpenURL.prefs (content 4758 -> 4758 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
+Part 2 of 2, XBaze/Add-ons/PopupMenuUser/Install: PASS. XBaze/Add-ons/PopupMenuUser/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="util-pack-xit-novice"></a>XIT · Novice
 
 Xit/Install/Install_Xit, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
