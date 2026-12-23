@@ -912,6 +912,10 @@ webPlug_1.45/install/Install_webPlug.si, InstallerLG 0092bb1. Both end alike wit
 
 webPlug_1.45/install/Install_webPlug.si, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-www-webplugsi-pretend"></a>webPlugSi · Pretend
+
+webPlug_1.45/install/Install_webPlug.si, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rig:pkg/webPlug_1.45.info" in line 362.".
+
 ### <a name="comm-www-webplugv145-novice"></a>webPlugv145 · Novice
 
 webplug_1.45/install/Install_webPlug, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
