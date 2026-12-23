@@ -164,6 +164,10 @@ WHDLoad/Install, InstallerLG ce697ad. Both end alike and leave the same results.
 
 WHDLoad/Install, InstallerLG ad8c211. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "whddump.i" in line 140.". The rig cancelled the request for volume "Includes" in both runs.
 
+### <a name="dev-misc-whdload_dev-pretend"></a>WHDLoad_dev · Pretend
+
+WHDLoad/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-wwbbs31_source-update"></a>WWBBS31_Source · Update
 
 WWBBS/Install, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Libs/wwbbs.library" in line 46.".
