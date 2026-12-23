@@ -1700,6 +1700,10 @@ gb_mac/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Comm
 
 Both stop at the same point and leave the same results (nothing installed): the script's SelectLHAProgram loops until an (askfile) names a file that exists. At Novice the askfile is not shown and gives its default "LhA", which does not exist relative to the script's drawer, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
+### <a name="dev-gcc-gcc270-readme-pretend"></a>gcc270-readme · Pretend
+
+Both time out in the same loop: the (askfile) for the LhA program asks again after each default answer (36 and 34 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="driver-print-gcp_device-novice"></a>gcp_device · Novice
 
 Commodore's Installer 44.10 stops at line 31: (copyfiles) can't copy gcp_device.guide to SYS:Documentation/Devs, a drawer the test system lacks (Error not trapped), and installs nothing more. InstallerLG creates the drawer, goes on, and ends in Printer preferences, which the script starts for the user to close; the unattended run timed out there. Counted as PASS: Commodore's Installer stops on an error and InstallerLG goes on (the user's decision, 2026-12-17).
