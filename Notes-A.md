@@ -958,6 +958,10 @@ Install_AKCC.script, InstallerLG 236e30a. Both end alike with nothing installed.
 
 MakeCat/Install/install.script, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's disk request ("Please insert correct disk to continue!"), a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-025451-pkg-commodore and 20261210-025633-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="misc-amag-am9211_2-expert"></a>AM9211_2 · Expert
+
+Both time out at the same point: the script asks for a disk (its prompt is empty on both), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="misc-amag-am9211_2-pretend"></a>AM9211_2 · Pretend
 
 MakeCat/Install/install.script, InstallerLG a4205c5. Both stop at the same point with nothing installed (Pretend): the script asks with (askdisk) for a disk of the magazine's, which the rig does not have. Commodore's Installer 44.10 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press. Both wait there until the time limit. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
