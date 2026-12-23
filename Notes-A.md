@@ -1054,6 +1054,10 @@ MicroDot 1.6/MicroDot-Install/Install-MicroDot, InstallerLG d130bf7. Both end al
 
 MicroDot 1.6/MicroDot-Install/Install-MicroDot, InstallerLG c7cbab5. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="misc-amag-am9412_6-explorative"></a>AM9412_6 · Explorative
+
+Both time out at the (askdisk) for the program's main disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-210242-pkg-commodore+, from an earlier round with the same package, settings and rig.
+
 ### <a name="misc-amag-am9412_6-update"></a>AM9412_6 · Update
 
 MicroDot 1.6/MicroDot-Install/Install-MicroDot, InstallerLG 236e30a. The icons of the Novice row, half of them already in place: Commodore's base install wrote Work:MicroDot/Rexx/.info (the icon named as the destination "Rexx/" is written), so it is in both before-listings. The update copies into "Rexx/" with (infos) again: Commodore's Installer writes that .info once more, InstallerLG gives the drawer itself its icon (only in B Work:MicroDot/Rexx.info, 2811 bytes). A probe of (copyfiles (dest "D/") (infos)) shows the same on a clean disk. PASS under the rule for a .info named as the destination is written, which is never a valid icon (the user, 2026-12-14).
