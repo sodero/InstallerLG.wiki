@@ -316,6 +316,10 @@ Yatzy2000/Install, InstallerLG 6945ed4. Both end alike with nothing installed. C
 
 Yatzy2000/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 34.".
 
+### <a name="util-boot-yourfault-pretend"></a>YourFault · Pretend
+
+YourFault/Install_YourFault, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-dtype-yajfifdt-update"></a>yaJFIFdt · Update
 
 JFIFdt/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
