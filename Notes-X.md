@@ -512,6 +512,10 @@ xfile/Install-XFile, InstallerLG 83efb91. The only differences are icons for a (
 
 xfile/Install-XFile, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "XFile" in line 78.". The rig cancelled the request for volume "Xenolink" in both runs.
 
+### <a name="driver-net-xircomce2-update"></a>xircomce2 · Update
+
+xircomce2/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="mus-play-xmp-novice"></a>xmp · Novice
 
 xmp-3.9/Install, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
