@@ -7766,6 +7766,10 @@ Acces Denide 1.11B/Install Acces Denide_eng, InstallerLG d20775f. Both Installer
 
 Both time out in the same loop: the program the script runs puts up one requester after another (53 and 51 answers; the screens catch different ones), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="util-app-acces1-11b-explorative"></a>acces1-11B · Explorative
+
+Both time out in the same loop: the program the script runs keeps asking for its login and password in its own small requesters (54 and 52 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-225402-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-app-acces1-11b-pretend"></a>acces1-11B · Pretend
 
 Acces Denide 1.11B/Install Acces Denide_eng, InstallerLG ce697ad. Both end alike with nothing installed.
