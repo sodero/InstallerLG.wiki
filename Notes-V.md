@@ -1428,6 +1428,10 @@ Voyager-270-USA/Install_Voyager, InstallerLG 94b9733. Both finish (rc 0) but lea
 
 Both finish (rc 0) but leave different results: only in B pkg:Voyager-270-USA/Voyager/rexx/Still_Empty and pkg:Voyager-270-USA/Voyager/Submissions/Still_Empty (0 bytes each). Cause: the script copies each file of its rexx and Submissions drawers with (copylib) (lines 382 and 396); each holds only an empty Still_Empty file, which has no version, and the destination drawers are new. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
+### <a name="comm-www-voyager-pretend"></a>Voyager · Pretend
+
+Voyager-270-USA/Install_Voyager, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "V.2.70" in line 229.".
+
 ### <a name="driver-net-v2eth-update"></a>v2eth · Update
 
 v2eth/Install, InstallerLG ad8c211. Both end alike with nothing installed.
