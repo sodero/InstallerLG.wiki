@@ -1512,6 +1512,10 @@ vbcc_bin_morphos/Install, InstallerLG 6945ed4. Both end alike with nothing insta
 
 vbcc_bin_morphos/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="vbcc_bin_morphos_09f-pretend"></a>vbcc_bin_morphos_09f · Pretend
+
+vbcc_bin_morphos/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="vbcc_bin_morphos_09g-update"></a>vbcc_bin_morphos_09g · Update
 
 vbcc_bin_morphos/Install, InstallerLG ad8c211. Both end alike with nothing installed.
