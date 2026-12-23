@@ -116,6 +116,10 @@ Quake_FIN/Asenna, InstallerLG 6945ed4. Both end alike with nothing installed. Co
 
 Quake_FIN/Asenna, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "LOCALE:Catalogs/suomi/quake.catalog" in line 177.".
 
+### <a name="game-data-quake_fin-pretend"></a>Quake_FIN · Pretend
+
+Quake_FIN/Asenna, InstallerLG 3c5f91b. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "LOCALE:Catalogs/suomi/quake.catalog" in line 177.".
+
 ### <a name="quarterback-v5-04-average"></a>Quarterback v5.04 · Average
 
 Hard Drive Install, InstallerLG d20775f. Both end alike with nothing installed.
