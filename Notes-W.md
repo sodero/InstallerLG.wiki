@@ -288,6 +288,10 @@ WarpOS/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 WarpSCUMM/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="game-role-warpscumm_0_2_0-pretend"></a>WarpSCUMM_0_2_0 · Pretend
+
+WarpSCUMM/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-libs-warpsdl_0_4usr-update"></a>WarpSDL_0_4usr · Update
 
 WarpSDL/Install, InstallerLG ad8c211. Both end alike with nothing installed.
