@@ -224,6 +224,10 @@ z802tzx/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 z_lib/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-libs-z_lib-i386-aros-pretend"></a>z_lib.i386-aros · Pretend
+
+z_lib/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-libs-z_lib-m68k-amigaos-update"></a>z_lib.m68k-amigaos · Update
 
 z_lib/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
