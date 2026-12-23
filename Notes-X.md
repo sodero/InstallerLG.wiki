@@ -352,6 +352,10 @@ xad_libarchive/Install, InstallerLG 6945ed4. Both end alike with nothing install
 
 xad_libarchive/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-arc-xad_rar-update"></a>xad_rar · Update
+
+xad_rar/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-arc-xad_xfd-novice"></a>xad_xfd · Novice
 
 xad_xfd/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
