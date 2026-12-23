@@ -904,6 +904,10 @@ Vim/Vim installer, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
 Vim/Vim installer, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="vim_8-2-ppc-morphos_821583-pretend"></a>Vim_8.2-ppc-morphos_821583 · Pretend
+
+Vim/Vim installer, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="vim_8-2-ppc-morphos_822000-update"></a>Vim_8.2-ppc-morphos_822000 · Update
 
 Vim/Vim installer, InstallerLG ad8c211. Both end alike with nothing installed.
