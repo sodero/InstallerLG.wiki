@@ -716,6 +716,10 @@ uucp/XenolinkUUCP-Install, InstallerLG ce697ad. Both finish (rc 0) but leave dif
 
 uucp/XenolinkUUCP-Install, InstallerLG b69c34a. Both end alike and leave the same results. The rig cancelled the request for volume "Xenolink" and volume "XCONFIG" in both runs.
 
+### <a name="comm-xeno-xuucp-update"></a>xuucp · Update
+
+uucp/XenolinkUUCP-Install, InstallerLG 6945ed4. The differences are the ones of the Expert cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed System:S/user-startup (content 896 -> 1304 bytes); only in B pkg:uucp/XenolinkUUCP/c (dir ----rwed); only in B pkg:uucp/XenolinkUUCP/c.info (2811 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/adj (15552 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/amiuufilter (17412 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/anymail (21812 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/batchnews (28028 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/bms (69060 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/checkuser (13560 bytes ----rwed); only in B pkg:uucp/XenolinkUUCP/c/compress (21888 bytes ----rwed); and 49 more. PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
+
 ### <a name="util-virus-xvslibrary-novice"></a>xvslibrary · Novice
 
 nice background
