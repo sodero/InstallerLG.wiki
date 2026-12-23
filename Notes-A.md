@@ -6902,6 +6902,10 @@ Apdf/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 Apdf/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="gfx-show-apdf_common-pretend"></a>Apdf_common · Pretend
+
+Both time out in the same loop: the script asks for the Type1 font drawer, finds none of the font sets it knows there and asks whether to use it anyway; the rig answers No and the drawer request comes back, about 29 times on each side. Neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="util-app-appassign31-update"></a>AppAssign31 · Update
 
 AppAssign31/Install_English, InstallerLG ce697ad. Both end alike with nothing installed.
