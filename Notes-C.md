@@ -3768,6 +3768,10 @@ Installation, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Both stop at the same point with nothing installed. The update asks for the CyberGraphX V4 CD with (askdisk), which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press (Skip would go past a request 43.3 has no way past). Both wait there until the run times out (100 s).
 
+### <a name="driver-video-cgxv42_r1-explorative"></a>cgxv42_r1 · Explorative
+
+Both time out at the same point: the update asks for its disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-122730-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="misc-sci-chimicad-update"></a>chimicad · Update
 
 CHIMICADInstall/Install_eng, InstallerLG 94b9733. Both end alike with nothing installed.
