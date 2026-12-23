@@ -1160,6 +1160,10 @@ Installer_Guide/Install/Install.script, InstallerLG d108431. The only difference
 
 Installer_Guide/Install/Install.script, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="util-misc-installerguide-pretend"></a>InstallerGuide · Pretend
+
+Installer_Guide/Install/Install.script, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-sys-installerlg-i386-aros-novice"></a>InstallerLG.i386-aros · Novice
 
 Install, InstallerLG e25a985. Both end alike with nothing installed.
