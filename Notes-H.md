@@ -64,6 +64,10 @@ HD_Freq/English, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 HD-Rec_Install/HD-Rec.Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the Software Failure of Tools/RecoverEBit (error 8000000B), a program the script runs, which crashes in both runs. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-175558-pkg-commodore and 20261210-175801-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="mus-edit-hd-rec-average"></a>HD-Rec · Average
+
+Both time out at the same point: the recovery tool the script runs while it copies crashes (Software Failure) on both, with the same disk state. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="mus-edit-hd-rec-expert"></a>HD-Rec · Expert
 
 Both time out at the same point: a program the package starts (Tools/RecoverEBit) fails with a Software Failure requester while the script copies HD-Rec.readme, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
