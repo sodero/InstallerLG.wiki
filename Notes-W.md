@@ -800,6 +800,10 @@ InstallWCS, InstallerLG 6945ed4. Both end alike with nothing installed. The rig 
 
 InstallWCS, InstallerLG a5d8f6b. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A assign WCSProg: Work:WCS.
 
+### <a name="world-construction-set-v2-04-pretend"></a>World Construction Set v2.04 · Pretend
+
+InstallWCS, InstallerLG 6945ed4. Both end alike with nothing installed. The rig cancelled the request for volume "WCSProg" in Commodore's run.
+
 ### <a name="world-construction-set-v2-04-1996-04-10-questar-productions-disk-1-of-7-hd-novice"></a>World Construction Set v2.04 1996-04-10 Questar Productions Disk 1 of 7 HD · Novice
 
 InstallWCS, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: before copying anything, the script asks with (askdisk) for one of its later disks, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
