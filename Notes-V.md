@@ -1592,6 +1592,10 @@ vbcc_bin_powerup/Install, InstallerLG 94b9733. Both end alike with nothing insta
 
 vbcc_bin_powerup/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="vbcc_bin_powerup_09g-pretend"></a>vbcc_bin_powerup_09g · Pretend
+
+vbcc_bin_powerup/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="dev-c-vbcc_bin_warpos-novice"></a>vbcc_bin_warpos · Novice
 
 vbcc_bin_warpos/Install, InstallerLG 4f89436. Both end alike with nothing installed.
