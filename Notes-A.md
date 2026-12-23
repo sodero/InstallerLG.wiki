@@ -354,6 +354,10 @@ ADHelp10/Install ADHelp, InstallerLG d20775f. Both end alike and leave the same 
 
 ADHelp10/Install ADHelp, InstallerLG c7cbab5. Both end alike and leave the same results.
 
+### <a name="dev-misc-adhelp10-explorative"></a>ADHelp10 · Explorative
+
+Commodore's Installer 44.10 stops at line 259 with "Couldn't copy file" (Error not trapped): its (copyfiles) can't copy into the Explorative destination drawer, which doesn't exist. InstallerLG creates the drawer and goes on to install the program and its editor files; it then times out at the script's question whether to print the registration form, where the Explorative answer starts printing to PRT: and the system's Printer Trouble requester comes up (no printer on the test machine). PASS with a note, under the rule for a missing destination drawer (the user, 2026-12-07). Commodore's run is 20261223-202213-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="dev-misc-adhelp10-update"></a>ADHelp10 · Update
 
 ADHelp10/Install ADHelp, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "gcc:man" in line 491.". The rig cancelled the request for volume "AUTODOCS", volume "INCLUDE", volume "sc" and volume "gcc" in both runs.
