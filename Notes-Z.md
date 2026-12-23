@@ -80,6 +80,10 @@ RELEASE_1.7/Install_Zeus, InstallerLG 6945ed4. Both end alike with nothing insta
 
 ZitaFTPServer/Packages/AmiSSL/AmiSSL/Install-AmiSSL, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Libs/AmigaOS3/amisslmaster.library" in line 389.".
 
+### <a name="comm-tcp-zitaftpserver-pretend"></a>ZitaFTPServer · Pretend
+
+ZitaFTPServer/Packages/AmiSSL/AmiSSL/Install-AmiSSL, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Libs/AmigaOS3/amisslmaster.library" in line 389.".
+
 ### <a name="comm-cnet-zooldizii-average"></a>ZoolDIZII · Average
 
 ZoolDIZ_Distribution/Extras/xpk_User/Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
