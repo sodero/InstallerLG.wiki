@@ -348,6 +348,10 @@ ViNCUpdate/Install/Install_VNC, InstallerLG 94b9733. Both end alike with nothing
 
 ViNCUpdate/Install/Install_VNC, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "..VNC..:LOCALE/catalogs/Français/VNC" in line 85.".
 
+### <a name="util-shell-vincupdate-pretend"></a>ViNCUpdate · Pretend
+
+ViNCUpdate/Install/Install_VNC, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="misc-emu-viaduct_fr-update"></a>Viaduct_FR · Update
 
 Viaduct_FR/Install_Catalog, InstallerLG a4205c5. Both end alike with nothing installed.
