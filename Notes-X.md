@@ -452,6 +452,10 @@ xad/Install, InstallerLG ce697ad. The only differences are icons for a (copyfile
 
 xad/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-arc-xadmaster060-pretend"></a>xadmaster060 · Pretend
+
+xad/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-xeno-xaf-novice"></a>xaf · Novice
 
 XAreaFix/install-XAreaFix, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "XConfig:XAreaFix" in line 3.".
