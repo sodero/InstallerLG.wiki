@@ -548,6 +548,10 @@ xmp-3.9/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Com
 
 xpkBZP2/Install_xpkBZP2, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-pack-xpkdisk37_8c-update"></a>xpkDisk37_8c · Update
+
+Install-XpkDisk, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 130.".
+
 ### <a name="util-pack-xpkl2xz-novice"></a>xpkL2XZ · Novice
 
 xpkL2XZ/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
