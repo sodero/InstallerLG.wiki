@@ -268,6 +268,10 @@ WarpOS/Install, InstallerLG 94b9733. The differences are the ones of the Novice 
 
 WarpOS/Install, InstallerLG ad8c211. The differences are the ones of the Novice cell, the same files the same way, and that cell is PASS by the user's decision (see its note): only in B System:Libs/powerpc.library (153248 bytes ----rwed); only in B System:Libs/Warp3DPPC.library (11380 bytes ----rwed). Set aside from that cell: System:Locale/Help/.info only in A there, a file named .info that the Update base install left on both sides here (the .info rule, the user, 2026-12-14). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-libs-warposemu-pretend"></a>WarpOSEmu · Pretend
+
+WarpOS/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="game-role-warpscumm_0_2_0-update"></a>WarpSCUMM_0_2_0 · Update
 
 WarpSCUMM/Install, InstallerLG ad8c211. Both end alike with nothing installed.
