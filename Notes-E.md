@@ -44,6 +44,10 @@ E2140MP_060102/English, InstallerLG 75ed5d2. Both end alike with nothing install
 
 E2140MP_060102/English, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-patch-e2140mp_060102-pretend"></a>E2140MP_060102 · Pretend
+
+Both time out at the same point: the patch asks for the game's CD, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="game-patch-e2140_english_020401-novice"></a>E2140_English_020401 · Novice
 
 E2140_English_020401/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
