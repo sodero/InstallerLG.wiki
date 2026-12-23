@@ -196,6 +196,10 @@ zpoint-3.15/Install/ZP-Install, InstallerLG b69c34a. The script copies into Work
 
 zpoint-3.15/Install/ZP-Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="misc-emu-zx81utils-update"></a>zx81utils · Update
+
+8081Utils/speccyfont/Install Spectrum.font, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="mus-play-zxssk_tnplug-novice"></a>zxssk_tnplug · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed.
