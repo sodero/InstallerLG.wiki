@@ -8646,6 +8646,10 @@ MiniArcanoid/MiniArcanoid.install, InstallerLG ce697ad. Both end alike with noth
 
 ASokoban3/AS3_SI.install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: (until (and (exists @default-dest) (= (fileonly @default-dest) "ASokoban")) ...) asks with (askfile (default "ASokoban")) for an installed ASokoban3 the rig does not have, and Novice takes that default again and again (Commodore's shows "Working on installation...", InstallerLG its welcome page). Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
 
+### <a name="game-think-as3_si-expert"></a>as3_si · Expert
+
+Both time out in the same loop: the (askfile) for the game asks again after each default answer (34 and 32 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="game-think-as3_si-pretend"></a>as3_si · Pretend
 
 Both time out in the same loop: the file request for the game's program comes back after each Proceed (34 times on each side), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
