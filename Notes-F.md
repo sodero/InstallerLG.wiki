@@ -1636,6 +1636,10 @@ FetchRefs2.1/Install, InstallerLG ce697ad. The only differences are icons for a 
 
 Fiasco_2.11_Patch/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: an endless loop the script makes at NOVICE. It repeats (askdir (default "Work:")) in (while (not destok) ...) until the chosen drawer holds Fiasco, the program the patch is for; at NOVICE (askdir) returns Work: without asking, there is no Work:Fiasco, and the (message) saying so is not shown at NOVICE. Commodore's Installer 43.3 shows "Working on installation..." meanwhile, InstallerLG its welcome window, where Proceed no longer reacts. Both time out there (400 s), and the files on disk are the same in both runs (runs 20261210-193328-pkg-commodore and 20261210-194716-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="biz-dbase-fiasco2_11_pch-pretend"></a>Fiasco2_11_pch · Pretend
+
+Both time out in the same loop: the patch asks for the drawer Fiasco 2.1 is in, finds no program there and asks again (49 and 50 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="biz-dbase-fiasco_main-novice"></a>Fiasco_main · Novice
 
 Fiasco_2.22/Install/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing the program and textfield.gadget, the script's loop choosing the documentation language never ends at NOVICE, as the Documentation drawer is not in this archive and its (message) saying so is not shown at NOVICE; Commodore's still shows its last copy page, InstallerLG's welcome page (30%) stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
