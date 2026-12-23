@@ -1808,6 +1808,10 @@ vbcc_target_ppc-powerup/Install, InstallerLG 94b9733. Both end alike with nothin
 
 vbcc_target_ppc-powerup/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="dev-c-vbcc_target_ppc-powerup-pretend"></a>vbcc_target_ppc-powerup · Pretend
+
+vbcc_target_ppc-powerup/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="dev-c-vbcc_target_ppc-warpos-novice"></a>vbcc_target_ppc-warpos · Novice
 
 vbcc_target_ppc-warpos/Install, InstallerLG de3896e. Both end alike with nothing installed.
