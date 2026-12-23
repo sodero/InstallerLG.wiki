@@ -2244,6 +2244,10 @@ gs2000AGAfix/Install Patch, InstallerLG c7cbab5. Both end alike with nothing ins
 
 gs2000AGAfix/Install Patch, InstallerLG d130bf7. Both end alike with nothing installed.
 
+### <a name="game-patch-gs2000agafix-explorative"></a>gs2000AGAfix · Explorative
+
+Both time out at the same point: the script asks for the game's second disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="game-patch-gs2000agafix-update"></a>gs2000AGAfix · Update
 
 gs2000AGAfix/Install Patch, InstallerLG dfc324e. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
