@@ -944,6 +944,10 @@ VirtualFloppy/install-script, InstallerLG 94b9733. The only differences are icon
 
 VirtualFloppy/install-script, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="disk-misc-virtualfloppy-pretend"></a>VirtualFloppy · Pretend
+
+VirtualFloppy/install-script, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="dev-misc-virtualworlds-explorative"></a>VirtualWorlds · Explorative
 
 VW_UnArchived/InstallVW, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't create directory "VW:c" in line 372.". The rig cancelled the request for a volume and volume "VW" in both runs.
