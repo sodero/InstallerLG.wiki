@@ -738,7 +738,7 @@ hURL/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
 ### <a name="util-cdity-happydt-update"></a>HappyDT · Update
 
-HappyDT/Install/HappyDT Install, InstallerLG 6945ed4. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+HappyDT/Install/HappyDT Install, InstallerLG 6482449. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
 ### <a name="whdload-de-games-harlequin-novice"></a>Harlequin · Novice
 
