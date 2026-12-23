@@ -332,6 +332,10 @@ JFIFdt/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 yahzee/install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="game-think-yahzee-pretend"></a>yahzee · Pretend
+
+yahzee/install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="game-think-yahzee_mos-update"></a>yahzee_mos · Update
 
 yahzee/install, InstallerLG 6945ed4. Both end alike with nothing installed.
