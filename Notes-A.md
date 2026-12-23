@@ -1960,6 +1960,10 @@ Register line 30: the German texts break off in the middle of a string, (set cou
 
 Both stop at the same point and leave the same results (nothing installed): the script asks with (askdisk) for the disk "AlphaSpell", which this row's disks do not include. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG waits in its own requester (Retry, Skip, Abort), which the rig leaves alone, until the rig's timeout.
 
+### <a name="text-misc-aspell-expert"></a>ASpell · Expert
+
+Both time out at the same point: the script asks for the program's disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="text-misc-aspell-pretend"></a>ASpell · Pretend
 
 Both time out at the same point: both ask for the disk labelled AlphaSpell, which the rig doesn't have, and the disks are the same. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
