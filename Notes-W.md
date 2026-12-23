@@ -836,6 +836,10 @@ wavpack_lib/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
 WB-MakeInfo/Install, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="text-misc-wb-makeinfo-pretend"></a>wb-makeinfo · Pretend
+
+WB-MakeInfo/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="wb31-install-novice"></a>wb31-install · Novice
 
 Both stop at the same point and leave the same disk, PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). On InstallerLG 3705439 both wait at the language step's disk request (line 4559) for the Locale floppy, which the rig has not got, and neither has changed anything. InstallerLG now wants a real disk there and no longer takes the LOCALE: assign for it, as Commodore's 44.10 (the user, 2026-12-15).
