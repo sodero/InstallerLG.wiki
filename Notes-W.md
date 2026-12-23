@@ -1160,6 +1160,10 @@ WildStreets/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 WildStreets/Install, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-patch-wildstreetswhd-pretend"></a>wildstreetswhd · Pretend
+
+WildStreets/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-misc-winarng068b-novice"></a>winarng068b · Novice
 
 winarrange0.68beta/Install_English, InstallerLG de3896e. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "WinArrange_E.dvi" in line 140.".
