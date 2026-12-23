@@ -1092,6 +1092,10 @@ WebView/WebView21i_Install, InstallerLG ce697ad. The only differences are icons 
 
 WebView/WebView21i_Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="comm-www-webview21ibeta-pretend"></a>webview21ibeta · Pretend
+
+WebView/WebView21i_Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-www-webworld-novice"></a>webworld · Novice
 
 Webworld/Install, InstallerLG 7c4dce4. Both end alike with nothing installed.
