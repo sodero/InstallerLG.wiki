@@ -824,6 +824,10 @@ BetaScan3_PL/BetaScan_v3_AmigaPL, InstallerLG 1cb8f13. Both end alike with nothi
 
 BetaScan3_PL/BetaScan_v3_AmigaPL, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-blank-beyondthedark-update"></a>BeyondTheDark · Update
+
+Commodore's Installer stops on a black 320x256 screen of the package's own blanker, so the rig sees no page to answer and it times out. InstallerLG installs the package to Work: and ends on its closing page in 20 s, as at the other levels. PASS under the rule for a Commodore hang where InstallerLG's result is plausible (the user, 2026-12-10).
+
 ### <a name="util-blank-beyondthedark-pretend"></a>BeyondTheDark · Pretend
 
 BeyondTheDark/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
