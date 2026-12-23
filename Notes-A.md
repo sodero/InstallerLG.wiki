@@ -6232,6 +6232,10 @@ AmiTALK/Install, InstallerLG ce697ad. Both end alike with nothing installed. Com
 
 AmiTCP-2.2/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-tcp-amitcp-bin-22-explorative"></a>AmiTCP-bin-22 · Explorative
+
+Both time out in the same loop: the (askstring) for the computer's host name, the Explorative answer rejected and the question again (33 and 39 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-215212-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-tcp-amitcp-bin-22-update"></a>AmiTCP-bin-22 · Update
 
 AmiTCP-2.2/Install_AmiTCP, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
