@@ -8,6 +8,10 @@ Install_W-INFO_e, InstallerLG 94b9733. The script copies into Work:Explore New, 
 
 Install_W-INFO_e, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="misc-misc-w-info1-pretend"></a>W-Info1 · Pretend
+
+Install_W-INFO_e, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-wb-wb2000_19-update"></a>WB2000_19 · Update
 
 Workbench2000/Workbench2000.install, InstallerLG ad8c211. Both end alike with nothing installed.
