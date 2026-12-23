@@ -1648,6 +1648,10 @@ Fiasco_2.22/Install/Install, InstallerLG d20775f. Both Installers stop at the sa
 
 Fiasco_2.22/Install/Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "classes:gadgets" in line 579.". The rig cancelled the request for volume "classes" in both runs.
 
+### <a name="biz-dbase-fiasco_main-pretend"></a>Fiasco_main · Pretend
+
+Both time out in the same loop: the script asks for the documentation's language, finds it missing from the distribution drawer, says so and asks again (36 and 40 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="util-conv-fileconv-update"></a>FileConv · Update
 
 FileConv/Install, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "FileConv" in line 44.".
