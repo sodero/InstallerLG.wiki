@@ -2008,6 +2008,10 @@ Install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script 
 
 Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="gfx-misc-vlabtv016-pretend"></a>vlabtv016 · Pretend
+
+VLabTV/Install_VLabTV, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="misc-edu-vokabeltr2-3b-update"></a>vokabeltr2.3b · Update
 
 Install-Vokabeltrainer, InstallerLG ad8c211. Both end alike with nothing installed.
