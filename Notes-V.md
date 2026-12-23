@@ -1232,6 +1232,10 @@ Install VirusWorkshop, InstallerLG 6945ed4. Both end alike with nothing installe
 
 VirusZ/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="util-virus-virusz-pretend"></a>VirusZ · Pretend
+
+VirusZ/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-virus-virus_checkerp-novice"></a>Virus_CheckerP · Novice
 
 virus_checkeriipl/Install, InstallerLG b1d5aa3. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "VCPrefs.catalog" in line 19.", installing nothing there; InstallerLG creates the drawer and installs (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/VCPrefs.catalog (3828 bytes ----rwed); only in B System:Locale/Catalogs/Polski/Virus_CheckerII.catalog (10708 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
