@@ -268,6 +268,10 @@ Warp3D/Install_Warp3D, InstallerLG 6945ed4. Both end alike with nothing installe
 
 Warp3D/Install_Warp3D, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="driver-video-warp3d-4-2a-pretend"></a>Warp3D-4.2a · Pretend
+
+Warp3D/Install_Warp3D, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-dtype-warpdtprefs-update"></a>WarpDTPrefs · Update
 
 WarpDTPrefs/Install_WarpDTPrefs, InstallerLG ad8c211. Both end alike with nothing installed.
