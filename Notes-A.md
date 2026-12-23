@@ -2554,6 +2554,10 @@ AmiCanScan/Install-AmiCanScan, InstallerLG 320b3f2. Both end alike with nothing 
 
 AmiCloud/Install-AmiCloud, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: near its end the script runs SYS:Prefs/AmiCloudPrefs, the settings program it has installed, which opens its window and waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="comm-net-amicloud-expert"></a>AmiCloud · Expert
+
+Both time out at the same point: the program's own settings window, which the script opens, stays up, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-041343-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-net-amicloud-explorative"></a>AmiCloud · Explorative
 
 AmiCloud/Install-AmiCloud, InstallerLG ddd9643. Both end alike with nothing installed.
