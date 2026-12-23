@@ -836,6 +836,10 @@ WormWars/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 WormWars/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="game-actio-wormwarsmos-pretend"></a>WormWarsMOS · Pretend
+
+WormWars/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="game-actio-wormwars-update"></a>WormWars · Update
 
 WormWars/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
