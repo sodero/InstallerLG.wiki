@@ -312,6 +312,10 @@ Yatzy2000/Install, InstallerLG ce697ad. Both end alike with nothing installed. C
 
 Yatzy2000/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Yatzy2000" in line 20.".
 
+### <a name="game-misc-yatzy2000-pretend"></a>Yatzy2000 · Pretend
+
+Yatzy2000/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 34.".
+
 ### <a name="util-dtype-yajfifdt-update"></a>yaJFIFdt · Update
 
 JFIFdt/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
