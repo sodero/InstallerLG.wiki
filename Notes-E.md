@@ -64,6 +64,10 @@ EAGUI/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Both time out at the same point: the script starts EClock Prefs, whose window waits for input. The only differences are System:C/.info and System:Locale/Help/.info, which Commodore's Installer 44.10 writes for (copyfiles) destinations, under the rule that a .info is never a valid icon (the user, 2026-12-14). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="util-time-eclock1-0-pretend"></a>EClock1.0 · Pretend
+
+EClock/Install EClock, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="gfx-edit-edpatchdeu-novice"></a>EDPatchDeu · Novice
 
 EDPatchDiskDeu/Install_ElasticDreams, InstallerLG de3896e. Both end alike with nothing installed.
