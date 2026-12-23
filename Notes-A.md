@@ -2814,6 +2814,10 @@ Both time out at the same point: the (askoptions) for network devices has nothin
 
 AmiNetXDuo/Install-AmiNetXDuo, InstallerLG 45635d4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-net-aminetxduo-1-0-0-rc7-average"></a>AmiNetXDuo-1.0.0-rc7 · Average
+
+Both time out in the same loop: the (askoptions) of network devices answered with none, the script's message that one must be chosen, and the question again (about 50 to 80 answers each), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="comm-net-aminetxduo-1-0-0-rc7-expert"></a>AmiNetXDuo-1.0.0-rc7 · Expert
 
 Both time out in the same loop: the network device choice has none ticked, the script says to select one and asks again; neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-044919-pkg-commodore, from an earlier round with the same package, settings and rig.
