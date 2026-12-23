@@ -6432,6 +6432,10 @@ Amicygnix_FR/Install_dans_Amicygnix, InstallerLG ce697ad. Both end alike with no
 
 Amicygnix_FR/Install_dans_Amicygnix, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="biz-dbase-amigabase26-explorative"></a>AmigaBase26 · Explorative
+
+Both time out at the request for the program's disk, after copying the files to RAM:, with nothing else written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-215028-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="biz-dbase-amigabase26-update"></a>AmigaBase26 · Update
 
 AmigaBase/Install-AB/Install-AB, InstallerLG ce697ad. Both end alike with nothing installed.
