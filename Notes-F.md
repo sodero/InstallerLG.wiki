@@ -2216,6 +2216,10 @@ Fitz/Install Fitz, InstallerLG dfc324e. Both end alike with nothing installed.
 
 Fix.backdrop/Install_en, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="util-wb-fixram-update"></a>FixRAM · Update
+
+fixram/Install, InstallerLG 6945ed4. Both end alike and leave the same results. The rig cancelled the request for a volume in both runs.
+
 ### <a name="util-wb-fixram-pretend"></a>FixRAM · Pretend
 
 fixram/Install, InstallerLG dfc324e. Both end alike with nothing installed.
