@@ -504,6 +504,10 @@ Barkanoid II Demo/Install, InstallerLG 3705439. Both end alike with nothing inst
 
 Barkanoid II Demo/Install, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="game-demo-barkanoid2demo-explorative"></a>Barkanoid2Demo · Explorative
+
+Barkanoid II Demo/Install, InstallerLG 3c5f91b. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-demo-barkanoid2demo-pretend"></a>Barkanoid2Demo · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
