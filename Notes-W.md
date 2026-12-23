@@ -708,6 +708,10 @@ WookieChat2.11_OS4_Installer/Install, InstallerLG ce697ad. The only differences 
 
 WookieChat2.11_OS4_Installer/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="comm-irc-wookiechat2-11_os4-pretend"></a>WookieChat2.11_OS4 · Pretend
+
+WookieChat2.11_OS4_Installer/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="text-misc-wordconverter-update"></a>WordConverter · Update
 
 WordConverter/Install WordConverter, InstallerLG a5d8f6b. Both end alike with nothing installed.
