@@ -640,6 +640,10 @@ xfile/Install-XFile, InstallerLG 83efb91. The only differences are icons for a (
 
 xfile/Install-XFile, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "XFile" in line 78.". The rig cancelled the request for volume "Xenolink" in both runs.
 
+### <a name="comm-xeno-xfile-pretend"></a>xfile · Pretend
+
+xfile/Install-XFile, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="driver-net-xircomce2-update"></a>xircomce2 · Update
 
 xircomce2/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
