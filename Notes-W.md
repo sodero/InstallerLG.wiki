@@ -1011,3 +1011,7 @@ wu-ftpd/Install_FTPD, InstallerLG ce697ad. Both end alike with nothing installed
 ### <a name="comm-tcp-wu-ftpd-37-21-explorative"></a>wu-ftpd-37.21 · Explorative
 
 wu-ftpd/Install_FTPD, InstallerLG 94b9733. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
+### <a name="comm-tcp-wu-ftpd-37-21-update"></a>wu-ftpd-37.21 · Update
+
+wu-ftpd/Install_FTPD, InstallerLG a5d8f6b. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
