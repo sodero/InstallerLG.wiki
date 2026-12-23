@@ -196,6 +196,10 @@ ZAPP_Install/ZappInstall, InstallerLG b69c34a. The differences are the ones of t
 
 ZAPP_Install/ZappInstall, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-libs-zbar-update"></a>zbar · Update
+
+ZBar/Install-OS4, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="dev-lib-zlib125-novice"></a>zlib125 · Novice
 
 zlib125/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.".
