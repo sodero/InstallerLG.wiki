@@ -6682,6 +6682,10 @@ AmyBoard-3.3.pl0/Install, InstallerLG d20775f. Both Installers stop at the same 
 
 AmyBoard-3.3.pl0/Install, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmyBoard" in line 139.".
 
+### <a name="game-board-amyboardbin-pretend"></a>AmyBoardBin · Pretend
+
+Both time out at the same point: the script's yes/no question about the binary chosen, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="game-board-amyboarddiffs-update"></a>AmyBoardDiffs · Update
 
 AmyBoard-3.3.pl0/Amiga/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "AmyBoard" in line 797.".
