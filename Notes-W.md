@@ -376,6 +376,10 @@ install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's
 
 WeatherExperience/Install WeatherExperience, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="comm-tcp-weatherex15-pretend"></a>WeatherEx15 · Pretend
+
+WeatherExperience/Install WeatherExperience, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-rexx-webchat-novice"></a>WebChat · Novice
 
 webchat/GBInstall, InstallerLG 65fa058. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:S/user-startup (content 896 -> 946 bytes); only in A Work:.info (2811 bytes ----rwed); only in B Work:Mysitebackupdir (dir ----rwed); only in B Work:Mysitebackupdir/chat.html (0 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't copy file "chat.html" in line 94.". Cause: line 36 asks for chat.html's drawer, default 'Work:Mysitebackupdir/', which the rig does not have, and line 94 copies chat.html into it. Commodore's Installer 44.10 does not create the drawer for a single file and stops there; InstallerLG creates it and goes on. The changed S:user-startup is line 98's (startup), after that stop. Work:.info only in A is line 72's (dest "Work:") (infos): a .info is never a valid icon (the user's decision, 2026-12-14). Counted as PASS: InstallerLG creates a drawer that Commodore's Installer won't (the user's decision of 2026-12-07; set by the user 2026-12-14).
