@@ -172,6 +172,10 @@ XMouseD-1.0/Install, InstallerLG ce697ad. The only differences are icons for a (
 
 XMouseD-1.0/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="driver-input-xmoused-pretend"></a>XMouseD · Pretend
+
+XMouseD-1.0/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-moni-xopa1_95-novice"></a>XOpa1_95 · Novice
 
 xopa/XOpa-Installation, InstallerLG 0092bb1. Commodore's Installer ran the script with line 14: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
