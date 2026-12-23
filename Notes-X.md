@@ -524,6 +524,10 @@ xad_xz/Install, InstallerLG e25a985. Both end alike with nothing installed. The 
 
 xad_xz/Install, InstallerLG 6945ed4. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-arc-xad_xz-pretend"></a>xad_xz · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-arc-xadmaster000-average"></a>xadmaster000 · Average
 
 xad/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
