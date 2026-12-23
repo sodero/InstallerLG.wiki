@@ -596,6 +596,10 @@ Both stop at the same point and leave the same disk, PASS under the rule for bot
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WBMP.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
 
+### <a name="util-dtype-wbmp_dt-update"></a>wbmp_dt · Update
+
+wbmp_dt/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="comm-www-webplugsi-novice"></a>webPlugSi · Novice
 
 webPlug_1.45/install/Install_webPlug.si, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
