@@ -368,6 +368,10 @@ install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 install, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "WaveMaker2_disk1:lx" in line 58.".
 
+### <a name="wavemaker-v2-0-pretend"></a>WaveMaker v2.0 · Pretend
+
+install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "WaveMaker2_disk1:lx" in line 58.".
+
 ### <a name="comm-tcp-weatherex15-update"></a>WeatherEx15 · Update
 
 WeatherExperience/Install WeatherExperience, InstallerLG ad8c211. Both end alike with nothing installed.
