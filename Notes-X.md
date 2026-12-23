@@ -600,6 +600,10 @@ xfd_lzma/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 xfd_User/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-pack-xfdmaster-pretend"></a>xfdmaster · Pretend
+
+xfd_User/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-libs-xfdmaster_os4-update"></a>xfdmaster_os4 · Update
 
 xfdmaster/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
