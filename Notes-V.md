@@ -2016,6 +2016,10 @@ VLabTV/Install_VLabTV, InstallerLG 6945ed4. Both end alike with nothing installe
 
 Install-Vokabeltrainer, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="misc-edu-vokabeltr2-3b-pretend"></a>vokabeltr2.3b · Pretend
+
+Install-Vokabeltrainer, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="misc-edu-vokabi2-update"></a>vokabi2 · Update
 
 Vokabi2_Install/Installation/Install_Vokabi2, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
