@@ -1072,6 +1072,10 @@ Install-Driver, InstallerLG 4655a72. Both end alike with nothing installed. Comm
 
 Install-Driver, InstallerLG 4655a72. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "CanonDisk_Install:bin/check" in line 1124.". The rig cancelled the request for volume "CanonDisk_Install" in both runs.
 
+### <a name="driver-print-canondisk398d-expert"></a>CanonDisk398d · Expert
+
+Both time out at the same point: the Printer preferences program, which the script opens, stays up, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-073428-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="driver-print-canondisk398d-explorative"></a>CanonDisk398d · Explorative
 
 CanonDisk_V3.98d/Install-Driver, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
