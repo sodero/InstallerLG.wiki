@@ -588,6 +588,10 @@ WindowToFront/Install, InstallerLG 94b9733. Both end alike with nothing installe
 
 WindowToFront/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="util-cdity-wintofront19-pretend"></a>WinToFront19 · Pretend
+
+WindowToFront/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-cdity-winzoom-update"></a>WinZoom · Update
 
 WinZoom/WinZoomInstall, InstallerLG ad8c211. Both end alike with nothing installed.
