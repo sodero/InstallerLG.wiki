@@ -1328,6 +1328,10 @@ VisualPrefs/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 VisualPrefs_HU/VisualPrefs Magyar, InstallerLG 033fa42. Both end alike with nothing installed.
 
+### <a name="util-wb-visualprefs_hu-pretend"></a>VisualPrefs_HU · Pretend
+
+VisualPrefs_HU/VisualPrefs Magyar, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-misc-vitalconnect-update"></a>VitalConnect · Update
 
 InstallVC, InstallerLG 033fa42. Both end alike with nothing installed.
