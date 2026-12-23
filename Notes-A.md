@@ -6444,6 +6444,10 @@ AmigaTNC/Install_HD, InstallerLG ce697ad. Both end alike with nothing installed.
 
 AmigaTalk.install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing, the script runs the AmigaTalk configurator, which opens its window and waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="dev-lang-amigatalk-expert"></a>AmigaTalk · Expert
+
+Both time out at the same point: the program's configuration window, which the script starts, stays up. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="dev-lang-amigatalk-pretend"></a>AmigaTalk · Pretend
 
 AmigaTalk.install, InstallerLG ce697ad. Both end alike with nothing installed.
