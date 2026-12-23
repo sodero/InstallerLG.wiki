@@ -1924,6 +1924,10 @@ VS/InstallVS, InstallerLG 94b9733. Both finish (rc 0) but leave different result
 
 Both finish (rc 0) but leave different results: only in B System:Libs/removelink.library (10284 bytes). Cause: the script's (copylib) of libs/removelink.library, which has no "$VER:" (its date, 93.09.10, is only in an ID string); Commodore's Installer 44.10 skips it without a log line or a question, in its base install and again here, though none is installed; InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
+### <a name="util-virus-vscan31-pretend"></a>vscan31 · Pretend
+
+VS/InstallVS, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-dtype-vtx_dt-novice"></a>vtx_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/CPT-ASCII.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/CPT.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/Teletext.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Devs/DataTypes/Videotex.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
