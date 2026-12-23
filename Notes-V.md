@@ -1104,6 +1104,10 @@ VS/InstallVS, InstallerLG 94b9733. Both finish (rc 0) but leave different result
 
 Both finish (rc 0) but leave different results: only in B System:Libs/removelink.library (10284 bytes). Cause: the script's (copylib) of libs/removelink.library, which has no "$VER:" (its date, 93.09.10, is only in an ID string); Commodore's Installer 44.10 skips it without a log line or a question, in its base install and again here, though none is installed; InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
+### <a name="virusscanner-v2-1-pretend"></a>VirusScanner v2.1 · Pretend
+
+VS/InstallVS, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="virusscanner-v2-4-average"></a>VirusScanner v2.4 · Average
 
 VS/InstallVS, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
