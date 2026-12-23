@@ -2588,6 +2588,10 @@ Both time out at the same point: the patch asks for the CrossMAC: volume it upda
 
 Patcher, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the update script asks with (askdisk) for the CrossMAC: product disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. Before that, Commodore's (getversion) of a file on CrossMAC: brings up the system's request to insert that volume (cancelled by the driver); InstallerLG's does not. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="misc-emu-crossmac104-pretend"></a>CrossMAC104 · Pretend
+
+Both time out at the same point: the patch asks for the CrossMAC: volume it updates, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="misc-emu-crossmac105-novice"></a>CrossMAC105 · Novice
 
 Patcher, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the update script asks with (askdisk) for the CrossMAC: product disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. Before that, Commodore's (getversion) of a file on CrossMAC: brings up the system's request to insert that volume (cancelled by the driver); InstallerLG's does not. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
