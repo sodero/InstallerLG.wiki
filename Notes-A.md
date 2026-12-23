@@ -7394,6 +7394,10 @@ install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 AsteroidsTR_Install/AsteroidsTR.Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the Setups/Audioconverter program the script runs to convert its music fails with a Software Failure (error #8000000B) under both, and the system's requester waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="game-shoot-asteroidstr-expert"></a>AsteroidsTR · Expert
+
+Both time out at the same point: the audio converter the script runs crashes (Software Failure) on both, with the same disk state. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="game-shoot-asteroidstr-pretend"></a>AsteroidsTR · Pretend
 
 AsteroidsTR_Install/AsteroidsTR.Install, InstallerLG ce697ad. Both end alike with nothing installed.
