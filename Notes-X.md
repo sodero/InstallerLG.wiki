@@ -296,6 +296,10 @@ XTrash/Install_XTrash, InstallerLG 94b9733. Both end alike with nothing installe
 
 XTrash/Install_XTrash, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:English/XTrash" in line 73.".
 
+### <a name="ftp-funet-fi-pub-amiga-fish-801-900-ff807-xtrash-pretend"></a>XTrash-ff807 · Pretend
+
+XTrash/Install_XTrash, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:English/XTrash" in line 73.".
+
 ### <a name="xenolink-z4-v1-90-novice"></a>XenoLink z4 v1.90 · Novice
 
 Xenolink_190_Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating the program's drawers and copying its first files, the script loops until a user name of the right length is entered; at Novice level neither Installer shows that question, the answer stays empty and the loop never ends, so both keep their last copy page on screen. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
