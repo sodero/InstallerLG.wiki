@@ -1939,3 +1939,7 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 ### <a name="util-dtype-vtx_dt-update"></a>vtx_dt · Update
 
 vtx_dt/Install, InstallerLG ad8c211. Both end alike with nothing installed.
+
+### <a name="util-dtype-vtx_dt-pretend"></a>vtx_dt · Pretend
+
+vtx_dt/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
