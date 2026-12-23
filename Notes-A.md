@@ -8122,6 +8122,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="misc-misc-amimus21-update"></a>amimus21 · Update
+
+Both time out in the same loop: the first page comes back after each Proceed on both sides (18 rounds), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="util-misc-amindex-novice"></a>amindex · Novice
 
 AmIndex/Install, InstallerLG 7c4dce4. The script copies into System:Locale/Catalogs/ÃeÓtina, a drawer the rig does not have. Commodore's Installer 43.3 does not create it and stops with "COPYFILES: Couldn't copy file "AmIndex.catalog" in line 75.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/medplayer.library (19928 bytes ----rwed); only in B System:Locale/Catalogs/ÃeÓtina (dir ----rwed); only in B System:Locale/Catalogs/ÃeÓtina/AmIndex.catalog (1342 bytes ----rwed); only in B Work:AmIndex/AmIndex_cz.guide (8683 bytes ----rwed); only in B Work:AmIndex/AmIndex_cz.guide.info (1576 bytes ----rwed); only in B Work:AmIndex/AmIndex_e2.guide (8683 bytes ----rwed); only in B Work:AmIndex/AmIndex_e2.guide.info (1576 bytes ----rwed); only in B Work:AmIndex/AmIndex_eng.guide (7814 bytes ----rwed); only in B Work:AmIndex/AmIndex_eng.guide.info (1576 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
