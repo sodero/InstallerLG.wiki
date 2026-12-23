@@ -864,6 +864,10 @@ Wzonka-Lad/Release/Wzonka-Lad Install, InstallerLG 6945ed4. Both end alike with 
 
 Wzonka-Lad/Release/Wzonka-Lad Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="wzonka-lad-os3-1-11-00-pretend"></a>Wzonka-Lad.OS3.1.11.00 · Pretend
+
+Wzonka-Lad/Release/Wzonka-Lad Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-warwall1_2-novice"></a>warwall1_2 · Novice
 
 Install.script, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "warwall" in line 45.".
