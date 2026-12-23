@@ -112,6 +112,10 @@ VMM/InstallVMM/Install, InstallerLG 94b9733. The script copies into Work:Explore
 
 VMM/InstallVMM/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-misc-vmm_v3_3a-pretend"></a>VMM_V3_3a · Pretend
+
+VMM/InstallVMM/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="util-misc-vs122-novice"></a>VS122 · Novice
 
 Install, InstallerLG 65fa058. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "VoiceShell.guide" in line 70.".
