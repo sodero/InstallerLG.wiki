@@ -2684,7 +2684,7 @@ AmiMAIL Free/Install-AmiMAIL, InstallerLG 6945ed4. Both end alike with nothing i
 
 ### <a name="comm-mail-amimail-pretend"></a>AmiMAIL · Pretend
 
-AmiMAIL Free/Install-AmiMAIL, InstallerLG 320b3f2. Both end alike with nothing installed.
+AmiMAIL Free/Install-AmiMAIL, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 ### <a name="amimail-os3-2-3-1-update"></a>AmiMAIL.OS3.2.3.1 · Update
 
