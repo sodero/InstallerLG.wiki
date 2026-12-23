@@ -28,6 +28,10 @@ ZJTools/Install, InstallerLG 83efb91. Both end alike with nothing installed.
 
 ZJTools/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="text-show-zmorev0-20-update"></a>ZMoreV0.20 · Update
+
+ZMoreV0.20/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-rexx-zedrexx-explorative"></a>ZedREXX · Explorative
 
 ZedREXX/Install, InstallerLG 83efb91. Both end alike and leave the same results. The rig cancelled the request for volume "ZEDREXX" in both runs.
