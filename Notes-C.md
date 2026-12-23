@@ -264,6 +264,10 @@ cdcat3.0pl/Instalacja, InstallerLG 1cb8f13. The script copies into System:Locale
 
 cdcat3.0pl/Instalacja, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-cdcat30-expert"></a>CDCat30 · Expert
+
+Both time out at the same point: the question where the button configuration file goes stays up on both (the rig has no button for its answers). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="disk-cdrom-cdcat30-pretend"></a>CDCat30 · Pretend
 
 CDCat30/Install/Installer_script, InstallerLG 4655a72. Both end alike with nothing installed.
