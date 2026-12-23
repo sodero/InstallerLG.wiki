@@ -128,6 +128,10 @@ WBRAIN/InstallMe!, InstallerLG 94b9733. The only differences are icons for a (co
 
 WBRAIN/InstallMe!, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 116.".
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff916-wbrain-pretend"></a>WBrain-ff916 · Pretend
+
+WBRAIN/InstallMe!, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "Interpreter: Executing non-function in line 116.".
+
 ### <a name="misc-emu-whdlopener-syntax"></a>WHDLOpener · Syntax
 
 Install line 767: the (copyfiles) on line 677 is never closed; the parser of the Commodore Installer 43.3 stops at the end of the file too ("Unexpected end of file"). Neither installer can run the script; counted as PASS, since InstallerLG agrees (the user's decision, 2026-12-12).
