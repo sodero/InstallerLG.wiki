@@ -1740,6 +1740,10 @@ BodyBlowsAGAFix/Patch_InstalledGame, InstallerLG 1cb8f13. Both end alike with no
 
 BostonBombClubHD/Install-Boston, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the Boston Bomb Club game disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="game-patch-bbclubhd-pretend"></a>bbclubhd · Pretend
+
+Both time out at the same point: the script asks for the game's disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="driver-net-bcm5780_eth-novice"></a>bcm5780_eth · Novice
 
 bcm5780_eth/Install, InstallerLG de3896e. Both end alike and leave the same results.
