@@ -176,6 +176,10 @@ WHDLoad/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 WWBBS/Install, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Libs/wwbbs.library" in line 46.".
 
+### <a name="comm-bbs-wwbbs31_source-pretend"></a>WWBBS31_Source · Pretend
+
+WWBBS/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Libs/wwbbs.library" in line 46.".
+
 ### <a name="comm-www-wwwworkbenchaw-novice"></a>WWWworkbenchAW · Novice
 
 WWWworkbenchAW_2.1/Install-WWWWorkbench, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
