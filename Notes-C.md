@@ -1616,6 +1616,10 @@ CmpDirs/Install_CmpDirs, InstallerLG 91b22c0. Both end alike with nothing instal
 
 InstallCNet, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Disk 1 of CNet Amiga.", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-061057-pkg-commodore and 20261210-061259-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="comm-cnet-cnet305c_d1-explorative"></a>Cnet305c_D1 · Explorative
+
+Both time out at the same point: the script asks for the package's first disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="comm-tcp-cobbweb1-novice"></a>CobbWeb1 · Novice
 
 CobbWeb_Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CobbWeb:CobbWeb" in line 744.".
