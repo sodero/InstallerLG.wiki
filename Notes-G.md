@@ -1592,6 +1592,10 @@ Greed/Install Greed, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 Grunch/Grunch.install, InstallerLG d20775f. Commodore's Installer fails with a Software Failure (error #80000005 in System:C/Installer) while showing the script's (askchoice) of installation mode, so its run never ends. InstallerLG shows the same page, takes Install and the script's default drawer System: (the script sets the expert user level itself), and installs System:Grunch: the 68k binary as Grunch with its icon and a Grunch_WBStartup icon, the catalogs, database, help, examples and prefs, leaving out the installer files and the Bin drawer as the script asks, then shows its closing message. PASS under the rule for a Commodore hang where InstallerLG's result is plausible (the user, 2026-12-10).
 
+### <a name="util-misc-grunch-explorative"></a>Grunch · Explorative
+
+As at Novice: Commodore's Installer 44.10 fails with a Software Failure (error #80000005 in System:C/Installer) on the script's (askchoice) of installation mode, so its run never ends. InstallerLG takes the same page's default, installs System:Grunch (the script sets the user level itself) and ends (rc 0). PASS under the rule for a Commodore hang where InstallerLG's result is plausible (the user, 2026-12-10).
+
 ### <a name="util-misc-grunch-pretend"></a>Grunch · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
