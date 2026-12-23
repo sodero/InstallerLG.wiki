@@ -408,6 +408,10 @@ xSysInfo-0.12.0/Install, InstallerLG 6945ed4. Both end alike with nothing instal
 
 xad_7z/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-arc-xad_7z-pretend"></a>xad_7z · Pretend
+
+xad_7z/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="dev-src-xad_packdir-update"></a>xad_PackDir · Update
 
 Install, InstallerLG 6945ed4. Both end alike with nothing installed.
