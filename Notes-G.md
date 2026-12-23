@@ -620,6 +620,10 @@ Gallery/Install, InstallerLG dfc324e. The script copies into Work:Gallery/gfx, a
 
 Gallery/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
+### <a name="util-boot-gameselect-pretend"></a>GameSelect · Pretend
+
+Both time out in the same loop: the (askdir) for the destination gets an empty default, the script asks again (33 and 32 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="gamesmith-novice"></a>GameSmith · Novice
 
 GDS_Install2.0+, InstallerLG 7373e1d. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "GDS_System:lha" in line 20.".
