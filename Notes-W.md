@@ -1416,6 +1416,10 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="mus-play-wsr_tnplug-pretend"></a>wsr_tnplug · Pretend
+
+Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-wu-ftpd-37-21-novice"></a>wu-ftpd-37.21 · Novice
 
 wu-ftpd/Install_FTPD, InstallerLG 7c4dce4. Both end alike with nothing installed.
