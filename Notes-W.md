@@ -612,6 +612,10 @@ Install.script, InstallerLG ce697ad. Both end alike with nothing installed. Comm
 
 Install.script, InstallerLG e25a985. Both end alike and leave the same results. The rig cancelled the request for volume "prometheus" in both runs.
 
+### <a name="comm-bbs-warwall1_2-update"></a>warwall1_2 · Update
+
+Install.script, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "warwall" in line 45.". The rig cancelled the request for volume "prometheus" in both runs.
+
 ### <a name="text-misc-wb-makeinfo-update"></a>wb-makeinfo · Update
 
 WB-MakeInfo/Install, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
