@@ -1312,6 +1312,10 @@ VisualPrefs/Install, InstallerLG 94b9733. The only differences are icons for a (
 
 VisualPrefs/Install, InstallerLG 033fa42. Both end alike with nothing installed.
 
+### <a name="util-wb-visualprefs-pretend"></a>VisualPrefs · Pretend
+
+VisualPrefs/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-wb-visualprefs_hu-update"></a>VisualPrefs_HU · Update
 
 VisualPrefs_HU/VisualPrefs Magyar, InstallerLG 033fa42. Both end alike with nothing installed.
