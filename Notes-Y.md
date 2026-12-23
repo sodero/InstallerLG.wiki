@@ -164,6 +164,10 @@ YAM 2.9p1/Install/Install-YAM, InstallerLG e25a985. The only differences are ico
 
 YAM 2.9p1/Install/Install-YAM, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="comm-yam-yam29p1-morphos-pretend"></a>YAM29p1-MorphOS · Pretend
+
+YAM 2.9p1/Install/Install-YAM, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-misc-yamsync-novice"></a>YAMSync · Novice
 
 YAMSync Install/Installation/Installconduit.script, InstallerLG 3705439. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "yamsync.conduit" in line 170.".
