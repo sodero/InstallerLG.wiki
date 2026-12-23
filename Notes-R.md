@@ -150,6 +150,10 @@ HardDisk_Install, InstallerLG 4f89436. The only differences are drawer icons Ins
 
 RExpand/Install_RExpand, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A Work:.info (2811 bytes ----rwed); changed Work:Explore Dir/RExpand.info (content 1217 -> 1246 bytes); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/defs.h (2866 bytes ----rwed); only in B Work:Explore New/Sub/DMakeFile (359 bytes ----rwed); only in B Work:Explore New/Sub/main.c (7354 bytes ----rwed); only in B Work:Explore New/Sub/req.c (7729 bytes ----rwed); only in B Work:Explore New/Sub/rexx.c (10395 bytes ----rwed). Commodore's log ends with "COPYFILES: Couldn't create directory "Work:Explore New/Sub" in line 166.". Cause: the Explorative seed answered "Work:Explore New/Sub" for the source drawer, below a drawer that does not exist; Commodore's Installer 44.10 cannot make it and stops at line 166, before line 177 sets the DATADIR tool type in RExpand.info (so its icon stays as copied); InstallerLG makes both drawers and goes on. Counted as PASS: InstallerLG does the right thing here (the user's rule of 2026-12-07 for a missing destination drawer); Work:.info: counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="text-misc-rexpand-update"></a>RExpand · Update
+
+RExpand/Install_RExpand, InstallerLG 19541c6. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): changed System:WBStartup/RExpand.info (content 1217 -> 1248 bytes). Commodore's log ends with "COPYFILES: Couldn't copy file "RExpand.guide" in line 113.". The rig cancelled the request for a volume in both runs.
+
 ### <a name="comm-fido-rfs275-novice"></a>RFS275 · Novice
 
 Install-RFH, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Can't open file "MAIL:rexx/RFH.REXX" in line 43.".
