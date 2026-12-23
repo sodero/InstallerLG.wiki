@@ -856,6 +856,10 @@ WmfDT/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commo
 
 WmfDT/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dtype-wmfdt-update"></a>wmfdt · Update
+
+WmfDT/Install, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-cnet-wof_cnet_641-novice"></a>wof_cnet_641 · Novice
 
 wof/WOF_Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:WOFTemp" in line 455.".
