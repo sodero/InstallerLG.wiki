@@ -872,6 +872,10 @@ ViperDaemon-Install/Install, InstallerLG 94b9733. Both end alike with nothing in
 
 ViperDaemon-Install/Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-viperdaemon-pretend"></a>ViperDaemon · Pretend
+
+ViperDaemon-Install/Install, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="comm-misc-vipertools-update"></a>ViperTools · Update
 
 ViperTools-Install/Install-ViperTools, InstallerLG a4205c5. Both end alike with nothing installed.
