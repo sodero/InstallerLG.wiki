@@ -2850,6 +2850,10 @@ AmiNotis/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 AmiOwnCloud/Install-AmiOwnCloud, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: near its end the script runs SYS:Prefs/AmiOwnCloudPrefs, the settings program it has installed, which opens its window and waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="comm-net-amiowncloud-average"></a>AmiOwnCloud · Average
+
+Both time out in the program's own settings window, which the script opens for the user to fill in. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="comm-net-amiowncloud-expert"></a>AmiOwnCloud · Expert
 
 Both time out at the same point: the program's own settings window, which the script opens, stays up, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-045623-pkg-commodore+, from an earlier round with the same package, settings and rig.
