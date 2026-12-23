@@ -6352,6 +6352,10 @@ AmiTradeCenter/Install, InstallerLG d20775f (uae_test_rig runs 20261219-014618 a
 
 Both time out at the same point: the program's AmigaGuide document, which the script opens, stays up. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="comm-tcp-amitradecenter-explorative"></a>AmiTradeCenter · Explorative
+
+Both time out with the program's guide open, which the script shows at the end, after the same installation. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-221755-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-tcp-amitradecenter-pretend"></a>AmiTradeCenter · Pretend
 
 Both time out at the same point: the script ends with an AmigaGuide window that stays open, and the disks are the same on both sides. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
