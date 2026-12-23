@@ -8186,6 +8186,10 @@ amiCheck/Install Libs/Workbench2.1+/Install.Installer, InstallerLG ce697ad. Both
 
 Amiconnect/Install_Amiconnect2, InstallerLG 0092bb1. Both end alike with nothing installed.
 
+### <a name="comm-tcp-amiconnect-expert"></a>amiconnect · Expert
+
+Commodore's Installer 44.10 rejects the script before it runs: "invalid parameter for statement on line 222", a (message) with (safe), and installs nothing (rc 0). InstallerLG runs it, installs the libraries and settings, and times out at the question which login procedure to use, which the rig has no button for. Counted as PASS: Commodore's Installer can't run this script at all; InstallerLG runs it as written (the user's decision, 2026-12-09).
+
 ### <a name="comm-misc-amigancp-update"></a>amigancp · Update
 
 AmigaNCP-22/Install-AmigaNCP, InstallerLG ce697ad. Both end alike with nothing installed.
