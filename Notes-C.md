@@ -2488,6 +2488,10 @@ Install, InstallerLG 91b22c0. Commodore's Installer ran the script with line 136
 
 Patcher, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the update script asks with (askdisk) for the CrossDOS: product disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. Before that, Commodore's (getversion) of a file on CrossDOS: brings up the system's request to insert that volume (cancelled by the driver); InstallerLG's does not. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="disk-misc-crossdos603-average"></a>CrossDOS603 · Average
+
+Both time out at the same point: the patch asks for the CrossDOS: volume it updates, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="disk-misc-crossdos603-expert"></a>CrossDOS603 · Expert
 
 Both time out at the same point: the patch asks for the CrossDOS: volume it updates, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-074008-pkg-commodore, from an earlier round with the same package, settings and rig.
