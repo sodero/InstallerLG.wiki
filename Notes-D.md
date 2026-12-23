@@ -76,6 +76,10 @@ README isn't shown. Only images are supported by (showmedia)
 
 DCE-Keyfix-Install/DCEKeyFix-Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="driver-input-dcekeyfix-pretend"></a>DCEKeyFix · Pretend
+
+DCE-Keyfix-Install/DCEKeyFix-Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-dcn_ms10-novice"></a>DCN_MS10 · Novice
 
 dcn!msgscan/INSTALL, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
