@@ -484,6 +484,10 @@ EVBerrugueteLanguages/InstallLanguages, InstallerLG 94b9733. Both end alike with
 
 EVBerrugueteLanguages/InstallLanguages, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="gfx-show-evberruguete-explorative"></a>EVBerruguete · Explorative
+
+EVBerruguete/Instalador, InstallerLG 3c5f91b. Both end alike with nothing installed.
+
 ### <a name="gfx-show-evbuttons-update"></a>EVButtons · Update
 
 EVButtons/InstallButtons, InstallerLG 94b9733. Both end alike with nothing installed.
