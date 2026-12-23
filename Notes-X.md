@@ -324,6 +324,10 @@ Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 xad_lha/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
 
+### <a name="util-arc-xad_lha-update"></a>xad_lha · Update
+
+xad_lha/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-arc-xad_libarchive-novice"></a>xad_libarchive · Novice
 
 xad_libarchive/Install, InstallerLG 0092bb1. Both end alike with nothing installed.
