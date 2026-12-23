@@ -892,6 +892,10 @@ xtr-adf/Install_Tracks, InstallerLG b69c34a. Both end alike with nothing install
 
 xtr-adf/Install_Tracks, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="game-data-xtr-adf-pretend"></a>xtr-adf · Pretend
+
+xtr-adf/Install_Tracks, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="game-patch-xtru-update"></a>xtru · Update
 
 XTRU/Install-XTR_Util, InstallerLG 6945ed4. Both end alike with nothing installed.
