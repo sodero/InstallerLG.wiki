@@ -468,6 +468,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 xad_libarchive/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="xad_libarchive_31-pretend"></a>xad_libarchive_31 · Pretend
+
+xad_libarchive/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-arc-xad_rar-update"></a>xad_rar · Update
 
 xad_rar/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
