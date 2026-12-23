@@ -108,6 +108,10 @@ dcn!msgscan/INSTALL, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Both stop at the same point with the same files (apart from the case of some icon names, which the rig does not count: Dev.Guide.info and Dev.GUIDE.info). During the copy a program the script runs asks "Enter your alias/handle" in a string requester, which the rig does not answer, in both Installers alike, until the run times out (100 s).
 
+### <a name="comm-bbs-dcsxc100-average"></a>DCSXC100 · Average
+
+Both time out at the same point: the program the script runs asks for the SysOp's alias while the script copies its files. The only differences are icons for (copyfiles) destinations (Commodore's Installer writes System:Devs/.info and System:Libs/.info) and icon name case. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="comm-bbs-dcsxc100-explorative"></a>DCSXC100 · Explorative
 
 Both time out at the same point: the program the script runs asks for the SysOp's alias. Commodore's window shows the script's last message with its buttons ghosted, InstallerLG's still the copy page. The only differences are icons for (copyfiles) destinations (Commodore's Installer writes System:Devs/.info and System:Libs/.info) and icon name case. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
