@@ -978,7 +978,7 @@ UnLZX/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
 ### <a name="util-misc-up-opmui-update"></a>up-opmui · Update
 
-UP-OPMUI/OpenMUI/Install, InstallerLG 3c5f91b. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B ENV:OpenMUI (dir ----rwed).
+The only difference is a drawer ENV:OpenMUI holding just INSTALLERLG.1.prefs, InstallerLG's MUI settings: the first install made OpenMUI's muimaster the system's, and it keeps settings in ENV:OpenMUI instead of ENV:mui. What the script installs is the same on both. PASS under the rule that InstallerLG's MUI settings file is a known difference wherever its MUI keeps it (the user, IRC 2026-12-23, issue #237); the rig now leaves out such a drawer.
 
 ### <a name="comm-bbs-upl121-novice"></a>upl121 · Novice
 
