@@ -292,6 +292,10 @@ zlib125/Install-OS4, InstallerLG b69c34a. Both end alike with nothing installed.
 
 zlib125/Install-OS4, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.". The rig cancelled the request for volume "SObjs" in both runs.
 
+### <a name="dev-lib-zlib125-pretend"></a>zlib125 · Pretend
+
+zlib125/Install-OS4, InstallerLG 6945ed4. Both end alike with nothing installed. The rig cancelled the request for volume "SObjs" in Commodore's run.
+
 ### <a name="util-conv-zmakebas-i386-aros-update"></a>zmakebas.i386-aros · Update
 
 zmakebas/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
