@@ -292,6 +292,10 @@ X1kTemp/Setup, InstallerLG ce697ad. Both end alike with nothing installed. The s
 
 X1kTemp/Setup, InstallerLG 83efb91. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="x1ktemp-update"></a>x1ktemp · Update
+
+X1kTemp/Setup, InstallerLG 6945ed4. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-arc-xfx-explorative"></a>xFX · Explorative
 
 xfx/Install, InstallerLG 83efb91. The Explorative seed answered a drawer that does not exist, Work:Explore New/Sub (Rig:explore.txt). Commodore's Installer 44.10 cannot make it or copy into it and stops (line 159: "COPYFILES: Couldn't copy file "xFX" in line 159."). InstallerLG makes it, installs into it and goes on with the script: changed System:S/user-startup (content 896 -> 955 bytes); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/xFX (dir ----rwed); only in B Work:Explore New/Sub/xFX.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/xFX/Catalogs (dir ----rwed); only in B Work:Explore New/Sub/xFX/Catalogs/GuiX.cd (19715 bytes ----rwed); only in B Work:Explore New/Sub/xFX/Catalogs/Italiano (dir ----rwed); only in B Work:Explore New/Sub/xFX/Catalogs/Italiano/GuiX.catalog (6160 bytes ----rwed); only in B Work:Explore New/Sub/xFX/Catalogs/Italiano/xFX.catalog (5346 bytes ----rwed); and 9 more. PASS under the rule for a destination drawer that Commodore's Installer cannot make or copy into and InstallerLG makes (the user, 2026-12-07 and 2026-12-13).
