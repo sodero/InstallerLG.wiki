@@ -324,6 +324,10 @@ YourFault/Install_YourFault, InstallerLG 6945ed4. Both end alike with nothing in
 
 JFIFdt/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-dtype-yajfifdt-pretend"></a>yaJFIFdt · Pretend
+
+JFIFdt/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="game-think-yahzee-update"></a>yahzee · Update
 
 yahzee/install, InstallerLG 6945ed4. Both end alike with nothing installed.
