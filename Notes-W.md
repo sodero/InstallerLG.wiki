@@ -884,6 +884,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 wbmp_dt/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="util-dtype-wbmp_dt-pretend"></a>wbmp_dt · Pretend
+
+wbmp_dt/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="text-print-wbprint-update"></a>wbprint · Update
 
 wbprint/Install, InstallerLG a5d8f6b. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
