@@ -1034,6 +1034,10 @@ Both time out at the request for the magazine's disk, with nothing written. PASS
 
 Both time out at the same point: the script asks for the magazine's PD disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="misc-amag-am9412_4a-explorative"></a>AM9412_4a · Explorative
+
+Both time out at the request for the magazine's disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="misc-amag-am9412_4a-pretend"></a>AM9412_4a · Pretend
 
 Install Real 3D Demo, InstallerLG a4205c5. Both stop at the same point with nothing installed (Pretend): the script asks with (askdisk) for the disk "Amiga-Magazin-PD:", which the rig does not have. Commodore's Installer 44.10 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press. Both wait there until the time limit. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
