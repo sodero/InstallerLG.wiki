@@ -140,6 +140,10 @@ Xit/Install/Install_Xit, InstallerLG ce697ad. The only differences are icons for
 
 Xit/Install/Install_Xit, InstallerLG 6945ed4. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-pack-xit-pretend"></a>XIT · Pretend
+
+Xit/Install/Install_Xit, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-xlabprocess-update"></a>XLabProcess · Update
 
 XLabProcess/Install-XLabProcess, InstallerLG 6945ed4. Both end alike with nothing installed.
