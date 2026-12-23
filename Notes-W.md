@@ -444,6 +444,10 @@ WebView/WebView_Install, InstallerLG 94b9733. The only differences are icons for
 
 WebView/WebView_Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="comm-www-webview2-pretend"></a>WebView2 · Pretend
+
+WebView/WebView_Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-webvision22a-novice"></a>WebVision22a · Novice
 
 Both write System:Prefs/Env-Archive/OpenURL.prefs and ENV:OpenURL.prefs, and the two differ in 3 bytes. Two runs of Commodore's Installer differ the same way, so the bytes come from the OpenURL prefs program the script runs, not from the Installer.
