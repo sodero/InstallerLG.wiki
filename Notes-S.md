@@ -5372,6 +5372,10 @@ smb2fs/Install, InstallerLG 884c3e9. Both end alike with nothing installed.
 
 smb2fs/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-tcp-smbcn105-update"></a>smbcn105 · Update
+
+SMB-Connect/install, InstallerLG 3c5f91b. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="comm-tcp-smbcn105-pretend"></a>smbcn105 · Pretend
 
 SMB-Connect/install, InstallerLG a4205c5. Both end alike with nothing installed.
