@@ -6204,6 +6204,10 @@ AmiSuperLotto/Install, InstallerLG 75ed5d2. Both end alike with nothing installe
 
 AmiSuperLotto/Install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmiSuperLotto" in line 91.".
 
+### <a name="misc-misc-amisuperlotto-explorative"></a>AmiSuperLotto · Explorative
+
+Both time out in the same loop: the (askdir) for the program's directory to update, which the Explorative answer doesn't hold, the script's message and the question again (59 and 56 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-214457-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="misc-misc-amisuperlotto-update"></a>AmiSuperLotto · Update
 
 AmiSuperLotto/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmiSuperLotto" in line 91.".
