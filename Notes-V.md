@@ -424,6 +424,10 @@ Install_VT_4.04, InstallerLG a4205c5. Both end alike and leave the same results.
 
 Install_VT_4.04, InstallerLG a5d8f6b. Both end alike with nothing installed. The rig cancelled the request for volume "Flyer_CD_4.0" in both runs.
 
+### <a name="biz-dbase-videoarchiv_20-pretend"></a>VideoArchiv_20 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="videobackupsystem-update"></a>VideoBackupSystem · Update
 
 VBS-Install, InstallerLG a4205c5. Both end alike with nothing installed.
