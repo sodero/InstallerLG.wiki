@@ -900,6 +900,10 @@ Install.script, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 wavdt41/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="util-dtype-wavdt41-pretend"></a>wavdt41 · Pretend
+
+wavdt41/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-libs-wavpack_lib-update"></a>wavpack_lib · Update
 
 wavpack_lib/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
