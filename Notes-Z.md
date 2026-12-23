@@ -252,6 +252,10 @@ zmime-1.5/zmime.inst, InstallerLG b69c34a. Both end alike with nothing installed
 
 zmime-1.5/zmime.inst, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "zmime1_5" in line 99.".
 
+### <a name="comm-mail-zmime1_5-pretend"></a>zmime1_5 · Pretend
+
+zmime-1.5/zmime.inst, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "zmime1_5" in line 99.".
+
 ### <a name="comm-misc-zpoint-3-15-explorative"></a>zpoint-3.15 · Explorative
 
 zpoint-3.15/Install/ZP-Install, InstallerLG b69c34a. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "zp030" in line 233.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/xprzmodem.library (23356 bytes ----rwed); only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub.info (2811 bytes ----rwed); only in B Work:Explore New/Sub/Archiv (dir ----rwed); only in B Work:Explore New/Sub/Bretter (dir ----rwed); only in B Work:Explore New/Sub/Bretter/boardlist.zp (25 bytes ----rwed); only in B Work:Explore New/Sub/Bretter/cancelled.zp (4 bytes ----rwed); only in B Work:Explore New/Sub/Bretter/test (dir ----rwed); only in B Work:Explore New/Sub/Catalogs (dir ----rwed); and 235 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
