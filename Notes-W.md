@@ -464,6 +464,10 @@ WebVision/Install WebVision, InstallerLG ce697ad. The differences are the ones o
 
 WebVision/Install WebVision, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Work:WebVision/WebVision" in line 88.".
 
+### <a name="comm-tcp-webvision22a-pretend"></a>WebVision22a · Pretend
+
+WebVision/Install WebVision, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-werbemakerv2-novice"></a>WerbemakerV2 · Novice
 
 werbe-maker_Installer, InstallerLG de3896e. Both end alike and leave the same results.
