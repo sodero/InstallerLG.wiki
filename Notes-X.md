@@ -304,6 +304,10 @@ xfx/Install, InstallerLG 83efb91. The Explorative seed answered a drawer that do
 
 xfx/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-moni-xsysinfo-update"></a>xSysInfo · Update
+
+xSysInfo-0.12.0/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-arc-xad_lha-novice"></a>xad_lha · Novice
 
 xad_lha/Install, InstallerLG 0812e2e. Both end alike with nothing installed.
