@@ -1340,6 +1340,10 @@ WordNet/Install, InstallerLG 94b9733. Commodore's Installer ran the script with 
 
 WordNet/Install, InstallerLG a5d8f6b. Commodore's Installer ran the script with line 5: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="wordnet-pretend"></a>wordnet · Pretend
+
+WordNet/Install, InstallerLG 6945ed4. Commodore's Installer ran the script with line 5: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="text-edit-wordpad16-explorative"></a>wordpad16 · Explorative
 
 Wordpad/Install, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "Wordpad" in line 26.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/Images (dir ----rwed); only in B Work:Explore New/Sub/Images.info (2095 bytes ----rwed); only in B Work:Explore New/Sub/Wordpad (45264 bytes ----rwed); only in B Work:Explore New/Sub/Wordpad.info (1274 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
