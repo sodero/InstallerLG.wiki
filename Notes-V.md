@@ -2024,6 +2024,10 @@ Install-Vokabeltrainer, InstallerLG 6945ed4. Both end alike with nothing install
 
 Vokabi2_Install/Installation/Install_Vokabi2, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-edu-vokabi2-pretend"></a>vokabi2 · Pretend
+
+Vokabi2_Install/Installation/Install_Vokabi2, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="misc-edu-voktd-update"></a>voktd · Update
 
 VokT1.2demo/Install-VokT, InstallerLG ad8c211. Both end alike with nothing installed.
