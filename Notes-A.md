@@ -7226,6 +7226,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 AssignList/Install/Install, InstallerLG 3705439. Both end alike and leave the same results.
 
+### <a name="util-wb-assignlist-update"></a>AssignList · Update
+
+Both time out at the same point: after the install, the program the package installs shows its own requester that RigExec wants the NIL: device, and the disks are the same on both sides. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="util-boot-assignprefs-average"></a>AssignPrefs · Average
 
 assignprefs/install assignprefs, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
