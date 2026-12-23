@@ -1266,6 +1266,10 @@ RoboticsDP/Install, InstallerLG d20775f. Both end alike and leave the same resul
 
 RoboticsDP/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "clib.info" in line 224.". The rig cancelled the request for volume "StormC" in both runs.
 
+### <a name="dev-c-roboticsdp-pretend"></a>RoboticsDP · Pretend
+
+RoboticsDP/Install, InstallerLG 3c5f91b. Both end alike with nothing installed.
+
 ### <a name="util-misc-rolandtb3o3-pretend"></a>RolandTB3o3 · Pretend
 
 !ROLAND_TB_303!/INSTALL, InstallerLG c065813. Both end alike with nothing installed.
