@@ -260,6 +260,10 @@ Warhammer/HD_Instalacja, InstallerLG 6945ed4. Both end alike with nothing instal
 
 Warp3D/Install_Warp3D, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="driver-video-warp3d-4-0-pretend"></a>Warp3D-4.0 · Pretend
+
+Warp3D/Install_Warp3D, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="driver-video-warp3d-4-2a-explorative"></a>Warp3D-4.2a · Explorative
 
 Warp3D/Install_Warp3D, InstallerLG 94b9733. Both end alike with nothing installed.
