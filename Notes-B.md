@@ -1592,6 +1592,14 @@ Part 1 of 2, Buttonmenu/Install_ButtonMenu: PASS. Buttonmenu/Install_ButtonMenu,
 
 Part 2 of 2, MagicSelector/Install MagicSelector: PASS. Both end alike and leave the same results.
 
+### <a name="button-menu-v1-21-magic-selector-v1-30-virtual-update"></a>Button Menu v1.21 - Magic Selector v1.30 - Virtual · Update
+
+This package has several install scripts and none is the main one: each of its 2 scripts runs on its own (the user, 2026-12-12): Buttonmenu/Install_ButtonMenu, MagicSelector/Install MagicSelector. The cell is PASS only when every one is PASS.
+
+Part 1 of 2, Buttonmenu/Install_ButtonMenu: PASS. Buttonmenu/Install_ButtonMenu, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Libs/reqtools.library" in line 38.".
+
+Part 2 of 2, MagicSelector/Install MagicSelector: PASS. MagicSelector/Install MagicSelector, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-misc-buttonmenu_123-average"></a>ButtonMenu_123 · Average
 
 buttonmenu/Install_ButtonMenu, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
