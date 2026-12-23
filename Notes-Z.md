@@ -32,6 +32,10 @@ ZJTools/Install, InstallerLG 83efb91. Both end alike with nothing installed.
 
 ZJTools/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="disk-misc-zjtool12-pretend"></a>ZJTool12 · Pretend
+
+ZJTools/Install, InstallerLG 6945ed4. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="text-show-zmorev0-20-update"></a>ZMoreV0.20 · Update
 
 ZMoreV0.20/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
