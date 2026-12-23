@@ -1996,6 +1996,10 @@ Visual1.00/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 visual/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="gfx-misc-visual113-pretend"></a>visual113 · Pretend
+
+visual/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="dev-e-visualed-novice"></a>visualed · Novice
 
 Install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: after copying Tools/LHA to RAM:, its DestMenu procedure repeats (askdir (default @default-dest)) while @dest equals (pathonly @dest), and the Novice answer, the default volume, is its own pathonly. Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
