@@ -1870,7 +1870,7 @@ ExtraInfo/ExtraInfo.install, InstallerLG ce697ad. Commodore's Installer ran the 
 
 ### <a name="util-sys-extrainfo-update"></a>ExtraInfo · Update
 
-ExtraInfo/ExtraInfo.install, InstallerLG 6945ed4. Commodore's Installer ran the script with line 28: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+ExtraInfo/ExtraInfo.install, InstallerLG 19541c6. Commodore's Installer ran the script with line 28: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
 ### <a name="util-sys-extrainfo-pretend"></a>ExtraInfo · Pretend
 
