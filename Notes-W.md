@@ -972,6 +972,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 webp_dt/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="util-dtype-webp_dt-pretend"></a>webp_dt · Pretend
+
+webp_dt/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-libs-webp_lib-update"></a>webp_lib · Update
 
 Install_WebP, InstallerLG a5d8f6b. Both end alike with nothing installed.
