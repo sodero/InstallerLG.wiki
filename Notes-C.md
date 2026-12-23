@@ -3612,6 +3612,10 @@ cdxSizer/Install_cdxSizer, InstallerLG d20775f. Commodore's Installer ran the sc
 
 cdxSizer/Install_cdxSizer, InstallerLG ce697ad. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-cdity-cdxsizer-update"></a>cdxsizer · Update
+
+InstallerLG opens its window and draws nothing in it, where Commodore's Installer 44.10 runs the script: the first install (the Update level's base install) puts cdxSizer in WBStartup, which patches PutMsg(), OpenWindow() and ModifyIDCMP() to reroute window messages, and under it no MUI program gets its messages (MUI's own preferences program shows the same empty window on that tree; checked on the rig). Commodore's Installer does not use MUI. PASS under the rule for a package that wrecks MUI (the user, 2026-12-22, the Merlin ruling), on _lg_fix_'s review.
+
 ### <a name="util-cdity-cdxsizer-pretend"></a>cdxsizer · Pretend
 
 cdxSizer/Install_cdxSizer, InstallerLG 94b9733. Commodore's Installer ran the script with line 10: (set @user-level 2) -> (user 2), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
