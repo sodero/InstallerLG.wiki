@@ -572,6 +572,10 @@ xpkL2XZ/Install, InstallerLG ce697ad. Both end alike with nothing installed. Com
 
 xpkL2XZ/Install, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-pack-xpkl2xz-update"></a>xpkL2XZ · Update
+
+xpkL2XZ/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-pack-xpklz40-novice"></a>xpkLZ40 · Novice
 
 xpkLZ40/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
