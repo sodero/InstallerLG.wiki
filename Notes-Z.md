@@ -60,6 +60,10 @@ ZedREXX/Install, InstallerLG 83efb91. Both end alike and leave the same results.
 
 ZedREXX/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="zeus-bbs-v0-145-pretend"></a>Zeus BBS v0.145 · Pretend
+
+Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="zeus-bbs-v0-145-1995-disk-1-of-3-hd-novice"></a>Zeus BBS v0.145 1995 - Disk 1 of 3 HD · Novice
 
 Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after making four drawers in the destination (the unpacking commands the script runs leave nothing in either run), the script asks with (askdisk) for its second disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
