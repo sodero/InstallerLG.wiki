@@ -5968,6 +5968,10 @@ AmiFTP/Install_AmiFTP, InstallerLG 43e727d. Both end alike and leave the same re
 
 AmiFTP/Install_AmiFTP, InstallerLG d20775f. Both end alike and leave the same results.
 
+### <a name="comm-tcp-amiftp-explorative"></a>AmiFTP · Explorative
+
+Both time out in the same loop: the (askchoice) of a language catalog and the question whether to install another (56 and 54 answers). The only difference is an icon for a (copyfiles) destination: Commodore's Installer names it as the destination is written, a file named .info (only in A Work:.info). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14); and both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-213742-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-tcp-amiftp-update"></a>AmiFTP · Update
 
 AmiFTP/Install_AmiFTP, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "Inet" in both runs.
