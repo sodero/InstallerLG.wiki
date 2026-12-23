@@ -632,6 +632,10 @@ WindowDaemon/Install, InstallerLG 6945ed4. Both end alike with nothing installed
 
 Wingnuts/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="game-actio-wingnuts-pretend"></a>Wingnuts · Pretend
+
+Wingnuts/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="game-patch-wol_hd-novice"></a>WoL_HD · Novice
 
 WorldsOfLegend/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
