@@ -192,6 +192,10 @@ Both stop at the same point with nothing installed. The script asks with (askdis
 
 Both stop at the same point and leave the same results (nothing installed): the script runs Diskcopy, which waits in its Shell for Return to copy from DF0:, until the rig's timeout.
 
+### <a name="biz-misc-eo230-update"></a>EO230 · Update
+
+Both time out at the same point: the program's guide, which the script shows in MultiView, stays up, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-071149-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="biz-misc-eo230-pretend"></a>EO230 · Pretend
 
 eo_2.30/install/Install_EO, InstallerLG 94b9733. Both end alike with nothing installed.
