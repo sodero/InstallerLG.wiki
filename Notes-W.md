@@ -1288,6 +1288,10 @@ wof/WOF_Install, InstallerLG 94b9733. Both end alike with nothing installed. Com
 
 wof/WOF_Install, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "PFiles:WOFTemp" in line 455.". The rig cancelled the request for volume "pfiles" and volume "PFiles" in both runs.
 
+### <a name="comm-cnet-wof_cnet_641-pretend"></a>wof_cnet_641 · Pretend
+
+wof/WOF_Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "PFiles:WOFTemp" in line 61.". The rig cancelled the request for volume "pfiles" and volume "PFiles" in both runs.
+
 ### <a name="util-cli-wordcount-i386-aros-update"></a>wordcount.i386-aros · Update
 
 WordCount/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
