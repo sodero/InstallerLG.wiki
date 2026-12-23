@@ -120,6 +120,10 @@ Zoom/Install_Zoom, InstallerLG e25a985. The only differences are icons for a (co
 
 Zoom/Install_Zoom, InstallerLG 6945ed4. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
+### <a name="util-app-zoom-pretend"></a>Zoom · Pretend
+
+Zoom/Install_Zoom, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="mus-edit-zormanita-novice"></a>Zormanita · Novice
 
 Commodore's Installer 44.10 refuses the script (line 121) and installs nothing. InstallerLG runs it and installs Zormanita with its guide and icons in Work:Zormanita. Counted as PASS: Commodore's Installer refuses the script and InstallerLG installs (the user's decision, 2026-12-17).
