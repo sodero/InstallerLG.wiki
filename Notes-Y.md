@@ -259,3 +259,7 @@ YUAdmin/Install, InstallerLG ce697ad. Both end alike with nothing installed. Com
 ### <a name="comm-mail-yuadmin-explorative"></a>yuadmin · Explorative
 
 YUAdmin/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "YUAdmin" in line 46.". The rig cancelled the request for volume "yam" and volume "YAM" in both runs.
+
+### <a name="comm-mail-yuadmin-update"></a>yuadmin · Update
+
+YUAdmin/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "YUAdmin" in line 46.". The rig cancelled the request for volume "yam" and volume "YAM" in both runs.
