@@ -1384,6 +1384,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 FWCalendar/Install, InstallerLG a4205c5. Both stop at the same point with nothing installed: the script's first page asks with (askoptions) which applications FWCalendar is for (Final Writer, PageStream); with neither on the test system it asks again, and both Installers loop on that page until the time limit (A 72 screens, B 62; both leave the disk unchanged). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261222-122021-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="util-rexx-fwcalendar-pretend"></a>FWCalendar · Pretend
+
+Both time out in the same loop: the script asks which applications to install for, none is ticked, it asks whether to abort and then asks again (29 and 27 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="text-fwrit-fwpch030-novice"></a>FWPch030 · Novice
 
 Install FinalWriter-030, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
