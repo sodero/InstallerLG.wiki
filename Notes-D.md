@@ -3886,6 +3886,10 @@ dada/install-dada, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DarkSeedHD/Install_DarkSeed, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert DarkSeed disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-051507-pkg-commodore and 20261210-051649-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-patch-darkseedhd-pretend"></a>darkseedhd · Pretend
+
+Both time out at the same point: the script asks for the game's first disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="biz-dbase-datagi21pd-expert"></a>datagi21pd · Expert
 
 DatAGI_PD/Installazione/DagiInstall, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Classes/Gadgets/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in B System:Classes/Gadgets.info (2811 bytes ----rwed); only in A System:Classes/Gadgets/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
