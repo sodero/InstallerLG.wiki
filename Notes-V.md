@@ -496,6 +496,10 @@ ViewTool/Install/Install-Script, InstallerLG ce697ad. Both end alike with nothin
 
 ViewTool/Install/Install-Script, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="gfx-show-viewtool-pretend"></a>ViewTool · Pretend
+
+ViewTool/Install/Install-Script, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="util-wb-viewerprefs-update"></a>ViewerPrefs · Update
 
 ViewerPrefs/ViewerPrefs.install, InstallerLG a4205c5. Both end alike with nothing installed.
