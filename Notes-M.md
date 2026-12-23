@@ -4344,6 +4344,10 @@ mauddt41/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 mauddt41/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-moni-maxtempd-pretend"></a>maxtempd · Pretend
+
+maxtempd/Install-maxtempd, InstallerLG 19541c6. Both end alike with nothing installed.
+
 ### <a name="util-wb-mbench-update"></a>mbench · Update
 
 mbench/Install-MBench, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "WorkSpace" in line 334.".
