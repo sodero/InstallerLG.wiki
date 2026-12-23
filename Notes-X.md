@@ -568,6 +568,10 @@ xCHM-1.23/Install, InstallerLG 83efb91. Both end alike with nothing installed. T
 
 xCHM-1.23/Install, InstallerLG 6945ed4. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="xchm-pretend"></a>xchm · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="comm-misc-xemrip12-update"></a>xemrip12 · Update
 
 XemRip/Install xemrip, InstallerLG 6945ed4. Both end alike with nothing installed.
