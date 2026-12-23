@@ -3808,6 +3808,10 @@ CHIMICADInstall/Install_eng, InstallerLG 94b9733. Both end alike with nothing in
 
 CHIMICADInstall/Install_eng, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="text-tex-chktex-average"></a>chktex · Average
+
+Both time out at the same point: the question where to install the resource file stays up on both (the rig has no button for its answers). The only difference is the icon for a (copyfiles) destination (Commodore's Installer writes System:C/.info). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="text-tex-chktex-explorative"></a>chktex · Explorative
 
 chktex/amiga/ChkTeX.install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
