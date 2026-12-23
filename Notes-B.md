@@ -2052,6 +2052,10 @@ BluePolygon/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 Bomb/Instalar_Bomb, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the disk Bomb, which the rig does not have; the prompt is empty in both, as the script sets its texts only for Spanish. Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="game-2play-bomb1-0b-expert"></a>bomb1.0b · Expert
+
+Both time out at the same point: the request for the game's disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="game-2play-bomb1-0b-pretend"></a>bomb1.0b · Pretend
 
 Both time out at the same point: the script asks for a disk (its prompt is empty on both), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
