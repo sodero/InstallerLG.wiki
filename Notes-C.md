@@ -3004,6 +3004,10 @@ Both stop at the same point with nothing installed. The update asks for the Cybe
 
 Both stop at the same point with nothing installed. The update asks for the CyberGraphX V4 CD with (askdisk), which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press (Skip would go past a request 43.3 has no way past). Both wait there until the run times out (100 s).
 
+### <a name="driver-video-cybergraphx_4-3rc5-pretend"></a>CyberGraphX_4.3rc5 · Pretend
+
+Both time out at the same point: the update asks for the CyberGraphX V4 CD-ROM, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="driver-video-cybergraphx_4-3rc6-novice"></a>CyberGraphX_4.3rc6 · Novice
 
 Both stop at the same point with nothing installed. The update asks for the CyberGraphX V4 CD with (askdisk), which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press (Skip would go past a request 43.3 has no way past). Both wait there until the run times out (100 s).
