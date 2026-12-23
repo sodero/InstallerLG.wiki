@@ -456,6 +456,10 @@ ViewCSV/Install ViewCSV, InstallerLG a5d8f6b. Commodore's Installer ran the scri
 
 ViewDiz-extras/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-arc-viewdiz-extras-pretend"></a>ViewDiz-extras · Pretend
+
+ViewDiz-extras/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="disk-misc-viewdiz-update"></a>ViewDiz · Update
 
 ViewDiz/Installer, InstallerLG a4205c5. Both end alike with nothing installed.
