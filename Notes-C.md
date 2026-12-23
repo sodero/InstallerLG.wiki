@@ -3216,6 +3216,10 @@ Install-CED, InstallerLG 94b9733. Both end alike with nothing installed. The rig
 
 CygnusEd_Pro_4_Update/Update_CygnusEd_Pro_4, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at NOVICE the update script's (askdir) for the drawer of an installed CygnusEd takes its default, finds no CED there and asks again in an endless (while) loop, its (message) saying so not being shown at NOVICE; Commodore's shows "Working on installation...", InstallerLG's welcome page stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="text-edit-cygnused_4_upd-pretend"></a>CygnusEd_4_Upd · Pretend
+
+Both time out in the same loop: the script asks for the drawer CygnusEd was installed in, and on Work: it says the editor cannot be found and asks again (57 and 53 answers); neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="text-misc-czech-novice"></a>Czech · Novice
 
 Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
