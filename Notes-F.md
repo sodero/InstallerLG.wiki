@@ -60,6 +60,10 @@ INSTALL, InstallerLG 3705439. Both end alike and leave the same results.
 
 INSTALL, InstallerLG d20775f. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-bbs-f123_ins-update"></a>F123_INS · Update
+
+Both time out in the same loop: the script asks for a destination, finds too little free space there and asks again (57 answers on each side), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-071019-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-bbs-f123_ins-pretend"></a>F123_INS · Pretend
 
 INSTALL, InstallerLG 63f3e10. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
