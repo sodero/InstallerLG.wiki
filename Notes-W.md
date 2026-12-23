@@ -1028,6 +1028,10 @@ webpdt/Install.script, InstallerLG ce697ad. Both end alike with nothing installe
 
 webpdt/Install.script, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="util-dtype-webpdt-os4-pretend"></a>webpdt-OS4 · Pretend
+
+webpdt/Install.script, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-dtype-webpdt-m68k-amigaos-update"></a>webpdt.m68k-amigaos · Update
 
 webpdt/Install.script, InstallerLG a5d8f6b. Both end alike with nothing installed.
