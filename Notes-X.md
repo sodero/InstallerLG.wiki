@@ -796,6 +796,10 @@ xpk_User/Install, InstallerLG ce697ad. The only differences are icons for a (cop
 
 xpk_User/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-pack-xpk_user-pretend"></a>xpk_User · Pretend
+
+xpk_User/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-dtype-xpm-dt-novice"></a>xpm-dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/XPM.info (content 471 -> 467 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
