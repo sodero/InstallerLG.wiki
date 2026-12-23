@@ -332,6 +332,10 @@ ViNCEd/Install/Install_VNC, InstallerLG 94b9733. Both end alike with nothing ins
 
 ViNCEd/Install/Install_VNC, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-shell-vinced-pretend"></a>ViNCEd · Pretend
+
+ViNCEd/Install/Install_VNC, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-shell-vincupdate-explorative"></a>ViNCUpdate · Explorative
 
 ViNCUpdate/Install/Install_VNC, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
