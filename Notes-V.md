@@ -360,6 +360,10 @@ ViNCUpdate/Install/Install_VNC, InstallerLG a5d8f6b. Both end alike with nothing
 
 Viaduct_FR/Install_Catalog, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="misc-emu-viaduct_fr-pretend"></a>Viaduct_FR · Pretend
+
+Viaduct_FR/Install_Catalog, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="video-backup-system-v3-0-1994-09-07-lyppens-software-productions-pal-update"></a>Video Backup System v3.0 (1994-09-07)(Lyppens Software Productions)(PAL) · Update
 
 VBS3.0-Install, InstallerLG a4205c5. Both end alike with nothing installed.
