@@ -424,6 +424,10 @@ WebMaker/Install/Install_WebMaker, InstallerLG 94b9733. The script copies into W
 
 WebMaker/Install/Install_WebMaker, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-dtype-webpdatatype-pretend"></a>WebPDatatype · Pretend
+
+WebPDatatype/Install_WebPDT, InstallerLG 6945ed4. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="comm-www-webview2-average"></a>WebView2 · Average
 
 WebView/WebView_Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
