@@ -1216,6 +1216,10 @@ DM_dynAMIte/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 DNA_Installer/DNA.Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert DNA disk 1", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-093444-pkg-commodore and 20261210-093647-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-patch-dna2hd-pretend"></a>DNA2HD · Pretend
+
+Both time out at the same point: the script asks for the game's first disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-064334-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-misc-dosprefs31-update"></a>DOSPrefs31 · Update
 
 Install-DOSPrefs, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "DOSPrefs" in line 73.".
