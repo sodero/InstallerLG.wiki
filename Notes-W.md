@@ -616,6 +616,10 @@ WindowDaemon/Install, InstallerLG 43e727d. Both end alike and leave the same res
 
 WindowDaemon/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff984-windowdaemon-pretend"></a>WindowDaemon-ff984 · Pretend
+
+WindowDaemon/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-boot-windowdaemon19-update"></a>WindowDaemon19 · Update
 
 WindowDaemon/Install, InstallerLG a5d8f6b. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
