@@ -272,6 +272,10 @@ XiPaint-Italiano/Installa traduzione, InstallerLG 6945ed4. The script copies int
 
 Xtruder/Install, InstallerLG 1770b9a. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:Explore New/Sub/Xtruder" in line 220.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:Explore New (dir ----rwed); only in B Work:Explore New/Sub (dir ----rwed); only in B Work:Explore New/Sub/Xtruder (dir ----rwed); only in B Work:Explore New/Sub/Xtruder/DLG (dir ----rwed); only in B Work:Explore New/Sub/Xtruder/DLG/XtruderCheck.rexx (2030 bytes ----rwed); only in B Work:Explore New/Sub/Xtruder/E!XI (dir ----rwed); only in B Work:Explore New/Sub/Xtruder/E!XI/E!XI-FV (556 bytes ----rwed); only in B Work:Explore New/Sub/Xtruder/E!XI/E!XI-FV.sig (152 bytes ----rwed); only in B Work:Explore New/Sub/Xtruder/E!XI/E!XI.doc (4821 bytes ----rwed); only in B Work:Explore New/Sub/Xtruder/E!XI/E!XI.doc.sig (152 bytes ----rwed); and 11 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-virus-xtruder37-update"></a>Xtruder37 · Update
+
+Xtruder/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="x1ktemp-novice"></a>x1ktemp · Novice
 
 X1kTemp/Setup, InstallerLG 43e727d. Both end alike with nothing installed.
