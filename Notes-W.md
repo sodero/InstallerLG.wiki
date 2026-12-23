@@ -988,6 +988,10 @@ Install_WebP, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 webpdt/Install.script, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="util-dtype-webpdt-pretend"></a>webpdt · Pretend
+
+webpdt/Install.script, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-dtype-webpdt-mos-novice"></a>webpdt-MOS · Novice
 
 webpdt/Install.script, InstallerLG de3896e. Both end alike with nothing installed.
