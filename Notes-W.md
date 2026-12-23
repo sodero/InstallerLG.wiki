@@ -644,6 +644,10 @@ webplug_1.45/install/Install_webPlug, InstallerLG ce697ad. The only differences 
 
 webplug_1.45/install/Install_webPlug, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="comm-www-webplugv145-update"></a>webPlugv145 · Update
+
+webplug_1.45/install/Install_webPlug, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-dtype-webp_dt-novice"></a>webp_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WebP.info (content 8331 -> 8327 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
