@@ -1014,6 +1014,10 @@ Battle Field Creator/Install_HD, InstallerLG 236e30a. Both end alike with nothin
 
 Install Real 3D Demo, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script's (copyfiles) from the volume Amiga-Magazin-PD:, which the rig does not have, brings up the system's request for it under both (cancelled by the driver), the script makes Work:Real3DV2, and then it asks with (askdisk) for Amiga-Magazin-PD:; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="misc-amag-am9412_4a-expert"></a>AM9412_4a · Expert
+
+Both time out at the same point: the script asks for the magazine's PD disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="misc-amag-am9412_4a-pretend"></a>AM9412_4a · Pretend
 
 Install Real 3D Demo, InstallerLG a4205c5. Both stop at the same point with nothing installed (Pretend): the script asks with (askdisk) for the disk "Amiga-Magazin-PD:", which the rig does not have. Commodore's Installer 44.10 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press. Both wait there until the time limit. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
