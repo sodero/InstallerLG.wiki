@@ -1218,6 +1218,10 @@ Both time out in Printer Preferences, which the script starts for the user to ch
 
 Both time out at the same point: the Printer preferences program, which the script opens, stays up, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="misc-amag-am9509_4b-explorative"></a>AM9509_4b · Explorative
+
+Both time out in Printer Preferences, which the script starts for the user to choose the new driver. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-211333-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="misc-amag-am9509_4b-pretend"></a>AM9509_4b · Pretend
 
 install canontreiber/Install-Driver, InstallerLG ceb2c29. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "CanonDisk_Install:bin/check" in line 1071.". The rig cancelled the request for volume "CanonDisk_Install" in both runs.
