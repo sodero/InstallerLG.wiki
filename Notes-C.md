@@ -3696,6 +3696,10 @@ chktex/amiga/ChkTeX.install, InstallerLG ce697ad. The only differences are icons
 
 chktex/amiga/ChkTeX.install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="text-tex-chktex-pretend"></a>chktex · Pretend
+
+Both time out at the same point: a question with two buttons of the script's own (where the resource file goes) that the rig has no answer for, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-055910-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-misc-cim_v3-pretend"></a>cim_v3 · Pretend
 
 cim_v3/is/ciminstall81.iscript, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "fonts/" in line 203.".
