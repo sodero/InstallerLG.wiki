@@ -2032,6 +2032,10 @@ Vokabi2_Install/Installation/Install_Vokabi2, InstallerLG 6945ed4. Both end alik
 
 VokT1.2demo/Install-VokT, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="misc-edu-voktd-pretend"></a>voktd · Pretend
+
+VokT1.2demo/Install-VokT, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-cdity-volchange-update"></a>volchange · Update
 
 Install, InstallerLG ad8c211. Both end alike with nothing installed.
