@@ -56,6 +56,10 @@ wbinfo3.1pl/Instalacja, InstallerLG 94b9733. The script copies into System:Local
 
 wbinfo3.1pl/Instalacja, InstallerLG ad8c211. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "WBInfo3.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/WBInfo3.catalog (1846 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
 
+### <a name="util-wb-wbinfo3-1pl-pretend"></a>WBInfo3.1PL · Pretend
+
+wbinfo3.1pl/Instalacja, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="game-wb-wbperplexity16-novice"></a>WBPerplexity16 · Novice
 
 WBPInstall/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: WBPerplexity and its guide, which the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-160906-pkg-commodore and 20261210-161109-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
