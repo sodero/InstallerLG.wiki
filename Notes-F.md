@@ -2764,6 +2764,10 @@ f2c/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 HD_Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert disk GRAAL 2.2 - Disk A:", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-103624-pkg-commodore and 20261210-103808-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-role-fgraal2a-pretend"></a>fGRAAL2A · Pretend
+
+Both time out at the same point: the request for the game's first disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="comm-tcp-facts-average"></a>facts · Average
 
 facts-distrib/Install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
