@@ -1204,6 +1204,10 @@ wfmhcybergfx_r3d/Install, InstallerLG 94b9733. Both end alike and leave the same
 
 wfmhcybergfx_r3d/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "wfmhcybergfx_r3d.library" in line 184.". The rig cancelled the request for volume "R3D3" in both runs.
 
+### <a name="gfx-3d-wfmhcybergfx-pretend"></a>wfmhcybergfx · Pretend
+
+wfmhcybergfx_r3d/Install, InstallerLG 6945ed4. Both end alike with nothing installed. The rig cancelled the request for volume "R3D3" in both runs.
+
 ### <a name="dev-cross-wildsmeg-novice"></a>wildsmeg · Novice
 
 WildSMEG12/First_Time_Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 66.". The rig cancelled the request for volume "WildSMEG" in both runs.
