@@ -1076,6 +1076,10 @@ Homer/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 Homer/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
 
+### <a name="comm-tcp-hostjunkey101-update"></a>HostJunkey101 · Update
+
+HostJunkey/Install/English, InstallerLG 6945ed4. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="comm-tcp-hostjunkey101-pretend"></a>HostJunkey101 · Pretend
 
 HostJunkey/Install/English, InstallerLG 9bb0b8a. Both end alike with nothing installed.
