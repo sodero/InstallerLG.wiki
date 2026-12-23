@@ -1236,6 +1236,10 @@ WildSMEG12/First_Time_Install, InstallerLG ce697ad. Both end alike with nothing 
 
 WildSMEG12/First_Time_Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 66.". The rig cancelled the request for volume "WildSMEG" in both runs.
 
+### <a name="dev-cross-wildsmeg-pretend"></a>wildsmeg · Pretend
+
+WildSMEG12/First_Time_Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Libs/amigaguide.library" in line 104.". The rig cancelled the request for volume "WildSMEG" in both runs.
+
 ### <a name="game-patch-wildstreetswhd-novice"></a>wildstreetswhd · Novice
 
 WildStreets/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
