@@ -1988,6 +1988,10 @@ VirtualMemory/Install, InstallerLG 63f3e10. Both end alike with nothing installe
 
 Visual1.00/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="gfx-misc-visual1-00-pretend"></a>visual1.00 · Pretend
+
+Visual1.00/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="gfx-misc-visual113-update"></a>visual113 · Update
 
 visual/Install, InstallerLG ad8c211. Both end alike with nothing installed.
