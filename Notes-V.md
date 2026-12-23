@@ -1384,6 +1384,10 @@ Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 VoiceShell/Install, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "VoiceShell/VoiceShell" in line 21.".
 
+### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff913-voiceshell-pretend"></a>VoiceShell-ff913 · Pretend
+
+VoiceShell/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "VoiceShell/VoiceShell" in line 21.".
+
 ### <a name="text-hyper-voimariini-novice"></a>Voimariini · Novice
 
 Voimariini/Install, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Voimariini" in line 34.".
