@@ -148,6 +148,10 @@ xopa/XOpa-Installation, InstallerLG ce697ad. Commodore's Installer ran the scrip
 
 xopa/XOpa-Installation, InstallerLG 1770b9a. Commodore's Installer ran the script with line 14: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
 
+### <a name="util-moni-xopa1_95-update"></a>XOpa1_95 · Update
+
+xopa/XOpa-Installation, InstallerLG 6945ed4. Commodore's Installer ran the script with line 14: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
+
 ### <a name="util-moni-xopa1_96-novice"></a>XOpa1_96 · Novice
 
 xopa/XOpa-Installation, InstallerLG d4ad6bc. Commodore's Installer ran the script with line 15: (set @user-level 1) -> (user 1), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
