@@ -548,6 +548,10 @@ WhizzHD-Install/WhizzHD-Install, InstallerLG 7c4dce4. Both Installers stop at th
 
 Win95Map_s/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the keymap the script runs SYS:Prefs/Input, which waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="driver-input-win95map_s-pretend"></a>Win95Map_s · Pretend
+
+Win95Map_s/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-cdity-winsoundv1-4-average"></a>WinSoundv1.4 · Average
 
 Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info; System:Prefs/.info; System:Prefs/Env-Archive/.info; System:WBStartup/.info; ENV:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A System:Prefs/.info (2811 bytes ----rwed); only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed); only in A System:WBStartup/.info (2811 bytes ----rwed); only in A ENV:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
