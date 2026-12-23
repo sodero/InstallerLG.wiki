@@ -608,6 +608,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 wbmp_dt/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="text-print-wbprint-update"></a>wbprint · Update
+
+wbprint/Install, InstallerLG a5d8f6b. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="comm-www-webplugsi-novice"></a>webPlugSi · Novice
 
 webPlug_1.45/install/Install_webPlug.si, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
