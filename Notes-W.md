@@ -352,6 +352,10 @@ WastedTime2.0/Install/Install_script, InstallerLG 94b9733. The only differences 
 
 WastedTime2.0/Install/Install_script, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="util-misc-wastedtime-pretend"></a>WastedTime · Pretend
+
+WastedTime2.0/Install/Install_script, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="wavelink-v1-0-update"></a>WaveLink v1.0 · Update
 
 install, InstallerLG ad8c211. Both end alike with nothing installed.
