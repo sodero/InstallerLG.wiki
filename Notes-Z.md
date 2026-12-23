@@ -211,3 +211,7 @@ Install, InstallerLG d20775f. Both end alike with nothing installed.
 ### <a name="mus-play-zxssk_tnplug-expert"></a>zxssk_tnplug · Expert
 
 Install, InstallerLG ce697ad. Both end alike with nothing installed.
+
+### <a name="mus-play-zxssk_tnplug-update"></a>zxssk_tnplug · Update
+
+Install, InstallerLG 6945ed4. Both end alike with nothing installed.
