@@ -296,6 +296,10 @@ Yak_2.12/Installation/Install Yak, InstallerLG b69c34a. The only differences are
 
 Yak_2.12/Installation/Install Yak, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-cdity-yak212-pretend"></a>Yak212 · Pretend
+
+Yak_2.12/Installation/Install Yak, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="game-misc-yatzy2000-novice"></a>Yatzy2000 · Novice
 
 Yatzy2000/Install, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Yatzy2000" in line 20.".
