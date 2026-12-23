@@ -1780,6 +1780,10 @@ vbcc_target_ppc-morphos/Install, InstallerLG 94b9733. Both end alike with nothin
 
 vbcc_target_ppc-morphos/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="dev-c-vbcc_target_ppc-morphos-pretend"></a>vbcc_target_ppc-morphos · Pretend
+
+vbcc_target_ppc-morphos/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="dev-c-vbcc_target_ppc-powerup-novice"></a>vbcc_target_ppc-powerup · Novice
 
 vbcc_target_ppc-powerup/Install, InstallerLG de3896e. Both end alike with nothing installed.
