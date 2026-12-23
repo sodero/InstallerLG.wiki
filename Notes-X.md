@@ -400,6 +400,10 @@ xfx/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 xSysInfo-0.12.0/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-moni-xsysinfo-pretend"></a>xSysInfo · Pretend
+
+xSysInfo-0.12.0/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-arc-xad_7z-update"></a>xad_7z · Update
 
 xad_7z/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
