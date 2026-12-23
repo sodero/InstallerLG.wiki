@@ -2144,6 +2144,10 @@ DelfInit/Install, InstallerLG 94b9733. The script copies into System:C/Delfina, 
 
 DelfInit/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="driver-audio-delftweak-update"></a>DelfTweak · Update
+
+DelfTweak/Install, InstallerLG 6945ed4. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+
 ### <a name="driver-audio-delftweak-pretend"></a>DelfTweak · Pretend
 
 DelfTweak/Install, InstallerLG 94b9733. Both end alike with nothing installed.
