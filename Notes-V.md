@@ -900,6 +900,10 @@ ViperDaemon-Install/Install, InstallerLG a5d8f6b. Both end alike with nothing in
 
 ViperTools-Install/Install-ViperTools, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-misc-virterm-pretend"></a>VirTerm · Pretend
+
+Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="disk-misc-virtualfloppy-novice"></a>VirtualFloppy · Novice
 
 VirtualFloppy/install-script, InstallerLG 9bb0b8a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Tools/VirtualFloppy/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Tools/VirtualFloppy/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
