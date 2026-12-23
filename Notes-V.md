@@ -1172,6 +1172,10 @@ Install VirusWorkshop, InstallerLG a5d8f6b. Both end alike with nothing installe
 
 Install VirusWorkshop, InstallerLG 033fa42. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/VirusWorkShop/Prefs/VirusWorkshop.info" in line 240.".
 
+### <a name="virusworkshop-v6-4-pretend"></a>VirusWorkshop v6.4 · Pretend
+
+Install VirusWorkshop, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/VirusWorkShop/Prefs/VirusWorkshop.info" in line 240.".
+
 ### <a name="virusworkshop-v6-5-update"></a>VirusWorkshop v6.5 · Update
 
 Install VirusWorkshop, InstallerLG 033fa42. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "/VirusWorkShop/Prefs/VirusWorkshop.info" in line 240.".
