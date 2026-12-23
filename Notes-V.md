@@ -68,6 +68,10 @@ V-Kart_1.3/Install_V-Kart, InstallerLG 94b9733. The only differences are icons f
 
 V-Kart_1.3/Install_V-Kart, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="text-dtp-vkart-pretend"></a>VKart · Pretend
+
+V-Kart_1.3/Install_V-Kart, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="comm-misc-vmb1_11-update"></a>VMB1_11 · Update
 
 VMB/VMB-Install, InstallerLG a4205c5. Both end alike with nothing installed.
