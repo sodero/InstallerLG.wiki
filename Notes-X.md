@@ -580,6 +580,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 XemRip/Install xemrip, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="comm-misc-xemrip12-pretend"></a>xemrip12 · Pretend
+
+XemRip/Install xemrip, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-pack-xfd_lzma-update"></a>xfd_lzma · Update
 
 xfd_lzma/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
