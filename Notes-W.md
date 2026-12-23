@@ -1212,6 +1212,10 @@ wfmhcybergfx_r3d/Install, InstallerLG 6945ed4. Both end alike with nothing insta
 
 wfmhcybergfx_r3d/Install, InstallerLG 6945ed4. Both end alike with nothing installed. The rig cancelled the request for volume "R3D3" in both runs.
 
+### <a name="game-shoot-whool-pretend"></a>whool · Pretend
+
+Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="dev-cross-wildsmeg-novice"></a>wildsmeg · Novice
 
 WildSMEG12/First_Time_Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 66.". The rig cancelled the request for volume "WildSMEG" in both runs.
