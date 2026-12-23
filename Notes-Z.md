@@ -100,6 +100,10 @@ ZoolDIZ_Distribution/Extras/xpk_User/Install, InstallerLG e25a985. The only diff
 
 ZoolDIZ_Distribution/Extras/xpk_User/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="comm-cnet-zooldizii-pretend"></a>ZoolDIZII · Pretend
+
+ZoolDIZ_Distribution/Extras/xpk_User/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-app-zoom-novice"></a>Zoom · Novice
 
 Zoom/Install_Zoom, InstallerLG 65fa058. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
