@@ -48,6 +48,10 @@ ZMoreV0.20/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 Zaero_Installer/installer data/Zaero Installer, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:zaero/pak0.pak" in line 58.".
 
+### <a name="game-shoot-zaero_installer_68k-pretend"></a>Zaero_Installer_68k · Pretend
+
+Zaero_Installer/installer data/Zaero Installer, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "zaerobin/game68k.dll" in line 16.".
+
 ### <a name="util-rexx-zedrexx-explorative"></a>ZedREXX · Explorative
 
 ZedREXX/Install, InstallerLG 83efb91. Both end alike and leave the same results. The rig cancelled the request for volume "ZEDREXX" in both runs.
