@@ -1300,6 +1300,10 @@ wof/WOF_Install, InstallerLG 6945ed4. Both end alike with nothing installed. Com
 
 WordCount/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="util-cli-wordcount-i386-aros-pretend"></a>wordcount.i386-aros · Pretend
+
+WordCount/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="text-misc-wordmania-update"></a>wordmania · Update
 
 WordMania/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
