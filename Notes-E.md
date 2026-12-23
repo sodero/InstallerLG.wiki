@@ -212,6 +212,10 @@ EPAGrWb/Install, InstallerLG 3705439. The only differences are icons for a (copy
 
 EPAGrWb/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Locale/Help/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Locale/Help/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-wb-epagrwb-update"></a>EPAGrWb · Update
+
+Commodore's Installer stays at its welcome page, which the update base shows in the package's own font, so the rig finds no button. InstallerLG ends and adds the FKey hotkey tool type a second time; a probe (tests/probes/ttsp) shows 44.10 does the same with such a name. PASS under the rule for a Commodore hang where InstallerLG's result is plausible (the user, 2026-12-10). Commodore's run is 20261223-071931-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="mus-play-ep_dansk-novice"></a>EP_Dansk · Novice
 
 Dansk/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
