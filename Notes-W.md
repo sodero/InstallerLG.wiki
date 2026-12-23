@@ -624,6 +624,10 @@ WindowDaemon/Install, InstallerLG 6945ed4. Both end alike with nothing installed
 
 WindowDaemon/Install, InstallerLG a5d8f6b. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
+### <a name="util-boot-windowdaemon19-pretend"></a>WindowDaemon19 · Pretend
+
+WindowDaemon/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="game-actio-wingnuts-update"></a>Wingnuts · Update
 
 Wingnuts/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
