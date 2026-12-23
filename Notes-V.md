@@ -960,6 +960,10 @@ Vim/Vim installer, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 Vim/Vim installer, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="vim_9-1-ppc-morphos_9-1-1869-pretend"></a>Vim_9.1-ppc-morphos_9.1.1869 · Pretend
+
+Vim/Vim installer, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="vim_9-1-x86_64-aros_9-1-1869-update"></a>Vim_9.1-x86_64-aros_9.1.1869 · Update
 
 Vim/Vim installer, InstallerLG ad8c211. Both end alike with nothing installed.
