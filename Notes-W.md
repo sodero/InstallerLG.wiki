@@ -300,6 +300,10 @@ WarpSCUMM/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 WarpSDL/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="util-libs-warpsdl_0_4usr-pretend"></a>WarpSDL_0_4usr · Pretend
+
+WarpSDL/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-wb-warpwb21-update"></a>WarpWB21 · Update
 
 WarpWB/install/English, InstallerLG ad8c211. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
