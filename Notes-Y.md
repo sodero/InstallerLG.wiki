@@ -376,6 +376,10 @@ YamExpansion/InstallEng, InstallerLG 6945ed4. Both end alike with nothing instal
 
 YP_1.02/Argue14/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="gfx-show-yp-pretend"></a>yp · Pretend
+
+YP_1.02/Argue14/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-mail-yuadmin-novice"></a>yuadmin · Novice
 
 YUAdmin/Install, InstallerLG 0812e2e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "YUAdmin" in line 46.".
