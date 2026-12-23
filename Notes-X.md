@@ -836,6 +836,10 @@ XRef/Install/install, InstallerLG ce697ad. The only differences are icons for a 
 
 XRef/Install/install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="dev-misc-xref_v1-1-pretend"></a>xref_v1.1 · Pretend
+
+XRef/Install/install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="xsane-novice"></a>xsane · Novice
 
 XSane-0.999r2/Install, InstallerLG 43e727d. Both end alike with nothing installed.
