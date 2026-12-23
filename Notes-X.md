@@ -472,6 +472,10 @@ XemRip/Install xemrip, InstallerLG 6945ed4. Both end alike with nothing installe
 
 xfd_lzma/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-pack-xfdmaster-update"></a>xfdmaster · Update
+
+xfd_User/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-xeno-xfile-novice"></a>xfile · Novice
 
 xfile/Install-XFile, InstallerLG 0092bb1. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "XFile" in line 78.".
