@@ -6060,6 +6060,10 @@ AmiTCP-2.2/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the sam
 
 AmiTCP-2.2/Install_AmiTCP, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-tcp-amitcp-bin-22-pretend"></a>AmiTCP-bin-22 · Pretend
+
+Both time out at the same point: the (askstring) for the host name, which the rig leaves empty, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="comm-net-amitcp-bin-30b2-novice"></a>AmiTCP-bin-30b2 · Novice
 
 AmiTCP-3.0b2/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
