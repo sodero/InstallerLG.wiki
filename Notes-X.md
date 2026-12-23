@@ -356,6 +356,10 @@ Xtruder/Install, InstallerLG 1770b9a. The script copies into Work:Explore New, a
 
 Xtruder/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-virus-xtruder37-pretend"></a>Xtruder37 · Pretend
+
+Xtruder/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="x1ktemp-novice"></a>x1ktemp · Novice
 
 X1kTemp/Setup, InstallerLG 43e727d. Both end alike with nothing installed.
