@@ -270,7 +270,7 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 ### <a name="util-wb-ghelpdeluxemui-update"></a>GHelpDeluxeMUI · Update
 
-GHelp/Install, InstallerLG 6945ed4. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+GHelp/Install, InstallerLG 3c5f91b. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
 ### <a name="util-wb-ghelpdeluxemui-pretend"></a>GHelpDeluxeMUI · Pretend
 
