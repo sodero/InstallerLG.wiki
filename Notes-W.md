@@ -980,6 +980,10 @@ webp_dt/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 Install_WebP, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="util-libs-webp_lib-pretend"></a>webp_lib · Pretend
+
+Install_WebP, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-dtype-webpdt-update"></a>webpdt · Update
 
 webpdt/Install.script, InstallerLG a5d8f6b. Both end alike with nothing installed.
