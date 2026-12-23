@@ -1228,6 +1228,10 @@ VisionFX/VisionFX_Install, InstallerLG 94b9733. Both end alike with nothing inst
 
 VisionFX/VisionFX_Install, InstallerLG bba7484. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "JPEG.PPC" in line 63.". The rig cancelled the request for volume "ImageFX3" in both runs.
 
+### <a name="gfx-ifx-visionfx-pretend"></a>VisionFX · Pretend
+
+VisionFX/VisionFX_Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="vista-pro-v3-05-novice"></a>Vista Pro v3.05 · Novice
 
 Install, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:S/.info (2811 bytes ----rwed); only in B System:S/VistaPro.prefs (551 bytes ----rwed). Cause (from Commodore's log, rerun 2026-12-14 08:04): Commodore's Installer 44.10 stops at line 175 with "SET: Can't change a reserved name": a procedure of the script sets a variable with its own name. It runs the script's onerror statements and ends, before the last step, which puts the prefs file into S:. InstallerLG accepts the (set) and goes on to that step; everything before it is the same. Less strict, as for variables named with @: PASS (set by the user 2026-12-14).
