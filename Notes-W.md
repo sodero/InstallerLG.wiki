@@ -828,6 +828,10 @@ InstallWCS, InstallerLG d20775f. Both Installers stop at the same point and leav
 
 WormWars/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="game-actio-wormwars-os4-pretend"></a>WormWars-OS4 · Pretend
+
+WormWars/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="game-actio-wormwarsmos-update"></a>WormWarsMOS · Update
 
 WormWars/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
