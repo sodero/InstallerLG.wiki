@@ -4966,6 +4966,10 @@ AmigaWriter2Demo/AmigaWriter Install-Script, InstallerLG 033fa42. Both end alike
 
 AmigaWriter2Demo/AmigaWriter Install-Script, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="text-dtp-aw2-20-demo-pretend"></a>AW2.20-Demo · Pretend
+
+Both time out at the same point: the destination drawer request loops, with the drawer name repeated in the path on both sides, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="text-dtp-aw2-20-patch-novice"></a>AW2.20-Patch · Novice
 
 AmigaWriterPatch2.20/AW-Patch Install-Script, InstallerLG 0092bb1. Both end alike with nothing installed.
