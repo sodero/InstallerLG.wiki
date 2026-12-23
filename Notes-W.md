@@ -72,6 +72,10 @@ WBPInstall/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 WBReboot1.10/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="util-boot-wbreboot-pretend"></a>WBReboot · Pretend
+
+WBReboot1.10/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-boot-wbstartup-update"></a>WBStartup+ · Update
 
 Install, InstallerLG ad8c211. Both end alike with nothing installed.
