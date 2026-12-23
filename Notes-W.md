@@ -228,6 +228,10 @@ Warden/Install, InstallerLG ce697ad. The differences are the ones of the Average
 
 Warden/Install, InstallerLG ad8c211. The differences are the ones of the Average cell, the same files the same way, and that cell is PASS by the user's decision (see its note): changed RAM:T/Warden.log (content 992 -> 992 bytes). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="util-cdity-warden-pretend"></a>Warden · Pretend
+
+Warden/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="game-role-warhammer-novice"></a>Warhammer · Novice
 
 Warhammer/HD_Instalacja, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Warhammer:Warhammer" in line 126.".
