@@ -6766,6 +6766,10 @@ Amster_Install/Install_Amster, InstallerLG ce697ad. Both end alike with nothing 
 
 AmyBoard-3.3.pl0/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at NOVICE the script's (askbool) whether GNU Chess is installed takes its default, yes, and its (while) loop asking with (askfile) for the gnuchessx binary does not end, as the default path does not exist on the rig; both keep their last copy page drawn while they loop. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="game-board-amyboardbin-expert"></a>AmyBoardBin · Expert
+
+Both time out in the same loop: the (askfile) for the chess program gets the default, a drawer, the script asks whether to use it, the rig answers No, and the (askfile) comes again (25 and 48 rounds). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="game-board-amyboardbin-explorative"></a>AmyBoardBin · Explorative
 
 AmyBoard-3.3.pl0/Install, InstallerLG 320b3f2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmyBoard" in line 139.".
