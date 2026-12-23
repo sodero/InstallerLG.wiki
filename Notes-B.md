@@ -2056,6 +2056,10 @@ BootUte_2/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 BoulderDash/Install_BoulderDash, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Boulder Dash disk in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-030651-pkg-commodore and 20261210-030833-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-patch-boulderkithd-pretend"></a>boulderkithd · Pretend
+
+Both time out at the same point: the script asks for the game's disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="demo-sound-brdrlne1-dms-novice"></a>brdrlne1.dms · Novice
 
 Install, InstallerLG 7373e1d. Both stop at the same request: the script asks for the disk Borrrderline2, which the row does not have (Commodore's asks again after Proceed, InstallerLG waits in Retry/Skip/Abort); both time out there with the same files on disk (7 changes, no difference). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
