@@ -1068,6 +1068,10 @@ VIRUS-CONTROL-5.0/VC 5.0 installieren, InstallerLG 94b9733. The only differences
 
 VIRUS-CONTROL-5.0/VC 5.0 installieren, InstallerLG 033fa42. Both end alike with nothing installed.
 
+### <a name="util-virus-viruscontrl50-pretend"></a>VirusContrl50 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-virus-virusexecutor-explorative"></a>VirusExecutor · Explorative
 
 VirusExecutor/Install_VE, InstallerLG 94b9733. The script copies into Work:Explore New, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "VirusExecutor" in line 36.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Libs/xvs.library (61912 bytes ----rwed); only in B System:Locale/Catalogs/Español (dir ----rwed); only in B System:Locale/Catalogs/Español/VirusExecutor.catalog (15622 bytes ----rwed); only in B System:Locale/Catalogs/Magyar (dir ----rwed); only in B System:Locale/Catalogs/Magyar/VirusExecutor.catalog (14988 bytes ----rwed); only in B System:Locale/Catalogs/Norsk (dir ----rwed); only in B System:Locale/Catalogs/Norsk/VirusExecutor.catalog (15676 bytes ----rwed); only in B System:Locale/Catalogs/Português (dir ----rwed); only in B System:Locale/Catalogs/Português/VirusExecutor.catalog (12598 bytes ----rwed); only in B System:Locale/Catalogs/Russian (dir ----rwed); and 20 more). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
