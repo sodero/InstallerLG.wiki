@@ -252,6 +252,10 @@ ZAPP_Install/ZappInstall, InstallerLG b69c34a. The differences are the ones of t
 
 ZAPP_Install/ZappInstall, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="comm-bbs-zapp_12-pretend"></a>zapp_12 · Pretend
+
+ZAPP_Install/ZappInstall, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-libs-zbar-update"></a>zbar · Update
 
 ZBar/Install-OS4, InstallerLG 6945ed4. Both end alike with nothing installed.
