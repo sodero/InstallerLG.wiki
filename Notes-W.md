@@ -772,6 +772,10 @@ Webworld/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 Webworld/Install, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="comm-www-webworld-update"></a>webworld · Update
+
+Webworld/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-werbemaker-novice"></a>werbemaker · Novice
 
 werbe-maker_Installer, InstallerLG 3705439. Both end alike and leave the same results.
