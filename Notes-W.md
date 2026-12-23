@@ -620,6 +620,10 @@ Install.script, InstallerLG a5d8f6b. Both end alike with nothing installed. Comm
 
 wavdt41/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="util-libs-wavpack_lib-update"></a>wavpack_lib · Update
+
+wavpack_lib/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="text-misc-wb-makeinfo-update"></a>wb-makeinfo · Update
 
 WB-MakeInfo/Install, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
