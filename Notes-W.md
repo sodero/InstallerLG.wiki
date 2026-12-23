@@ -892,6 +892,10 @@ wbmp_dt/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 wbprint/Install, InstallerLG a5d8f6b. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
+### <a name="text-print-wbprint-pretend"></a>wbprint · Pretend
+
+wbprint/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-www-webplugsi-novice"></a>webPlugSi · Novice
 
 webPlug_1.45/install/Install_webPlug.si, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
