@@ -1948,6 +1948,10 @@ Both time out at the same point: both ask for the disk labelled AlphaSpell, whic
 
 Both time out at the same point: the script starts AStartPrefs, whose window waits for input. The only difference is the System:Locale/Help/.info that Commodore's Installer 44.10 writes for a (copyfiles) destination, under the rule that a .info is never a valid icon (the user, 2026-12-14). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="util-boot-astart41-explorative"></a>AStart41 · Explorative
+
+AStart/Install.script, InstallerLG 6945ed4. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="misc-misc-asuperlottoppc-novice"></a>ASuperLottoPPC · Novice
 
 AmiSuperLotto/Install, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "AmiSuperLotto" in line 91.".
