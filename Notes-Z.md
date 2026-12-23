@@ -72,6 +72,10 @@ Install, InstallerLG d20775f. Both Installers stop at the same point and leave t
 
 RELEASE_1.7/Install_Zeus, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-bbs-zeus_bbs_release_1-7-pretend"></a>Zeus_BBS_release_1.7 · Pretend
+
+RELEASE_1.7/Install_Zeus, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-tcp-zitaftpserver-update"></a>ZitaFTPServer · Update
 
 ZitaFTPServer/Packages/AmiSSL/AmiSSL/Install-AmiSSL, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Libs/AmigaOS3/amisslmaster.library" in line 389.".
