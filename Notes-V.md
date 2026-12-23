@@ -1196,6 +1196,10 @@ virus_checkeriipl/Install, InstallerLG ad8c211. The script copies into System:Lo
 
 VisageItaCat/Install_VisageItaCat, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="gfx-show-visageitacat-pretend"></a>VisageItaCat · Pretend
+
+VisageItaCat/Install_VisageItaCat, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="gfx-ifx-visionfx-novice"></a>VisionFX · Novice
 
 VisionFX/VisionFX_Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "JPEG.PPC" in line 63.".
