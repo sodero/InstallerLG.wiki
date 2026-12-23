@@ -7122,6 +7122,10 @@ Apdf/Install, InstallerLG 75ed5d2. Both end alike with nothing installed.
 
 Both time out in the same loop: the (askdir) for the Type1 fonts drawer asks again after each default answer (27 and 29 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="gfx-show-apdf_common-explorative"></a>Apdf_common · Explorative
+
+Both time out in the same loop: the (askdir) for the Type 1 fonts, the script's message that no known font set is there and its question whether to use it anyway (answered No), and the (askdir) again (26 and 27 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-223932-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="gfx-show-apdf_common-update"></a>Apdf_common · Update
 
 Apdf/Install, InstallerLG ce697ad. Both end alike with nothing installed.
