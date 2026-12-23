@@ -820,6 +820,10 @@ winarrange0.68beta/Install_English, InstallerLG a5d8f6b. Both end alike with not
 
 WinShuffle/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "SET: Can't change type of an '@' symbol in line 64.".
 
+### <a name="util-cdity-winshuffle-update"></a>winshuffle · Update
+
+WinShuffle/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="util-cli-wkutils-novice"></a>wkutils · Novice
 
 wkutils/Install.script, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the commands and the guide, the script runs its demonstration script (the default answer); the driver answers its first reqtools requester, and the second, a Yes/No question, waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
