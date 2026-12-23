@@ -1148,6 +1148,10 @@ werbe-maker_Installer, InstallerLG a5d8f6b. Both end alike with nothing installe
 
 werbe-maker_Installer, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-wb-wet-pretend"></a>wet · Pretend
+
+Wet/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-wb-wet_update-novice"></a>wet_update · Novice
 
 Wet_update/Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
