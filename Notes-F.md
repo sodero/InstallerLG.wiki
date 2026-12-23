@@ -288,6 +288,10 @@ AmiTCP-4.0/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the sam
 
 AmiTCP-4.0/Install_AmiTCP, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-misc-fenstarter-pretend"></a>FENStarter · Pretend
+
+Both time out at the same point: the script asks for a new user's login name, with More open beside it saying it can't open its file (32 and 35 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-081025-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="misc-sci-firdesign2-average"></a>FIRDesign2 · Average
 
 firdesigner/FIRDesigner.install, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
