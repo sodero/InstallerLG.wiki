@@ -48,6 +48,10 @@ Install, InstallerLG d20775f. Both Installers stop at the same point and leave t
 
 RELEASE_1.7/Install_Zeus, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-tcp-zitaftpserver-update"></a>ZitaFTPServer · Update
+
+ZitaFTPServer/Packages/AmiSSL/AmiSSL/Install-AmiSSL, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Libs/AmigaOS3/amisslmaster.library" in line 389.".
+
 ### <a name="comm-cnet-zooldizii-average"></a>ZoolDIZII · Average
 
 ZoolDIZ_Distribution/Extras/xpk_User/Install, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
