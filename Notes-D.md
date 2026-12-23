@@ -1768,6 +1768,10 @@ DalHelper/Install_DalHelper, InstallerLG 94b9733. Both end alike with nothing in
 
 Both time out at the same point: after the first page the rig's screen capture gets no reply on either side (the machine stops answering), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-patch-damocleshd-pretend"></a>DamoclesHD · Pretend
+
+damocles-install/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
+
 ### <a name="text-misc-danish-novice"></a>Danish · Novice
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "AlphaSpell" in Commodore's run.
