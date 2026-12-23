@@ -1862,6 +1862,10 @@ IcoDT/Install, InstallerLG dfc324e. Both end alike with nothing installed. Commo
 
 IcoDT/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-dtype-icodt_santer-pretend"></a>icodt_santer · Pretend
+
+IcoDT/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-libs-iconv_os4-novice"></a>iconv_os4 · Novice
 
 iconv-shared-lib/Install-OS4, InstallerLG 4f89436. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "SObjs:so-installer" in line 14.". The rig cancelled the request for volume "SObjs" in both runs.
