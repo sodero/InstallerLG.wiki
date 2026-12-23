@@ -976,6 +976,10 @@ UnLZX/Install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 UnLZX/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="util-misc-up-opmui-update"></a>up-opmui · Update
+
+UP-OPMUI/OpenMUI/Install, InstallerLG 3c5f91b. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B ENV:OpenMUI (dir ----rwed).
+
 ### <a name="comm-bbs-upl121-novice"></a>upl121 · Novice
 
 Upl/Upl_Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 49.".
