@@ -1178,6 +1178,10 @@ png_datatype/Install-PNG, InstallerLG 236e30a. Both end alike with nothing insta
 
 png_datatype/Install-PNG, InstallerLG 236e30a. Both end alike with nothing installed.
 
+### <a name="misc-amag-am9509_4a-average"></a>AM9509_4a · Average
+
+Both time out in Printer Preferences, which the script starts for the user to choose the new driver. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="misc-amag-am9509_4a-expert"></a>AM9509_4a · Expert
 
 Both time out at the same point: the Printer preferences program, which the script opens, stays up, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
