@@ -696,6 +696,10 @@ Install Wordworth 7, InstallerLG d20775f. Both Installers stop at the same point
 
 InstallerLG d130bf7. Both Installers stop at the same point and leave the same disk: at 30% both ask for the set's second disk, which this package (the first of four disks) does not include, and wait there until the time limit (44.10 with its disk request, InstallerLG with Retry/Skip/Abort); the 108 changes made up to there are the same. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="wordworth-v7-0-1998-digita-international-cr-fth-disk-1-of-4-pretend"></a>Wordworth v7.0 1998 Digita International cr FTH Disk 1 of 4 · Pretend
+
+Install Wordworth 7, InstallerLG 6945ed4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="workbench-v3-1-rev-40-42-1994-commodore-beta-novice"></a>Workbench v3.1 rev 40.42 (1994)(Commodore)(beta) · Novice
 
 Both stop at the same point and leave the same disk, PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). On InstallerLG 3705439 both wait at the language step's disk request (line 4559) for the Locale floppy, which the rig has not got, and neither has changed anything. InstallerLG now wants a real disk there and no longer takes the LOCALE: assign for it, as Commodore's 44.10 (the user, 2026-12-15).
