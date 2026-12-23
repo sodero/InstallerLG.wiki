@@ -392,6 +392,10 @@ xad_xz/Install, InstallerLG ce697ad. Both end alike with nothing installed. The 
 
 xad_xz/Install, InstallerLG e25a985. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-arc-xad_xz-update"></a>xad_xz · Update
+
+xad_xz/Install, InstallerLG 6945ed4. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="util-arc-xadmaster000-average"></a>xadmaster000 · Average
 
 xad/Install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
