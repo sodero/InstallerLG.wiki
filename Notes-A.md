@@ -4126,6 +4126,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Both time out in Input Preferences, which the script starts for the user to pick the new keymap. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="driver-input-azerty-nf-explorative"></a>Azerty-NF · Explorative
+
+Both time out in Input Preferences, which the script starts for the user to pick the new keymap. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="driver-input-azerty-nf-pretend"></a>Azerty-NF · Pretend
 
 Azerty-NF/Install, InstallerLG ce697ad. Both end alike with nothing installed.
