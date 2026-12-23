@@ -576,6 +576,10 @@ InstallWCS, InstallerLG a5d8f6b. Both finish (rc 0) but leave different results 
 
 InstallWCS, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: before copying anything, the script asks with (askdisk) for one of its later disks, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="game-actio-wormwars-os4-update"></a>WormWars-OS4 · Update
+
+WormWars/Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="game-patch-wormsshell-novice"></a>WormsShell · Novice
 
 Install_WormsShell, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Insert Worms disk 1", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-162459-pkg-commodore and 20261210-162702-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
