@@ -332,6 +332,10 @@ Xenolink_190_Install, InstallerLG d20775f. Both Installers stop at the same poin
 
 Xenolink_190_Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating the program's drawers and copying its files, the script loops until a user name of the right length is entered; at Novice level neither Installer shows that question, the answer stays empty and the loop never ends, so both keep their last copy page on screen. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="game-patch-xenomorphhd-pretend"></a>XenomorphHD · Pretend
+
+xenomorph-install/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+
 ### <a name="gfx-misc-xipaint4-ita-novice"></a>XiPaint4-ITA · Novice
 
 XiPaint-Italiano/Installa traduzione, InstallerLG 9bb0b8a. The script copies into Work:XiPaint40, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't create directory "Work:XiPaint40/languages" in line 14.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B Work:XiPaint40 (dir ----rwed); only in B Work:XiPaint40/languages (dir ----rwed); only in B Work:XiPaint40/languages/Aiuto (46846 bytes ----rwed); only in B Work:XiPaint40/languages/Italiano (9111 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
