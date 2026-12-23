@@ -716,6 +716,10 @@ WookieChat2.11_OS4_Installer/Install, InstallerLG 6945ed4. Both end alike with n
 
 WordConverter/Install WordConverter, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="text-misc-wordconverter-pretend"></a>WordConverter · Pretend
+
+WordConverter/Install WordConverter, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="wordworth-v3-0-novice"></a>Wordworth v3.0 · Novice
 
 PASS by the user's decision (2026-12-15, GitHub issue #79: "PASS with a note"). Run on InstallerLG 3705439 against Commodore's Installer 44.10: Commodore's Installer was reset at about 85%, while the script ran its own unpacking program (7 resets), and never reached the end. InstallerLG ran to the end (102 s). Both left the same 36 changes on System: and Work:, so Commodore's side had done its work there before the reset; RAM: and ENV: could not be compared after the reset.
