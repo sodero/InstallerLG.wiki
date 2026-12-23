@@ -624,6 +624,10 @@ Gallery/Install, InstallerLG eb6cb8d. Both end alike with nothing installed.
 
 Both time out in the same loop: the (askdir) for the destination gets an empty default and the script asks again (33 and 34 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="util-boot-gameselect-explorative"></a>GameSelect · Explorative
+
+Both time out in the same loop: the (askdir) for the destination asks again after each answer (33 and 32 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="util-boot-gameselect-pretend"></a>GameSelect · Pretend
 
 Both time out in the same loop: the (askdir) for the destination gets an empty default, the script asks again (33 and 32 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
