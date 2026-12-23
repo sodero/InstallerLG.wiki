@@ -8676,6 +8676,10 @@ Autostart/Install_Autostart, InstallerLG ce697ad. Both end alike with nothing in
 
 Autostart/Install_Autostart, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="util-cdity-availmem2-update"></a>availmem2 · Update
+
+Both time out at the same point: the script ends with the program's guide and its window open, and the disks are the same on both sides. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="util-arc-avalanche_de-update"></a>avalanche_de · Update
 
 Avalanche_DE/Installation_AOS3, InstallerLG ce697ad. Both end alike with nothing installed.
