@@ -3496,6 +3496,10 @@ Part 4 of 5, capus2/WhatView/Executables/Install-WhatView: PASS. Both end alike 
 
 Part 5 of 5, capus2/ZiqBoom!/Executables/Install-ZiqBoom!: PASS. Both end alike and leave the same results.
 
+### <a name="cardtable-explorative"></a>cardtable · Explorative
+
+Both time out in the same loop: the script asks for a drawer, then asks to confirm it, and the answers lead back to the drawer request (32 and 27 answers); neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-031713-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="cardtable-update"></a>cardtable · Update
 
 Install-CardTable, InstallerLG 94b9733. Both end alike with nothing installed.
