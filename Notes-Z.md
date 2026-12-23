@@ -303,3 +303,7 @@ Install, InstallerLG ce697ad. Both end alike with nothing installed.
 ### <a name="mus-play-zxssk_tnplug-update"></a>zxssk_tnplug · Update
 
 Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
+### <a name="mus-play-zxssk_tnplug-pretend"></a>zxssk_tnplug · Pretend
+
+Install, InstallerLG 6945ed4. Both end alike with nothing installed.
