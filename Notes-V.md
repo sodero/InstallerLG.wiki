@@ -1408,6 +1408,10 @@ Voimariini/Install, InstallerLG ce697ad. Both end alike with nothing installed. 
 
 Voimariini/Install, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Voimariini" in line 34.".
 
+### <a name="text-hyper-voimariini-pretend"></a>Voimariini · Pretend
+
+Voimariini/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 50.".
+
 ### <a name="comm-www-voyager-explorative"></a>Voyager · Explorative
 
 Voyager-270-USA/Install_Voyager, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B Work:Explore Dir/Voyager/rexx/Still_Empty (0 bytes ----rwed); only in B Work:Explore Dir/Voyager/Submissions/Still_Empty (0 bytes ----rwed). Cause: the script copies each file of its rexx and Submissions drawers with (copylib) (lines 382 and 396); each holds only an empty Still_Empty file, which has no version, and the destination drawers are new. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
