@@ -144,6 +144,10 @@ It doesn't work with the original installer either but it doesn't complain and c
 
 WHDLoadMenu/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="util-misc-whdloadmenu-pretend"></a>WHDLoadMenu · Pretend
+
+WHDLoadMenu/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="dev-misc-whdload_dev-novice"></a>WHDLoad_dev · Novice
 
 WHDLoad/Install, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "whddump.i" in line 140.".
