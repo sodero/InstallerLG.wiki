@@ -740,6 +740,10 @@ Both stop at the same point and leave the same disk, PASS under the rule for bot
 
 InstallWCS, InstallerLG a5d8f6b. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A assign WCSClasses: System:Classes; only in A assign WCSProg: Work:WCS.
 
+### <a name="world-construction-set-v1-092-pretend"></a>World Construction Set v1.092 · Pretend
+
+InstallWCS, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Ram:Libs/muimaster.library" in line 71.". The rig cancelled the request for volume "WCSProg" in Commodore's run.
+
 ### <a name="world-construction-set-v1-1-novice"></a>World Construction Set v1.1 · Novice
 
 InstallWCS, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating the program drawer, the unpacking program the script copies to RAM: and runs fails with a Software Failure requester in both runs, and the script waits for it there. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
