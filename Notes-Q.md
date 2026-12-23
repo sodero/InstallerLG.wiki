@@ -296,6 +296,10 @@ qtdtimage/Install, InstallerLG 4f89436. Both end alike with nothing installed. T
 
 QrdQ_Amiga/QrdQ_amiga_setup, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "faq_extensions.txt" in line 288.".
 
+### <a name="game-data-qrdq_amiga-pretend"></a>qrdq_amiga · Pretend
+
+QrdQ_Amiga/QrdQ_amiga_setup, InstallerLG 3c5f91b. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "here:qrdq_data/pak0.pak" in line 272.".
+
 ### <a name="dev-lib-qscintilla2-novice"></a>qscintilla2 · Novice
 
 QScintilla-gpl-2.6/Install-OS4, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Qt:lib/so-installer" in line 14.".
