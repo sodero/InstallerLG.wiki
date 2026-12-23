@@ -360,6 +360,10 @@ WastedTime2.0/Install/Install_script, InstallerLG 6945ed4. Both end alike with n
 
 install, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="wavelink-v1-0-pretend"></a>WaveLink v1.0 · Pretend
+
+install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="wavemaker-v2-0-update"></a>WaveMaker v2.0 · Update
 
 install, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "WaveMaker2_disk1:lx" in line 58.".
