@@ -168,6 +168,10 @@ WHDLoad/Install, InstallerLG ad8c211. Both end alike and leave the same results.
 
 WHDLoad/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="dev-misc-whdload_usr-pretend"></a>WHDLoad_usr · Pretend
+
+WHDLoad/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="comm-bbs-wwbbs31_source-update"></a>WWBBS31_Source · Update
 
 WWBBS/Install, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "COPYLIB: Can't open file "Libs/wwbbs.library" in line 46.".
