@@ -148,6 +148,10 @@ YAMSync Install/Installation/Installconduit.script, InstallerLG ce697ad. Both en
 
 YAMSync Install/Installation/Installconduit.script, InstallerLG e25a985. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "yamsync.conduit" in line 170.". The rig cancelled the request for volume "Spitfire" in both runs.
 
+### <a name="comm-misc-yamsync-update"></a>YAMSync · Update
+
+YAMSync Install/Installation/Installconduit.script, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "yamsync.conduit" in line 170.". The rig cancelled the request for volume "Spitfire" in both runs.
+
 ### <a name="comm-tcp-ygm2-7pl-novice"></a>YGM2.7PL · Novice
 
 ygm2.7pl/Instalacja, InstallerLG 75ed5d2. The script copies into System:Locale/Catalogs/Polski, a drawer the rig does not have. Commodore's Installer 44.10 does not create it and stops with "COPYFILES: Couldn't copy file "ygm.catalog" in line 16.", installing nothing there; InstallerLG creates the drawer and installs, going on with the rest of the script where it has more (only in B System:Locale/Catalogs/Polski (dir ----rwed); only in B System:Locale/Catalogs/Polski/ygm.catalog (1198 bytes ----rwed)). Counted as PASS: InstallerLG does the right thing here (the user's decision, 2026-12-07).
