@@ -4016,6 +4016,10 @@ ConfScan/Install-ConfScan, InstallerLG 3705439. Both end alike with nothing inst
 
 ConfScan/Install-ConfScan, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Commands/BBSCmd" in line 240.".
 
+### <a name="comm-amiex-confscan26b-explorative"></a>confscan26b · Explorative
+
+Both time out at the same point: the question whether to start the configuration program, beside the same icon requester, stays up on both. The only difference is the icon for a (copyfiles) destination (Commodore's Installer writes Work:.info). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="comm-amiex-confscan26b-update"></a>confscan26b · Update
 
 ConfScan/Install-ConfScan, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "BBS:Commands/BBSCmd" in line 240.". The rig cancelled the request for volume "BBS" in both runs.
