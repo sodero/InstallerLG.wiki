@@ -12,6 +12,10 @@ programy/VBRControler/InstallEng, InstallerLG 94b9733. The only differences are 
 
 programy/VBRControler/InstallEng, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-wb-vbrcontroler-pretend"></a>VBRControler · Pretend
+
+programy/VBRControler/InstallEng, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="text-print-vcarchive340-average"></a>VCArchive340 · Average
 
 vcarchive/Untitled III.install, InstallerLG d20775f. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
