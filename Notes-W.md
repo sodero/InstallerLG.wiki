@@ -208,6 +208,10 @@ WWWworkbenchAW_2.1/Install-WWWWorkbench, InstallerLG 6945ed4. Both end alike wit
 
 WangiPad/Install_WangiPad, InstallerLG 7f58a2b. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed System:WBStartup/WangiPad.info (content 1065 -> 1065 bytes). Cause: the order of the last two tool types. Commodore's Installer 43.3 applies the (settooltype)s of one (tooltype) last first, InstallerLG in script order: A ends with PREF=SYS:Prefs/WangiPrefs, DONOTWAIT, B with DONOTWAIT, PREF=SYS:Prefs/WangiPrefs. Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="util-wb-wangipad-pretend"></a>WangiPad · Pretend
+
+WangiPad/Install_WangiPad, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-cdity-warden-novice"></a>Warden · Novice
 
 RAM:T/Warden.log differs in content (same size): Warden, started by the script, writes it as it runs, and two runs of Commodore's Installer differ the same way. Apart from that, same results apart from known differences, not counted (the user, 2026-12-08): two Warden.guide.info icons that differ only by an empty tool-type list.
