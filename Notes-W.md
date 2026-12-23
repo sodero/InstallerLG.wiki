@@ -960,6 +960,10 @@ webalizer-2.01-10!040/Install, InstallerLG 6945ed4. Both end alike with nothing 
 
 webalizer-2.01-10/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "ram:webalizer" in line 186.".
 
+### <a name="comm-www-webchannelsii-pretend"></a>webchannelsII · Pretend
+
+WebChannelsII/Install_Deutsch, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="util-dtype-webp_dt-novice"></a>webp_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WebP.info (content 8331 -> 8327 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
