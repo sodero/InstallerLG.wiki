@@ -1884,6 +1884,10 @@ Version/Install, InstallerLG ce697ad. Both end alike with nothing installed. Com
 
 Version/Install, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "version.module" in line 149.". The rig cancelled the request for volume "DOpus5" in both runs.
 
+### <a name="util-dopus-version-pretend"></a>version · Pretend
+
+Version/Install, InstallerLG 6945ed4. Both end alike with nothing installed. The rig cancelled the request for volume "DOpus5" in both runs.
+
 ### <a name="mus-play-vgmstream_tnplug-novice"></a>vgmstream_tnplug · Novice
 
 Install, InstallerLG 0092bb1. Both end alike with nothing installed.
