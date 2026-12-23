@@ -888,6 +888,10 @@ Vim/Vim installer, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
 Vim/Vim installer, InstallerLG 033fa42. Both end alike with nothing installed.
 
+### <a name="vim_8-2-ppc-amigaos_822148-pretend"></a>Vim_8.2-ppc-amigaos_822148 · Pretend
+
+Vim/Vim installer, InstallerLG a5d8f6b. Both end alike with nothing installed.
+
 ### <a name="vim_8-2-ppc-amigaos_8225-update"></a>Vim_8.2-ppc-amigaos_8225 · Update
 
 Vim/Vim installer, InstallerLG ad8c211. Both end alike with nothing installed.
