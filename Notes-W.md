@@ -600,6 +600,10 @@ WindowToFront/Install, InstallerLG 6945ed4. Both end alike with nothing installe
 
 WinZoom/WinZoomInstall, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="util-cdity-winzoom-pretend"></a>WinZoom · Pretend
+
+WinZoom/WinZoomInstall, InstallerLG 6945ed4. Both end alike with nothing installed.
+
 ### <a name="ftp-funet-fi-pub-amiga-fish-901-1000-ff984-windowdaemon-novice"></a>WindowDaemon-ff984 · Novice
 
 WindowDaemon/Install, InstallerLG 43e727d. Both end alike and leave the same results.
