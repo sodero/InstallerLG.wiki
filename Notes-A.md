@@ -1182,6 +1182,10 @@ install canontreiber/Install-Driver, InstallerLG d108431. Both end alike with no
 
 install canontreiber/Install-Driver, InstallerLG ceb2c29. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The rig cancelled the request for volume "CanonDisk_Install" in InstallerLG's run.
 
+### <a name="misc-amag-am9509_4b-expert"></a>AM9509_4b · Expert
+
+Both time out at the same point: the Printer preferences program, which the script opens, stays up, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="misc-amag-am9509_4b-pretend"></a>AM9509_4b · Pretend
 
 install canontreiber/Install-Driver, InstallerLG ceb2c29. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "CanonDisk_Install:bin/check" in line 1071.". The rig cancelled the request for volume "CanonDisk_Install" in both runs.
