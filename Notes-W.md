@@ -1360,6 +1360,10 @@ Wordpad/Install, InstallerLG 94b9733. The script copies into Work:Explore New, a
 
 Wordpad/Install, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "bin/Images/images.bsh" in line 40.".
 
+### <a name="text-edit-wordpad16-pretend"></a>wordpad16 · Pretend
+
+Wordpad/Install, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "bin/Images/images.bsh" in line 40.".
+
 ### <a name="text-edit-write_4-144-novice"></a>write_4.144 · Novice
 
 WRITE/WRITE.install, InstallerLG 7c4dce4. Commodore's Installer ran the script with line 6: (set @user-level 2) -> (user 2), which 43.3 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
