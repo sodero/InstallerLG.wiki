@@ -1658,10 +1658,6 @@ INSTALL INTERTALK, InstallerLG 4f89436. Both end alike with nothing installed. C
 
 compile_all, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "OBERON:sym" in line 289.".
 
-### <a name="dev-obero-interfaces3_6-average"></a>Interfaces3_6 · Average
-
-PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): the script's version warning is an (askbool) with the choices Proceed and Abort, default Abort, after which it exits quietly. InstallerLG takes the default and the script ends (rc 0, nothing installed), as written. In 44.10's run the rig pressed 44.10's own Abort Install button instead of the question's Abort, and went round its 'Are you sure you want to abort?' confirmation until the timeout.
-
 ### <a name="dev-obero-interfaces3_6-update"></a>Interfaces3_6 · Update
 
 compile_all, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "OBERON:sym" in line 289.". The rig cancelled the request for volume "oberon" and volume "OBERON" in Commodore's run; for volume "OBERON" in InstallerLG's run.
