@@ -468,6 +468,10 @@ Install_ES3000, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Update-ETW, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at NOVICE the patch script's (askdir) for the drawer of an installed ETW 2.0 takes its default, finds no game there and asks again in an endless (while) loop, its (message) saying so not being shown at NOVICE; Commodore's shows "Working on installation...", InstallerLG's welcome page stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="game-patch-etw-20-201p-explorative"></a>ETW-20-201p · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="game-patch-etw-20-201p-pretend"></a>ETW-20-201p · Pretend
 
 Both time out in the same loop: the script asks for the drawer the game is in, finds no game there and asks again (55 and 57 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
