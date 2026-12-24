@@ -2064,6 +2064,10 @@ Bomb/Instalar_Bomb, InstallerLG d20775f. Both Installers stop at the same point 
 
 Both time out at the same point: the request for the game's disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-2play-bomb1-0b-explorative"></a>bomb1.0b · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="game-2play-bomb1-0b-pretend"></a>bomb1.0b · Pretend
 
 Both time out at the same point: the script asks for a disk (its prompt is empty on both), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
