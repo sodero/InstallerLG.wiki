@@ -2150,6 +2150,10 @@ imdb3_5/MDB-Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ImperiumHD/Install_Imperium, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Imperium disk in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-113351-pkg-commodore and 20261210-113736-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-patch-imperiumhd-average"></a>imperiumhd · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the Imperium disk, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
+
 ### <a name="comm-yam-impsmmailsyam-update"></a>impsmmailsyam · Update
 
 ImpSmMailsYam/Install, InstallerLG 4f89436. Both end alike with nothing installed.
