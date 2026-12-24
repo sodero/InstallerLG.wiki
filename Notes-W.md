@@ -568,6 +568,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 Win95Map_s/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the keymap the script runs SYS:Prefs/Input, which waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="driver-input-win95map_s-expert"></a>Win95Map_s · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait in Input preferences, which the script opens, with the same files on disk. Commodore's run is 20261224-150920-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="driver-input-win95map_s-pretend"></a>Win95Map_s · Pretend
 
 Win95Map_s/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
