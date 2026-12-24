@@ -180,6 +180,10 @@ A2410Driver/Install/Install_EGSA2410, InstallerLG 3705439. Both finish (rc 0) bu
 
 A2410Driver/Install/Install_EGSA2410, InstallerLG d20775f. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "COPYFILES: Couldn't copy file "EGSA2410Driver" in line 53." there too, and that cell is PASS by the user's decision (see its note): changed pkg:A2410Driver/Install/EGSA2410Prefs (content 26528 -> 16384 bytes; comment "" -> "EGS-Icon"). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
 
+### <a name="driver-video-egsa2410classi-explorative"></a>EGSA2410Classi · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-233122-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="driver-video-egsa2410classi-update"></a>EGSA2410Classi · Update
 
 A2410Driver/Install/Install_EGSA2410, InstallerLG 94b9733. The differences are the ones of the Novice cell, the same files the same way, with Commodore's log ending "COPYFILES: Couldn't copy file "EGSA2410Driver" in line 53." there too, and that cell is PASS by the user's decision (see its note): changed pkg:A2410Driver/Install/EGSA2410Prefs (content 26528 -> 16384 bytes; comment "" -> "EGS-Icon"). PASS under the rule that carries such a decision to the other levels (the user, 2026-12-18, issue #104).
