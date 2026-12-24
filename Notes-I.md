@@ -2346,6 +2346,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 ipp_dev_r1/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Devs/ipp.device (253028 bytes ----rwed). Cause: (copylib) of Devs/ipp.device to DEVS: (line 8), an AmigaOS 4 file (PowerPC ELF) without a "$VER: " string. Commodore's Installer 43.3, AmigaOS 3 only, can't read its version, counts it as 0 and so installs nothing where no ipp.device is; InstallerLG reads the version from the file's RomTag and installs it. InstallerLG reads the versions of AmigaOS 4, AROS and MorphOS files on purpose (decision 2026-12-07). Counted as PASS (the user's decision, 2026-12-12).
 
+### <a name="driver-print-ipp_dev-average"></a>ipp_dev · Average
+
+PASS under the rule for 44.10's (copylib) skipping a library with no version string where InstallerLG installs it (the user, issue #83, 2026-12-16: "PASS with a note."): ipp.device, an AmigaOS 4 file with no "$VER: " string; 44.10 skips it, InstallerLG reads its version from the RomTag and installs it. Otherwise both stop at the same point, in Printer Preferences, which the script opens, with the same files on disk.
+
 ### <a name="driver-print-ipp_dev-pretend"></a>ipp_dev · Pretend
 
 ipp_dev_r1/Install, InstallerLG 4f89436. Both end alike with nothing installed.
