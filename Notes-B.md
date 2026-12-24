@@ -2104,6 +2104,10 @@ BoulderDash/Install_BoulderDash, InstallerLG 7c4dce4. Both Installers stop at th
 
 Both time out at the same point: the request for the game's disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-patch-boulderkithd-explorative"></a>boulderkithd · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="game-patch-boulderkithd-pretend"></a>boulderkithd · Pretend
 
 Both time out at the same point: the script asks for the game's disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
