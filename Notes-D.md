@@ -4194,6 +4194,10 @@ DibDT/Install, InstallerLG b69c34a. Both end alike with nothing installed. Commo
 
 dice-rel-3.15/installer/Install-DICE, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the disk labeled Disk1_V3.0, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="dev-c-dice-3-15-explorative"></a>dice-3.15 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="dev-c-dice-3-15-pretend"></a>dice-3.15 · Pretend
 
 Both time out at the same point: the script asks for the package's first disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
