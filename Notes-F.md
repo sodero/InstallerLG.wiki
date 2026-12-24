@@ -1660,6 +1660,10 @@ Both time out in the same loop: the patch asks for the drawer Fiasco 2.1 is in, 
 
 Fiasco_2.22/Install/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after installing the program and textfield.gadget, the script's loop choosing the documentation language never ends at NOVICE, as the Documentation drawer is not in this archive and its (message) saying so is not shown at NOVICE; Commodore's still shows its last copy page, InstallerLG's welcome page (30%) stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="biz-dbase-fiasco_main-expert"></a>Fiasco_main · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both time out in the same loop: the language choice for the documentation, then a message that the language's archive is not in the distribution drawer, then the choice again (46 and 42 clicks); the same 7 changes on disk. Commodore's run is 20261224-081646-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="biz-dbase-fiasco_main-explorative"></a>Fiasco_main · Explorative
 
 Fiasco_2.22/Install/Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "MAKEDIR: Couldn't create directory "classes:gadgets" in line 579.". The rig cancelled the request for volume "classes" in both runs.
