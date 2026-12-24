@@ -6252,6 +6252,10 @@ AmiTALK/Install, InstallerLG ce697ad. Both end alike with nothing installed. Com
 
 AmiTCP-2.2/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-tcp-amitcp-bin-22-average"></a>AmiTCP-bin-22 · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers stop at the same page, a string question for the host name with an empty answer, which the driver proceeds on again and again; the same 42 changes on disk. Commodore's run is 20261224-055212-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-tcp-amitcp-bin-22-expert"></a>AmiTCP-bin-22 · Expert
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers stop at the same page, a string question for the host name with an empty answer, which the driver proceeds on again and again; the same 42 changes on disk.
