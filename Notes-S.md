@@ -2344,6 +2344,10 @@ show2.11.6iso/Install, InstallerLG 884c3e9. Both end alike with nothing installe
 
 ShowAmiga96_Install/Install_ShowAmiga96, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's message "Attention! Please do not remove ShowAmiga96_Close from your WBStartup drawer...". Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-021244-pkg-commodore and 20261210-021628-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="util-boot-showamiga96-average"></a>ShowAmiga96 · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (40 and 42 clicks in 200 s), with the same files on disk. Commodore's run is 20261224-165134-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-boot-showamiga96_up-novice"></a>ShowAmiga96_Up · Novice
 
 ShowAmiga96_Install/Install_ShowAmiga96, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's message "Attention! Please do not remove ShowAmiga96_Close from your WBStartup drawer...". Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-144455-pkg-commodore and 20261210-144638-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
