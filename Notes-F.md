@@ -1380,6 +1380,10 @@ Install FinalWriter-030, InstallerLG dfc324e. Both end alike with nothing instal
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (until (> #AppChoice 0)) around an (askoptions) for Final Writer or PageStream with (default 0), then an (askbool) whether to give up, with no default. At Novice neither is shown: the askoptions gives 0 and the askbool 0, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
+### <a name="util-rexx-fwcalendar-average"></a>FWCalendar · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="util-rexx-fwcalendar-expert"></a>FWCalendar · Expert
 
 FWCalendar/Install, InstallerLG a4205c5. Both stop at the same point with nothing installed: the script's first page asks with (askoptions) which applications FWCalendar is for (Final Writer, PageStream); with neither on the test system it asks again, and both Installers loop on that page until the time limit (A 72 screens, B 62; both leave the disk unchanged). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261222-122021-pkg-commodore, from an earlier round with the same package, settings and rig.
