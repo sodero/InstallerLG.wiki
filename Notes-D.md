@@ -112,6 +112,10 @@ Both stop at the same point with the same files (apart from the case of some ico
 
 Both time out at the same point: the program the script runs asks for the SysOp's alias while the script copies its files. The only differences are icons for (copyfiles) destinations (Commodore's Installer writes System:Devs/.info and System:Libs/.info) and icon name case. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="comm-bbs-dcsxc100-expert"></a>DCSXC100 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait while a program the script runs asks for the alias; the other differences are a nameless .info in System:Devs and System:Libs that only Commodore's Installer leaves, and two icon names that differ only in case (a known difference, the user, 2026-12-08). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14). Commodore's run is 20261224-073610-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-bbs-dcsxc100-explorative"></a>DCSXC100 · Explorative
 
 Both time out at the same point: the program the script runs asks for the SysOp's alias. Commodore's window shows the script's last message with its buttons ghosted, InstallerLG's still the copy page. The only differences are icons for (copyfiles) destinations (Commodore's Installer writes System:Devs/.info and System:Libs/.info) and icon name case. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
