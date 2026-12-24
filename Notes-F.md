@@ -2440,6 +2440,10 @@ Flyin'High-Patch/Install Patch, InstallerLG 7c4dce4. Both Installers stop at the
 
 Both time out in the same loop: the (askdir) for the game's drawer finds no game there and the script asks again (60 and 58 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-patch-flyinhighpatch-expert"></a>FlyinHighPatch · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both time out in the same loop: the drawer question for the game's installation, then a message that no installation was found there, then the question again (66 and 56 clicks), with nothing changed on disk.
+
 ### <a name="game-patch-flyinhighpatch-explorative"></a>FlyinHighPatch · Explorative
 
 Both time out in the same loop: the (askdir) for the game's drawer finds no game there and the script asks again (59 and 56 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
