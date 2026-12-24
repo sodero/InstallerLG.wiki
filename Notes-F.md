@@ -84,6 +84,10 @@ F1GP-Ed/Install/Install_F1GP-Ed, InstallerLG 3705439. Both end alike with nothin
 
 F1GP-Ed/Install/Install_F1GP-Ed, InstallerLG d20775f. Both end alike with nothing installed.
 
+### <a name="game-edit-f1gp-ed-explorative"></a>F1GP-Ed · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261224-004336-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-edit-f1gp-ed-update"></a>F1GP-Ed · Update
 
 F1GP-Ed/Install/Install_F1GP-Ed, InstallerLG 94b9733. Both end alike with nothing installed.
