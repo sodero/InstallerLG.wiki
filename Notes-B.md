@@ -1772,6 +1772,10 @@ BostonBombClubHD/Install-Boston, InstallerLG d20775f. Both Installers stop at th
 
 Both time out at the same point: the request for the game's disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-patch-bbclubhd-explorative"></a>bbclubhd · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-234011-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-patch-bbclubhd-pretend"></a>bbclubhd · Pretend
 
 Both time out at the same point: the script asks for the game's disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
