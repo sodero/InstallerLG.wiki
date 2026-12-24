@@ -2112,6 +2112,10 @@ BootUte_2/Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 BoulderDash/Install_BoulderDash, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Boulder Dash disk in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-030651-pkg-commodore and 20261210-030833-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-patch-boulderkithd-average"></a>boulderkithd · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same page for the game's disk, with the same 2 changes on disk. Commodore's run is 20261224-051512-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-patch-boulderkithd-expert"></a>boulderkithd · Expert
 
 Both time out at the same point: the request for the game's disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
