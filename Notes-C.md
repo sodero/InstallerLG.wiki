@@ -276,6 +276,10 @@ cdcat3.0pl/Instalacja, InstallerLG 4655a72. Both end alike with nothing installe
 
 Both time out at the same point: the question where the button configuration file goes stays up on both (the rig has no button for its answers). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="disk-cdrom-cdcat30-explorative"></a>CDCat30 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-215311-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="disk-cdrom-cdcat30-pretend"></a>CDCat30 · Pretend
 
 CDCat30/Install/Installer_script, InstallerLG 4655a72. Both end alike with nothing installed.
