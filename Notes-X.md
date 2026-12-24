@@ -752,6 +752,10 @@ xpkBZP2/Install_xpkBZP2, InstallerLG 6945ed4. Both end alike with nothing instal
 
 xpkBZP2/Install_xpkBZP2, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "t:xpkBZP2.library.030" in line 134.".
 
+### <a name="util-pack-xpkdisk37_8c-average"></a>xpkDisk37_8c · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the question where the compressed data should be stored, with xpkdisk.device's preferences open and the Installer's buttons dimmed, and the same files on disk. While dimmed, InstallerLG's page shows the question without its drawer field.
+
 ### <a name="util-pack-xpkdisk37_8c-update"></a>xpkDisk37_8c · Update
 
 Install-XpkDisk, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 130.".
