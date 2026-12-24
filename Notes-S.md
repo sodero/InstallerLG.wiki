@@ -2352,6 +2352,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 ShowAmiga96_Install/Install_ShowAmiga96, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's message "Attention! Please do not remove ShowAmiga96_Close from your WBStartup drawer...". Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-144455-pkg-commodore and 20261210-144638-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="util-boot-showamiga96_up-average"></a>ShowAmiga96_Up · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (43 and 44 clicks in 200 s), with the same files on disk. Commodore's run is 20261224-165842-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-sys-showconfigenh-novice"></a>ShowConfigEnh · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Tools/ShowConfigEnh.info (content 826 -> 822 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
