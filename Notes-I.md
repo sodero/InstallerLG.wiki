@@ -36,6 +36,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 IBrowse1.1-1.11-68000/Update-IBrowse, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the update script loops (until (= ibrowse-ok 1)) around an (askdir) for the drawer where IBrowse is installed, default "Work:IBrowse", and leaves only when that drawer holds IBrowse; otherwise it shows a (message), which Novice does not show. At Novice the askdir is not shown and gives its default, which holds no IBrowse on the rig, so neither Installer leaves the loop: Commodore's Installer 44.10 shows "Working on installation..." at 5%, InstallerLG still its welcome page, where Proceed no longer reacts, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="comm-www-ibrowse1-1-1-11-68000-average"></a>IBrowse1.1-1.11-68000 · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (64 and 62 clicks in 200 s), with the same files on disk.
+
 ### <a name="comm-www-ibrowse1-1-1-11-68020-novice"></a>IBrowse1.1-1.11-68020 · Novice
 
 IBrowse1.1-1.11-68020/Update-IBrowse, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the update script loops (until (= ibrowse-ok 1)) around an (askdir) for the drawer where IBrowse is installed, default "Work:IBrowse", and leaves only when that drawer holds IBrowse; otherwise it shows a (message), which Novice does not show. At Novice the askdir is not shown and gives its default, which holds no IBrowse on the rig, so neither Installer leaves the loop: Commodore's Installer 44.10 shows "Working on installation..." at 5%, InstallerLG still its welcome page, where Proceed no longer reacts, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
