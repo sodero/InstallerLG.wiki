@@ -804,6 +804,10 @@ Lotto/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Loves/Install-Loves, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the script repeats its drawer and icon questions (until) an (askbool) asking "Is this OK?", with no default, says yes. At Novice the askbool is not shown and gives 0, so neither Installer leaves the loop: Commodore's Installer 44.10 shows "Working on installation...", InstallerLG still its welcome page, where Proceed no longer reacts, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="misc-misc-loves-average"></a>Loves · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (61 and 55 clicks in 200 s), with the same files on disk.
+
 ### <a name="comm-tcp-lpritacat-update"></a>LprItaCat · Update
 
 LprItaCat/Install_LprItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
