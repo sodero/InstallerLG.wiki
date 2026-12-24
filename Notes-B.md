@@ -506,7 +506,7 @@ Barkanoid II Demo/Install, InstallerLG d20775f. Both end alike with nothing inst
 
 ### <a name="game-demo-barkanoid2demo-explorative"></a>Barkanoid2Demo · Explorative
 
-Barkanoid II Demo/Install, InstallerLG 3c5f91b. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
+Barkanoid II Demo/Install, InstallerLG 5f4af5f. Both end alike with nothing installed. The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
 ### <a name="game-demo-barkanoid2demo-pretend"></a>Barkanoid2Demo · Pretend
 
