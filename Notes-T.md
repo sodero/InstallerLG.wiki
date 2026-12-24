@@ -144,6 +144,10 @@ amitcphelperv1.20/Install, InstallerLG 7c4dce4. Both Installers stop at the same
 
 amitcphelperv1.20/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's message "I cannot find the HOME: assign...", shown again after each Proceed (the test machine has no AmiTCP). Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-053150-pkg-commodore and 20261210-053333-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="comm-tcp-tcphelp120-pretend"></a>TCPHelp120 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (37 and 37 clicks in 200 s), with the same files on disk.
+
 ### <a name="comm-tcp-tcpip-master15-novice"></a>TCPIP-Master15 · Novice
 
 TCP-IP-Master/Install_Master, InstallerLG 7c4dce4. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "AmiTCP:TCP-IP-Master" in line 30.".
