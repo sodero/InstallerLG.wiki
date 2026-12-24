@@ -1200,6 +1200,10 @@ cd2guide/Install, InstallerLG 91b22c0. Both end alike with nothing installed.
 
 AIFL/AIFL_v1.53/Installation, InstallerLG 91b22c0. Both end alike with nothing installed.
 
+### <a name="game-patch-cdbs_beastinst-novice"></a>CdBS_BeastInst · Novice
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both show the script's welcome page after one click and nothing more until the timeout (two screens in each run), with the same files on disk (the Beast drawer the script makes before its welcome page).
+
 ### <a name="game-board-chaos5_5bin-update"></a>Chaos5_5bin · Update
 
 chaos/Install, InstallerLG 4655a72. Both end alike with nothing installed.
