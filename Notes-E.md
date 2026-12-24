@@ -64,6 +64,10 @@ E2140_English_020401/Install, InstallerLG d4ad6bc. Both end alike with nothing i
 
 Both time out at the (askdisk) for the game's CD, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-patch-e2140_english_020401-expert"></a>E2140_English_020401 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same page for the game's CD, with nothing changed on disk. Commodore's run is 20261224-094348-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-patch-e2140_english_020401-explorative"></a>E2140_English_020401 · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
