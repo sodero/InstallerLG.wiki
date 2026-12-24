@@ -3820,6 +3820,10 @@ CygnusEd_Pro_5-Update2/Update_CygnusEd, InstallerLG d20775f. Both Installers sto
 
 Both time out in the same loop: the update asks for the drawer the program is in, finds no program there and asks again (62 and 56 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="ced_pro-expert"></a>ced_pro · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same drawer question, for where the program is installed, with nothing changed on disk.
+
 ### <a name="ced_pro-explorative"></a>ced_pro · Explorative
 
 Both time out in the same loop: the update asks for the drawer the program is in, finds no program there and asks again (55 and 53 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-124926-pkg-commodore, from an earlier round with the same package, settings and rig.
