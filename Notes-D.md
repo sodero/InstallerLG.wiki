@@ -1232,6 +1232,10 @@ DNA_Installer/DNA.Install, InstallerLG 7c4dce4. Both Installers stop at the same
 
 Both time out at the (askdisk) for the game's first disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-patch-dna2hd-expert"></a>DNA2HD · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same page for the game's disk 1, with nothing changed on disk. Commodore's run is 20261224-082737-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-patch-dna2hd-explorative"></a>DNA2HD · Explorative
 
 Both time out at the same point: the script asks for the game's first disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
