@@ -5566,6 +5566,10 @@ Adom/Adom_Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
 AR.Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the blank disk AerialRacers1 in DF0:, which it means to install the game onto and the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="game-race-aerialracersa-average"></a>AerialRacersA · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same page for a blank disk in DF0:, with nothing changed on disk.
+
 ### <a name="game-race-aerialracersa-explorative"></a>AerialRacersA · Explorative
 
 Both time out at the same point: both ask for the disk AerialRacers1, which the rig doesn't have, and the disks are the same. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
