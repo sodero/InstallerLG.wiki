@@ -3156,6 +3156,10 @@ CS-Install/CS-Install.english, InstallerLG 7c4dce4. Both Installers stop at the 
 
 Both time out in the same loop: the file request for the LhA program comes back after each Proceed (33 answers on each side), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-role-cyberspc-explorative"></a>CyberSpc · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same file question, for the LhA program, with nothing changed on disk.
+
 ### <a name="cybervision64-install-disk-v1-31-novice"></a>CyberVision64 Install Disk v1.31 · Novice
 
 Install-ENG, InstallerLG 306566d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DF0:Treiber" in line 108.".
