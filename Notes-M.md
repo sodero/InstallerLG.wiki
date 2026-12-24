@@ -2124,6 +2124,10 @@ MathMission/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Both stop at the same point and leave the same results: the script's P_ReplaceInit loops (until (= #leave 1)) around an (askdir) for the FinalWriter drawer, and leaves only when that drawer holds FWFiles/init.ps; otherwise it shows a (message), which Novice does not show. At Novice the askdir is not shown and gives @default-dest, which holds no FinalWriter, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
+### <a name="misc-math-mathscript32-average"></a>MathScript32 · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (66 and 57 clicks in 200 s), with the same files on disk.
+
 ### <a name="misc-math-mathx_fr-update"></a>MathX_FR · Update
 
 MathX_FR/Install_Catalog, InstallerLG 4f89436. Both end alike with nothing installed.
