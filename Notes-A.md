@@ -8928,6 +8928,10 @@ AtlantisFix/Install_Atlantis, InstallerLG 7c4dce4. Both Installers stop at the s
 
 Both time out at the same point: the request for the game's first disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-patch-atlantishd-explorative"></a>atlantishd · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-231032-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-patch-atlantishd-pretend"></a>atlantishd · Pretend
 
 Both time out at the same point: the script asks for the game's first disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
