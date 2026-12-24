@@ -3632,6 +3632,10 @@ Dune_Greek/Install_Translation, InstallerLG 94b9733. Both end alike with nothing
 
 Dungeonkeeper_Install/Install, InstallerLG d20775f (uae_test_rig runs 20261219-033149 and 20261219-033518). At Novice the script's three (askdir)s give their default, Work:, and line 386 copies the data drawer (#fxdata, then Work:) to Work:Dungeonkeeper with (all). Commodore's Installer 44.10 copies Work: into its own copy, about 287 drawers deep, until the run times out; InstallerLG copies Work: into Work:Dungeonkeeper once and finishes. The script's defaults are wrong for this install; InstallerLG ends where 44.10 cannot. Counted as PASS (the user's decision on issue #129, 2026-12-19).
 
+### <a name="game-strat-dungeonkeeper-average"></a>Dungeonkeeper · Average
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10). With the default answers the script's (askdir) for a DungeonkeeperFX installation returns Work:, and (copyfiles (source #fxdata) (all)) copies all of Work: into Work:Dungeonkeeper. Commodore's Installer 44.10 fails with error #80000003 while copying, its title bar garbled; InstallerLG copies Work:'s drawers (not its own destination) and the game's files and ends with rc 0.
+
 ### <a name="game-strat-dungeonkeeper-pretend"></a>Dungeonkeeper · Pretend
 
 Dungeonkeeper_Install/Install, InstallerLG 94b9733. Both end alike with nothing installed.
