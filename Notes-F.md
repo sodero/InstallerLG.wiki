@@ -296,6 +296,10 @@ FootballBusiness/InstallFBusiness, InstallerLG 63f3e10. Both end alike with noth
 
 AmiTCP-4.0/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-misc-fenstarter-explorative"></a>FENStarter · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same string question, for the default user name, behind a More window that cannot open its file; the same changes on disk. Commodore's run is 20261224-010515-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-misc-fenstarter-update"></a>FENStarter · Update
 
 AmiTCP-4.0/Install_AmiTCP, InstallerLG 94b9733. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
