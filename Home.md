@@ -21,6 +21,7 @@ Each package is installed twice on an emulated Amiga, once with Commodore's Inst
 ### The machine
 
 * [FS-UAE](https://fs-uae.net) emulating an A1200 with a 68030, 2 MB chip RAM, 64 MB Zorro III RAM and a Picasso96 graphics board, Kickstart 3.1 (40.68) and AmigaOS 3.9 (Workbench 3.1 before 2026-12-13), with MUI and the usual libraries installed.
+* A second machine has run AmigaOS 3.2 since 2026-12-24, as a complement to the first: a stock A1200 with a 68020, AGA and no graphics board, 2 MB chip RAM and 64 MB Zorro III RAM, Kickstart 3.2.3 (47.115), Workbench 47.5 and MUI 3.8 (muimaster.library 19.35). There, Commodore's Installer is 3.2's own, 47.19, against the same InstallerLG build. Its results are not in the tables here. A fault of InstallerLG that it finds goes to an issue, and the checks it is used for go in the pull request they belong to, such as (effect) on an AGA screen in [#232](https://github.com/sodero/InstallerLG/pull/232).
 * The hard disks are copies of a working system: System:, Work: and a volume of the test itself. Every run gets fresh copies, so no run sees what an earlier one did.
 * The emulator runs in warp mode, with its window hidden.
 
