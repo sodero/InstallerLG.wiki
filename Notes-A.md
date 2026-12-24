@@ -6288,6 +6288,10 @@ Both time out at the same point: the (askstring) for the default user name, whic
 
 AmiTCP-4.0/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-tcp-amitcp-demo-40-expert"></a>AmiTCP-demo-40 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers stop at the same page, a string question for the default user name with an empty answer, which the driver proceeds on again and again; the same 35 changes on disk.
+
 ### <a name="comm-tcp-amitcp-demo-40-explorative"></a>AmiTCP-demo-40 · Explorative
 
 Both time out in the same loop: the script's (askstring) for the default user name, with the Explorative answer rejected and the question again (about 35 answers each), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-221039-pkg-commodore, from an earlier round with the same package, settings and rig.
