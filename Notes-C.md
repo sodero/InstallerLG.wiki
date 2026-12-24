@@ -4068,6 +4068,10 @@ ColorField/Install, InstallerLG 94b9733. Both end alike with nothing installed. 
 
 V2.1/Comic.install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the program the script runs to set up the comic database opens its window and waits for a key press from its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="biz-dbase-comic-expert"></a>comic · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same text page of the program the script runs, with the same 11 changes on disk. Commodore's run is 20261224-072042-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="biz-dbase-comic-explorative"></a>comic · Explorative
 
 Both time out at the same point: the program's own setup screen, which the script runs, waits for a key, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
