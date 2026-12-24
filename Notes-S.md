@@ -2164,6 +2164,10 @@ SetDST-1.9/Install-SetDST, InstallerLG c065813. Both end alike with nothing inst
 
 Setup LaserJet/Setup LaserJet, InstallerLG d130bf7. Both Installers stop at the same point and leave the same disk: after writing its configuration to RAM:, the script sends it to the printer with copy to PAR:, and the rig has no printer, so both wait at "Sending configuration to the printer." until the time limit (InstallerLG did so since #124, which runs the script's copy commands as 44.10 does). PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="text-print-setuplj-average"></a>SetupLJ · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both hang at the script's step that sends the configuration to the printer, with the same files on disk. Commodore's run is 20261224-164421-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="text-print-setuplj-pretend"></a>SetupLJ · Pretend
 
 Setup LaserJet/Setup LaserJet, InstallerLG 2fc85c2. Both end alike and leave the same results. The rig cancelled the request for a volume in both runs.
