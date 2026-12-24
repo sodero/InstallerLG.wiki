@@ -3652,6 +3652,10 @@ Dungeonkeeper_Install/Install, InstallerLG d20775f (uae_test_rig runs 20261219-0
 
 PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10). With the default answers the script's (askdir) for a DungeonkeeperFX installation returns Work:, and (copyfiles (source #fxdata) (all)) copies all of Work: into Work:Dungeonkeeper. Commodore's Installer 44.10 fails with error #80000003 while copying, its title bar garbled; InstallerLG copies Work:'s drawers (not its own destination) and the game's files and ends with rc 0.
 
+### <a name="game-strat-dungeonkeeper-expert"></a>Dungeonkeeper · Expert
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10). As at Average: with the default answers the script's (askdir) for a DungeonkeeperFX installation returns Work:, and (copyfiles (source #fxdata) (all)) copies all of Work: into Work:Dungeonkeeper. Commodore's Installer 44.10 copies its own destination into itself, drawer within drawer, and fails with error #80000003; InstallerLG copies Work:'s drawers (not its own destination) and the game's files and shows the readme, which is where its 200 seconds ran out.
+
 ### <a name="game-strat-dungeonkeeper-pretend"></a>Dungeonkeeper · Pretend
 
 Dungeonkeeper_Install/Install, InstallerLG 94b9733. Both end alike with nothing installed.
