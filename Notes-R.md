@@ -1110,6 +1110,10 @@ requestor/install/workbench_2.1+/install requestor, InstallerLG 4f89436. Both en
 
 requestor/install/workbench_2.1+/install requestor, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-emu-retroarch68k-expert"></a>RetroArch68k · Expert
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): 44.10 stops responding on the page where the cores are picked and times out there. InstallerLG installs the program and its cores, then stops where the script copies the 7800 BIOS ROM from a drawer the user picks: the file isn't there ('No such file or directory'), which is plausible for a ROM the user must supply.
+
 ### <a name="misc-emu-retroarch68k-update"></a>RetroArch68k · Update
 
 RetroArch_68k/RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:RetroArch/7800 BIOS (U).rom" in line 1440.".
