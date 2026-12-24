@@ -1448,6 +1448,10 @@ v2eth/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
 vahunz/Vahunz-Tschak, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at its end the script opens the names file it made in the editor (Ed, as EDITOR is not set), which waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="dev-misc-vahunz-expert"></a>vahunz · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait while the editor the script opens on the new dictionary runs; 44.10 leaves its answered page up, InstallerLG shows its working message. The same files on disk. Commodore's run is 20261224-144000-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="dev-misc-vahunz-pretend"></a>vahunz · Pretend
 
 vahunz/Vahunz-Tschak, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
