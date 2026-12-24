@@ -1656,6 +1656,10 @@ Both time out at the same point: the script asks for the package's first disk, a
 
 Both time out at the same point: the script asks for the package's first disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="comm-cnet-cnet305c_d1-pretend"></a>Cnet305c_D1 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for disk 1 of CNet Amiga, which isn't there, with the same files on disk; 44.10 asks again after each Proceed (more clicks), InstallerLG waits at its Retry/Skip/Abort request. Commodore's run is 20261224-161407-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-tcp-cobbweb1-novice"></a>CobbWeb1 · Novice
 
 CobbWeb_Install, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "CobbWeb:CobbWeb" in line 744.".
