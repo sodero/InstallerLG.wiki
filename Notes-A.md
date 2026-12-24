@@ -4310,6 +4310,10 @@ AHI/Install AHI, InstallerLG ce697ad. Both end alike with nothing installed. Com
 
 Airprint_V0.36/Install_AirPrint, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the program drawer, its device and its printer driver, the script shows its closing message and then runs the system's printer preferences so that the user can pick the new driver, and that program's window waits for its user in both runs. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="airprint-average"></a>airprint · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers leave Printer Preferences open, which the script runs, with the same 20 changes on disk.
+
 ### <a name="airprint-explorative"></a>airprint · Explorative
 
 Both time out in Printer Preferences, which the script starts for the user to choose the new driver. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
