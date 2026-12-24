@@ -1740,6 +1740,10 @@ Both time out in the same loop: the (askfile) for the LhA program asks again aft
 
 Commodore's Installer 44.10 stops at line 31: (copyfiles) can't copy gcp_device.guide to SYS:Documentation/Devs, a drawer the test system lacks (Error not trapped), and installs nothing more. InstallerLG creates the drawer, goes on, and ends in Printer preferences, which the script starts for the user to close; the unattended run timed out there. Counted as PASS: Commodore's Installer stops on an error and InstallerLG goes on (the user's decision, 2026-12-17).
 
+### <a name="driver-print-gcp_device-expert"></a>gcp_device · Expert
+
+PASS under the rule for a destination drawer that InstallerLG makes where Commodore's Installer fails (the user, 2026-12-07; for 44.10, 2026-12-13). Commodore's Installer 44.10 can't copy gcp_device.guide into System:Documentation/Devs, which the rig lacks, and stops ("Error not Trapped"); InstallerLG makes the drawer, copies the guide and the device, and then runs the script's Prefs/GCP, a preferences program that waits for the user until the time limit. Commodore's run is 20261223-212833-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="driver-print-gcp_device-explorative"></a>gcp_device · Explorative
 
 As at Novice: Commodore's Installer 44.10 stops at line 31, where (copyfiles) can't copy gcp_device.guide to SYS:Documentation/Devs, a drawer the test system lacks (Error not trapped), and installs nothing more. InstallerLG creates the drawer, goes on (gcp.device and the guide are the differences), and ends in Printer preferences, which the script starts for the user to close; the unattended run timed out there. Counted as PASS: Commodore's Installer stops on an error and InstallerLG goes on (the user's decision, 2026-12-17).
