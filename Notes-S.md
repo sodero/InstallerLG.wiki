@@ -1852,6 +1852,10 @@ InstallScreamerNet, InstallerLG d20775f. Both Installers stop at the same point 
 
 InstallScreamerNet, InstallerLG 94b9733. Both end alike with nothing installed.
 
+### <a name="util-misc-screenfool30-update"></a>ScreenFool30 · Update
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-205024-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-misc-screenfool30-pretend"></a>ScreenFool30 · Pretend
 
 ScreenFool/Install-ScreenFool, InstallerLG c065813. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Catalogs" in line 186.".
