@@ -2668,6 +2668,10 @@ Both time out at the same point: the patch asks for the CrossMAC: volume it upda
 
 Both time out at the same point: the patch asks for the CrossMAC: volume it updates, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-080852-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="misc-emu-crossmac103-explorative"></a>CrossMAC103 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same page for the CrossMAC: disk, with nothing changed on disk. Commodore's run is 20261223-234102-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="misc-emu-crossmac103-pretend"></a>CrossMAC103 · Pretend
 
 Both time out at the same point: the patch asks for the CrossMAC: volume it updates, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
