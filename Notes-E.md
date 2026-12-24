@@ -1864,6 +1864,10 @@ Executive_V2.10/Install, InstallerLG 45635d4. Both finish (rc 0) but leave diffe
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="util-misc-executive-explorative"></a>Executive · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="util-misc-executive-pretend"></a>Executive · Pretend
 
 Both time out at the same point: the question whether to install the SysInfo library and developer files stays up on both (the rig has no button for its answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
