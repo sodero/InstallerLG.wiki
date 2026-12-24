@@ -2812,6 +2812,10 @@ HD_Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the req
 
 Both time out at the same point: the request for the game's first disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-role-fgraal2a-expert"></a>fGRAAL2A · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same page for the game's disk A, with the same changes on disk.
+
 ### <a name="game-role-fgraal2a-explorative"></a>fGRAAL2A · Explorative
 
 Both time out at the same point: the request for the game's first disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
