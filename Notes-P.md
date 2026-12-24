@@ -2196,7 +2196,7 @@ PowerSnap/Install, InstallerLG 19541c6. Both end alike with nothing installed. T
 
 ### <a name="util-cdity-powersnap22a-update"></a>PowerSnap22a · Update
 
-PowerSnap/Install, InstallerLG 19541c6. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
+PowerSnap/Install, InstallerLG 5f4af5f. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
 ### <a name="powertablet-driver-for-genius-newsketch-v1-1-average"></a>PowerTablet Driver for Genius Newsketch v1.1 · Average
 
