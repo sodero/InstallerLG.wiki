@@ -64,6 +64,10 @@ wbinfo3.1pl/Instalacja, InstallerLG 6945ed4. Both end alike with nothing install
 
 WBPInstall/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: WBPerplexity and its guide, which the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-160906-pkg-commodore and 20261210-161109-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-wb-wbperplexity16-expert"></a>WBPerplexity16 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait with the package's guide open in the viewer the script starts, with the same files on disk. Commodore's run is 20261224-145414-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-wb-wbperplexity16-pretend"></a>WBPerplexity16 · Pretend
 
 WBPInstall/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
