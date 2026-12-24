@@ -252,6 +252,10 @@ faxx-Datatype/akDT_Install, InstallerLG 3705439. Commodore's Installer ran the s
 
 faxx-Datatype/akDT_Install, InstallerLG d20775f. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-dtype-faxx43x-explorative"></a>FAXX43x · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same drawer question, for where the datatypes go, with the same changes on disk. Commodore's run is 20261224-005800-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-dtype-faxx43x-update"></a>FAXX43x · Update
 
 faxx-Datatype/akDT_Install, InstallerLG 94b9733. Commodore's Installer ran the script with line 20: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
