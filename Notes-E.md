@@ -796,6 +796,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
 Both time out at the same point: the script asks where EasyPrint is installed, finds it isn't there and asks again, and both Installers go round that loop until the time limit, with the same disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="gfx-misc-easyprint_pch-explorative"></a>EasyPrint_Pch · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="gfx-misc-easyprint_pch-pretend"></a>EasyPrint_Pch · Pretend
 
 Both time out in the same loop: the patch asks for the drawer EasyPrint is in, finds no program there and asks again (54 and 55 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
