@@ -764,6 +764,10 @@ EasyPatch140a/Install/Install, InstallerLG 94b9733. Both end alike with nothing 
 
 Both stop at the same point and change nothing (44.10 and InstallerLG e467770, 200 s each). The patch loops until it finds an installed EasyPrint: at Novice askdir takes its default SYS:Tools, EasyPrint is not there, and the loop's warning is a message, which Novice does not show, so both loop for ever. Commodore's window reads Working on installation; InstallerLG leaves its welcome page drawn and does not answer Proceed while it loops.
 
+### <a name="gfx-misc-easyprint_pch-average"></a>EasyPrint_Pch · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="gfx-misc-easyprint_pch-expert"></a>EasyPrint_Pch · Expert
 
 Both time out at the same point: the script asks where EasyPrint is installed, finds it isn't there and asks again, and both Installers go round that loop until the time limit, with the same disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
