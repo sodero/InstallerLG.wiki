@@ -2026,6 +2026,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (while tryagain) around an (askdir) for the drawer where ImageFX is installed, and goes round again until that drawer holds ImageFX. At Novice the askdir is not shown and gives its default, which holds no ImageFX on the rig, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
+### <a name="gfx-ifx-ifxp21a-average"></a>ifxp21a · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (60 and 59 clicks in 200 s), with the same files on disk.
+
 ### <a name="os4depot-net-share-utility-misc-igame-pretend"></a>igame · Pretend
 
 iGame-v3.0.0/Install-iGame, InstallerLG b69c34a. Both end alike with nothing installed.
