@@ -3204,6 +3204,10 @@ cgxv3_install, InstallerLG 94b9733. Commodore's Installer ran the script with li
 
 Both stop at the same point with nothing installed. The update asks for the CyberGraphX V4 CD with (askdisk), which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press (Skip would go past a request 43.3 has no way past). Both wait there until the run times out (100 s).
 
+### <a name="driver-video-cybergraphx_4-3r3_grex-explorative"></a>CybergraphX_4.3r3_GRex · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same page for the CyberGraphX V4 CD, with nothing changed on disk.
+
 ### <a name="util-blank-cybermagic-novice"></a>Cybermagic · Novice
 
 Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script starts InstallerFX twice with run to draw a background screen and the Cybermagic logo, which stay in front of the Workbench, so the (welcome) the script reaches next is never seen; both runs end on the same picture. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
