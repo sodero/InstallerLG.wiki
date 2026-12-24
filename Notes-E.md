@@ -1876,6 +1876,10 @@ Executive_V2.10/Install, InstallerLG 45635d4. Both finish (rc 0) but leave diffe
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="util-misc-executive-expert"></a>Executive · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same question, whether to install SysInfo.library and the developer materials, with the same changes on disk. Commodore's run is 20261224-075843-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-misc-executive-explorative"></a>Executive · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
