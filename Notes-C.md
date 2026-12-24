@@ -4220,6 +4220,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Insta
 
 Both time out at the same point: the patch asks for the CrossDOS: volume it updates, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="disk-misc-crossdos606-pretend"></a>crossdos606 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the volume CrossDOS:, which isn't there, with the same files on disk; 44.10 asks again after each Proceed (more clicks), InstallerLG waits at its Retry/Skip/Abort request. Commodore's run is 20261224-171127-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-cli-ctask11-novice"></a>ctask11 · Novice
 
 CronTask/Install/Install CronTask, InstallerLG 4f89436. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/.info; System:WBStartup/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/.info (2811 bytes ----rwed); only in A System:WBStartup/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
