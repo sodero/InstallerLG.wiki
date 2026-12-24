@@ -1752,6 +1752,10 @@ As at Novice: on the base installed by each Installer, Commodore's Installer 44.
 
 gcp_device/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
+### <a name="comm-tcp-gendemo104-expert"></a>gendemo104 · Expert
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10). Both start GenesisWizard with (run "run ..."); Commodore's Installer 44.10 does not come back from it before the time limit, InstallerLG goes on and ends with rc 0. The only other difference is Commodore's nameless Work:.info. Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
+
 ### <a name="comm-tcp-gendemo104-pretend"></a>gendemo104 · Pretend
 
 Install, InstallerLG eb6cb8d. Both end alike with nothing installed. The rig cancelled the request for volume "AmiTCP" in both runs.
