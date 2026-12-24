@@ -496,6 +496,10 @@ Both time out in the same loop: the script asks for the drawer the game is in, f
 
 Update-ETW, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after making Work:ETW the script asks with (askdisk) for EatTheWhistle-CD:, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="game-patch-etw-cd20p-average"></a>ETW-CD20p · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the volume EatTheWhistle-CD:, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
+
 ### <a name="game-patch-etw-cd20p-explorative"></a>ETW-CD20p · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
