@@ -228,6 +228,10 @@ cdb/CDB_Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
 cdb/CDB_Install, InstallerLG 4655a72. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-cdcat22-explorative"></a>CDCat22 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-213846-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="disk-cdrom-cdcat22-pretend"></a>CDCat22 · Pretend
 
 CDCat22/Install/Installer_script, InstallerLG 4655a72. Both end alike with nothing installed.
