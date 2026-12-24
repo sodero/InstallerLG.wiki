@@ -6272,6 +6272,10 @@ Both time out at the same point: the (askstring) for the host name, which the ri
 
 AmiTCP-3.0b2/Install_AmiTCP, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-net-amitcp-bin-30b2-average"></a>AmiTCP-bin-30b2 · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers stop at the same page, a string question for the default user name with an empty answer, which the driver proceeds on again and again, behind a Shell that asks for the root password; the same 42 changes on disk. Commodore's run is 20261224-055922-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-net-amitcp-bin-30b2-expert"></a>AmiTCP-bin-30b2 · Expert
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers stop at the same page, a string question for the default user name with an empty answer, which the driver proceeds on again and again, behind a Shell that asks for the root password; the same 42 changes on disk.
