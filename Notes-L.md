@@ -760,6 +760,10 @@ LotanLibs/Libs.install, InstallerLG ce697ad. Both end alike with nothing install
 
 LotanLibs/Libs.install, InstallerLG 1cb8f13. Both end alike with nothing installed. The rig cancelled the request for volume "BlitzLibs" and volume "Blitz2" in both runs.
 
+### <a name="dev-blitz-lotanlibs-update"></a>LotanLibs · Update
+
+LotanLibs/Libs.install, InstallerLG 5f4af5f. Both end alike with nothing installed. The rig cancelled the request for volume "BlitzLibs" and volume "Blitz2" in both runs.
+
 ### <a name="dev-blitz-lotanlibs-pretend"></a>LotanLibs · Pretend
 
 LotanLibs/Libs.install, InstallerLG 4f89436. Both end alike with nothing installed.
