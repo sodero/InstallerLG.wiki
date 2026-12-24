@@ -2576,6 +2576,10 @@ MediaPoint_Install, InstallerLG 4f89436. The only differences are icons for a (c
 
 MediaPoint_Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Ram:Temp" in line 131.".
 
+### <a name="driver-other-medication-average"></a>Medication · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait on the page that says where Medication will be installed, with the same files on disk. Commodore's run is 20261224-121101-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="driver-other-medication-explorative"></a>Medication · Explorative
 
 Medication/Install_Medication, InstallerLG 4655a72. Both end alike and leave the same results. The rig cancelled the request for volume "Medication" in Commodore's run.
