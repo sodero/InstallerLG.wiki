@@ -8806,6 +8806,10 @@ ASokoban3/AS3_SI.install, InstallerLG 7373e1d. Both stop at the same point, in a
 
 Both time out in the same loop: the (askfile) for the game asks again after each default answer (34 and 32 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-think-as3_si-explorative"></a>as3_si · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-230323-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-think-as3_si-pretend"></a>as3_si · Pretend
 
 Both time out in the same loop: the file request for the game's program comes back after each Proceed (34 times on each side), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
