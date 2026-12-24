@@ -2536,6 +2536,10 @@ Both time out at the same point: the patch asks for the CrossDOS: volume it upda
 
 Both time out at the same point: the patch asks for the CrossDOS: volume it updates, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-075056-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="disk-misc-crossdos702-explorative"></a>CrossDOS702 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same page for the CrossDOS: disk, with nothing changed on disk. Commodore's run is 20261223-231931-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="disk-misc-crossdos702-pretend"></a>CrossDOS702 · Pretend
 
 Both time out at the same point: the patch asks for the CrossDOS: volume it updates, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
