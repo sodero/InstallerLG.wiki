@@ -1184,6 +1184,10 @@ BootDock/Install-BootDock, InstallerLG 3705439. Commodore's Installer ran the sc
 
 BootDock/Install-BootDock, InstallerLG d20775f. Commodore's Installer ran the script with line 525: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike and leave the same results.
 
+### <a name="util-boot-bootdockv2-06-explorative"></a>BootDockV2.06 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-232538-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-boot-bootdockv2-06-pretend"></a>BootDockV2.06 · Pretend
 
 BootDock/Install-BootDock, InstallerLG 1cb8f13. Commodore's Installer ran the script with line 525: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
