@@ -200,6 +200,10 @@ LJ4Boost/LJ4Boost-Install, InstallerLG 7c4dce4. Both Installers stop at the same
 
 LJ4Boost/LJ4Boost-Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="text-print-lj4boost121-pretend"></a>LJ4Boost121 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the original LJ4Boost disk, which isn't there, with the same files on disk; 44.10 asks again after each Proceed (more clicks), InstallerLG waits at its Retry/Skip/Abort request.
+
 ### <a name="dev-misc-lk_v1-06-update"></a>LK_V1.06 · Update
 
 LK V1.06/SOURCES/Installation, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Rig:pkg/LK V1.06/SOURCES/ICONS/lkDir.info" in line 401.".
