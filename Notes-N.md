@@ -164,6 +164,10 @@ NetFS/Install, InstallerLG 4655a72. The script copies into System:Explore/Prefs/
 
 NetFS/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-net-netfs-revised-pretend"></a>NetFS · Pretend
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10). Commodore's Installer 44.10 shows the closing text at 98% ("Press 'Esc' to Abort") and then a black screen, until the time limit; InstallerLG runs the same commands, ends with rc 0, and like 44.10 leaves the disks as they were, as a pretend run should. Commodore's run is 20261224-021101-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-net-netgat13-novice"></a>NetGat13 · Novice
 
 NetGate/Install/Workbench2.1+/Install.installer, InstallerLG 7c4dce4. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "NetGate" in line 182.".
