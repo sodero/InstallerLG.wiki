@@ -44,6 +44,10 @@ E2140MP_060102/English, InstallerLG 75ed5d2. Both end alike with nothing install
 
 Both time out at the (askdisk) for the game's CD, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-patch-e2140mp_060102-explorative"></a>E2140MP_060102 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="game-patch-e2140mp_060102-update"></a>E2140MP_060102 · Update
 
 E2140MP_060102/English, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
