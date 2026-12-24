@@ -560,6 +560,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 WhizzHD-Install/WhizzHD-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the message "Please insert the disk labeled 'Whizz 1' in your drive DF0:", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-161851-pkg-commodore and 20261210-162033-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-patch-whizzhd-expert"></a>WhizzHD · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (38 and 36 clicks in 200 s), with the same files on disk. Commodore's run is 20261224-150213-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="driver-input-win95map_s-novice"></a>Win95Map_s · Novice
 
 Win95Map_s/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the keymap the script runs SYS:Prefs/Input, which waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
