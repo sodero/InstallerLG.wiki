@@ -1724,6 +1724,10 @@ gb_mac/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Comm
 
 Both stop at the same point and leave the same results (nothing installed): the script's SelectLHAProgram loops until an (askfile) names a file that exists. At Novice the askfile is not shown and gives its default "LhA", which does not exist relative to the script's drawer, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
+### <a name="dev-gcc-gcc270-readme-expert"></a>gcc270-readme · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
+
 ### <a name="dev-gcc-gcc270-readme-pretend"></a>gcc270-readme · Pretend
 
 Both time out in the same loop: the (askfile) for the LhA program asks again after each default answer (36 and 34 answers), with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
