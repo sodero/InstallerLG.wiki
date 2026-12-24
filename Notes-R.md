@@ -1166,6 +1166,10 @@ RevCo/Install_RevCo, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Rexecute_install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script installs everything and, as its last step, starts the manual viewer in the background; the viewer's window covers the screen and waits for its user, with the Installer's window behind it (Commodore's run shows its closing message just before the viewer opens). Both time out there. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="rexecute-expert"></a>Rexecute · Expert
+
+PASS under the rule for 44.10's (copylib) skipping a library with no version string where InstallerLG installs it (the user, issue #83, 2026-12-16: "PASS with a note."): at Expert 44.10 shows no confirm page for rexxapp.library and doesn't copy it, while at Novice it copies it; InstallerLG asks and copies it. Otherwise both stop at the same point, the manual viewer the script opens last, with the same files on disk apart from System:Libs/rexxapp.library.
+
 ### <a name="rexecute-explorative"></a>Rexecute · Explorative
 
 Rexecute_install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Libs/rexxapp.library (1596 bytes ----rwed). Cause: rexxapp.library has no version string and its RomTag gives version 0, so it is versionless; the script puts it in Libs: with (copylib), and it is not there yet. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
