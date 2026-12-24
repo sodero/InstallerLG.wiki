@@ -1660,6 +1660,10 @@ FetchRefs2.1/Install, InstallerLG ce697ad. The only differences are icons for a 
 
 Fiasco_2.11_Patch/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: an endless loop the script makes at NOVICE. It repeats (askdir (default "Work:")) in (while (not destok) ...) until the chosen drawer holds Fiasco, the program the patch is for; at NOVICE (askdir) returns Work: without asking, there is no Work:Fiasco, and the (message) saying so is not shown at NOVICE. Commodore's Installer 43.3 shows "Working on installation..." meanwhile, InstallerLG its welcome window, where Proceed no longer reacts. Both time out there (400 s), and the files on disk are the same in both runs (runs 20261210-193328-pkg-commodore and 20261210-194716-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="biz-dbase-fiasco2_11_pch-average"></a>Fiasco2_11_pch · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (58 and 57 clicks in 200 s), with the same files on disk.
+
 ### <a name="biz-dbase-fiasco2_11_pch-explorative"></a>Fiasco2_11_pch · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both time out in the same loop: the drawer question for the Fiasco 2.1 installation, then a message that the drawer has no Fiasco executable, then the question again (51 and 53 clicks), with nothing changed on disk.
