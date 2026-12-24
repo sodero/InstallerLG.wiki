@@ -2334,6 +2334,10 @@ iODBC/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 IFX20to21a_Patch/Install_2.1a, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the patch script loops (while tryagain) around an (askdir) for the drawer where ImageFX 2.0 is installed, and goes round again until that drawer holds Modules/Sys/Scale or Hooks/Sys/PaintFX; otherwise it shows a (message), which Novice does not show. At Novice the askdir is not shown and gives its default, which holds no ImageFX on the rig, so neither Installer leaves the loop: Commodore's Installer 44.10 shows "Working on installation...", InstallerLG still its welcome page, where Proceed no longer reacts, until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="gfx-ifx-ip20t21a-average"></a>ip20t21a · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (66 and 58 clicks in 200 s), with the same files on disk.
+
 ### <a name="driver-print-ipp_dev-novice"></a>ipp_dev · Novice
 
 ipp_dev_r1/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Devs/ipp.device (253028 bytes ----rwed). Cause: (copylib) of Devs/ipp.device to DEVS: (line 8), an AmigaOS 4 file (PowerPC ELF) without a "$VER: " string. Commodore's Installer 43.3, AmigaOS 3 only, can't read its version, counts it as 0 and so installs nothing where no ipp.device is; InstallerLG reads the version from the file's RomTag and installs it. InstallerLG reads the versions of AmigaOS 4, AROS and MorphOS files on purpose (decision 2026-12-07). Counted as PASS (the user's decision, 2026-12-12).
