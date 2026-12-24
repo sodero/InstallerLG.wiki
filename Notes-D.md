@@ -3970,6 +3970,10 @@ Dreamcall/dcall_install, InstallerLG 3705439. Both end alike with nothing instal
 
 Dreamcall/dcall_install, InstallerLG d20775f. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 34.".
 
+### <a name="comm-bbs-dcall105-explorative"></a>dcall105 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-225106-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-bbs-dcall105-update"></a>dcall105 · Update
 
 Dreamcall/dcall_install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't create directory "BBS:Rexx" in line 34.". The rig cancelled the request for volume "BBS" in both runs.
