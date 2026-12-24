@@ -4126,6 +4126,10 @@ Same results apart from known differences, not counted (the user, 2026-12-08): c
 
 Both time out in Input Preferences, which the script starts for the user to pick the new keymap. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="driver-input-azerty-nf-expert"></a>Azerty-NF · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers leave Input Preferences open (the script runs it to choose the new keymap), with the same two keymap files installed. Commodore's run is 20261224-051037-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="driver-input-azerty-nf-explorative"></a>Azerty-NF · Explorative
 
 Both time out in Input Preferences, which the script starts for the user to pick the new keymap. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
