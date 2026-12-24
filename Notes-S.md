@@ -754,6 +754,10 @@ SSClock/Install, InstallerLG c065813. Both end alike with nothing installed.
 
 Install-SSPro, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the master program disk "SSPro_Install", which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="gfx-3d-ssprodisk1a-pretend"></a>SSProDisk1a · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="driver-print-st210-novice"></a>ST210 · Novice
 
 Studio_Update_V2.10b/Install-StudioUpdate, InstallerLG de3896e. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "StudioDisk_1:lx" in line 179.".
