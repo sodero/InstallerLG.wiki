@@ -2140,6 +2140,10 @@ Defender-Trainer/Install, InstallerLG 7c4dce4. Both Installers stop at the same 
 
 Both time out at the (askdisk) for the game's first disk, with nothing written. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-patch-defender-train-explorative"></a>Defender-Train · Explorative
+
+PASS under the rule for a destination drawer that InstallerLG makes where Commodore's Installer fails (the user, 2026-12-07; for 44.10, 2026-12-13; for Explorative rows, 2026-12-19, issue #134). The seeded (askdir) answer is Work:Explore New/Sub, which does not exist: Commodore's Installer 44.10 can't copy the drawer icon there and ends through (onerror); InstallerLG makes the drawers and goes on to the game disk's (askdisk), where it waits, as both Installers do at Average.
+
 ### <a name="game-patch-defender-train-pretend"></a>Defender-Train · Pretend
 
 Both time out at the same point: the script asks for the game's disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-071532-pkg-commodore, from an earlier round with the same package, settings and rig.
