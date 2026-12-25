@@ -3266,6 +3266,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask f
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for Photogenics release 1.2 disk 1, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="gfx-edit-pgs12-12a-pretend"></a>pgs12-12a · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, ask for Photogenics release 1.2 disk 1, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
+
 ### <a name="text-dtp-pgs30a-novice"></a>pgs30a · Novice
 
 3.0aUpdate/Install-PageStream3.0a, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
