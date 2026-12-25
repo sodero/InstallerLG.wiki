@@ -1802,6 +1802,10 @@ HP_Control/Install/HP_Control.install, InstallerLG eb6cb8d. Both end alike with 
 
 HP_Control/Install/HP_Control.install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SYS:Tools/HP_Control/HP_Control.info" in line 413.".
 
+### <a name="text-print-hp_dj600-explorative"></a>hp_dj600 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both stop in Printer Preferences, which the script opens, with the same files on disk. Commodore's run is 20261225-010911-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="misc-emu-hpasm3-10e-novice"></a>hpasm3.10e · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:HPAsm/examples/MagicDemo.cod.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:HPAsm/HPAsm.info (content 1370 -> 1366 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed System:Prefs/Env-Archive/HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types); changed ENV:HPAsm/code.info (content 627 -> 623 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
