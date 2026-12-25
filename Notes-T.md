@@ -1782,6 +1782,10 @@ TurboVal/InstallTurboVal, InstallerLG a4205c5. Both end alike with nothing insta
 
 TurboVal/InstallTurboVal, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="misc-misc-turkcewb15-expert"></a>TurkceWB15 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both show the package's own title picture on its own screen and wait there, before any Installer page, with nothing written.
+
 ### <a name="misc-misc-turkcewb15-update"></a>TurkceWB15 · Update
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both reach the script's closing message (installation complete) and wait there, with the same files on disk.
