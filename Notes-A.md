@@ -5902,6 +5902,10 @@ AmiCAD/Install English, InstallerLG ce697ad. Both end alike with nothing install
 
 AmiCAD/Install English, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="disk-cdrom-amicdrom-1-15-update"></a>AmiCDROM-1.15 · Update
+
+N/A at Update by the user's decision (TeleStix on IRC, 2026-12-25: "n/a"): Commodore's Installer 44.10's first install, which every Update run starts from, leaves a system the rig can't run: the boot stops before S:User-Startup in both runs (a driver or mount for hardware the emulated A1200 doesn't have), so neither Installer gets to run the script the second time.
+
 ### <a name="disk-cdrom-amicdrom-morphos-update"></a>AmiCDROM-MorphOS · Update
 
 AmiCDROM/AmiCDROM.Install, InstallerLG ce697ad. Both end alike with nothing installed.
