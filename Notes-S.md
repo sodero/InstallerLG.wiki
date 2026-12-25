@@ -3572,6 +3572,10 @@ Starfield/Install, InstallerLG dfc324e. The script copies into System:Classes/Bl
 
 Starfield/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
+### <a name="comm-mail-stargate2_2-expert"></a>StarGate2_2 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait in StarGate's own account window, which the script starts, with the same files written but one: only InstallerLG copies System:C/base64.elf, a versionless file with none at the destination, which 44.10 leaves; PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing"). Commodore's run is 20261225-222417-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-mail-stargate2_2-explorative"></a>StarGate2_2 · Explorative
 
 StarGate/install, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/base64.elf (37786 bytes ----rwed). Cause: the script copies each file of its C drawer to C: with (copylib) (a (foreach) at line 292); base64.elf is an ELF program with no version string, and C: has none of that name yet. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
