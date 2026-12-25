@@ -3200,6 +3200,10 @@ Both time out in the same loop: the file request for the LhA program comes back 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same file question, for the LhA program, with nothing changed on disk.
 
+### <a name="game-role-cyberspc-pretend"></a>CyberSpc · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's request to pick the LhA program (41 and 39 clicks in 200 s), with the same files on disk.
+
 ### <a name="cybervision64-install-disk-v1-31-novice"></a>CyberVision64 Install Disk v1.31 · Novice
 
 Install-ENG, InstallerLG 306566d. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Problem with source file/drawer "DF0:Treiber" in line 108.".
