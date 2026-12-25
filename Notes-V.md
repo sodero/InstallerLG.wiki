@@ -464,6 +464,10 @@ VideoMaxe/InstallVM, InstallerLG a4205c5. Both end alike with nothing installed.
 
 videomaxe446/InstallVM, InstallerLG 65fa058. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:VideoMaxe" in line 596.".
 
+### <a name="biz-dbase-videomaxe446-expert"></a>VideoMaxe446 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's request for an empty drawer to install into, which refuses the answer the rig gives (68 and 66 clicks in 200 s), with the same files on disk.
+
 ### <a name="biz-dbase-videomaxe446-update"></a>VideoMaxe446 · Update
 
 videomaxe446/InstallVM, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:VideoMaxe" in line 596.".
