@@ -4296,6 +4296,10 @@ MAME/Install Mame, InstallerLG 7c4dce4. Both Installers stop at the same point: 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both start the script's InstallerFX picture show (the MAME logo and game pictures) on its own screen, which runs until the timeout, with nothing installed in either.
 
+### <a name="misc-emu-mame060-pretend"></a>mame060 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="mame2016_core-update"></a>mame2016_core · Update
 
 Mame2016_Core_4x/RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed.
