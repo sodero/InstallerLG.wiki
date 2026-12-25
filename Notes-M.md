@@ -3276,6 +3276,10 @@ minerva-update/Install, InstallerLG 7c4dce4. Both Installers stop at the same po
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both show the same full-screen picture until the timeout, with the same files on disk.
 
+### <a name="game-patch-minerva_v2_0-pretend"></a>Minerva_V2_0 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="driver-print-mintprint-update"></a>MintPRINT · Update
 
 Install, InstallerLG 4f89436. Both end alike with nothing installed.
