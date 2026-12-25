@@ -1122,6 +1122,10 @@ PASS under the rule for a run where Commodore's Installer hangs or crashes and I
 
 RetroArch_68k/RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "Work:RetroArch/7800 BIOS (U).rom" in line 1440.".
 
+### <a name="misc-emu-retroarch68k-pretend"></a>RetroArch68k · Pretend
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): as at Expert, 44.10 stops responding on the page where the cores are picked and times out there. InstallerLG goes through the Pretend run, writes nothing, and ends with its 'Installation complete' message, which is plausible. Commodore's run is 20261225-113509-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="misc-emu-retroarchcores_inst_3x-update"></a>RetroArchCores_Inst_3x · Update
 
 RetroArch_Cores/RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "README.md" in line 589.".
