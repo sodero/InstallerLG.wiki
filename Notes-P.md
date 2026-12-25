@@ -1272,6 +1272,10 @@ Install-ParNFS, InstallerLG 4f89436. Both end alike with nothing installed. Comm
 
 PaybackUpdate7/UpdatePayback-English, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after the welcome page the script loops until the chosen drawer holds Payback.exe; at Novice level neither Installer shows the loop's (askdir) or (message), the default RAM: never holds it, so the loop never ends. Commodore's shows its working page, InstallerLG's leaves its welcome page drawn. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="game-actio-paybackupdate7-average"></a>PaybackUpdate7 · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's message that the chosen drawer is not a valid Payback installation (64 and 66 clicks in 200 s), with nothing written.
+
 ### <a name="game-actio-paybackupdate7-pretend"></a>PaybackUpdate7 · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's request for the drawer where Payback is installed, which refuses the answer (61 and 62 clicks in 200 s), with nothing written.
