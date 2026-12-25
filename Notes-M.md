@@ -1108,6 +1108,10 @@ MPackMUI/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 PASS by the user as designed (#277, 2026-12-25): 44.10 stops at line 247 with 'CHOICES: Incompatible type', as the script's (choices) uses variables only its German part sets; InstallerLG goes on and waits at that choice page with empty buttons. With (set @language "deutsch") both run to the end with the same results; 44.10 also leaves System:.info, PASS under the rule that a .info is never a valid icon (the user, 2026-12-14).
 
+### <a name="comm-misc-mphone-expert"></a>MPhone · Expert
+
+PASS by the user as designed (#277, 2026-12-25): as at Average, 44.10 stops at line 247 with 'CHOICES: Incompatible type', as the script's (choices) uses variables only its German part sets; InstallerLG goes on and waits at that choice page with empty buttons. With (set @language "deutsch") both run to the end with the same results; 44.10 also leaves System:.info, PASS under the rule that a .info is never a valid icon (the user, 2026-12-14).
+
 ### <a name="comm-misc-mphone-pretend"></a>MPhone · Pretend
 
 PASS by the user (#277, IRC 2026-12-25: "PASS, as designed. This is a script bug."): the script sets its strings only when @language is deutsch, so on the rig's English system the askbool at line 246 gets unset variables as its prompt and choices. 44.10 stops with "CHOICES: Incompatible type in line 247"; InstallerLG, less strict by design, shows the page with an empty prompt and blank buttons and waits there.
