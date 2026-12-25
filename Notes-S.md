@@ -4924,6 +4924,10 @@ Install-6.3-Patch, InstallerLG 7c4dce4. Both Installers stop at the same point: 
 
 Install-6.3-Patch, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SASC_6.0_Disk_1:more" in line 1297.". The rig cancelled the request for volume "SASC_6.0_Disk_1" in both runs.
 
+### <a name="dev-c-sc6_3-pretend"></a>sc6_3 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, ask for disk 1 of the SAS/C Development System, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
+
 ### <a name="misc-sci-scatter-pretend"></a>scatter · Pretend
 
 Install_to_RAM, InstallerLG a4205c5. Both end alike with nothing installed.
