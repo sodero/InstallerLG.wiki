@@ -28,6 +28,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (63 and 59 clicks in 200 s), with the same files on disk. Commodore's run is 20261225-012340-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="comm-www-ibrowse1-0-1-1-68020-pretend"></a>IBrowse1.0-1.1-68020 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's question for the drawer of the IBrowse already installed and its message that there is none there (58 to 69 clicks in 200 s), with nothing written.
+
 ### <a name="comm-www-ibrowse1-02-1-1-68000-novice"></a>IBrowse1.02-1.1-68000 · Novice
 
 IBrowse1.02-1.1-68000/Update-IBrowse, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at NOVICE the update script's (askdir) for an installed IBrowse takes its default Work:IBrowse, finds no IBrowse there and asks again in an endless (until) loop, its (message) saying so not being shown at NOVICE; Commodore's shows "Working on installation..." at 5%, InstallerLG's welcome page (5%) stays drawn while it loops and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
