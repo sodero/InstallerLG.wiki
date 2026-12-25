@@ -3108,6 +3108,10 @@ SoftCinema/Install_SoftCinema, InstallerLG c065813. Both end alike with nothing 
 
 SoftCinema/Install_SoftCinema, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SoftCinema_English.guide" in line 342.".
 
+### <a name="util-libs-softieee-expert"></a>SoftIEEE · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question how to start the FPU emulator, with nothing written. Commodore's run is 20261225-113811-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-libs-softieee-explorative"></a>SoftIEEE · Explorative
 
 SoftIEEE/Install, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
