@@ -1760,6 +1760,10 @@ As at Novice: on the base installed by each Installer, Commodore's Installer 44.
 
 gcp_device/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
 
+### <a name="comm-tcp-gendemo104-average"></a>gendemo104 · Average
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): 44.10's run doesn't end: the GENESiS wizard the script starts covers its window, the rig finds no button and it times out there. InstallerLG installs the same files, starts the wizard and ends (rc 0), which is plausible. The one other difference is only in A, Work:.info (2811 bytes), the icon 44.10 names as the destination is written: PASS under the rule that a .info is never a valid icon (the user, 2026-12-14). Commodore's run is 20261224-232911-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-tcp-gendemo104-expert"></a>gendemo104 · Expert
 
 PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10). Both start GenesisWizard with (run "run ..."); Commodore's Installer 44.10 does not come back from it before the time limit, InstallerLG goes on and ends with rc 0. The only other difference is Commodore's nameless Work:.info. Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
