@@ -886,6 +886,10 @@ ngl-MUIMineDZ-RMX/Faces/Install.script, InstallerLG 4f89436. Both end alike with
 
 NG-nfs-handler/Source/dist/Install-NG-nfs-handler, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script run is the copy in Source/dist, which does not find the archive's Docs/COPYING beside it, so it loops asking with (askdir) for the archive's NG-nfs-handler drawer; the default SYS: is not it, and both ask again after every Proceed. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="comm-net-ngnfs-aarch64-aros-average"></a>ngnfs.aarch64-aros · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's question for the handler drawer of the archive, SYS: chosen each time (35 to 39 clicks in 200 s), with nothing written.
+
 ### <a name="comm-net-ngnfs-i386-aros-novice"></a>ngnfs.i386-aros · Novice
 
 NG-nfs-handler/Source/dist/Install-NG-nfs-handler, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script run is the copy in Source/dist, which does not find the archive's Docs/COPYING beside it, so it loops asking with (askdir) for the archive's NG-nfs-handler drawer; the default SYS: is not it, and both ask again after every Proceed. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
