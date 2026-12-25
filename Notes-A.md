@@ -5582,6 +5582,10 @@ AR.Install, InstallerLG d20775f. Both Installers stop at the same point and leav
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same page for a blank disk in DF0:, with nothing changed on disk.
 
+### <a name="game-race-aerialracersa-expert"></a>AerialRacersA · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the blank disk labelled AerialRacers1 in DF0:, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
+
 ### <a name="game-race-aerialracersa-explorative"></a>AerialRacersA · Explorative
 
 Both time out at the same point: both ask for the disk AerialRacers1, which the rig doesn't have, and the disks are the same. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
