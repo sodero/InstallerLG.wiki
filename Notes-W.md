@@ -1344,6 +1344,10 @@ WinShuffle/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 wkutils/Install.script, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the commands and the guide, the script runs its demonstration script (the default answer); the driver answers its first reqtools requester, and the second, a Yes/No question, waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-cli-wkutils-expert"></a>wkutils · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait behind a request ('You entered "". Is that correct?') from the demonstration script the package runs, over the script's question whether to run it, with nothing written.
+
 ### <a name="util-cli-wkutils-pretend"></a>wkutils · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait behind a request ('You entered "". Is that correct?') from the demonstration script the package runs, over the script's question whether to run it, with nothing written. Commodore's run is 20261225-134656-pkg-commodore+, from an earlier round with the same package, settings and rig.
