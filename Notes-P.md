@@ -1462,6 +1462,10 @@ PhoneList/install-pl, InstallerLG 4f89436. Both end alike with nothing installed
 
 PM5/Install_PM5, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 118.".
 
+### <a name="biz-dbase-phonemaster-pretend"></a>Phonemaster · Pretend
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): 44.10's run doesn't end: on the script's question whether to add an assign to S:User-Startup, the default's label 'Skip it! - I'll do it myself!' is wider than 44.10's button and cut off at both ends, so the rig finds nothing to press and times out there. InstallerLG's dry run takes that default and ends with its closing message (rc 0), writing nothing, which is plausible.
+
 ### <a name="util-dtype-photocd-dt-update"></a>PhotoCD-DT · Update
 
 PhotoCD-DT-v47.1/Install, InstallerLG 4f89436. Both end alike with nothing installed.
