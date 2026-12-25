@@ -1910,6 +1910,10 @@ PlayHD/InstallPlayHD, InstallerLG 4f89436. Both end alike with nothing installed
 
 Plotter3D/Install-Plotter3D, InstallerLG d20775f. Both Installers install the same files and add the same Assign to S:User-Startup, so the disk is the same; Commodore's then shows its Installation complete page and, at Proceed, fails with a Software Failure (error 80000003), so its run never ends, while InstallerLG's ends normally. PASS under the rule for a Commodore hang where InstallerLG's result is plausible (the user, 2026-12-10).
 
+### <a name="gfx-3d-plotter3d-pretend"></a>Plotter3D · Pretend
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): 44.10 crashes (Software Failure, error 80000003) during its dry run. InstallerLG's dry run ends with its closing message (rc 0) and writes nothing, which is plausible.
+
 ### <a name="gfx-3d-plotter3d_upd-average"></a>Plotter3D_Upd · Average
 
 Plotter3D/Install-Plotter3D, InstallerLG d20775f. Both end alike with nothing installed.
