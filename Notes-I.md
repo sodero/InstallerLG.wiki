@@ -2098,6 +2098,10 @@ ImageFX_GIF/Install, InstallerLG d20775f. Both Installers stop at the same point
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (63 and 63 clicks in 200 s), with the same files on disk.
 
+### <a name="gfx-ifx-ifxgifb1-pretend"></a>ifxgifb1 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's question for the ImageFX drawer and its message that the drawer chosen has no ImageFX in it (55 to 67 clicks in 200 s), with nothing written. Commodore's run is 20261225-175128-pkg-commodore+, from an earlier round with the same package, settings and rig.
+
 ### <a name="gfx-ifx-ifxp21a-novice"></a>ifxp21a · Novice
 
 Both stop at the same point and leave the same results (nothing installed): the script loops (while tryagain) around an (askdir) for the drawer where ImageFX is installed, and goes round again until that drawer holds ImageFX. At Novice the askdir is not shown and gives its default, which holds no ImageFX on the rig, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
