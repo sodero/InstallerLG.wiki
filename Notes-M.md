@@ -4878,6 +4878,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask f
 
 MonkeyIslandHD/Install_Monkey, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Monkey Island disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-134013-pkg-commodore and 20261210-134156-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-patch-monkeyhd-average"></a>monkeyhd · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for Monkey Island disk 1, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
+
 ### <a name="game-misc-mowersim-novice"></a>mowersim · Novice
 
 ALS/Install ALS, InstallerLG 75ed5d2. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:Locale/Help/english/ALS.guide (79705 bytes ----rwed); only in B System:Locale/Help/english/ALS.guide.info (659 bytes ----rwed). Commodore's log ends with "TACKON: String argument expected in line 48.". Cause: at Novice the script's (askbool) for the Amiga version gives its default, no, so the drawer it asks for only when the Amiga version is installed is never set; Commodore's Installer stops at the (tackon) of that variable in line 48, InstallerLG takes the unset value, skips the Amiga part as the script intends and copies the documentation to HELP:English, the only difference. An unset variable where Commodore's Installer wants a string: PASS by design (the user's decisions, 2026-12-08, 2026-12-12 and 2026-12-13; set by the user 2026-12-14).
