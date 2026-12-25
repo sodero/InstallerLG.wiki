@@ -4256,6 +4256,10 @@ Mame2016_Core_4x/RetroArch_Installer, InstallerLG 4f89436. Both end alike with n
 
 Both time out at the same point: the script's MAME slide show waits on screen, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="misc-emu-mameppc36b2-average"></a>mameppc36b2 · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both start the script's InstallerFX picture show (the MAME logo and game pictures) on its own screen, which runs until the timeout, with nothing installed in either.
+
 ### <a name="misc-emu-mameppc36b8-novice"></a>mameppc36b8 · Novice
 
 Both time out at the same point: the script's MAME slide show waits on screen, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
