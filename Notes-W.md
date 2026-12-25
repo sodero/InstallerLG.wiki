@@ -1180,6 +1180,10 @@ werbe-maker_Installer, InstallerLG a5d8f6b. Both end alike with nothing installe
 
 werbe-maker_Installer, InstallerLG 6945ed4. Both end alike with nothing installed.
 
+### <a name="util-wb-wet-update"></a>wet · Update
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install the update and end with the program's own window open, which the script starts, with the same files on disk.
+
 ### <a name="util-wb-wet-pretend"></a>wet · Pretend
 
 Wet/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
