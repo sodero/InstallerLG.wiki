@@ -1750,6 +1750,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question which compiler version is used (lower than 3.10, 3.10 or higher), with nothing installed. Earlier runs ended on the first page: the rig took that (message) page's Proceed and Abort for the script's askbool with those choices and pressed Abort (fixed in the rig, 2026-12-24).
 
+### <a name="dev-obero-interfaces3_6-explorative"></a>Interfaces3_6 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question for the compiler version, with nothing written. Commodore's run is 20261225-170003-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="dev-obero-interfaces3_6-update"></a>Interfaces3_6 · Update
 
 compile_all, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "OBERON:sym" in line 289.". The rig cancelled the request for volume "oberon" and volume "OBERON" in Commodore's run; for volume "OBERON" in InstallerLG's run.
