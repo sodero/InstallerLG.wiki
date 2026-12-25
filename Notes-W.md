@@ -576,6 +576,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask f
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (38 and 36 clicks in 200 s), with the same files on disk. Commodore's run is 20261224-150213-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="game-patch-whizzhd-pretend"></a>WhizzHD · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="driver-input-win95map_s-novice"></a>Win95Map_s · Novice
 
 Win95Map_s/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the keymap the script runs SYS:Prefs/Input, which waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
