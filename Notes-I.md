@@ -296,6 +296,10 @@ IDerPrefs/IDerPrefs.install, InstallerLG 9bb0b8a. Both end alike with nothing in
 
 IDerPrefs/IDerPrefs.install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="util-cdity-ifx-update"></a>IFX · Update
+
+N/A at Update by the user's decision (TeleStix on IRC, 2026-12-25: "n/a"): Commodore's Installer 44.10's first install, which every Update run starts from, leaves a system the rig can't run: after the boot the rig's screen reader can no longer read the screen, in both runs, so neither Installer's run can be seen or driven. Commodore's run is 20261224-233210-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-cdity-ifx-pretend"></a>IFX · Pretend
 
 IFX/install, InstallerLG 4f89436. Both end alike with nothing installed.
