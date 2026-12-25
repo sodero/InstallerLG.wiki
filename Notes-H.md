@@ -1040,6 +1040,10 @@ HitTiles2/HitTiles2_Installer, InstallerLG 9bb0b8a. Both end alike with nothing 
 
 Both stop at the same point and leave the same results (1 change, alike in both): at its end the script starts the Hollywood Player on its sample presentation, whose "Hollywood Startup" window (Run, Cancel) waits under both Installers, until the rig's timeout.
 
+### <a name="dev-hwood-hollywoodplayer-average"></a>HollywoodPlayer · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both end with Hollywood Player's startup window open, which the script starts, with the same files on disk.
+
 ### <a name="dev-hwood-hollywoodplayer-pretend"></a>HollywoodPlayer · Pretend
 
 HollywoodPlayer/Install, InstallerLG 9bb0b8a. Both end alike with nothing installed.
