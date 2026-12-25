@@ -4174,6 +4174,10 @@ pio_icon/Install, InstallerLG 4f89436. Both end alike with nothing installed. Co
 
 pio_icon/Install, InstallerLG 4f89436. Both end alike with nothing installed. The rig cancelled the request for volume "PPAINT" in both runs.
 
+### <a name="pioneerstrategygame-explorative"></a>pioneerstrategygame · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's confirmation page with its 'Choose Again' button (55 and 60 clicks in 200 s), with nothing written. Commodore's run is 20261225-193243-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="pioneerstrategygame-update"></a>pioneerstrategygame · Update
 
 Install-PioneerStrategyGame, InstallerLG 4f89436. Both end alike with nothing installed.
