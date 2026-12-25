@@ -1478,6 +1478,10 @@ PhoneList/install-pl, InstallerLG 4f89436. Both end alike with nothing installed
 
 PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): 44.10 waits at the script's question whether to add the assign to S:User-Startup, whose first button label it cuts off at both ends, so the rig finds no button to press. InstallerLG goes on, writes the same files, and stops at line 118 with 'Could not create / remove assign': the script makes the assign to a path with '//' in it, which names a drawer that isn't there. A probe with a (makeassign) to a missing drawer stops 44.10 with an error too (MAKEASSIGN: Can't make assign); 44.10 also leaves System:Tools/.info, PASS under the rule that a .info is never a valid icon (the user, 2026-12-14).
 
+### <a name="biz-dbase-phonemaster-expert"></a>Phonemaster · Expert
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): as at Average, 44.10 waits at the script's question whether to add the assign to S:User-Startup, whose first button label it cuts off at both ends, so the rig finds no button to press. InstallerLG goes on, writes the same files, and stops at line 118 with 'Could not create / remove assign': the script makes the assign to a path with '//' in it, which names a drawer that isn't there, and a probe showed 44.10 stops on such a (makeassign) too; 44.10 also leaves System:Tools/.info, PASS under the rule that a .info is never a valid icon (the user, 2026-12-14). Commodore's run is 20261225-221331-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="biz-dbase-phonemaster-update"></a>Phonemaster · Update
 
 PM5/Install_PM5, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 118.".
