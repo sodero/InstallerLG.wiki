@@ -576,6 +576,10 @@ MCF4AmIRC/Install_MCF, InstallerLG ddd9643. Both end alike with nothing installe
 
 MCF4AmIRC/Install_MCF, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 211.". The rig cancelled the request for volume "AmiTCP" in both runs.
 
+### <a name="comm-irc-mcf4amirc-pretend"></a>MCF4AmIRC · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, wait at the script's yes/no question whether to join a channel on an invite, which the rig doesn't answer, with nothing written.
+
 ### <a name="comm-irc-mcf_buttons-pretend"></a>MCF_Buttons · Pretend
 
 MCF_Buttons/Install_MCF_Buttons, InstallerLG 4f89436. Both end alike with nothing installed.
