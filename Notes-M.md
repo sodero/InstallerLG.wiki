@@ -4320,6 +4320,10 @@ Both time out at the same point: the script's MAME slide show waits on screen, a
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both start the script's InstallerFX picture show (the MAME logo and game pictures) on its own screen, which runs until the timeout, with nothing installed in either.
 
+### <a name="misc-emu-mameppc36b2-pretend"></a>mameppc36b2 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="misc-emu-mameppc36b8-novice"></a>mameppc36b8 · Novice
 
 Both time out at the same point: the script's MAME slide show waits on screen, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
