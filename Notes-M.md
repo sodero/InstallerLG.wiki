@@ -4946,6 +4946,10 @@ MonkeyIsland2Fix/Install_Monkey2, InstallerLG 7c4dce4. Both Installers stop at t
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for Monkey Island 2 disk 1, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="game-patch-monkey2hd-pretend"></a>monkey2hd · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, ask for Monkey Island 2 disk 1, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
+
 ### <a name="game-patch-monkeyhd-novice"></a>monkeyhd · Novice
 
 MonkeyIslandHD/Install_Monkey, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Monkey Island disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-134013-pkg-commodore and 20261210-134156-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
