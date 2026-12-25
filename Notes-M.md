@@ -4974,6 +4974,10 @@ mpegadt/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 player-setup/Player-Setup, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing changed): with no MPEG card on the rig the player is MPEGA, and the (until (= FLAG_1 1)) loop at line 346 asks with (askfile (default "MPEGA.020")), which the rig does not have, and with an (askbool) without a default, which says no; at Novice neither is shown, so the loop never ends. Commodore's shows "Working on installation...", InstallerLG's user-level page stays drawn without its text while it loops, and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-dopus-mpegau_update-average"></a>mpegau_update · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's question about the missing BreakName command (Yes, No; 59 and 60 clicks in 200 s), with the same files on disk.
+
 ### <a name="util-cdity-mpls_v1_4_demo-novice"></a>mpls_v1_4_demo · Novice
 
 MPLS_Patch_v1.4_DEMO/Install MPLS Patch DEMO, InstallerLG 75ed5d2. Both end alike and leave the same results.
