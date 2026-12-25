@@ -4330,6 +4330,10 @@ Airprint_V0.36/Install_AirPrint, InstallerLG d20775f. Both Installers stop at th
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers leave Printer Preferences open, which the script runs, with the same 20 changes on disk.
 
+### <a name="airprint-expert"></a>airprint · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait in the Printer preferences program the script starts, with nothing written.
+
 ### <a name="airprint-explorative"></a>airprint · Explorative
 
 Both time out in Printer Preferences, which the script starts for the user to choose the new driver. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
