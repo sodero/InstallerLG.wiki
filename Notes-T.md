@@ -860,6 +860,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 Install-Termite, InstallerLG d20775f. Both Installers stop at the same point and leave the disk as it was: the script's first step runs the program's registration tool, which waits for its user in both runs (InstallerLG's welcome page stays drawn behind it and does not answer Proceed). PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="termite-expert"></a>Termite · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): after the settings page both wait while the script runs a program whose window opens behind the Installer's, which the rig can't bring forward, with nothing written.
+
 ### <a name="termite-pretend"></a>Termite · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round between the script's drawer request and its confirmation page, whose default answer goes back to the drawer request (60 and 57 clicks in 200 s), with nothing written.
