@@ -132,6 +132,10 @@ Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's
 
 Install, InstallerLG a5d8f6b. Both end alike with nothing installed.
 
+### <a name="misc-edu-vtrainer_v42-update"></a>VTrainer_v42 · Update
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): the drawer VTrainer_v4.2 is there from the first install, and the script refuses it and asks for another; both go round that request until the timeout (64 and 61 clicks), with the same files on disk.
+
 ### <a name="misc-edu-vtrainer_v42-pretend"></a>VTrainer_v42 · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
