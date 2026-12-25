@@ -2020,6 +2020,10 @@ visual/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 Install, InstallerLG 7373e1d. Both stop at the same point, in a loop the script never leaves at Novice: after copying Tools/LHA to RAM:, its DestMenu procedure repeats (askdir (default @default-dest)) while @dest equals (pathonly @dest), and the Novice answer, the default volume, is its own pathonly. Both time out there with the same files on disk (none). Commodore's Installer 44.10 on AmigaOS 3.9. Counted as PASS: both stop at the same point with the same disk state (the user's decision, 2026-12-10).
 
+### <a name="dev-e-visualed-average"></a>visualed · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's request to pick a drawer (65 and 55 clicks in 200 s), with the same files on disk.
+
 ### <a name="dev-e-visualed-expert"></a>visualed · Expert
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (67 and 63 clicks in 200 s), with the same files on disk. Commodore's run is 20261224-144709-pkg-commodore, from an earlier round with the same package, settings and rig.
