@@ -444,6 +444,10 @@ Install_VT_4.04, InstallerLG a4205c5. Both end alike and leave the same results.
 
 Install_VT_4.04, InstallerLG a5d8f6b. Both end alike with nothing installed. The rig cancelled the request for volume "Flyer_CD_4.0" in both runs.
 
+### <a name="biz-dbase-videoarchiv_20-explorative"></a>VideoArchiv_20 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's question for the drawer, chosen as one that doesn't exist, and its message that the path does not exist (62 and 56 clicks in 200 s), with nothing written. Commodore's run is 20261225-111813-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="biz-dbase-videoarchiv_20-update"></a>VideoArchiv_20 · Update
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): the drawer VideoArchiv_v2.0 is there from the first install, and the script refuses it and asks for another; both go round that request until the timeout (61 and 57 clicks), with the same files on disk.
