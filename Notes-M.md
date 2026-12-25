@@ -136,6 +136,10 @@ MBlank.install, InstallerLG d20775f. Both Installers stop at the same point and 
 
 MBlank.install, InstallerLG 1cb8f13. Both end alike with nothing installed.
 
+### <a name="util-blank-mblank-pretend"></a>MBlank · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's request for the drawer to install into, whose default is a prompt and not a path (37 and 34 clicks in 200 s), which refuses the answer the rig gives, with nothing written.
+
 ### <a name="dev-mui-mcc-install-novice"></a>MCC-Install · Novice
 
 MCC-Install/MCC-Install, InstallerLG 5f12afb. Both end alike with nothing installed.
