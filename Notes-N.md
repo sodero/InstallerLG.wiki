@@ -918,6 +918,10 @@ nodelistviewer/install/Install_2.1+, InstallerLG 4f89436. Both end alike with no
 
 nlw_source/NL_Merge, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the NL_Winner disks in DF0: and DF1:, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="dev-amos-nlw_source-average"></a>nlw_source · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the shareware and registered disks in DF0: and DF1:, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
+
 ### <a name="util-misc-nlwinner-novice"></a>nlwinner · Novice
 
 NL_Winner/NL_Extras/NL_Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NL_Winner:" in line 22.". The rig cancelled the request for volume "NL_Winner" in both runs.
