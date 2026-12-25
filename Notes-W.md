@@ -876,6 +876,10 @@ WormWars/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 Install_WormsShell, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Insert Worms disk 1", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-162459-pkg-commodore and 20261210-162702-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-patch-wormsshell-pretend"></a>WormsShell · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's message that there isn't enough free disk space for the chosen options (41 and 40 clicks in 200 s), with nothing written.
+
 ### <a name="game-misc-wtw_1-novice"></a>Wtw_1 · Novice
 
 Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert WTW "Disk 1"", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-162852-pkg-commodore and 20261210-163034-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
