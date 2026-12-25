@@ -880,6 +880,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 UMS/Install/Install_UMSZCo, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="comm-ums-umszco-expert"></a>umszco · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's request for the UMS main drawer, which refuses the answer the rig gives (39 and 38 clicks in 200 s), with the same files on disk.
+
 ### <a name="comm-ums-umszco-explorative"></a>umszco · Explorative
 
 UMS/Install/Install_UMSZCo, InstallerLG 94b9733. Both end alike with nothing installed.
