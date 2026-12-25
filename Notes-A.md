@@ -3314,6 +3314,10 @@ AmiVCS/Install-AmiVCS, InstallerLG 6945ed4. Both end alike with nothing installe
 
 Both time out at the same point: the script starts the program it installs, whose settings window waits for input, and both Installers wait for it. The only difference is the System:Locale/Help/.info that Commodore's Installer 44.10 writes for a (copyfiles) destination, under the rule that a .info is never a valid icon (the user, 2026-12-14). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="amivcs-os3-0-10-expert"></a>AmiVCS.OS3.0.10 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both end with the program's settings window, which the script starts, open over the Installer's page, with the same files on disk but one: PASS under the rule that a .info is never a valid icon (the user, 2026-12-14), only in A: System:Locale/Help/.info (2811 bytes).
+
 ### <a name="amivcs-os3-0-10-explorative"></a>AmiVCS.OS3.0.10 · Explorative
 
 AmiVCS/Install-AmiVCS, InstallerLG 6945ed4. Both end alike with nothing installed.
