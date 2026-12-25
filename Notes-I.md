@@ -1212,6 +1212,10 @@ InstallOpus/InstallOpus, InstallerLG c7cbab5. Both end alike with nothing instal
 
 InstallOpus/InstallOpus, InstallerLG d108431. Both end alike with nothing installed.
 
+### <a name="util-dopus-install-o55cd-explorative"></a>Install-O55CD · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the Directory Opus 5.5 CD, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request. Commodore's run is 20261225-165251-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-dopus-install-o55cd-update"></a>Install-O55CD · Update
 
 InstallOpus/InstallOpus, InstallerLG 9bb0b8a. Both end alike with nothing installed.
