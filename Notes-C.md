@@ -1204,6 +1204,10 @@ AIFL/AIFL_v1.53/Installation, InstallerLG 91b22c0. Both end alike with nothing i
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both show the script's welcome page after one click and nothing more until the timeout (two screens in each run), with the same files on disk (the Beast drawer the script makes before its welcome page).
 
+### <a name="game-patch-cdbs_beastinst-average"></a>CdBS_BeastInst · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question for the drawer to install Shadow of the Beast in, with nothing written.
+
 ### <a name="game-patch-cdbs_beastinst-pretend"></a>CdBS_BeastInst · Pretend
 
 BeastInstall/Install, InstallerLG be06fb2. Both end alike with nothing installed.
