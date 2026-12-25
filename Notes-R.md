@@ -1358,6 +1358,10 @@ RunBar/Install, InstallerLG c065813. Both end alike with nothing installed.
 
 Both stop at the same point with the same files. At its end the script starts the program it installed, (run "Runner") (line 306), which stays running (its screen title "Runner Waiting..."), so neither Installer gets to the end before the run times out (100 s).
 
+### <a name="util-wb-runner12-average"></a>Runner12 · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both stop while copying Runner.info into System:WBStartup, with the program running and the same files on disk.
+
 ### <a name="util-dir-rushpch2-novice"></a>RushPch2 · Novice
 
 Install-Release-2-Patch, InstallerLG 7c4dce4. Both Installers stop at the same point: SAS Patch's console window "Patch failed, File not changed. Hit Return" (the script patches a file the test machine does not have). Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-142601-pkg-commodore and 20261210-142945-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
