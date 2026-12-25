@@ -220,6 +220,10 @@ LK V1.06/SOURCES/Installation, InstallerLG 4f89436. Both end alike with nothing 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question whether to install anyway, as the system lacks what it lists, with the same files on disk. Commodore's run is 20261224-114043-pkg-commodore+, from an earlier round with the same package, settings and rig.
 
+### <a name="comm-tcp-lmchat-expert"></a>LMChat · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's page listing what this system lacks, which asks whether to install anyway, with nothing written. Commodore's run is 20261225-185025-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-tcp-lmchat-explorative"></a>LMChat · Explorative
 
 LMChat/Install-LMChat, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
