@@ -2110,6 +2110,10 @@ Both stop at the same point and leave the same results (nothing installed): the 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (60 and 59 clicks in 200 s), with the same files on disk.
 
+### <a name="gfx-ifx-ifxp21a-pretend"></a>ifxp21a · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's question for the ImageFX drawer and its message that the drawer chosen has no ImageFX in it (55 to 67 clicks in 200 s), with nothing written. Commodore's run is 20261225-175840-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="os4depot-net-share-utility-misc-igame-pretend"></a>igame · Pretend
 
 iGame-v3.0.0/Install-iGame, InstallerLG b69c34a. Both end alike with nothing installed.
