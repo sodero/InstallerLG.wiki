@@ -1728,6 +1728,10 @@ gb_mac/Install, InstallerLG eb6cb8d. Both end alike with nothing installed. Comm
 
 Both stop at the same point and leave the same results (nothing installed): the script's SelectLHAProgram loops until an (askfile) names a file that exists. At Novice the askfile is not shown and gives its default "LhA", which does not exist relative to the script's drawer, so neither Installer leaves the loop: Commodore's Installer 43.3 shows "Working on installation...", InstallerLG still its welcome page, until the rig's timeout. Both behave as the script says.
 
+### <a name="dev-gcc-gcc270-readme-average"></a>gcc270-readme · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's request to pick the LhA program (41 and 35 clicks in 200 s), with the same files on disk. Commodore's run is 20261224-232205-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="dev-gcc-gcc270-readme-expert"></a>gcc270-readme · Expert
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
