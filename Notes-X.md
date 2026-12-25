@@ -864,6 +864,10 @@ XRef/Install/install, InstallerLG d20775f. The only differences are icons for a 
 
 XRef/Install/install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="dev-misc-xref_v1-1-explorative"></a>xref_v1.1 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (64 and 60 clicks in 200 s), with the same files on disk. Commodore's run is 20261225-025422-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="dev-misc-xref_v1-1-update"></a>xref_v1.1 · Update
 
 XRef/Install/install, InstallerLG 6945ed4. Both end alike with nothing installed.
