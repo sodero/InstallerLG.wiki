@@ -1666,6 +1666,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in P
 
 Both stop at the same point with nothing installed. The update needs the original TurboCalc CD (TurboCalcCD:) or disk 1 (TurboCalc4_Disk1:), which the rig does not have: the script's (while) loop shows "The program that updates the files (TurboCalcCD:Tools/Update) is not available" again after every Proceed, in both Installers alike, until the run times out (100 s).
 
+### <a name="biz-spread-turbocalc404-pretend"></a>TurboCalc404 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's message that the update program on the original TurboCalc CD or disk 1 isn't available and to try again (Proceed), with nothing written.
+
 ### <a name="biz-spread-turbocalc405-novice"></a>TurboCalc405 · Novice
 
 Both stop at the same point with nothing installed. The update needs the original TurboCalc CD (TurboCalcCD:) or disk 1 (TurboCalc4_Disk1:), which the rig does not have: the script's (while) loop shows "The program that updates the files (TurboCalcCD:Tools/Update) is not available" again after every Proceed, in both Installers alike, until the run times out (100 s).
