@@ -4240,6 +4240,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both start
 
 MAME/Install Mame, InstallerLG 7c4dce4. Both Installers stop at the same point: the full-screen display of the program the script starts. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-132522-pkg-commodore and 20261210-132907-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="misc-emu-mame060-average"></a>mame060 · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both start the script's InstallerFX picture show (the MAME logo and game pictures) on its own screen, which runs until the timeout, with nothing installed in either.
+
 ### <a name="mame2016_core-update"></a>mame2016_core · Update
 
 Mame2016_Core_4x/RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed.
