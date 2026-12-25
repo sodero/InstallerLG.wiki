@@ -376,6 +376,10 @@ NewInstaller1_7/Install, InstallerLG 75ed5d2. Both stop at the same point and le
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's search for the LZX compressor, between its question and its drawer request (65 and 58 clicks in 200 s). The one difference is only in A, System:C/.info (2811 bytes), the icon 44.10 names as the destination is written: PASS under the rule that a .info is never a valid icon (the user, 2026-12-14). Commodore's run is 20261225-033725-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="util-wb-newinstaller17-pretend"></a>NewInstaller17 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's question (in Czech) whether to pick another drawer, as no packer was found in the one chosen (58 clicks each in 200 s), with nothing written.
+
 ### <a name="dev-blitz-newlibraryset-novice"></a>NewLibrarySet · Novice
 
 NewLibrarySet_V1.10/Install, InstallerLG d4ad6bc. PASS by design. BlitzLibs: and Blitz2: do not exist, so (expandpath) gives "" and both destinations are the script's own drawer: line 47 copies NLibs/#?.obj onto themselves. Commodore's Installer 43.3 stops there with "COPYFILES: Couldn't copy file "Chunky.obj""; InstallerLG leaves the files intact and goes on, so only it copies the next step, the four examples (.bb2 and .bb2.xtra), into the script's drawer. InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08). As in Action.
