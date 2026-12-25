@@ -468,6 +468,10 @@ videomaxe446/InstallVM, InstallerLG 65fa058. Both end alike with nothing install
 
 videomaxe446/InstallVM, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "FOREACH: Can't examine file or drawer "Work:VideoMaxe" in line 596.".
 
+### <a name="biz-dbase-videomaxe446-pretend"></a>VideoMaxe446 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's request for an empty drawer to install into (59 and 61 clicks in 200 s), which refuses the answer the rig gives, with nothing written.
+
 ### <a name="driver-other-videotext-novice"></a>VideoText · Novice
 
 VideoText5.41p/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): changed pkg:VideoText5.41p/VideoText.info (content 1747 -> 1746 bytes). Cause: the script deletes the tool type HOMEDIR, which the icon has as "HOMEDIR=". Commodore's Installer 43.3 then keeps HOMEDIR= and loses the icon's last tool type, BURST=0, instead (its tool type code moves the last entry past the end of the list). InstallerLG deletes HOMEDIR= as asked and keeps BURST=0. Counted as PASS (the user's decision, 2026-12-12).
