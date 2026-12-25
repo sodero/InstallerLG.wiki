@@ -420,6 +420,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the message "Please insert your original PFS3 CD", a CD the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-135717-pkg-commodore and 20261210-135900-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="disk-misc-pfs3_5153-average"></a>PFS3_5153 · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's message asking for the original PFS3 CD (37 and 35 clicks in 200 s), with nothing written.
+
 ### <a name="disk-misc-pfs3_53-novice"></a>PFS3_53 · Novice
 
 PFS3/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:tools/pfs3" in line 158.".
