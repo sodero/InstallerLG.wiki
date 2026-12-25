@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="388" viewBox="0 0 780 388" role="img" aria-labelledby="t d">
 <title id="t">Test results, 2026-12-25 19:30</title>
-<desc id="d">Novice: 4,832 PASS, 0 FAIL, 17 N/A, 257 Unknown. Average: 4,707 PASS, 0 FAIL, 15 N/A, 384 Unknown. Expert: 4,551 PASS, 0 FAIL, 15 N/A, 540 Unknown. Explorative: 4,565 PASS, 0 FAIL, 0 N/A, 541 Unknown. Update: 4,451 PASS, 0 FAIL, 8 N/A, 647 Unknown. Pretend: 4,500 PASS, 0 FAIL, 178 N/A, 428 Unknown. 8 tests/h (unchanged), success rate 100% (unchanged), 1 hour to 2026-12-25 19:07.</desc>
+<desc id="d">Novice: 4,832 PASS, 0 FAIL, 17 N/A, 257 Unknown. Average: 4,707 PASS, 0 FAIL, 15 N/A, 384 Unknown. Expert: 4,551 PASS, 0 FAIL, 15 N/A, 540 Unknown. Explorative: 4,565 PASS, 0 FAIL, 0 N/A, 541 Unknown. Update: 4,451 PASS, 0 FAIL, 8 N/A, 647 Unknown. Pretend: 4,500 PASS, 0 FAIL, 179 N/A, 427 Unknown. 8 tests/h (unchanged), success rate 100% (unchanged), 1 hour to 2026-12-25 19:07.</desc>
 <style>
   .card { fill: #ffffff; stroke: rgba(11,11,11,0.10); }
   .ink { fill: #191919; }
@@ -88,10 +88,10 @@
 <text x="20" y="358.5" font-size="13" class="ink">Pretend</text>
 <rect x="116.0" y="340" width="282.9" height="28" rx="4.0" class="PASS"/>
 <text x="124.0" y="358.5" font-size="12" font-weight="600" class="num on-PASS">88%</text>
-<rect x="400.9" y="340" width="11.2" height="28" rx="4.0" class="NA"/>
-<rect x="414.1" y="340" width="26.9" height="28" rx="4.0" class="UNKNOWN"/>
+<rect x="400.9" y="340" width="11.3" height="28" rx="4.0" class="NA"/>
+<rect x="414.2" y="340" width="26.8" height="28" rx="4.0" class="UNKNOWN"/>
 <text x="520" y="358.5" font-size="13" text-anchor="end" class="num ink">4,500</text>
 <text x="593" y="358.5" font-size="13" text-anchor="end" class="num ink2">0</text>
-<text x="663" y="358.5" font-size="13" text-anchor="end" class="num ink">178</text>
-<text x="760" y="358.5" font-size="13" text-anchor="end" class="num ink">428</text>
+<text x="663" y="358.5" font-size="13" text-anchor="end" class="num ink">179</text>
+<text x="760" y="358.5" font-size="13" text-anchor="end" class="num ink">427</text>
 </svg>

@@ -2198,6 +2198,10 @@ Install_ImageDex, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ImageDescriptor2.4/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the script runs ShowNI ("Available icons") for the user to pick the program's icon, and that program waits for its user in both runs until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="gfx-misc-imaged-pretend"></a>imaged · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="os4depot-net-share-graphics-edit-imagefx45-novice"></a>imagefx45 · Novice
 
 ImageFX45_OS4/Install, InstallerLG 3705439. Cannot be compared on the rig: an AmigaOS 4 package with no 68k program. The script aborts at its start when exec is older than version 50 (AmigaOS 4), as on the rig's 3.9. Both stop there and install nothing: PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). The user decides rows that the rig cannot compare.
