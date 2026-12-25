@@ -372,6 +372,10 @@ NewIconsV4/Install/Install_NewIcons, InstallerLG 4f89436. Both end alike with no
 
 NewInstaller1_7/Install, InstallerLG 75ed5d2. Both stop at the same point and leave the same results (the same 95 files and drawers, alike in both): at 80% of the copies, with Commodore's Installer showing Libs/render.library being copied to System:Libs and InstallerLG showing the next file, neither goes on until the rig's timeout (200 s). The rig stalled once on InstallerLG's run and ran it again; only the second run counts. Counted as PASS: both stop at the same point (the user, 2026-12-10).
 
+### <a name="util-wb-newinstaller17-average"></a>NewInstaller17 · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's search for the LZX compressor, between its question and its drawer request (65 and 58 clicks in 200 s). The one difference is only in A, System:C/.info (2811 bytes), the icon 44.10 names as the destination is written: PASS under the rule that a .info is never a valid icon (the user, 2026-12-14). Commodore's run is 20261225-033725-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="dev-blitz-newlibraryset-novice"></a>NewLibrarySet · Novice
 
 NewLibrarySet_V1.10/Install, InstallerLG d4ad6bc. PASS by design. BlitzLibs: and Blitz2: do not exist, so (expandpath) gives "" and both destinations are the script's own drawer: line 47 copies NLibs/#?.obj onto themselves. Commodore's Installer 43.3 stops there with "COPYFILES: Couldn't copy file "Chunky.obj""; InstallerLG leaves the files intact and goes on, so only it copies the next step, the four examples (.bb2 and .bb2.xtra), into the script's drawer. InstallerLG does not stop on a copy of a file onto itself, on purpose (decision 2026-12-08). As in Action.
