@@ -3988,6 +3988,10 @@ ClassAction/ClassAction.install, InstallerLG 7373e1d. Both stop at the same poin
 
 Both time out at the same point: the program's own preferences window, which the script opens, stays up. The only difference is the icon for a (copyfiles) destination (Commodore's Installer writes System:.info). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="util-wb-classaction-explorative"></a>classaction · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait in the ClassAction preferences program the script starts, with the same files written; 44.10 also leaves System:.info, PASS under the rule that a .info is never a valid icon (the user, 2026-12-14).
+
 ### <a name="util-wb-classaction-pretend"></a>classaction · Pretend
 
 ClassAction/ClassAction.install, InstallerLG 94b9733. Both end alike with nothing installed.
