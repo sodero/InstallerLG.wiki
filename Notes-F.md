@@ -1620,6 +1620,10 @@ FastATA-Install, InstallerLG d20775f. The only differences are icons for a (copy
 
 FastATA-Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Devs/DOSDrivers/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Devs/DOSDrivers/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="fastata-4000-and-fastata-ziv-controllers-v3-1-update"></a>FastATA 4000 and FastATA ZIV Controllers v3.1 · Update
+
+N/A at Update by the user's decision (TeleStix on IRC, 2026-12-25: "n/a"): Commodore's Installer 44.10's first install, which every Update run starts from, leaves a system the rig can't run: the boot stops before S:User-Startup in both runs (a driver or mount for hardware the emulated A1200 doesn't have), so neither Installer gets to run the script the second time.
+
 ### <a name="comm-bbs-fastcalldemo-average"></a>FastCallDemo · Average
 
 Install_FastCall, InstallerLG 3705439. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Libs/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
