@@ -1766,6 +1766,10 @@ TurboTop/TurboTop_Install, InstallerLG d20775f. Both end alike with nothing inst
 
 TurboTop/TurboTop_Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TurboTop" in line 57.". The rig cancelled the request for volume "BBS" in both runs.
 
+### <a name="comm-bbs-turbotop11-explorative"></a>TurboTop11 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait in the program's own help viewer, which the script opens, with nothing written. Commodore's run is 20261225-221345-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-bbs-turbotop11-update"></a>TurboTop11 · Update
 
 TurboTop/TurboTop_Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "TurboTop" in line 57.". The rig cancelled the request for volume "BBS" in both runs.
