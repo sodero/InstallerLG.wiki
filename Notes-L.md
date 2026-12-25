@@ -816,6 +816,10 @@ Loves/Install-Loves, InstallerLG d20775f. Both Installers stop at the same point
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (61 and 55 clicks in 200 s), with the same files on disk.
 
+### <a name="misc-misc-loves-pretend"></a>Loves · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's request for the drawer to install into (65 and 64 clicks in 200 s), which refuses the answer the rig gives, with nothing written.
+
 ### <a name="comm-tcp-lpritacat-update"></a>LprItaCat · Update
 
 LprItaCat/Install_LprItaCat, InstallerLG 4f89436. Both end alike with nothing installed.
