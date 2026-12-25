@@ -388,6 +388,10 @@ HDInstall, InstallerLG 9bb0b8a. Commodore's Installer ran the script with line 9
 
 IPmui/Setup, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing changed): before its (welcome) the script loops (until (= #accept @license_accept)) over an (askoptions) for the license whose default is @license_decline; at Novice the askoptions is not shown and returns that default, so the loop never ends. Commodore's shows "Working on installation...", InstallerLG's user-level page stays drawn without its welcome text while it loops, and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="comm-tcp-ipmui-pretend"></a>IPmui · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="comm-tcp-irquery-1-1-expert"></a>IRQuery-1.1 · Expert
 
 IRQuery/Install, InstallerLG d108431. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:C/.info; System:Locale/Help/.info; System:S/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:C/.info (2811 bytes ----rwed); only in A System:Locale/Help/.info (2811 bytes ----rwed); only in A System:S/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
