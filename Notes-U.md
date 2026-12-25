@@ -888,6 +888,10 @@ UMS/Install/Install_UMSZCo, InstallerLG 94b9733. Both end alike with nothing ins
 
 UMS/Install/Install_UMSZCo, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-ums-umszco-pretend"></a>umszco · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's request for the UMS main drawer (38 and 36 clicks in 200 s), which refuses the answer the rig gives, with nothing written. Commodore's run is 20261225-031303-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-wb-uninstall1_61-update"></a>uninstall1_61 · Update
 
 v1.6/Install/Install, InstallerLG a4205c5. Both end alike with nothing installed.
