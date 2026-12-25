@@ -1484,6 +1484,10 @@ Install FamCon 3.5a demo, InstallerLG d108431. As at Novice and Expert: the dest
 
 Install FamCon 3.5a demo, InstallerLG d20775f. As at Novice: the destination is the (askdir) default "FamCon", a drawer inside the package drawer the (copyfiles) at line 84 copies from, and Commodore's Installer 44.10 copies the new drawer into itself again and again (Rig:pkg/FamCon/FamCon/..., hundreds of levels) until the Amiga resets; InstallerLG copies it once and goes on to the end. PASS under the rule for Commodore's Installer resetting where InstallerLG goes on (the user, 2026-12-16, issue #82).
 
+### <a name="biz-dbase-famcon35a_demo-explorative"></a>FamCon35a_demo · Explorative
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): with the explorative answers the source drawer is Work: and the destination Work:Explore Dir, inside it. 44.10 copies the destination into itself (Work:Explore Dir/Explore Dir/...) until it crashes (Software Failure, error 80000003). InstallerLG copies Work:'s contents into Work:Explore Dir, makes the empty drawer Explore Dir there without copying into it, and ends with its closing message (rc 0), which is plausible. Commodore's run is 20261225-001756-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="biz-dbase-famcon35a_demo-pretend"></a>FamCon35a_demo · Pretend
 
 Install FamCon 3.5a demo, InstallerLG dfc324e. Commodore's Installer ran the script with line 3: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
