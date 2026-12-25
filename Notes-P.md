@@ -2282,6 +2282,10 @@ PowerWEB/Install_PowerWEB, InstallerLG 4f89436. Both end alike with nothing inst
 
 Both stop at the same point with nothing installed. After the welcome the script loops until the chosen drawer holds PowerWindows.pio (an installed PowerWindows): at Novice (askdir) returns the default each time and the (message) saying it was not found is not shown, so the loop never ends, in both Installers alike, until the run times out (100 s).
 
+### <a name="util-misc-powerwindowsup-average"></a>PowerWindowsUp · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's question for the PowerWindows drawer and its message that the drawer chosen is not the right one (60 to 66 clicks in 200 s), with nothing written.
+
 ### <a name="util-misc-powerwindowsup-pretend"></a>PowerWindowsUp · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's request for the PowerWindows drawer, which refuses the answer (64 and 63 clicks in 200 s), with nothing written.
