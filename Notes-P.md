@@ -4198,6 +4198,10 @@ Install-Planetarium, InstallerLG d20775f. Both end alike and leave the same resu
 
 Install-Planetarium, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="misc-sci-pl_3_0-explorative"></a>pl_3_0 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the Planetarium disk, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request. Commodore's run is 20261225-193952-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="misc-sci-pl_3_0-pretend"></a>pl_3_0 · Pretend
 
 Install-Planetarium, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
