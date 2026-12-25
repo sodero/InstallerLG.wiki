@@ -1762,6 +1762,10 @@ TurboVal/InstallTurboVal, InstallerLG ad8c211. Both end alike with nothing insta
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both reach the script's closing message (installation complete) and wait there, with the same files on disk.
 
+### <a name="misc-misc-turkcewb15-pretend"></a>TurkceWB15 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="twist-v1-10-novice"></a>Twist v1.10 · Novice
 
 INSTALL-MaxonTWIST-HD, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MuchMore" in line 167.".
