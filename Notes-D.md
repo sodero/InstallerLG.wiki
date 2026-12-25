@@ -1796,6 +1796,10 @@ DalHelper/Install_DalHelper, InstallerLG 94b9733. Both end alike with nothing in
 
 Both time out at the same point: after the first page the rig's screen capture gets no reply on either side (the machine stops answering), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="game-patch-damocleshd-average"></a>DamoclesHD · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's message to insert the Damocles disk into DF0:, with nothing written.
+
 ### <a name="game-patch-damocleshd-explorative"></a>DamoclesHD · Explorative
 
 PASS under the rule for a destination drawer Commodore's Installer fails on and InstallerLG creates (the user, 2026-12-07: "this should be a PASS with a note explaining the situation"): the explorative answer is Work:Explore New/Sub, which doesn't exist. 44.10 stops with "COPYFILES: Couldn't copy file DamoclesHD.readme" (unable to locate a file or drawer) and installs nothing; InstallerLG creates the drawers, copies the files and then waits for the Damocles disk in DF0:, which isn't there. Commodore's run is 20261224-232049-pkg-commodore, from an earlier round with the same package, settings and rig.
