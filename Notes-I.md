@@ -456,6 +456,10 @@ HDInstall, InstallerLG 9bb0b8a. Commodore's Installer ran the script with line 9
 
 IPmui/Setup, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing changed): before its (welcome) the script loops (until (= #accept @license_accept)) over an (askoptions) for the license whose default is @license_decline; at Novice the askoptions is not shown and returns that default, so the loop never ends. Commodore's shows "Working on installation...", InstallerLG's user-level page stays drawn without its welcome text while it loops, and Proceed does nothing. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="comm-tcp-ipmui-explorative"></a>IPmui · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's licence page, whose 'I accept' box stays unticked (34 and 33 clicks in 200 s), with nothing written.
+
 ### <a name="comm-tcp-ipmui-pretend"></a>IPmui · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
