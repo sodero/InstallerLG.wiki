@@ -3140,6 +3140,10 @@ Both time out at the same point: the update asks for the CyberGraphX V4 CD-ROM, 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same page for the CyberGraphX V4 CD, with nothing changed on disk. Commodore's run is 20261224-060439-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="driver-video-cybergraphx_4-3rc4-pretend"></a>CyberGraphX_4.3rc4 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, ask for the CyberGraphX V4 CD, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
+
 ### <a name="driver-video-cybergraphx_4-3rc5-novice"></a>CyberGraphX_4.3rc5 · Novice
 
 Both stop at the same point with nothing installed. The update asks for the CyberGraphX V4 CD with (askdisk), which the rig does not have. Commodore's Installer 43.3 asks again after every Proceed ("Please insert correct disk to continue!"); InstallerLG's request offers Retry, Skip and Abort, which the rig does not press (Skip would go past a request 43.3 has no way past). Both wait there until the run times out (100 s).
