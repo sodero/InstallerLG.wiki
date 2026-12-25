@@ -360,6 +360,10 @@ Install_Vertex_Demo, InstallerLG 94b9733. The only differences are icons for a (
 
 Install_Vertex_Demo, InstallerLG a5d8f6b. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 18.".
 
+### <a name="util-shell-vinced-expert"></a>ViNCEd · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's question whether to mount ViNCEd at startup (25 and 26 clicks in 200 s), with the same files on disk.
+
 ### <a name="util-shell-vinced-explorative"></a>ViNCEd · Explorative
 
 ViNCEd/Install/Install_VNC, InstallerLG 94b9733. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
