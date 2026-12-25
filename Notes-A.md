@@ -3742,6 +3742,10 @@ install-aa, InstallerLG ce697ad. Both end alike with nothing installed.
 
 install-aa, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="archos-overdrive-cd-overcd-v10-0-update"></a>Archos Overdrive-CD OverCD v10.0 · Update
+
+N/A at Update by the user's decision (TeleStix on IRC, 2026-12-25: "n/a"): Commodore's Installer 44.10's first install, which every Update run starts from, leaves a system the rig can't run: the boot stops before S:User-Startup in both runs (a driver or mount for hardware the emulated A1200 doesn't have), so neither Installer gets to run the script the second time. Commodore's run is 20261223-215810-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="archos-overdrive-cd-overcd-v10-0-pretend"></a>Archos Overdrive-CD OverCD v10.0 · Pretend
 
 OverCD_1200.install, InstallerLG ce697ad. Both end alike with nothing installed.
