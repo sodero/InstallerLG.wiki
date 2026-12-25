@@ -96,6 +96,10 @@ IBrowse1.x-1.22-68000/Update-IBrowse, InstallerLG d20775f. Both Installers stop 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (61 and 60 clicks in 200 s), with the same files on disk.
 
+### <a name="comm-www-ibrowse1-x-1-22-68000-explorative"></a>IBrowse1.x-1.22-68000 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's question for the drawer of the IBrowse already installed and its message that there is none there (57 to 66 clicks in 200 s), with nothing written.
+
 ### <a name="comm-www-ibrowse1-x-1-22-68000-pretend"></a>IBrowse1.x-1.22-68000 · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's question for the drawer of the IBrowse already installed and its message that there is none there (58 to 69 clicks in 200 s), with nothing written.
