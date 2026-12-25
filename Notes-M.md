@@ -3312,6 +3312,10 @@ MirrorManager-1.10b1/Install-MirrorManager, InstallerLG 4f89436. Both end alike 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round between the drawer question and the confirmation of what will be copied (60 and 65 clicks in 200 s), with the same files on disk. Commodore's run is 20261224-125336-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="util-misc-misc-explorative"></a>Misc · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's loop of questions about the extra icons and its 'Is this OK?' page with 'Choose again' (54 and 56 clicks in 200 s), with nothing written.
+
 ### <a name="util-misc-misc-update"></a>Misc · Update
 
 Misc/Install-Misc, InstallerLG 4f89436. Both end alike with nothing installed.
