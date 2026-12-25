@@ -534,6 +534,10 @@ aemail230/Install_AEMail, InstallerLG d108431. Both Installers stop at the same 
 
 Both time out in the same loop: the script asks for a mail user's details, then whether they are right, and asks again (33 answers on each side); neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="comm-mail-aemail230-explorative"></a>AEMail230 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's registration check ('You did not enter either a key or registration name. Try Again!', 47 and 45 clicks in 200 s), with the same files on disk. Commodore's run is 20261224-223018-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-mail-aemail230-pretend"></a>AEMail230 · Pretend
 
 aemail230/Install_AEMail, InstallerLG a4205c5. Both stop at the same point with nothing installed (Pretend): the script asks with (askstring) for the user's SMTP server ("Enter the name of your SMTP Server") and asks again while the answer is empty; the rig proceeds with the empty default, and both Installers loop on that page until the time limit (A 45 screens, B 46). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
