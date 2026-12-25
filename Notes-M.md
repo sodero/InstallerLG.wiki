@@ -2840,6 +2840,10 @@ MetaViewItaCat/Install_MetaViewItaCat, InstallerLG 4f89436. Both end alike with 
 
 MetaView/MetaView.install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: at 80% the script asks with (askbool) whether DrawStudio is installed, with Croatian labels ("Da"/"Ne") the driver has no template for, and both wait there. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="gfx-conv-metaview-pretend"></a>MetaView · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, wait at the script's question whether DrawStudio is installed (Da, Ne), which the rig doesn't answer, with nothing written.
+
 ### <a name="comm-www-metalweb401-novice"></a>MetalWEB401 · Novice
 
 Script contains a bug that makes MorphOS crash when using the CBM installer (44.10) (or rather after, when trying to delete files). It works after fix.
