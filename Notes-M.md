@@ -1104,6 +1104,10 @@ Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's
 
 MPackMUI/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="comm-misc-mphone-pretend"></a>MPhone · Pretend
+
+PASS by the user (#277, IRC 2026-12-25: "PASS, as designed. This is a script bug."): the script sets its strings only when @language is deutsch, so on the rig's English system the askbool at line 246 gets unset variables as its prompt and choices. 44.10 stops with "CHOICES: Incompatible type in line 247"; InstallerLG, less strict by design, shows the page with an empty prompt and blank buttons and waits there.
+
 ### <a name="disk-bakup-mrbackup114c-novice"></a>MRBackup114c · Novice
 
 Install-MRBackup, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating System:MRBackup, the script asks with (askdisk) for the disk "MRBackup Professional", which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
