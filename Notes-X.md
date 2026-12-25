@@ -760,6 +760,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait 
 
 Install-XpkDisk, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 130.".
 
+### <a name="util-pack-xpkdisk37_8c-pretend"></a>xpkDisk37_8c · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): after the drawer question both run the package's preferences program (the script runs it with (safe), so also in Pretend mode) and wait for it to quit, with nothing written; 44.10 leaves its drawer page drawn, InstallerLG its page with the buttons ghosted while the program runs. Commodore's run is 20261225-140826-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-pack-xpkl2xz-novice"></a>xpkL2XZ · Novice
 
 xpkL2XZ/Install, InstallerLG d4ad6bc. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
