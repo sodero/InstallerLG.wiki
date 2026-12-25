@@ -3260,6 +3260,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Insta
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same page for the CyberGraphX V4 CD, with nothing changed on disk.
 
+### <a name="driver-video-cybergraphx_4-3r3_grex-pretend"></a>CybergraphX_4.3r3_GRex · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, ask for the CyberGraphX V4 CD, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
+
 ### <a name="util-blank-cybermagic-novice"></a>Cybermagic · Novice
 
 Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script starts InstallerFX twice with run to draw a background screen and the Cybermagic logo, which stay in front of the Workbench, so the (welcome) the script reaches next is never seen; both runs end on the same picture. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
