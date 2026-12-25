@@ -1188,6 +1188,10 @@ BootDock/Install-BootDock, InstallerLG d20775f. Commodore's Installer ran the sc
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-232538-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="util-boot-bootdockv2-06-update"></a>BootDockV2.06 · Update
+
+N/A at Update by the user's decision (TeleStix on IRC, 2026-12-25: "n/a"): Commodore's Installer 44.10's first install, which every Update run starts from, leaves a system the rig can't run: the boot stops before S:User-Startup in both runs (a driver or mount for hardware the emulated A1200 doesn't have), so neither Installer gets to run the script the second time.
+
 ### <a name="util-boot-bootdockv2-06-pretend"></a>BootDockV2.06 · Pretend
 
 BootDock/Install-BootDock, InstallerLG 1cb8f13. Commodore's Installer ran the script with line 525: (set @user-level 1) -> (user 1), which 44.10 honours where it ignores a set of @user-level (the rig's uae-userlevel; InstallerLG ran the original). Both end alike with nothing installed.
