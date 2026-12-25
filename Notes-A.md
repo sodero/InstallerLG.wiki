@@ -6164,6 +6164,10 @@ AmiSlate/Install_AmiSlate, InstallerLG 7c4dce4. Commodore's Installer 43.3 does 
 
 AmiSlate/Install_AmiSlate, InstallerLG d20775f. Average. The script's (askdir) for where to install has an empty default (no AmiTCP: or inet: assign on the rig), so both Installers take the package's own drawer, the script makes AmiSlate in it and copies everything there except the executables and Install#? into it, which includes the new AmiSlate drawer itself. Commodore's copies the new drawer into its own copy over and over (hundreds of nested AmiSlate drawers) and the Amiga stops answering the rig's screenshots until the timeout; the rig's snapshot of that tree failed, so the pkg: part of the compare is cut short. InstallerLG copies the drawer as it was when the copy began (one empty AmiSlate drawer and its icon inside the new one), copies AmiSlate_AmiTCP, makes the SlateRexx: and SlateScripts: assigns and adds them to S:user-startup (the only System: difference, 896 -> 1006 bytes), skips the network setup for None and shows "AmiSlate is now installed." That is what the script asks for. PASS under the rule for a Commodore hang where InstallerLG's result is plausible (the user, 2026-12-10).
 
+### <a name="comm-tcp-amislate1-4-expert"></a>AmiSlate1.4 · Expert
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): as at Average, the script's (askdir) has an empty default, so both take the package's own drawer and copy it into a new drawer inside itself; 44.10 keeps copying the new drawer into its own copy until the timeout. InstallerLG copies the drawer as it was when the copy began, makes the SlateRexx: and SlateScripts: assigns, adds them to S:user-startup (the only System: difference, 896 -> 1006 bytes) and ends. That is what the script asks for.
+
 ### <a name="comm-tcp-amislate1-4-pretend"></a>AmiSlate1.4 · Pretend
 
 AmiSlate/Install_AmiSlate, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: File or drawer "" doesn't exist in line 105.".
