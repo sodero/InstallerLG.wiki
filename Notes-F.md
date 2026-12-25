@@ -3076,6 +3076,10 @@ Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never
 
 FlashbackHD/Install-Flashback, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Flashback disk 1 in any drive", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-104346-pkg-commodore and 20261210-104751-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="game-patch-flashbackhd-average"></a>flashbackhd · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question whether to install the OS-emulated or the normal DOS version, which has no default the rig presses, with the same files on disk. Commodore's run is 20261224-225841-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-patch-flashbackhd-expert"></a>flashbackhd · Expert
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers wait at the same choice, the OS-emulated or the normal DOS version, which has no button the rig knows, with the same change on disk.
