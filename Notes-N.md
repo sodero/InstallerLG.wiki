@@ -894,6 +894,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in P
 
 NG-nfs-handler/Source/dist/Install-NG-nfs-handler, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script run is the copy in Source/dist, which does not find the archive's Docs/COPYING beside it, so it loops asking with (askdir) for the archive's NG-nfs-handler drawer; the default SYS: is not it, and both ask again after every Proceed. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="comm-net-ngnfs-x86_64-aros-pretend"></a>ngnfs.x86_64-aros · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's request to pick the NG-nfs-handler drawer (36 and 37 clicks in 200 s), with the same files on disk.
+
 ### <a name="comm-fido-nlv103-expert"></a>nlv103 · Expert
 
 nodelistviewer/install/Install_2.1+, InstallerLG 236e30a. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
