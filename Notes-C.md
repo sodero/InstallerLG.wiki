@@ -2532,6 +2532,10 @@ Both time out at the same point: the patch asks for the CrossDOS: volume it upda
 
 Both time out at the same point: the patch asks for the CrossDOS: volume it updates, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="disk-misc-crossdos603-pretend"></a>CrossDOS603 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, ask for the volume CrossDOS:, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
+
 ### <a name="disk-misc-crossdos702-novice"></a>CrossDOS702 · Novice
 
 Patcher, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the update script asks with (askdisk) for the CrossDOS: product disk, which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. Before that, Commodore's (getversion) of a file on CrossDOS: brings up the system's request to insert that volume (cancelled by the driver); InstallerLG's does not. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
