@@ -756,6 +756,10 @@ xpkBZP2/Install_xpkBZP2, InstallerLG 6945ed4. Both end alike with nothing instal
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the question where the compressed data should be stored, with xpkdisk.device's preferences open and the Installer's buttons dimmed, and the same files on disk. While dimmed, InstallerLG's page shows the question without its drawer field.
 
+### <a name="util-pack-xpkdisk37_8c-expert"></a>xpkDisk37_8c · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): after the (startup) page both run the package's preferences program (with (safe)) and wait for it to quit, with the same files written. While it runs, 44.10 leaves the startup page drawn, ghosted; InstallerLG shows the earlier drawer question's text, without its gadget, with live-looking buttons (#296, cosmetic).
+
 ### <a name="util-pack-xpkdisk37_8c-update"></a>xpkDisk37_8c · Update
 
 Install-XpkDisk, InstallerLG 6945ed4. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 130.".
