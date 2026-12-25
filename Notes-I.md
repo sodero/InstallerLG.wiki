@@ -2426,6 +2426,10 @@ IFX20to21a_Patch/Install_2.1a, InstallerLG d20775f. Both Installers stop at the 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (66 and 58 clicks in 200 s), with the same files on disk.
 
+### <a name="gfx-ifx-ip20t21a-pretend"></a>ip20t21a · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's question for the ImageFX drawer and its message that the drawer chosen has no ImageFX in it (55 to 67 clicks in 200 s), with nothing written. Commodore's run is 20261225-182005-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="driver-print-ipp_dev-novice"></a>ipp_dev · Novice
 
 ipp_dev_r1/Install, InstallerLG de3896e. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in B System:Devs/ipp.device (253028 bytes ----rwed). Cause: (copylib) of Devs/ipp.device to DEVS: (line 8), an AmigaOS 4 file (PowerPC ELF) without a "$VER: " string. Commodore's Installer 43.3, AmigaOS 3 only, can't read its version, counts it as 0 and so installs nothing where no ipp.device is; InstallerLG reads the version from the file's RomTag and installs it. InstallerLG reads the versions of AmigaOS 4, AROS and MorphOS files on purpose (decision 2026-12-07). Counted as PASS (the user's decision, 2026-12-12).
