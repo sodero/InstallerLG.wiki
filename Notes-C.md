@@ -3180,6 +3180,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Insta
 
 Both time out at the same point: the update asks for the CyberGraphX V4 CD-ROM, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="driver-video-cybergraphx_4-3rc6-explorative"></a>CyberGraphX_4.3rc6 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the CyberGraphX V4 CD-ROM, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
+
 ### <a name="driver-video-cybergraphx_4-3rc6-pretend"></a>CyberGraphX_4.3rc6 · Pretend
 
 Both time out at the same point: the update asks for the CyberGraphX V4 CD-ROM, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
