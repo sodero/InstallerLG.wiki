@@ -1170,6 +1170,10 @@ PASS under the rule for a run where Commodore's Installer hangs or crashes and I
 
 RetroArchWos_Installer/RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="retroarchwos_1-21r1-pretend"></a>RetroArchWos_1.21r1 · Pretend
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): as at Expert, 44.10 stops responding on the page where the cores are picked and times out there. InstallerLG goes through the Pretend run, writes nothing, and ends with its 'Installation complete' message, which is plausible. Commodore's run is 20261225-114645-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="dev-c-revco10-novice"></a>RevCo10 · Novice
 
 the documentation's askdir default is Docs:, which the rig does not have; the "Please insert volume Docs" requester is answered with Cancel (2 times with Commodore's Installer 43.3, 4 with InstallerLG). Both install C:RevCo and ENVARC:RevCo.prefs and then stop with an error on the guide's copyfiles; same results. Not counted: Commodore's says "COPYFILES: Couldn't copy file RevCo.guide in line 83" (where the call starts) and writes its log to RAM:install.log, InstallerLG "Line 93: Could not create directory 'Docs:'" (where it ends).
