@@ -3302,6 +3302,10 @@ AmiTranslateItaCat/Install_AmiTranslateItaCat, InstallerLG ce697ad. Both end ali
 
 Both time out at the same point: the script starts AmiVCS, whose settings window waits for input, and both Installers wait for it. The only difference is the System:Locale/Help/.info that Commodore's Installer 44.10 writes for a (copyfiles) destination, under the rule that a .info is never a valid icon (the user, 2026-12-14). PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="dev-misc-amivcs-average"></a>AmiVCS · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait in the settings program the script starts, over its question whether to start it, with the same files written; 44.10 also leaves System:Locale/Help/.info, PASS under the rule that a .info is never a valid icon (the user, 2026-12-14).
+
 ### <a name="dev-misc-amivcs-expert"></a>AmiVCS · Expert
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both end with the settings window of AmiVCS, which the script starts, open over the Installer's page, with the same files on disk but one: PASS under the rule that a .info is never a valid icon (the user, 2026-12-14), only in A: System:Locale/Help/.info (2811 bytes).
