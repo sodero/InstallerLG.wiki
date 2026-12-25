@@ -2538,6 +2538,10 @@ IR-Slave200/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 PASS under the rule that a .info is never a valid icon (the user, 2026-12-14): 44.10 names the icons of three drawers as the destination is written, files named .info (System:C/.info, System:Prefs/Env-Archive/.info and System:Prefs/Env-Archive/Sys/.info); InstallerLG gives the drawer itself its icon (System:Prefs/Env-Archive/sys.info) or none. Otherwise both stop at the same point, in DefIcons preferences, which the script opens, with the same files on disk.
 
+### <a name="util-rexx-isomount-expert"></a>isomount · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait in the DefIcons preferences the script starts, with the same files written otherwise; 44.10 names the icons of three drawers as the destination is written, files named .info (System:C/.info, System:Prefs/Env-Archive/.info and System:Prefs/Env-Archive/Sys/.info), where InstallerLG gives the drawer itself its icon (System:Prefs/Env-Archive/sys.info) or none: PASS under the rule that a .info is never a valid icon (the user, 2026-12-14). Commodore's run is 20261225-182517-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-rexx-isomount-update"></a>isomount · Update
 
 Isomount33/Installsoftware, InstallerLG 4f89436. For a (copyfiles) destination written with a trailing slash (ENV:sys/, ENVARC:sys/), Commodore's Installer names the drawer's icon as the destination is written, a file named .info inside it (here already left by the base install, so in both); InstallerLG gives the drawer itself its icon instead (only in B System:Prefs/Env-Archive/sys.info (2811 bytes ----rwed); only in B ENV:sys.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
