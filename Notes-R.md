@@ -1150,6 +1150,10 @@ PASS under the rule for a run where Commodore's Installer hangs or crashes and I
 
 RetroArch_Installer, InstallerLG 4f89436. Both end alike with nothing installed.
 
+### <a name="misc-emu-retroarchwos-pretend"></a>RetroArchWOS · Pretend
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): as at Expert, 44.10 stops responding on the page where the cores are picked and times out there. InstallerLG goes through the Pretend run, writes nothing, and ends with its 'Installation complete' message, which is plausible. Commodore's run is 20261225-114115-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="retroarchwos_1-21r1-average"></a>RetroArchWos_1.21r1 · Average
 
 PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): 44.10 stops responding on the page where the cores are picked and times out there. InstallerLG installs the program and its cores and ends with its closing message (rc 0), which is plausible.
