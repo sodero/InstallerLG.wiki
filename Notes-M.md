@@ -4348,6 +4348,10 @@ MarbleMadness2/Install_MarbleMadness, InstallerLG 4f89436. Both end alike with n
 
 MarbleMadness2/Install_MarbleMadness, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MarbleMadness!:" in line 44.". The rig cancelled the request for volume "MarbleMadness!" in both runs.
 
+### <a name="util-dtype-markdown_dt-average"></a>markdown_dt · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question whether to install anyway (Install, Cancel), which has no default the rig presses, with the same files on disk. Commodore's run is 20261225-025445-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-dtype-markdown_dt-explorative"></a>markdown_dt · Explorative
 
 markdown_dt/Install-markdown_dt, InstallerLG b69c34a. Both end alike with nothing installed.
