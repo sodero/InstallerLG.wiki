@@ -192,6 +192,10 @@ KingFisher-Distribution/Install-KingFisher, InstallerLG 570290d. Both end alike 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question whether to convert the guide (WrapGuide, Skip it, Abort), with no default the rig presses, and the same files on disk.
 
+### <a name="biz-dbase-kingfisher226-expert"></a>KingFisher226 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question whether to run WrapGuide on the guide, with nothing written.
+
 ### <a name="biz-dbase-kingfisher226-update"></a>KingFisher226 · Update
 
 KingFisher-Distribution/Install-KingFisher, InstallerLG 4f89436. Both end alike and leave the same results. The rig cancelled the request for volume "KF2-Inst-1" in both runs.
