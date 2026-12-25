@@ -1660,6 +1660,10 @@ FetchRefs2.1/Install, InstallerLG 3705439. The only differences are icons for a 
 
 FetchRefs2.1/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="dev-misc-fetchrefs2-1-update"></a>FetchRefs2.1 · Update
+
+N/A at Update by the user's decision (TeleStix on IRC, 2026-12-25: "n/a"): Commodore's Installer 44.10's first install, which every Update run starts from, leaves a system the rig can't run: after the boot the rig's helper on the Amiga stops answering, in both runs, so neither Installer's run can be seen or driven. Commodore's run is 20261224-223652-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="biz-dbase-fiasco2_11_pch-novice"></a>Fiasco2_11_pch · Novice
 
 Fiasco_2.11_Patch/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: an endless loop the script makes at NOVICE. It repeats (askdir (default "Work:")) in (while (not destok) ...) until the chosen drawer holds Fiasco, the program the patch is for; at NOVICE (askdir) returns Work: without asking, there is no Work:Fiasco, and the (message) saying so is not shown at NOVICE. Commodore's Installer 43.3 shows "Working on installation..." meanwhile, InstallerLG its welcome window, where Proceed no longer reacts. Both time out there (400 s), and the files on disk are the same in both runs (runs 20261210-193328-pkg-commodore and 20261210-194716-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
