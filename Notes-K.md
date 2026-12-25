@@ -196,6 +196,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait 
 
 KingFisher-Distribution/Install-KingFisher, InstallerLG 4f89436. Both end alike and leave the same results. The rig cancelled the request for volume "KF2-Inst-1" in both runs.
 
+### <a name="biz-dbase-kingfisher226-pretend"></a>KingFisher226 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question whether to rewrap the guide (WrapGuide or SKIP IT), whose buttons the rig has no picture of, with nothing written.
+
 ### <a name="biz-dbase-kingfisher2db-novice"></a>KingFisher2db · Novice
 
 KingFisher-Distribution/Install-KingFisher, InstallerLG 570290d. Both end alike and leave the same results. Commodore's log ends with "FOREACH: Can't examine file or drawer "KF2-Inst-1:" in line 316.".
