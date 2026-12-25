@@ -1730,6 +1730,10 @@ TurboVal/InstallTurboVal, InstallerLG a4205c5. Both end alike with nothing insta
 
 TurboVal/InstallTurboVal, InstallerLG ad8c211. Both end alike with nothing installed.
 
+### <a name="misc-misc-turkcewb15-update"></a>TurkceWB15 · Update
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both reach the script's closing message (installation complete) and wait there, with the same files on disk.
+
 ### <a name="twist-v1-10-novice"></a>Twist v1.10 · Novice
 
 INSTALL-MaxonTWIST-HD, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "MuchMore" in line 167.".
