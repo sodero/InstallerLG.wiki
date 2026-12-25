@@ -1982,6 +1982,10 @@ IceArc/IceArc_Install, InstallerLG d20775f. Both end alike and leave the same re
 
 IceArc/IceArc_Install, InstallerLG d108431. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "IceArc.guide" in line 42.".
 
+### <a name="util-arc-icearc150-explorative"></a>icearc150 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait in the program's own help viewer, which the script opens, with nothing written. Commodore's run is 20261225-170715-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-arc-icearc150-update"></a>icearc150 · Update
 
 IceArc/IceArc_Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "IceArc.guide" in line 42.". The rig cancelled the request for volume "AmigaGuide" in both runs.
