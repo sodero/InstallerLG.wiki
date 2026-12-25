@@ -732,6 +732,10 @@ ML-Support/ML-Support.install, InstallerLG 7373e1d. Both stop at the same point,
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (38 and 37 clicks in 200 s), with the same files on disk.
 
+### <a name="comm-mail-ml-support-pretend"></a>ML-Support · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's module choice (40 and 39 clicks in 200 s), with nothing written.
+
 ### <a name="comm-misc-mlogbook-pretend"></a>MLogBook · Pretend
 
 MLogBook/Install/Install_MLogBook, InstallerLG 4f89436. Both end alike with nothing installed.
