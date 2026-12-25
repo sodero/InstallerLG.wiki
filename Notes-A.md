@@ -6364,6 +6364,10 @@ Both time out in the same loop: the script's (askstring) for the default user na
 
 AmiTCP-4.0/Install_AmiTCP, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="comm-tcp-amitcp-demo-40-pretend"></a>AmiTCP-demo-40 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's questions for the user's settings (55 and 51 clicks in 200 s) with the licence text open behind, with nothing written. Commodore's run is 20261225-163705-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-tcp-amitcp41-42pch-novice"></a>AmiTCP41-42pch · Novice
 
 AmiTCP-41-to-42-pch/Patch_AmiTCP_4.1, InstallerLG 75ed5d2. Both end alike and leave the same results. Commodore's log ends with "Script aborted in line 0.".
