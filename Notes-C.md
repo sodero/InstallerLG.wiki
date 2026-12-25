@@ -3292,6 +3292,10 @@ Install, InstallerLG d20775f. Both Installers stop at the same point and leave t
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Installers leave the same splash screen of the program the script runs, with nothing changed on disk.
 
+### <a name="util-blank-cybermagic-explorative"></a>Cybermagic · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both show the package's own picture screen and wait there, before any Installer page, with nothing written.
+
 ### <a name="util-blank-cybermagic-pretend"></a>Cybermagic · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
