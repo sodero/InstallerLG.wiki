@@ -4644,6 +4644,10 @@ Swapper/Install/InstallScript, InstallerLG c065813. Both end alike with nothing 
 
 Swapper/Install/InstallScript, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="util-blank-swazblanker240-explorative"></a>SwazBlanker240 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question (in Icelandic) whether to install all data files, with nothing written. Commodore's run is 20261225-103106-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-blank-swazblanker240-update"></a>SwazBlanker240 · Update
 
 SwazBlanker/Install, InstallerLG 2fc85c2. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
