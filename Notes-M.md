@@ -1108,6 +1108,10 @@ MPackMUI/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 Install-MRBackup, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating System:MRBackup, the script asks with (askdisk) for the disk "MRBackup Professional", which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="disk-bakup-mrbackup114c-pretend"></a>MRBackup114c · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, ask for the disk labelled MRBackup Professional, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
+
 ### <a name="disk-bakup-mrbackup221dis-novice"></a>MRBackup221Dis · Novice
 
 Install-MRBackup, InstallerLG 0092bb1. Both finish (rc 0) but leave different results (A: Commodore's Installer 43.3, B: InstallerLG; dates left out): only in A System:MRBackup/.info (142 bytes ----rwed). Not counted, known differences (the user, 2026-12-08): System:MRBackup.info (content 568 -> 564 bytes; known: the same icon but for an empty tool-type list or the order of its tool types). Cause: line 144 copies (pattern "#?.info") from the root of the install disk, where the archive has a 142-byte file named just ".info". Commodore's Installer 43.3 copies it with a (pattern), though it skips such a file when it copies a drawer; InstallerLG never copies it. Counted as PASS: a bug in Commodore's Installer 43.3; InstallerLG does the right thing here (the user's decision, 2026-12-09).
