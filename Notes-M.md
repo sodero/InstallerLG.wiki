@@ -4248,6 +4248,10 @@ MacKbd/Install, InstallerLG d20775f. Both Installers stop at the same point and 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install the keymaps and wait in Input prefs, which the script opens, with the new keymaps listed; the same disk state. Commodore's run is 20261226-063540-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="driver-input-mackbd-explorative"></a>mackbd · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both start Input Preferences, which the script runs, and wait in it until the timeout, with the same files on disk.
+
 ### <a name="driver-input-mackbd-pretend"></a>mackbd · Pretend
 
 MacKbd/Install, InstallerLG 4f89436. Both end alike with nothing installed.
