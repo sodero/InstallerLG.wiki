@@ -572,6 +572,10 @@ MCF4AmIRC/Install_MCF, InstallerLG 75ed5d2. Both end alike with nothing installe
 
 MCF4AmIRC/Install_MCF, InstallerLG ddd9643. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 211.".
 
+### <a name="comm-irc-mcf4amirc-explorative"></a>MCF4AmIRC · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the YES/NO question about joining a channel on invite, whose buttons the rig doesn't press; the same disk state.
+
 ### <a name="comm-irc-mcf4amirc-update"></a>MCF4AmIRC · Update
 
 MCF4AmIRC/Install_MCF, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "MAKEASSIGN: Can't make assign in line 211.". The rig cancelled the request for volume "AmiTCP" in both runs.
