@@ -1706,6 +1706,10 @@ Both stop at the same point with nothing installed. The update needs the origina
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's message that the update program on the original TurboCalc CD or disk 1 isn't available and to try again (Proceed), with nothing written.
 
+### <a name="biz-spread-turbocalc401-explorative"></a>TurboCalc401 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both show the script's message that the TurboCalc update program is not there (it wants the original CD or disk 1), again after each Proceed, with the same files on disk.
+
 ### <a name="biz-spread-turbocalc401-pretend"></a>TurboCalc401 · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's message that the update program on the original TurboCalc CD or disk 1 isn't available and to try again (Proceed), with nothing written.
