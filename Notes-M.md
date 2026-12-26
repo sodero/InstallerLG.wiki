@@ -4236,6 +4236,10 @@ MCHECK/Install, InstallerLG 4f89436. Both end alike with nothing installed.
 
 MacKbd/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying the keymaps, the script runs SYS:Prefs/Input so that the user can pick the Mac keymap and save, and Input Preferences waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="driver-input-mackbd-expert"></a>mackbd · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install the keymaps and wait in Input prefs, which the script opens, with the new keymaps listed; the same disk state. Commodore's run is 20261226-063540-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="driver-input-mackbd-pretend"></a>mackbd · Pretend
 
 MacKbd/Install, InstallerLG 4f89436. Both end alike with nothing installed.
