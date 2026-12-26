@@ -196,6 +196,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question whether to run WrapGuide on the guide, with nothing written.
 
+### <a name="biz-dbase-kingfisher226-explorative"></a>KingFisher226 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the page offering to run WrapGuide on the documentation or skip it, whose buttons the rig doesn't press; no change on disk.
+
 ### <a name="biz-dbase-kingfisher226-update"></a>KingFisher226 · Update
 
 KingFisher-Distribution/Install-KingFisher, InstallerLG 4f89436. Both end alike and leave the same results. The rig cancelled the request for volume "KF2-Inst-1" in both runs.
