@@ -12,6 +12,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between the script's page for the VideoArchiv drawer (after the rig's Explorative answer, a drawer that isn't there) and its message that the path does not exist, with the same files on disk.
 
+### <a name="biz-dbase-va_v30-pretend"></a>VA_V30 · Pretend
+
+Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
+
 ### <a name="util-wb-vbrcontroler-explorative"></a>VBRControler · Explorative
 
 programy/VBRControler/InstallEng, InstallerLG 94b9733. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
