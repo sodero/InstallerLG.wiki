@@ -3944,6 +3944,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait 
 
 Both time out at the same point: the update asks for its disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-122730-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="driver-video-cgxv42_r1-pretend"></a>cgxv42_r1 · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): as at Expert, both wait at the first (askdisk) for the CyberGraphX_4 disk. Its prompt variable is set only later in the script, so the prompt is empty: 44.10 shows its own 'Please insert correct disk' line, and InstallerLG shows an empty page (messages need not match, the user, 2026-12-12).
+
 ### <a name="misc-sci-chimicad-update"></a>chimicad · Update
 
 CHIMICADInstall/Install_eng, InstallerLG 94b9733. Both end alike with nothing installed.
