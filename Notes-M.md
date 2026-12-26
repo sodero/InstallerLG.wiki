@@ -774,7 +774,7 @@ MMS/MMS-Install, InstallerLG 4f89436. Both end alike with nothing installed. The
 
 ### <a name="util-libs-mmulib-expert"></a>MMULib · Expert
 
-MMULib/Install/Install, InstallerLG 1dc037b. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B RAM:T/HI0DBI.0000 (0 bytes ----rw-d); only in A RAM:T/TQG4AI.0000 (0 bytes ----rw-d).
+MMULib/Install/Install, InstallerLG 1dc037b. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B RAM:T/NFLEBI.0000 (0 bytes ----rw-d); only in A RAM:T/TQG4AI.0000 (0 bytes ----rw-d). Commodore's run is 20261226-050207-pkg-commodore++, from an earlier round with the same package, settings and rig.
 
 ### <a name="util-libs-mmulib-explorative"></a>MMULib · Explorative
 
