@@ -4380,6 +4380,10 @@ MAME/Install Mame, InstallerLG 7c4dce4. Both Installers stop at the same point: 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both start the script's InstallerFX picture show (the MAME logo and game pictures) on its own screen, which runs until the timeout, with nothing installed in either.
 
+### <a name="misc-emu-mame040-expert"></a>mame040 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both open the package's own picture screen, which changes pictures as it runs, and wait there; no change on disk. Commodore's run is 20261226-065646-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="misc-emu-mame040-pretend"></a>mame040 · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
