@@ -2438,6 +2438,10 @@ Install, InstallerLG ad8c211. Both end alike with nothing installed. Commodore's
 
 The script asks for the separate BBS archive with (askfile (default "Rig:pkg/THOR_2.6/thor26_bbs.lha")), with no (newpath), and the rig has no such file. Commodore's Installer keeps the name in the requester and returns the path that does not exist; the script then asks "File doesn't exist. Do you want to try again?", the rig answers Yes, and the two repeat until the timeout (also at 400 s). InstallerLG allows a default that does not exist only with (newpath), as the Installer guide has it: it offers the drawer, returns Rig:pkg/THOR_2.6, the script's (exists) is true for the drawer, and the install goes on to the end (ClassAct classes, Work:Thor). Commodore's Installer is stuck in the loop, so InstallerLG is judged alone (the user, 2026-12-10); its result is plausible.
 
+### <a name="comm-thor-thor26_main-average"></a>thor26_main · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask again and again for the BBS archive, which this package doesn't include, with the same 109 changes on disk.
+
 ### <a name="comm-thor-thor26_main-expert"></a>thor26_main · Expert
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round between the script's request for the BBS archive and its question whether to try again when the file isn't there (54 and 50 clicks in 200 s), with the same files on disk.
