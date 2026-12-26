@@ -3664,6 +3664,10 @@ Startmenu/Startmenu.install, InstallerLG 7c4dce4. Both Installers stop at the sa
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install StartMenu and then wait in its prefs window, which the script opens; the same files on disk. 44.10 also leaves System:.info: a .info is never a valid icon (the user, 2026-12-14).
 
+### <a name="util-wb-startmenu-expert"></a>StartMenu · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install StartMenu and then wait in its prefs window, which the script opens; the same files on disk. 44.10 also leaves System:.info: a .info is never a valid icon (the user, 2026-12-14). Commodore's run is 20261226-090039-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-wb-startmenu-pretend"></a>StartMenu · Pretend
 
 Startmenu/Startmenu.install, InstallerLG a4205c5. Both end alike with nothing installed.
