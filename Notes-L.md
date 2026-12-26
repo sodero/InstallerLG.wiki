@@ -708,6 +708,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): in both ru
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): in both runs a program the script starts fails with a Software Failure (error 80000005) while the Installer shows the keyboard-layout step; the same disk state.
 
+### <a name="misc-misc-localehr-explorative"></a>LocaleHR · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): in both runs a program the script starts fails with a Software Failure (error 80000005) while the Installer shows the keyboard-layout step; the same disk state. 44.10 also leaves Work:.info: a .info is never a valid icon (the user, 2026-12-14).
+
 ### <a name="misc-misc-localehr-pretend"></a>LocaleHR · Pretend
 
 Instalacija, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:Crovert" in line 140.".
