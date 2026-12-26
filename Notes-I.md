@@ -2534,6 +2534,10 @@ IFX20to21a_Patch/Install_2.1a, InstallerLG d20775f. Both Installers stop at the 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (66 and 58 clicks in 200 s), with the same files on disk.
 
+### <a name="gfx-ifx-ip20t21a-expert"></a>ip20t21a · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop asking for the drawer of an installed ImageFX, which the test machine doesn't have; no change on disk.
+
 ### <a name="gfx-ifx-ip20t21a-pretend"></a>ip20t21a · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's question for the ImageFX drawer and its message that the drawer chosen has no ImageFX in it (55 to 67 clicks in 200 s), with nothing written. Commodore's run is 20261225-182005-pkg-commodore, from an earlier round with the same package, settings and rig.
