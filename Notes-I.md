@@ -2186,6 +2186,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop on the message that the chosen drawer holds no ImageFX, which the test machine doesn't have; no change on disk.
 
+### <a name="gfx-ifx-ifxgifb1-explorative"></a>ifxgifb1 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop on the message that the chosen drawer holds no ImageFX, which the test machine doesn't have; no change on disk.
+
 ### <a name="gfx-ifx-ifxgifb1-pretend"></a>ifxgifb1 · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's question for the ImageFX drawer and its message that the drawer chosen has no ImageFX in it (55 to 67 clicks in 200 s), with nothing written. Commodore's run is 20261225-175128-pkg-commodore+, from an earlier round with the same package, settings and rig.
