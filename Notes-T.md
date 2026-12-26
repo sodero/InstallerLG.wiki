@@ -34,7 +34,7 @@ t1engine2.0pl/Install, InstallerLG a4205c5. Both end alike with nothing installe
 
 ### <a name="comm-bbs-ta1_26-explorative"></a>TA1_26 · Explorative
 
-TA1.26/TA-Install, InstallerLG 1dc037b. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Fonts/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed); changed Work:Explore Dir/Mail/Private/LastRead.BBS (content 2 -> 0 bytes).
+TA1.26/TA-Install, InstallerLG 1dc037b. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in A System:Fonts/.info (2811 bytes ----rwed); only in A System:Libs/.info (2811 bytes ----rwed); changed Work:Explore Dir/Mail/Private/LastRead.BBS (content 2 -> 0 bytes). Commodore's run is 20261226-045431-pkg-commodore, from an earlier round with the same package, settings and rig.
 
 ### <a name="comm-bbs-tafiletagger-novice"></a>TAFileTagger · Novice
 
