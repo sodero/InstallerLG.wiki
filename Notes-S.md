@@ -2428,6 +2428,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop asking for the Picasso96 monitor driver file; no change on disk. Commodore's run is 20261226-085416-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="util-boot-showamiga96_up-explorative"></a>ShowAmiga96_Up · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask again and again for the Picasso96 monitor driver in DEVS:Monitors, with the same files on disk.
+
 ### <a name="util-sys-showconfigenh-novice"></a>ShowConfigEnh · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Tools/ShowConfigEnh.info (content 826 -> 822 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
