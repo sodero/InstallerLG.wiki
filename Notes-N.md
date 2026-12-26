@@ -376,6 +376,10 @@ NewInstaller1_7/Install, InstallerLG 75ed5d2. Both stop at the same point and le
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's search for the LZX compressor, between its question and its drawer request (65 and 58 clicks in 200 s). The one difference is only in A, System:C/.info (2811 bytes), the icon 44.10 names as the destination is written: PASS under the rule that a .info is never a valid icon (the user, 2026-12-14). Commodore's run is 20261225-033725-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="util-wb-newinstaller17-expert"></a>NewInstaller17 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between asking for the drawer of the LZX compressor and the message that it isn't there, and are at different pages of that loop at the timeout; 44.10 also leaves System:C/.info: a .info is never a valid icon (the user, 2026-12-14).
+
 ### <a name="util-wb-newinstaller17-explorative"></a>NewInstaller17 · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between asking for the drawer of the original Commodore Installer and the message that it isn't there, and are at different pages of that loop at the timeout; 44.10 also leaves System:C/.info: a .info is never a valid icon (the user, 2026-12-14).
