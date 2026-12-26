@@ -366,6 +366,10 @@ Bounce-GL_68K/Bounce-Script, InstallerLG d20775f. Both Installers stop at the sa
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): in both the demo the script starts fails with a Software Failure (error 8000000B) and both wait behind it; no change on disk. Commodore's run is 20261226-072455-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="util-libs-sm_bounce_68k-explorative"></a>SM_Bounce_68k · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): the demo the script starts fails with the same Software Failure under both, and both wait behind it, with the same files on disk.
+
 ### <a name="util-libs-sm_bounce_68k-pretend"></a>SM_Bounce_68k · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
