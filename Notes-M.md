@@ -1848,6 +1848,10 @@ Install/Install (a Workbench 3.0 install script, Hungarian), InstallerLG 3705439
 
 PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): 44.10 asks for a volume Install3.0, and after the rig cancels its screen goes black until the timeout. InstallerLG asks for the script's Amiga Locale disk (version 3.0), which isn't there, and waits at that request with nothing written, which is plausible.
 
+### <a name="util-sys-magyar-expert"></a>Magyar · Expert
+
+PASS under the rule for a run where Commodore's Installer hangs or crashes and InstallerLG's result is judged alone (the user, 2026-12-10): as at Average, 44.10 asks for a volume Install3.0, and after the rig cancels its screen goes black until the timeout. InstallerLG asks for the script's Amiga Locale disk (version 3.0), which isn't there, and waits at that request with nothing written, which is plausible.
+
 ### <a name="util-sys-magyar-pretend"></a>Magyar · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
