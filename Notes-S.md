@@ -362,6 +362,10 @@ Install_SMSMasterMUI, InstallerLG c065813. Commodore's Installer ran the script 
 
 Bounce-GL_68K/Bounce-Script, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after setting the MESA variables the script starts the bounce demo, which fails with a Software Failure (error 8000000B) in both runs, so the script does not go on. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-libs-sm_bounce_68k-expert"></a>SM_Bounce_68k · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): in both the demo the script starts fails with a Software Failure (error 8000000B) and both wait behind it; no change on disk. Commodore's run is 20261226-072455-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-libs-sm_bounce_68k-pretend"></a>SM_Bounce_68k · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
