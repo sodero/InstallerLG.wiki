@@ -6084,6 +6084,10 @@ StartMem/StartMem_Install, InstallerLG d20775f. Both Installers stop at the same
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install StartMem and wait behind the window of the program the script starts; the same disk state. Commodore's run is 20261226-090038-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="util-boot-startmem-explorative"></a>startmem · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): the program the script starts shows the same requester under both (it can't find its memory list), with the same files on disk.
+
 ### <a name="util-boot-startmem-pretend"></a>startmem · Pretend
 
 StartMem/StartMem_Install, InstallerLG a4205c5. Both end alike with nothing installed.
