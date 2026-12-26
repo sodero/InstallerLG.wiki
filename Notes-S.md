@@ -5328,6 +5328,10 @@ SiedlerBoot/Install/SiedlerBoot.install, InstallerLG a4205c5. Both end alike wit
 
 Installiere_Silver, InstallerLG 0092bb1. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.".
 
+### <a name="game-role-silver_1-explorative"></a>silver_1 · Explorative
+
+PASS under the rule for an unset variable that Commodore's Installer stops on and InstallerLG goes past (the user, 2026-12-08, 2026-12-12, 2026-12-13; #277, 2026-12-25): both make the same 28 changes; at the script's last step, (run "silver_prefs" (confirm average) ...), the variable average is never set, so 44.10 stops with "Integer or string argument expected", while InstallerLG asks and starts the program's own config editor, which waits until the timeout.
+
 ### <a name="game-role-silver_1-update"></a>silver_1 · Update
 
 Installiere_Silver, InstallerLG e9b6b94. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
