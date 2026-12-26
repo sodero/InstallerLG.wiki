@@ -616,6 +616,10 @@ OperationStealthHD/Install_Stealth, InstallerLG 7c4dce4. Both Installers stop at
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the Operation Stealth disk 1, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="game-patch-opstealthhd-explorative"></a>opstealthhd · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for Opération Stealth disk 1, which the rig doesn't have, with the same files on disk.
+
 ### <a name="mus-play-orexx-update"></a>orexx · Update
 
 O-REXX/RexxReqTools/Install, InstallerLG 4f89436. Both end alike with nothing installed.
