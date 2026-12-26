@@ -2314,6 +2314,10 @@ Both stop at the same point with nothing installed. After the welcome the script
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's question for the PowerWindows drawer and its message that the drawer chosen is not the right one (60 to 66 clicks in 200 s), with nothing written.
 
+### <a name="util-misc-powerwindowsup-explorative"></a>PowerWindowsUp · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between asking for the PowerWindows drawer and the message that the chosen one is wrong, and are at different pages of that loop at the timeout; no change on disk.
+
 ### <a name="util-misc-powerwindowsup-pretend"></a>PowerWindowsUp · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's request for the PowerWindows drawer, which refuses the answer (64 and 63 clicks in 200 s), with nothing written.
