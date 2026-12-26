@@ -2718,6 +2718,10 @@ Promotor/Install, InstallerLG d20775f. The only differences are icons for a (cop
 
 Promotor/Install, InstallerLG ce697ad. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:Prefs/Env-Archive/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:Prefs/Env-Archive/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
 
+### <a name="util-cdity-promotor-explorative"></a>Promotor · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the program's own registration window, which the script starts.
+
 ### <a name="util-cdity-promotor-update"></a>Promotor · Update
 
 Promotor/Install, InstallerLG 4f89436. Both end alike with nothing installed.
