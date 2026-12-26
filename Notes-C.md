@@ -3924,6 +3924,10 @@ Both stop at the same point with nothing installed. The update asks for the Cybe
 
 Both time out at the same point: the update asks for its disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="driver-video-cgxv42_r1-expert"></a>cgxv42_r1 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the first (askdisk) for the CyberGraphX_4 disk. Its prompt variable is set only later in the script, so the prompt is empty: 44.10 shows its own 'Please insert correct disk' line, and InstallerLG shows an empty page (messages need not match, the user, 2026-12-12). Commodore's run is 20261226-012015-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="driver-video-cgxv42_r1-explorative"></a>cgxv42_r1 · Explorative
 
 Both time out at the same point: the update asks for its disk, and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-122730-pkg-commodore, from an earlier round with the same package, settings and rig.
