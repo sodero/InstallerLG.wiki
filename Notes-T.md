@@ -2202,6 +2202,10 @@ TeaMail/tea_install, InstallerLG d20775f. Both end alike with nothing installed.
 
 TeaMail/tea_install, InstallerLG ce697ad. Both end alike with nothing installed. The rig cancelled the request for volume "BBS" in both runs.
 
+### <a name="comm-bbs-teamail12pr-explorative"></a>teamail12pr · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both copy the same files and then show the package's guide in MultiView, which the script opens; the same files on disk.
+
 ### <a name="comm-bbs-teamail12pr-update"></a>teamail12pr · Update
 
 TeaMail/tea_install, InstallerLG a4205c5. Both end alike with nothing installed. The rig cancelled the request for volume "BBS" in both runs.
