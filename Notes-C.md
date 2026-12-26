@@ -1208,6 +1208,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both show 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question for the drawer to install Shadow of the Beast in, with nothing written.
 
+### <a name="game-patch-cdbs_beastinst-expert"></a>CdBS_BeastInst · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait after the page asking for the original Beast disk in df0:, where the script runs the package's ReadBB and WHDLoad, with the same files on disk. The one differing file, Data/Boot.bst (1024 bytes in each run), is written by ReadBB from the empty drive, not by the Installers. Commodore's run is 20261226-013554-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-patch-cdbs_beastinst-pretend"></a>CdBS_BeastInst · Pretend
 
 BeastInstall/Install, InstallerLG be06fb2. Both end alike with nothing installed.
