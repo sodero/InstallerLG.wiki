@@ -1804,6 +1804,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install MagicSelector and then wait in its prefs window, which the script opens; the same disk state.
 
+### <a name="util-boot-magicselv1_80-explorative"></a>MagicSelV1_80 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both start MagicSelector's preferences program, which the script runs, and wait in it until the timeout, with the same files on disk.
+
 ### <a name="util-boot-magicselv1_80-pretend"></a>MagicSelV1_80 · Pretend
 
 MagicSelector/Install MagicSelector, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "t:Triumph_Patterns/" in line 154.".
