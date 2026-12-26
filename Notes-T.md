@@ -580,6 +580,10 @@ Tag/Tag-Install, InstallerLG d20775f. Both end alike and leave the same results.
 
 Tag/Tag-Install, InstallerLG ce697ad. Both end alike and leave the same results. Commodore's log ends with "COPYFILES: Couldn't copy file "Tag.guide" in line 42.". The rig cancelled the request for volume "AmigaGuide" in both runs.
 
+### <a name="comm-bbs-tag11-explorative"></a>Tag11 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the AmigaGuide window the script opens, after copying the same two files.
+
 ### <a name="comm-bbs-tag11-update"></a>Tag11 · Update
 
 Tag/Tag-Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "Tag.guide" in line 42.". The rig cancelled the request for volume "AmigaGuide" in both runs.
