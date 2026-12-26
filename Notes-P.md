@@ -2330,6 +2330,10 @@ Both stop at the same point with nothing installed. After the welcome the script
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's question for the PowerWindows drawer and its message that the drawer chosen is not the right one (60 to 66 clicks in 200 s), with nothing written.
 
+### <a name="util-misc-powerwindowsup-expert"></a>PowerWindowsUp · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between asking for the PowerWindows drawer and the message that the chosen one is wrong, and are at different pages of that loop at the timeout; no change on disk. Commodore's run is 20261226-075942-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-misc-powerwindowsup-explorative"></a>PowerWindowsUp · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between asking for the PowerWindows drawer and the message that the chosen one is wrong, and are at different pages of that loop at the timeout; no change on disk.
