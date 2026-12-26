@@ -2290,6 +2290,10 @@ Install_ImageDex, InstallerLG 4f89436. Both end alike with nothing installed.
 
 ImageDescriptor2.4/Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk (nothing installed): the script runs ShowNI ("Available icons") for the user to pick the program's icon, and that program waits for its user in both runs until the rig's timeout. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="gfx-misc-imaged-expert"></a>imaged · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for an icon to be chosen for Image Descriptor 2.4, in a file requester the rig doesn't answer; no change on disk.
+
 ### <a name="gfx-misc-imaged-pretend"></a>imaged · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
