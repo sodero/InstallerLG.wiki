@@ -704,6 +704,10 @@ Instalacija, InstallerLG d20775f. Both Installers stop at the same point and lea
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): in both runs lhex, which the script runs to unpack its archives, crashes (Software Failure, 80000005) at the same step, with the same files on disk.
 
+### <a name="misc-misc-localehr-expert"></a>LocaleHR · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): in both runs a program the script starts fails with a Software Failure (error 80000005) while the Installer shows the keyboard-layout step; the same disk state.
+
 ### <a name="misc-misc-localehr-pretend"></a>LocaleHR · Pretend
 
 Instalacija, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "T:Crovert" in line 140.".
