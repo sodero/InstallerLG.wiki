@@ -2354,6 +2354,10 @@ TeX/Install-Packages, InstallerLG 236e30a. Both end alike with nothing installed
 
 TeX/Install-Packages, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="texlive2025-explorative"></a>texlive2025 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both run the package's TeX format build, which takes longer than the timeout; the same disk state.
+
 ### <a name="texlive2025-update"></a>texlive2025 · Update
 
 TeX/Install-Packages, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
