@@ -2684,6 +2684,10 @@ Medication/Install_Medication, InstallerLG 4f89436. Both end alike with nothing 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, wait at the script's page saying where Medication would have been installed, whose buttons (Back, Next) the rig doesn't press, with nothing written.
 
+### <a name="misc-misc-meetpearlsupd-explorative"></a>MeetPearlsUpd · Explorative
+
+Meeting_Pearls_Update/clickme.first. PASS: Commodore's Installer crashes (the Amiga resets) on a script line where InstallerLG goes on, a CBM bug (the user, 2026-12-26, issue #353: "Pass."; the rule of #82). The script's loop (lines 882-958) copies the drawer it asks for into a subdrawer of the same name in the drawer it asks for next, (copyfiles (source fromdir) (dest (tackon todir (fileonly fromdir))) (all)); the Explorative answers give System:Explore to both, so the drawer is copied into its own subdrawer. 44.10 recurses (Explore/Explore/Explore/...) until the Amiga resets; InstallerLG copies the drawer once, as it was when the copy began, and goes on round the script's loop (the answer to copy more drawers is yes) until the run times out.
+
 ### <a name="util-dir-megacd-expert"></a>MegaCD · Expert
 
 megacd_v1.2/Install_MegaCD, InstallerLG ddd9643. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (System:.info; System:C/.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A System:.info (2811 bytes ----rwed); only in A System:C/.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
