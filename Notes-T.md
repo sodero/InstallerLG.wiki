@@ -1366,6 +1366,10 @@ Tottogol/Install, InstallerLG 65fa058. Both end alike with nothing installed. Co
 
 Tottogol/Install, InstallerLG ce697ad. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ConvertPrintSettings.rexx" in line 91.".
 
+### <a name="misc-misc-tottogol-explorative"></a>Tottogol · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between the question for the Tottogol drawer to update and its 'not a valid Tottogol directory' message, as the test machine has none; no change on disk.
+
 ### <a name="misc-misc-tottogol-update"></a>Tottogol · Update
 
 Tottogol/Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "ConvertPrintSettings.rexx" in line 91.".
