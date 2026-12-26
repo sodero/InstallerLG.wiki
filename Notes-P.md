@@ -4510,6 +4510,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask f
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the p.OS installation CD, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="misc-os-posinstall-explorative"></a>posinstall · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the installation CD, which the test machine doesn't have; no change on disk.
+
 ### <a name="powerpacker_library-novice"></a>powerpacker_library · Novice
 
 powerpacker_library/Install, InstallerLG 43e727d. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (RAM:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A RAM:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
