@@ -6060,6 +6060,10 @@ Starter/Installation, InstallerLG a4205c5. Both end alike with nothing installed
 
 StartMem/StartMem_Install, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after copying its files and changing S:Startup-Sequence the same way, the script runs StartMem (the default choice), whose window asks the user to click and reboot and waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-boot-startmem-expert"></a>startmem · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install StartMem and wait behind the window of the program the script starts; the same disk state. Commodore's run is 20261226-090038-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-boot-startmem-pretend"></a>startmem · Pretend
 
 StartMem/StartMem_Install, InstallerLG a4205c5. Both end alike with nothing installed.
