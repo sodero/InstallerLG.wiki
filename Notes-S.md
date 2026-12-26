@@ -5308,6 +5308,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both insta
 
 Commodore's Installer 44.10 stops at line 1122, "STRLEN: String argument expected" (Error not trapped). InstallerLG goes on to the end of the script; the unattended run timed out there, because a drawer window the script opens covers its last button. Counted as PASS: Commodore's Installer stops on an error and InstallerLG goes on (the user's decision, 2026-12-17).
 
+### <a name="sfx-bin_40m-average"></a>sfx-bin_40m · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install the program and reach the closing page, where the program's own window, which the script starts, stays open over it until the timeout; the same files on disk.
+
 ### <a name="sfx-bin_40m-expert"></a>sfx-bin_40m · Expert
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install the program and reach the closing page, where the program's own window, which the script starts, stays open over it until the timeout; the same files on disk.
