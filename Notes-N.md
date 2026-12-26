@@ -946,6 +946,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop asking for the drawer of the archive with the handler's OS3/OS4/MOS builds; no change on disk.
 
+### <a name="comm-net-ngnfs-x86_64-aros-explorative"></a>ngnfs.x86_64-aros · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask again and again for the NG-nfs-handler drawer of the archive, after the rig's Explorative answer (a drawer that isn't there), with the same files on disk.
+
 ### <a name="comm-net-ngnfs-x86_64-aros-pretend"></a>ngnfs.x86_64-aros · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's request to pick the NG-nfs-handler drawer (36 and 37 clicks in 200 s), with the same files on disk.
