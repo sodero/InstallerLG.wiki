@@ -1056,6 +1056,10 @@ Tickle85/Install Tickle85, InstallerLG a4205c5. Both end alike with nothing inst
 
 Tickle85/Install Tickle85, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-misc-tickle92-explorative"></a>Tickle92 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop asking where to install Tickle92, with the seeded drawer System:Explore; no change on disk.
+
 ### <a name="comm-misc-tickle92-update"></a>Tickle92 · Update
 
 Tickle92/Install Tickle92, InstallerLG a4205c5. Both end alike with nothing installed.
