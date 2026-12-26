@@ -580,6 +580,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask f
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (38 and 36 clicks in 200 s), with the same files on disk. Commodore's run is 20261224-150213-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="game-patch-whizzhd-explorative"></a>WhizzHD · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask again and again for the drive and the Whizz 1 disk, which the rig doesn't have, with the same files on disk.
+
 ### <a name="game-patch-whizzhd-pretend"></a>WhizzHD · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
