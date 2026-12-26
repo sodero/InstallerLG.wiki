@@ -4246,6 +4246,10 @@ dice-rel-3.15/installer/Install-DICE, InstallerLG d20775f. Both Installers stop 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the disk labelled Disk1_V3.0, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request. Commodore's run is 20261224-234923-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="dev-c-dice-3-15-expert"></a>dice-3.15 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both make the Dice drawers and then wait for the package's first disk, which the test machine doesn't have; the same drawers on disk. Commodore's run is 20261226-034542-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="dev-c-dice-3-15-explorative"></a>dice-3.15 · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
