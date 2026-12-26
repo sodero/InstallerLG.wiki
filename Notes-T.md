@@ -2698,6 +2698,10 @@ trsi-sam/disk1/HD-Install, InstallerLG 7c4dce4. Both Installers stop at the same
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for disk 1 of S.A.M., which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="mus-misc-trsi-sam-explorative"></a>trsi-sam · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for disk 1 of S.A.M., which the rig doesn't have, with the same files on disk.
+
 ### <a name="mus-misc-trsi-sam-pretend"></a>trsi-sam · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, ask for disk 1 of S.A.M., which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
