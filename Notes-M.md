@@ -620,6 +620,10 @@ MCP133b1/MCP-Install.english, InstallerLG 4f89436. The differences are the ones 
 
 MCP133b1/MCP-Install.english, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="util-misc-mcppreload-explorative"></a>MCPPReload · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between the destination path question and its 'Path does not exist' message for the seeded path; no change on disk.
+
 ### <a name="util-misc-mcppreload-update"></a>MCPPReload · Update
 
 MCPPReload/Install, InstallerLG 4f89436. Both end alike with nothing installed.
