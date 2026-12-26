@@ -148,6 +148,10 @@ IBrowse1.x-1.22-68020/Update-IBrowse, InstallerLG d20775f. Both Installers stop 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (65 and 62 clicks in 200 s), with the same files on disk.
 
+### <a name="comm-www-ibrowse1-x-1-22-68020-expert"></a>IBrowse1.x-1.22-68020 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop asking for the drawer of an installed IBrowse, which the test machine doesn't have. At the timeout each shows the drawer question or its 'no IBrowse in this drawer' message from the same loop, with no change on disk.
+
 ### <a name="comm-www-ibrowse1-x-1-22-68020-explorative"></a>IBrowse1.x-1.22-68020 · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's question for the drawer of the IBrowse already installed and its message that there is none there (57 to 66 clicks in 200 s), with nothing written.
