@@ -1862,6 +1862,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both show 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both show the package's own title picture on its own screen and wait there, before any Installer page, with nothing written.
 
+### <a name="misc-misc-turkcewb15-explorative"></a>TurkceWB15 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both show the same full-screen picture the script opens until the timeout, with the same files on disk.
+
 ### <a name="misc-misc-turkcewb15-update"></a>TurkceWB15 · Update
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both reach the script's closing message (installation complete) and wait there, with the same files on disk.
