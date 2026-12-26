@@ -152,6 +152,8 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both show the script's message that the HOME: assign of AmiTCP is missing, again after each Proceed, with the same files on disk.
 
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait on the script's page saying it cannot find the HOME: assign (AmiTCP not started); nothing changed on disk.
+
 ### <a name="comm-tcp-tcphelp120nolb-pretend"></a>TCPHelp120NoLb · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (38 and 39 clicks in 200 s), with the same files on disk.
