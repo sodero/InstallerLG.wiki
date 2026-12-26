@@ -482,6 +482,10 @@ Both stop at the same point and leave the same results (the same 5 files, alike 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): in both runs Wave, the program the script starts, crashes (Software Failure, 80000008), with the same files on disk. Commodore's run is 20261224-160545-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="util-libs-sm_wave_68k-expert"></a>SM_Wave_68k · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): in both the demo the script starts fails with a Software Failure (error 8000000B) and both wait behind it; no change on disk. Commodore's run is 20261226-074557-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-libs-sm_wave_68k-explorative"></a>SM_Wave_68k · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): in both the demo the script starts fails with a Software Failure (error 8000000B) and both wait behind it; no change on disk.
