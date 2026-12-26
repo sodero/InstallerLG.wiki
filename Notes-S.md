@@ -1466,6 +1466,10 @@ SWSyncTool_FR/Install_Catalog, InstallerLG c065813. Both end alike with nothing 
 
 Safe14.5/InstallSafe, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: right after the welcome page the script runs Safe, whose window reports that xvs.library is missing and waits for its user. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-virus-safe14_5-expert"></a>Safe14_5 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): the script first starts the virus checker Safe, whose window stays open, and both wait behind it (44.10 at its working page, InstallerLG at its first page); no change on disk. Commodore's run is 20261226-075956-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-virus-safe14_5-explorative"></a>Safe14_5 · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): the script first starts the virus checker Safe, whose window stays open, and both wait behind it (44.10 at its working page, InstallerLG at its first page); no change on disk.
