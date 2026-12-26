@@ -436,6 +436,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the original PFS3 CD, which the test machine doesn't have; no change on disk. Commodore's run is 20261226-070129-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="disk-misc-pfs3_5153-explorative"></a>PFS3_5153 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the original PFS3 CD, which the rig doesn't have, with the same files on disk.
+
 ### <a name="disk-misc-pfs3_53-novice"></a>PFS3_53 · Novice
 
 PFS3/Install, InstallerLG 75ed5d2. Both end alike with nothing installed. Commodore's log ends with "MAKEDIR: Couldn't create directory "Workbench:tools/pfs3" in line 158.".
