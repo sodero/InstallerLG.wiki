@@ -836,6 +836,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop asking where to install the Loves program; no change on disk.
 
+### <a name="misc-misc-loves-explorative"></a>Loves · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop asking where to install the Loves program; no change on disk.
+
 ### <a name="misc-misc-loves-pretend"></a>Loves · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's request for the drawer to install into (65 and 64 clicks in 200 s), which refuses the answer the rig gives, with nothing written.
