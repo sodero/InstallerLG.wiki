@@ -4452,6 +4452,10 @@ MarbleMadness2/Install_MarbleMadness, InstallerLG 4f89436. Both end alike with n
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question whether to install anyway (Install, Cancel), which has no default the rig presses, with the same files on disk. Commodore's run is 20261225-025445-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="util-dtype-markdown_dt-expert"></a>markdown_dt · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the question whether to install although AmigaOS 3.2 and openurl.library are missing, with Install and Cancel buttons the rig doesn't press; no change on disk.
+
 ### <a name="util-dtype-markdown_dt-explorative"></a>markdown_dt · Explorative
 
 markdown_dt/Install-markdown_dt, InstallerLG b69c34a. Both end alike with nothing installed.
