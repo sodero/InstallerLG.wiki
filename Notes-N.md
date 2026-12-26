@@ -894,6 +894,10 @@ NG-nfs-handler/Source/dist/Install-NG-nfs-handler, InstallerLG d20775f. Both Ins
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's question for the handler drawer of the archive, SYS: chosen each time (35 to 39 clicks in 200 s), with nothing written.
 
+### <a name="comm-net-ngnfs-aarch64-aros-expert"></a>ngnfs.aarch64-aros · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop asking for the drawer of the archive with the handler's OS3/OS4/MOS builds; no change on disk.
+
 ### <a name="comm-net-ngnfs-aarch64-aros-pretend"></a>ngnfs.aarch64-aros · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's question for the handler drawer of the archive, SYS: chosen each time (38 clicks each in 200 s), with nothing written.
