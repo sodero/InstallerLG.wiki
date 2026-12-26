@@ -152,6 +152,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 amitcphelperv1.20/Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the script's message "I cannot find the HOME: assign...", shown again after each Proceed (the test machine has no AmiTCP). Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-053150-pkg-commodore and 20261210-053333-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="comm-tcp-tcphelp120-expert"></a>TCPHelp120 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop on the message that the HOME: assign of a running AmiTCP is missing, which the test machine doesn't have; no change on disk. Commodore's run is 20261226-091441-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-tcp-tcphelp120-pretend"></a>TCPHelp120 · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (37 and 37 clicks in 200 s), with the same files on disk.
