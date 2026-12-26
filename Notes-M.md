@@ -784,6 +784,10 @@ MMULib/Install/Install, InstallerLG 1cb8f13. Both end alike with nothing install
 
 MMULib/Install/Install, InstallerLG 4f89436. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
 
+### <a name="mmulib-os3-47-12-expert"></a>MMULib.OS3.47.12 · Expert
+
+MMULib/Install/Install, InstallerLG 1dc037b. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B RAM:T/JF1DBI.0000 (0 bytes ----rw-d); only in A RAM:T/PW33AI.0000 (0 bytes ----rw-d).
+
 ### <a name="mmulib-os3-47-12-explorative"></a>MMULib.OS3.47.12 · Explorative
 
 MMULib/Install/Install, InstallerLG 1cb8f13. Both end alike with nothing installed. Commodore's log ends with "Script aborted in line 0.". The script aborts: the rig pressed the one button of InstallerLG's abort requester.
