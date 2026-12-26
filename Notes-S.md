@@ -470,6 +470,10 @@ Both stop at the same point and leave the same results (the same 5 files, alike 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): in both runs Wave, the program the script starts, crashes (Software Failure, 80000008), with the same files on disk. Commodore's run is 20261224-160545-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="util-libs-sm_wave_68k-explorative"></a>SM_Wave_68k · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): in both the demo the script starts fails with a Software Failure (error 8000000B) and both wait behind it; no change on disk.
+
 ### <a name="util-libs-sm_wave_68k-pretend"></a>SM_Wave_68k · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
