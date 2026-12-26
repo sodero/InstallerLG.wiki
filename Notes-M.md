@@ -1892,6 +1892,10 @@ MailDemon/Install&Update, InstallerLG de3896e. The script asks for the install m
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round between the script's drawer question and a message about the mailing lists (60 and 58 clicks in 200 s), with the same files on disk.
 
+### <a name="comm-mail-maildemon4_11-expert"></a>MailDemon4_11 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's menu loop, pressing only Proceed (68 and 65 times), and are at different pages of it at the timeout (44.10 at the menu, InstallerLG at the user-startup step); no change on disk.
+
 ### <a name="comm-mail-maildemon4_11-pretend"></a>MailDemon4_11 · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's pages about registering and donating (63 and 64 clicks in 200 s), with nothing written.
