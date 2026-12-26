@@ -1044,6 +1044,10 @@ Both stop at the same point and leave the same results (1 change, alike in both)
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both end with Hollywood Player's startup window open, which the script starts, with the same files on disk.
 
+### <a name="dev-hwood-hollywoodplayer-expert"></a>HollywoodPlayer · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both copy the player and then show its startup window with the sample presentation, which the script opens; the same files on disk.
+
 ### <a name="dev-hwood-hollywoodplayer-explorative"></a>HollywoodPlayer · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both end with Hollywood Player's startup window open, which the script starts, with the same files on disk.
