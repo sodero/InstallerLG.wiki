@@ -4272,6 +4272,10 @@ MadTVHD/Install_Game, InstallerLG 7c4dce4. Both Installers stop at the same poin
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for Mad TV disk 1, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="game-patch-madtvhd-expert"></a>madtvhd · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for Mad TV disk 1, which the test machine doesn't have; no change on disk. Commodore's run is 20261226-064239-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-net-magplip38-1-novice"></a>magPLIP38.1 · Novice
 
 magplip/Install, InstallerLG 2e47acd. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Couldn't copy file "magplip.device" in line 119.".
