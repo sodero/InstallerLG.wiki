@@ -5210,6 +5210,10 @@ player-setup/Player-Setup, InstallerLG d20775f. Both Installers stop at the same
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's question about the missing BreakName command (Yes, No; 59 and 60 clicks in 200 s), with the same files on disk.
 
+### <a name="util-dopus-mpegau_update-expert"></a>mpegau_update · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between the message that the BreakName tool isn't installed and asking for its drawer, and are at different pages of that loop at the timeout; no change on disk. Commodore's run is 20261226-075626-pkg-commodore+, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-cdity-mpls_v1_4_demo-novice"></a>mpls_v1_4_demo · Novice
 
 MPLS_Patch_v1.4_DEMO/Install MPLS Patch DEMO, InstallerLG 75ed5d2. Both end alike and leave the same results.
