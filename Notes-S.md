@@ -3220,6 +3220,10 @@ SouthTyrolAnim/Install, InstallerLG d20775f. Both end alike with nothing install
 
 SouthTyrolAnim/Install, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="comm-www-southtyrolanim-explorative"></a>SouthTyrolAnim · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop asking for the VoyagerNG drawer, which the test machine doesn't have; no change on disk. Commodore's run is 20261226-040811-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-www-southtyrolanim-update"></a>SouthTyrolAnim · Update
 
 SouthTyrolAnim/Install, InstallerLG c065813. Both end alike with nothing installed.
