@@ -2200,6 +2200,10 @@ Both stop at the same point and leave the same results: the script's P_ReplaceIn
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (66 and 57 clicks in 200 s), with the same files on disk.
 
+### <a name="misc-math-mathscript32-expert"></a>MathScript32 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop on the message that the chosen drawer has no FWFiles/init.ps; no change on disk.
+
 ### <a name="misc-math-mathscript32-pretend"></a>MathScript32 · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round between the script's request for the FinalWriter drawer and its message that FWFiles/init.ps isn't there (62 and 57 clicks in 200 s), with nothing written.
