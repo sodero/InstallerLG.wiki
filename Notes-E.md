@@ -100,6 +100,10 @@ Both time out at the same point: the script starts EClock Prefs, whose window wa
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait in the preferences window of the program the script starts, with the same files written; 44.10 also leaves System:C/.info and System:Locale/Help/.info, PASS under the rule that a .info is never a valid icon (the user, 2026-12-14).
 
+### <a name="util-time-eclock1-0-expert"></a>EClock1.0 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install EClock and then wait in its prefs window, which the script opens. 44.10 also leaves System:C/.info and System:Locale/Help/.info: a .info is never a valid icon (the user, 2026-12-14). Commodore's run is 20261226-031115-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-time-eclock1-0-explorative"></a>EClock1.0 · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait in the preferences window of the program the script starts, with the same files written.
