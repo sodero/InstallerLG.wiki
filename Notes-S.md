@@ -430,6 +430,10 @@ Both stop at the same point and leave the same results (the same 5 files, alike 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): the program the script starts crashes (Software Failure) under both, which then wait, with the same files on disk.
 
+### <a name="util-libs-sm_olympic_68k-explorative"></a>SM_Olympic_68k · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): in both the demo the script starts fails with a Software Failure (error 8000000B) and both wait behind it; no change on disk.
+
 ### <a name="util-libs-sm_olympic_68k-pretend"></a>SM_Olympic_68k · Pretend
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
