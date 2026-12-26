@@ -984,6 +984,10 @@ WB-MakeInfo/Install, InstallerLG 6945ed4. Both end alike with nothing installed.
 
 Both stop at the same point and leave the same disk, PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10). On InstallerLG 3705439 both wait at the language step's disk request (line 4559) for the Locale floppy, which the rig has not got, and neither has changed anything. InstallerLG now wants a real disk there and no longer takes the LOCALE: assign for it, as Commodore's 44.10 (the user, 2026-12-15).
 
+### <a name="wb31-install-average"></a>wb31-install · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for one of the Workbench 3.1 disks, which the rig doesn't have, with the same files on disk.
+
 ### <a name="wb31-install-expert"></a>wb31-install · Expert
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for a disk, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
