@@ -5468,6 +5468,10 @@ showurl/Install, InstallerLG e9b6b94. Both end alike with nothing installed.
 
 Commodore's Installer 44.10 offered no Pretend choice (its welcome screens never came), so it installed for real and there is no dry run to compare: N/A by the user's decision on issue #209 (2026-12-21).
 
+### <a name="util-wb-siwb-update"></a>siWB · Update
+
+Judged on InstallerLG alone (the user's rule for Commodore hangs, 2026-12-10): over the base install's tree, which holds the package's Slovenian catalogs, 44.10's first page is in Slovenian and the rig finds no button it knows, so it waits until the timeout. InstallerLG installs over the same tree to the end and changes nothing, as the same files go over the same files. Commodore's run is 20261226-180313-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-think-side12-update"></a>side12 · Update
 
 Side_1.2/Install_Side, InstallerLG e9b6b94. Both end alike with nothing installed.
