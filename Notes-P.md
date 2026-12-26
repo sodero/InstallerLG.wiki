@@ -1288,6 +1288,10 @@ PaybackUpdate7/UpdatePayback-English, InstallerLG d20775f. Both Installers stop 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's message that the chosen drawer is not a valid Payback installation (64 and 66 clicks in 200 s), with nothing written.
 
+### <a name="game-actio-paybackupdate7-explorative"></a>PaybackUpdate7 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between asking for the Payback drawer and the message that the chosen one isn't valid, and are at different pages of that loop at the timeout; no change on disk.
+
 ### <a name="game-actio-paybackupdate7-pretend"></a>PaybackUpdate7 · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's request for the drawer where Payback is installed, which refuses the answer (61 and 62 clicks in 200 s), with nothing written.
