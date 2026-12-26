@@ -420,6 +420,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the original PFS2 CD, which the test machine doesn't have; no change on disk. Commodore's run is 20261226-065426-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="disk-misc-pfs2_4142-explorative"></a>PFS2_4142 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the original PFS2 CD, which the rig doesn't have, with the same files on disk.
+
 ### <a name="disk-misc-pfs3_5153-novice"></a>PFS3_5153 · Novice
 
 Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the message "Please insert your original PFS3 CD", a CD the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-135717-pkg-commodore and 20261210-135900-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
