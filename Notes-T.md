@@ -1040,6 +1040,10 @@ ThumbMail/Install/InstallThumbMail, InstallerLG 94b9733. The only differences ar
 
 ThumbMail/Install/InstallThumbMail, InstallerLG a4205c5. Both end alike with nothing installed.
 
+### <a name="comm-misc-tickle85-explorative"></a>Tickle85 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop over the setup questions, because the Explorative answer to 'Are the choices correct?' is No; at the timeout 44.10 is at the path question and InstallerLG at the confirmation of the same loop.
+
 ### <a name="comm-misc-tickle85-update"></a>Tickle85 · Update
 
 Tickle85/Install Tickle85, InstallerLG a4205c5. Both end alike with nothing installed.
