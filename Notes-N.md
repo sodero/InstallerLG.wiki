@@ -954,6 +954,10 @@ nlw_source/NL_Merge, InstallerLG d20775f. Both Installers stop at the same point
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the shareware and registered disks in DF0: and DF1:, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="dev-amos-nlw_source-expert"></a>nlw_source · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the shareware and registered ML_Winner disks, which the test machine doesn't have; no change on disk.
+
 ### <a name="util-misc-nlwinner-novice"></a>nlwinner · Novice
 
 NL_Winner/NL_Extras/NL_Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NL_Winner:" in line 22.". The rig cancelled the request for volume "NL_Winner" in both runs.
