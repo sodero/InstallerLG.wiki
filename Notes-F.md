@@ -1676,6 +1676,10 @@ Fiasco_2.11_Patch/Install, InstallerLG 7c4dce4. Both Installers stop at the same
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (58 and 57 clicks in 200 s), with the same files on disk.
 
+### <a name="biz-dbase-fiasco2_11_pch-expert"></a>Fiasco2_11_pch · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop asking for the drawer of an installed Fiasco 2.1, which the test machine doesn't have; no change on disk.
+
 ### <a name="biz-dbase-fiasco2_11_pch-explorative"></a>Fiasco2_11_pch · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both time out in the same loop: the drawer question for the Fiasco 2.1 installation, then a message that the drawer has no Fiasco executable, then the question again (51 and 53 clicks), with nothing changed on disk.
