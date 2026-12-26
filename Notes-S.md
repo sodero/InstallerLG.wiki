@@ -3600,6 +3600,10 @@ StarGate/install, InstallerLG a4205c5. Both end alike with nothing installed.
 
 Startmenu/Startmenu.install, InstallerLG 7c4dce4. Both Installers stop at the same point: the Software Failure of sys:prefs/startmenuprefs (error 80000006), a program the script runs, which crashes in both runs. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-145709-pkg-commodore and 20261210-150053-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="util-wb-startmenu-average"></a>StartMenu · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install StartMenu and then wait in its prefs window, which the script opens; the same files on disk. 44.10 also leaves System:.info: a .info is never a valid icon (the user, 2026-12-14).
+
 ### <a name="util-wb-startmenu-pretend"></a>StartMenu · Pretend
 
 Startmenu/Startmenu.install, InstallerLG a4205c5. Both end alike with nothing installed.
