@@ -4210,6 +4210,10 @@ dfb/install, InstallerLG 94b9733. Both end alike with nothing installed.
 
 Install Diavolo, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script runs Format on DF0: to make an emergency floppy, which the rig does not have, and tries again in its (until) loop; both show "Formatting disk..." each time round. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="disk-bakup-diavolo-expert"></a>diavolo · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both copy the compressor libraries and then ask for a disk in DF0: to format; the same files on disk. Commodore's run is 20261226-033832-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="disk-bakup-diavolo-pretend"></a>diavolo · Pretend
 
 Install Diavolo, InstallerLG 94b9733. Both end alike with nothing installed. The rig cancelled the request for a volume in both runs.
