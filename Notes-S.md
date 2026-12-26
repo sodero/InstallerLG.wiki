@@ -3016,6 +3016,10 @@ SlotMachine1_5/Installation, InstallerLG 884c3e9. Both end alike with nothing in
 
 SlowBoot/Make_BootDisk, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after the welcome page the script runs Format on the floppy drive, which waits in its window for Return; the rig has no floppy disk. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-boot-slowboot-expert"></a>SlowBoot · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question how to format the disk, beside the Format window the script opened, which waits for Return; no change on disk. Commodore's run is 20261226-090117-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-boot-slowboot-explorative"></a>SlowBoot · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question how to format the disk, beside the Format window the script opened, which waits for Return; no change on disk.
