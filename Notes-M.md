@@ -1144,6 +1144,10 @@ PASS by the user (#277, IRC 2026-12-25: "PASS, as designed. This is a script bug
 
 Install-MRBackup, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after creating System:MRBackup, the script asks with (askdisk) for the disk "MRBackup Professional", which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="disk-bakup-mrbackup114c-expert"></a>MRBackup114c · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the MRBackup Professional disk, which the test machine doesn't have; no change on disk.
+
 ### <a name="disk-bakup-mrbackup114c-pretend"></a>MRBackup114c · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, ask for the disk labelled MRBackup Professional, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
