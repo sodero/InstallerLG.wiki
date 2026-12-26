@@ -978,6 +978,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask f
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the shareware and registered ML_Winner disks, which the test machine doesn't have; no change on disk.
 
+### <a name="dev-amos-nlw_source-explorative"></a>nlw_source · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the NL_Winner disks, which the rig doesn't have, with the same files on disk.
+
 ### <a name="util-misc-nlwinner-novice"></a>nlwinner · Novice
 
 NL_Winner/NL_Extras/NL_Install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "NL_Winner:" in line 22.". The rig cancelled the request for volume "NL_Winner" in both runs.
