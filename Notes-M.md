@@ -5218,6 +5218,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between the message that the BreakName tool isn't installed and asking for its drawer, and are at different pages of that loop at the timeout; no change on disk. Commodore's run is 20261226-074926-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="util-dopus-mpega_update-explorative"></a>mpega_update · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between the script's file page for the MPEGA player and its question whether to take the standard C:mpega, which the rig answers No (ask again), with the same files on disk.
+
 ### <a name="util-dtype-mpegadt-explorative"></a>mpegadt · Explorative
 
 mpegadt/Install, InstallerLG 4655a72. The only differences are icons for a (copyfiles) destination: Commodore's Installer names the icon as the destination is written, a file named .info (Work:.info); InstallerLG gives the drawer itself its icon instead, or none for a volume or an assign (only in A Work:.info (2811 bytes ----rwed)). Counted as PASS: a .info is never a valid icon (the user's decision, 2026-12-14).
