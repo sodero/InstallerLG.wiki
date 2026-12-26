@@ -3380,6 +3380,10 @@ SpeedBreak/Install_SpeedBreak, InstallerLG 75ed5d2. Both end alike with nothing 
 
 SpeedBreak/Install_SpeedBreak, InstallerLG ce697ad. Both end alike with nothing installed.
 
+### <a name="game-2play-speedbreak-explorative"></a>SpeedBreak · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between the drawer question for the seeded path and a 'not enough disk space' message; no change on disk. Commodore's run is 20261226-041517-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-2play-speedbreak-update"></a>SpeedBreak · Update
 
 SpeedBreak/Install_SpeedBreak, InstallerLG c065813. Both end alike with nothing installed.
