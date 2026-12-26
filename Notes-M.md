@@ -4424,6 +4424,10 @@ Both time out at the same point: the script's MAME slide show waits on screen, a
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both start the script's InstallerFX picture show (the MAME logo and game pictures) on its own screen, which runs until the timeout, with nothing installed in either.
 
+### <a name="misc-emu-mameppc36b2-expert"></a>mameppc36b2 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both open the package's own picture screen, which changes pictures as it runs, and wait there; no change on disk. Commodore's run is 20261226-071050-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="misc-emu-mameppc36b2-explorative"></a>mameppc36b2 · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both open the package's own picture screen, which changes pictures as it runs, and wait there; no change on disk.
