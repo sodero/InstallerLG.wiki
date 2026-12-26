@@ -1806,6 +1806,10 @@ HP_Control/Install/HP_Control.install, InstallerLG eb6cb8d. Both end alike with 
 
 HP_Control/Install/HP_Control.install, InstallerLG 9bb0b8a. Both end alike with nothing installed. Commodore's log ends with "COPYFILES: Problem with source file/drawer "SYS:Tools/HP_Control/HP_Control.info" in line 413.".
 
+### <a name="text-print-hp_dj600-expert"></a>hp_dj600 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install the printer driver and its guide, then wait in Printer prefs, which the script opens; the same files on disk.
+
 ### <a name="text-print-hp_dj600-explorative"></a>hp_dj600 · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both stop in Printer Preferences, which the script opens, with the same files on disk. Commodore's run is 20261225-010911-pkg-commodore, from an earlier round with the same package, settings and rig.
