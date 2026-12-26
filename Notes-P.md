@@ -3326,6 +3326,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask f
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for Photogenics release 1.2 disk 1, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="gfx-edit-pgs12-12a-explorative"></a>pgs12-12a · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for Photogenics release 1.2 disk 1, which the test machine doesn't have; no change on disk.
+
 ### <a name="gfx-edit-pgs12-12a-pretend"></a>pgs12-12a · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, ask for Photogenics release 1.2 disk 1, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
