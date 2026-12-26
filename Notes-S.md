@@ -2200,6 +2200,10 @@ Setup LaserJet/Setup LaserJet, InstallerLG d130bf7. Both Installers stop at the 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both hang at the script's step that sends the configuration to the printer, with the same files on disk. Commodore's run is 20261224-164421-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="text-print-setuplj-expert"></a>SetupLJ · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's step that sends a configuration to the printer, which the test machine doesn't have; the same disk state. Commodore's run is 20261226-084011-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="text-print-setuplj-pretend"></a>SetupLJ · Pretend
 
 Setup LaserJet/Setup LaserJet, InstallerLG 2fc85c2. Both end alike and leave the same results. The rig cancelled the request for a volume in both runs.
