@@ -1992,6 +1992,10 @@ MakeCD_3.2d/Install, InstallerLG d20775f. Both Installers stop at the same point
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question whether to start MakeCD now, with MakeCD's own requester open, and the same files on disk.
 
+### <a name="disk-cdrom-makecd_3-2d-expert"></a>MakeCD_3.2d · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install MakeCD and then wait at the question whether to start it now, with Yes/No buttons the rig doesn't press, beside the program's own requester; the same disk state.
+
 ### <a name="disk-cdrom-makecd_3-2d-pretend"></a>MakeCD_3.2d · Pretend
 
 MakeCD_3.2d/Install, InstallerLG 4f89436. Both end alike with nothing installed.
