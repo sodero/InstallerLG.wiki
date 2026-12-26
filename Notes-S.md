@@ -2988,6 +2988,10 @@ SlotMachine1_5/Installation, InstallerLG 884c3e9. Both end alike with nothing in
 
 SlowBoot/Make_BootDisk, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: after the welcome page the script runs Format on the floppy drive, which waits in its window for Return; the rig has no floppy disk. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="util-boot-slowboot-explorative"></a>SlowBoot · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's question how to format the disk, beside the Format window the script opened, which waits for Return; no change on disk.
+
 ### <a name="disk-misc-smartinfoitacat-update"></a>SmartInfoItaCat · Update
 
 SmartInfoItaCat/Install_SmartInfoItaCat, InstallerLG c065813. Both end alike with nothing installed.
