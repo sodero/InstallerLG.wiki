@@ -4396,6 +4396,10 @@ MAME/Install Mame, InstallerLG 7c4dce4. Both Installers stop at the same point: 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both start the script's InstallerFX picture show (the MAME logo and game pictures) on its own screen, which runs until the timeout, with nothing installed in either.
 
+### <a name="misc-emu-mame060-expert"></a>mame060 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both open the package's own picture screen, which changes pictures as it runs, and wait there; no change on disk. Commodore's run is 20261226-070347-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="misc-emu-mame060-explorative"></a>mame060 · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both open the package's own picture screen, which changes pictures as it runs, and wait there; no change on disk.
