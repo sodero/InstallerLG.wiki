@@ -908,6 +908,10 @@ Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the reques
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for VTV disk 1, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="game-misc-wtw_1-explorative"></a>Wtw_1 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for disk 1 of the game, which the rig doesn't have, with the same files on disk.
+
 ### <a name="game-misc-wtw_1-pretend"></a>Wtw_1 · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, ask for VTV disk 1, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
