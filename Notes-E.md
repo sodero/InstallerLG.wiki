@@ -516,6 +516,10 @@ Update-ETW, InstallerLG d20775f. Both Installers stop at the same point and leav
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the volume EatTheWhistle-CD:, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="game-patch-etw-cd20p-expert"></a>ETW-CD20p · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both make the ETW drawer and then wait for the EatTheWhistle CD; the same disk state. Commodore's run is 20261226-033950-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-patch-etw-cd20p-explorative"></a>ETW-CD20p · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
