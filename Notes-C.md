@@ -3444,6 +3444,10 @@ CygnusEd_Pro_4_Update/Update_CygnusEd_Pro_4, InstallerLG d20775f. Both Installer
 
 Both time out in the same loop: the update asks for the drawer CygnusEd is in, finds no program there and asks again (61 and 59 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13).
 
+### <a name="text-edit-cygnused_4_upd-expert"></a>CygnusEd_4_Upd · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop asking for the drawer of an installed CygnusEd, which the test machine doesn't have. At the timeout 44.10 shows the drawer question and InstallerLG its 'could not be found' message from the same loop. Commodore's run is 20261226-015124-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="text-edit-cygnused_4_upd-explorative"></a>CygnusEd_4_Upd · Explorative
 
 Both time out in the same loop: the update asks for the drawer CygnusEd is in, finds no program there and asks again (58 and 57 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-123448-pkg-commodore, from an earlier round with the same package, settings and rig.
