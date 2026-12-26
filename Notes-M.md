@@ -5034,6 +5034,10 @@ MoktarHD/Install_Moktar, InstallerLG 7c4dce4. Both Installers stop at the same p
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the Moktar disk, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="game-patch-moktarhd-explorative"></a>moktarhd · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the Moktar disk, which the test machine doesn't have; no change on disk.
+
 ### <a name="game-patch-moktarhd-pretend"></a>moktarhd · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, ask for the Moktar disk, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
