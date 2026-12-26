@@ -5360,6 +5360,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both insta
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install the program and reach the closing page, where the program's own window, which the script starts, stays open over it until the timeout; the same files on disk.
 
+### <a name="sfx-bin_60m-update"></a>sfx-bin_60m · Update
+
+Over the base install's tree, Commodore's Installer 44.10 again stops at line 1122, "STRLEN: String argument expected", and changes nothing. InstallerLG goes on, installs the program and reaches the closing page, where the program's own window, which the script starts, covers it until the rig's timeout. Counted as PASS: Commodore's Installer stops on an error and InstallerLG goes on (the user's decision, 2026-12-17). Commodore's run is 20261226-175859-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="dev-lang-sgmls-explorative"></a>sgmls · Explorative
 
 SGMLS/Install, InstallerLG 94b9733. Both end alike with nothing installed.
