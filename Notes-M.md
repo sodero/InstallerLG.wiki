@@ -5098,6 +5098,10 @@ MonkeyIslandHD/Install_Monkey, InstallerLG 7c4dce4. Both Installers stop at the 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for Monkey Island disk 1, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="game-patch-monkeyhd-expert"></a>monkeyhd · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for Monkey Island disk 1, which the test machine doesn't have; no change on disk. Commodore's run is 20261226-074226-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-patch-monkeyhd-explorative"></a>monkeyhd · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for Monkey Island disk 1, which the test machine doesn't have; no change on disk.
