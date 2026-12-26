@@ -3684,6 +3684,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both insta
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install StartMenu and then wait in its prefs window, which the script opens; the same files on disk. 44.10 also leaves System:.info: a .info is never a valid icon (the user, 2026-12-14). Commodore's run is 20261226-090039-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="util-wb-startmenu-explorative"></a>StartMenu · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both start StartMenu's preferences program, which the script runs, and wait in it until the timeout. The one difference, a bare System:.info only Commodore's Installer leaves: a .info is never a valid icon (the user, 2026-12-14).
+
 ### <a name="util-wb-startmenu-pretend"></a>StartMenu · Pretend
 
 Startmenu/Startmenu.install, InstallerLG a4205c5. Both end alike with nothing installed.
