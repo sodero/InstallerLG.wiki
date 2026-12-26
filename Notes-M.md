@@ -1148,6 +1148,10 @@ Install-MRBackup, InstallerLG d20775f. Both Installers stop at the same point an
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the MRBackup Professional disk, which the test machine doesn't have; no change on disk.
 
+### <a name="disk-bakup-mrbackup114c-explorative"></a>MRBackup114c · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the MRBackup Professional disk, which the rig doesn't have, with the same files on disk.
+
 ### <a name="disk-bakup-mrbackup114c-pretend"></a>MRBackup114c · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, ask for the disk labelled MRBackup Professional, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
