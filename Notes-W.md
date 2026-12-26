@@ -892,6 +892,10 @@ Install_WormsShell, InstallerLG 7c4dce4. Both Installers stop at the same point:
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for Worms disk 1, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="game-patch-wormsshell-explorative"></a>WormsShell · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for Worms disk 1, which the rig doesn't have, with the same files on disk.
+
 ### <a name="game-patch-wormsshell-pretend"></a>WormsShell · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's message that there isn't enough free disk space for the chosen options (41 and 40 clicks in 200 s), with nothing written.
