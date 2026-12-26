@@ -6136,6 +6136,10 @@ Install, InstallerLG a4205c5. Both end alike with nothing installed. Commodore's
 
 Starter/Installation, InstallerLG 94b9733. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B System:C/Starter (8348 bytes ----rwed). Cause: the script copies c/Starter to C: with (copylib); the program has no version string, and C: has no Starter yet. For a versionless file and no file at the destination, Commodore's Installer 44.10 copies nothing, InstallerLG copies it. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
 
+### <a name="util-boot-starter-update"></a>starter · Update
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both end on the same black screen, which a program the script starts opens; nothing changed on disk. Commodore's run is 20261226-180729-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="util-boot-starter-pretend"></a>starter · Pretend
 
 Starter/Installation, InstallerLG a4205c5. Both end alike with nothing installed.
