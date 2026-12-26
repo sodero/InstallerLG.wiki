@@ -5028,6 +5028,10 @@ Install_6.55_Patch, InstallerLG a4205c5. Both end alike with nothing installed. 
 
 Install-6.3-Patch, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please Insert Disk 1 of the SAS/C Development System", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-150838-pkg-commodore and 20261210-151020-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="dev-c-sc6_3-average"></a>sc6_3 · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for disk 1 of the SAS/C development system, which the rig doesn't have, with the same files on disk.
+
 ### <a name="dev-c-sc6_3-expert"></a>sc6_3 · Expert
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for disk 1 of the SAS/C Development System, which the test machine doesn't have; no change on disk.
