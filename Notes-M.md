@@ -1912,6 +1912,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's menu loop, pressing only Proceed (68 and 65 times), and are at different pages of it at the timeout (44.10 at the menu, InstallerLG at the user-startup step); no change on disk.
 
+### <a name="comm-mail-maildemon4_11-explorative"></a>MailDemon4_11 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop through the script's menu: the rig takes the first entry (a full install), both install MailDemon with the same files, show the closing notes and come back to the menu until the timeout.
+
 ### <a name="comm-mail-maildemon4_11-pretend"></a>MailDemon4_11 · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round the script's pages about registering and donating (63 and 64 clicks in 200 s), with nothing written.
