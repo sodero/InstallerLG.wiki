@@ -2920,6 +2920,10 @@ MetaView/MetaView.install, InstallerLG d20775f. Both Installers stop at the same
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait at the script's Da/Ne question whether DrawStudio is installed, buttons the rig doesn't press; no change on disk.
 
+### <a name="gfx-conv-metaview-explorative"></a>MetaView · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both install MetaView with the same files and wait at the script's Da/Ne question whether DrawStudio is installed, buttons the rig doesn't press. (An earlier run differed only because the rig took 44.10's copy pages for an askbool with the choices Copy and Skip; fixed in the rig 2026-12-26.)
+
 ### <a name="gfx-conv-metaview-pretend"></a>MetaView · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, wait at the script's question whether DrawStudio is installed (Da, Ne), which the rig doesn't answer, with nothing written.
