@@ -786,7 +786,7 @@ MMULib/Install/Install, InstallerLG 4f89436. Both end alike with nothing install
 
 ### <a name="mmulib-os3-47-12-expert"></a>MMULib.OS3.47.12 · Expert
 
-MMULib/Install/Install, InstallerLG 1dc037b. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B RAM:T/JF1DBI.0000 (0 bytes ----rw-d); only in A RAM:T/PW33AI.0000 (0 bytes ----rw-d).
+MMULib/Install/Install, InstallerLG 1dc037b. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B RAM:T/HIGEBI.0000 (0 bytes ----rw-d); only in A RAM:T/PW33AI.0000 (0 bytes ----rw-d). Commodore's run is 20261226-051219-pkg-commodore, from an earlier round with the same package, settings and rig.
 
 ### <a name="mmulib-os3-47-12-explorative"></a>MMULib.OS3.47.12 · Explorative
 
