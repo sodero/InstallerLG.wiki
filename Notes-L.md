@@ -200,6 +200,10 @@ LJ4Boost/LJ4Boost-Install, InstallerLG 7c4dce4. Both Installers stop at the same
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for the original LJ4Boost disk, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="text-print-lj4boost121-expert"></a>LJ4Boost121 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the original LJ4Boost disk, which the test machine doesn't have; the same disk state.
+
 ### <a name="text-print-lj4boost121-explorative"></a>LJ4Boost121 · Explorative
 
 LJ4Boost/LJ4Boost-Install, InstallerLG 1cb8f13. Both end alike with nothing installed.
