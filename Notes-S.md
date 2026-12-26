@@ -782,6 +782,10 @@ SSClock/Install, InstallerLG c065813. Both end alike with nothing installed.
 
 Install-SSPro, InstallerLG d20775f. Both Installers stop at the same point and leave the same disk: the script asks with (askdisk) for the master program disk "SSPro_Install", which the rig does not have; Commodore's asks again after every Proceed, InstallerLG's request waits. PASS under the rule for both Installers stopping at the same point (the user, 2026-12-10).
 
+### <a name="gfx-3d-ssprodisk1a-expert"></a>SSProDisk1a · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the master program disk, which the test machine doesn't have; no change on disk. Commodore's run is 20261226-075256-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="gfx-3d-ssprodisk1a-explorative"></a>SSProDisk1a · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the master program disk, which the test machine doesn't have; no change on disk.
