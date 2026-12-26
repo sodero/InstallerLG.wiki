@@ -5246,6 +5246,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between the message that the BreakName tool isn't installed and asking for its drawer, and are at different pages of that loop at the timeout; no change on disk. Commodore's run is 20261226-075626-pkg-commodore+, from an earlier round with the same package, settings and rig.
 
+### <a name="util-dopus-mpegau_update-explorative"></a>mpegau_update · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): as in mpega_update, both loop between the script's file page for the MPEGA player and its question whether to take the standard C:mpega, which the rig answers No (ask again), with the same files on disk.
+
 ### <a name="util-cdity-mpls_v1_4_demo-novice"></a>mpls_v1_4_demo · Novice
 
 MPLS_Patch_v1.4_DEMO/Install MPLS Patch DEMO, InstallerLG 75ed5d2. Both end alike and leave the same results.
