@@ -68,6 +68,10 @@ IBrowse1.02-1.1-68020/Update-IBrowse, InstallerLG d20775f. Both Installers stop 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (63 and 62 clicks in 200 s), with the same files on disk.
 
+### <a name="comm-www-ibrowse1-02-1-1-68020-expert"></a>IBrowse1.02-1.1-68020 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop asking for the drawer of an installed IBrowse, which the test machine doesn't have. At the timeout one shows the drawer question and the other its 'no IBrowse in this drawer' message from the same loop.
+
 ### <a name="comm-www-ibrowse1-02-1-1-68020-explorative"></a>IBrowse1.02-1.1-68020 · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round through the script's questions (62 and 61 clicks in 200 s), with the same files on disk. Commodore's run is 20261225-013806-pkg-commodore, from an earlier round with the same package, settings and rig.
