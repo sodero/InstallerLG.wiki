@@ -416,6 +416,10 @@ Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the messag
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's message asking for the original PFS2 CD (37 and 40 clicks in 200 s), with nothing written.
 
+### <a name="disk-misc-pfs2_4142-expert"></a>PFS2_4142 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the original PFS2 CD, which the test machine doesn't have; no change on disk. Commodore's run is 20261226-065426-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="disk-misc-pfs3_5153-novice"></a>PFS3_5153 · Novice
 
 Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the message "Please insert your original PFS3 CD", a CD the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-135717-pkg-commodore and 20261210-135900-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
