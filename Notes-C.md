@@ -3900,6 +3900,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Both Insta
 
 Both time out in the same loop: the update asks for the drawer the program is in, finds no program there and asks again (55 and 53 answers), and neither has changed the disks. PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13). Commodore's run is 20261223-124926-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="ced_pro-pretend"></a>ced_pro · Pretend
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop asking for the drawer of an installed CygnusEd, which the test machine doesn't have, between the drawer question and a 'could not find' message; no change on disk.
+
 ### <a name="cfd-v20261115-os3-20261115-update"></a>cfd.v20261115.OS3.20261115 · Update
 
 cfd/Install, InstallerLG 94b9733. Both end alike with nothing installed.
