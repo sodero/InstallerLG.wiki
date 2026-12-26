@@ -1136,6 +1136,10 @@ PASS by the user as designed (#277, 2026-12-25): 44.10 stops at line 247 with 'C
 
 PASS by the user as designed (#277, 2026-12-25): as at Average, 44.10 stops at line 247 with 'CHOICES: Incompatible type', as the script's (choices) uses variables only its German part sets; InstallerLG goes on and waits at that choice page with empty buttons. With (set @language "deutsch") both run to the end with the same results; 44.10 also leaves System:.info, PASS under the rule that a .info is never a valid icon (the user, 2026-12-14).
 
+### <a name="comm-misc-mphone-explorative"></a>MPhone · Explorative
+
+PASS under the user's ruling on issue #277 (IRC 2026-12-25: "PASS, as designed. This is a script bug."), as at Expert and Pretend: the script sets its strings only when @language is deutsch, so the askbool at line 246 gets unset variables as its prompt and choices. 44.10 stops with "CHOICES: Incompatible type in line 247"; InstallerLG shows the page with an empty prompt and blank buttons and waits there until the rig's timeout. 44.10 also leaves System:.info, PASS under the rule that a .info is never a valid icon (the user, 2026-12-14). Commodore's run is 20261226-144745-pkg-commodore, from an earlier round with the same package, settings and rig. Commodore's run is 20261226-144745-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="comm-misc-mphone-pretend"></a>MPhone · Pretend
 
 PASS by the user (#277, IRC 2026-12-25: "PASS, as designed. This is a script bug."): the script sets its strings only when @language is deutsch, so on the rig's English system the askbool at line 246 gets unset variables as its prompt and choices. 44.10 stops with "CHOICES: Incompatible type in line 247"; InstallerLG, less strict by design, shows the page with an empty prompt and blank buttons and waits there.
