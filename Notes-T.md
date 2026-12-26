@@ -880,6 +880,10 @@ Install-Termite, InstallerLG d20775f. Both Installers stop at the same point and
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): after the settings page both wait while the script runs a program whose window opens behind the Installer's, which the rig can't bring forward, with nothing written.
 
+### <a name="termite-explorative"></a>Termite · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): the script first starts the program, whose window stays open, and both wait behind it (44.10 at its working page, InstallerLG at its first page); no change on disk.
+
 ### <a name="termite-pretend"></a>Termite · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, go round between the script's drawer request and its confirmation page, whose default answer goes back to the drawer request (60 and 57 clicks in 200 s), with nothing written.
