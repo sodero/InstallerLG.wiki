@@ -3658,7 +3658,7 @@ Starfield/Install, InstallerLG dfc324e. Both end alike with nothing installed.
 
 ### <a name="comm-mail-stargate2_2-average"></a>StarGate2_2 · Average
 
-PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait in StarGate's own account window, which the script starts, with the same files written but one: only InstallerLG copies System:C/base64.elf, a versionless file with none at the destination, which 44.10 leaves; PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing"). Commodore's run is 20261226-180427-pkg-commodore, from an earlier round with the same package, settings and rig. Commodore's run is 20261226-180427-pkg-commodore, from an earlier round with the same package, settings and rig.
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait in StarGate's own account window, which the script starts, with the same files written but one: only InstallerLG copies System:C/base64.elf, a versionless file with none at the destination, which 44.10 leaves; PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing"). Commodore's run is 20261226-180427-pkg-commodore, from an earlier round with the same package, settings and rig.
 
 ### <a name="comm-mail-stargate2_2-expert"></a>StarGate2_2 · Expert
 
