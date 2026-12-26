@@ -5078,6 +5078,10 @@ MonkeyIsland2Fix/Install_Monkey2, InstallerLG 7c4dce4. Both Installers stop at t
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for Monkey Island 2 disk 1, which isn't there, with the same files on disk; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="game-patch-monkey2hd-expert"></a>monkey2hd · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for Monkey Island 2 disk 1, which the test machine doesn't have; no change on disk. Commodore's run is 20261226-073524-pkg-commodore, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-patch-monkey2hd-explorative"></a>monkey2hd · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for Monkey Island 2 disk 1, which the test machine doesn't have; no change on disk.
