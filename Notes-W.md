@@ -972,6 +972,10 @@ Both stop at the same point and leave the same disk, PASS under the rule for bot
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for a disk, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
 
+### <a name="wb31-install-explorative"></a>wb31-install · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for a system disk, which the test machine doesn't have; no change on disk.
+
 ### <a name="util-dtype-wbmp_dt-novice"></a>wbmp_dt · Novice
 
 Same results apart from known differences, not counted (the user, 2026-12-08): changed System:Devs/DataTypes/WBMP.info (content 4555 -> 4551 bytes; known: the same icon but for an empty tool-type list or the order of its tool types).
