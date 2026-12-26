@@ -782,7 +782,7 @@ MMS/MMS-Install, InstallerLG 4f89436. Both end alike with nothing installed. The
 
 ### <a name="util-libs-mmulib-expert"></a>MMULib · Expert
 
-MMULib/Install/Install, InstallerLG 1dc037b. Both finish (rc 0) but leave different results (A: Commodore's Installer 44.10, B: InstallerLG; dates left out): only in B RAM:T/NFLEBI.0000 (0 bytes ----rw-d); only in A RAM:T/TQG4AI.0000 (0 bytes ----rw-d). Commodore's run is 20261226-050207-pkg-commodore++, from an earlier round with the same package, settings and rig.
+MMULib/Install/Install, InstallerLG 1dc037b. Both finish (rc 0). The only difference: one empty file in RAM:T on each side with a random name (only in B RAM:T/NFLEBI.0000, only in A RAM:T/TQG4AI.0000, both 0 bytes ----rw-d), the temporary file of a program the script runs, not of the Installers. PASS (the user, 2026-12-26, issue #354: "Pass."), as asl_v42.0 (#114). Commodore's run is 20261226-050207-pkg-commodore++, from an earlier round with the same package, settings and rig.
 
 ### <a name="util-libs-mmulib-explorative"></a>MMULib · Explorative
 
