@@ -1288,6 +1288,10 @@ PaybackUpdate7/UpdatePayback-English, InstallerLG d20775f. Both Installers stop 
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go round the script's message that the chosen drawer is not a valid Payback installation (64 and 66 clicks in 200 s), with nothing written.
 
+### <a name="game-actio-paybackupdate7-expert"></a>PaybackUpdate7 · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between asking for the Payback drawer and the message that the chosen one isn't valid, and are at different pages of that loop at the timeout; no change on disk. Commodore's run is 20261226-072940-pkg-commodore+, from an earlier round with the same package, settings and rig.
+
 ### <a name="game-actio-paybackupdate7-explorative"></a>PaybackUpdate7 · Explorative
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between asking for the Payback drawer and the message that the chosen one isn't valid, and are at different pages of that loop at the timeout; no change on disk.
