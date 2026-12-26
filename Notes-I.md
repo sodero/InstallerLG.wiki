@@ -2354,6 +2354,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask f
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the Imperium disk, which the test machine doesn't have; no change on disk.
 
+### <a name="game-patch-imperiumhd-explorative"></a>imperiumhd · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for the Imperium disk, which the test machine doesn't have; no change on disk.
+
 ### <a name="game-patch-imperiumhd-pretend"></a>imperiumhd · Pretend
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both, in Pretend mode, ask for the Imperium disk, which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request. Commodore's run is 20261225-181257-pkg-commodore, from an earlier round with the same package, settings and rig.
