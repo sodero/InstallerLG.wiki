@@ -2726,6 +2726,10 @@ MCHECK/Install, InstallerLG ad8c211. Both end alike with nothing installed.
 
 trsi-sam/disk1/HD-Install, InstallerLG 7c4dce4. Both Installers stop at the same point: the request "Please insert Disk #1 of 'S.A.M.' in any drive.", a floppy the test machine does not have. Both time out there (100 s), and the files on disk are the same in both runs (runs 20261210-154003-pkg-commodore and 20261210-154408-pkg-installerlg); nothing after that point was tested. Counted as PASS (the user's decision, 2026-12-10: both stop at the same point).
 
+### <a name="mus-misc-trsi-sam-average"></a>trsi-sam · Average
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both wait for disk 1 of S.A.M.; nothing changed on disk.
+
 ### <a name="mus-misc-trsi-sam-expert"></a>trsi-sam · Expert
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both ask for disk 1 of S.A.M., which isn't there, with nothing written; 44.10 asks again after each Proceed, InstallerLG waits at its Retry/Skip/Abort request.
