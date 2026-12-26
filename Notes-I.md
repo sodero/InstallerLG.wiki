@@ -2550,6 +2550,10 @@ ipp_dev_r1/Install, InstallerLG de3896e. Both finish (rc 0) but leave different 
 
 PASS under the rule for 44.10's (copylib) skipping a library with no version string where InstallerLG installs it (the user, issue #83, 2026-12-16: "PASS with a note."): ipp.device, an AmigaOS 4 file with no "$VER: " string; 44.10 skips it, InstallerLG reads its version from the RomTag and installs it. Otherwise both stop at the same point, in Printer Preferences, which the script opens, with the same files on disk.
 
+### <a name="driver-print-ipp_dev-expert"></a>ipp_dev · Expert
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both copy ipp.device and then wait in Printer prefs, which the script opens, with the same files written but one: only InstallerLG copies System:Devs/ipp.device, a PowerPC ELF file with no version string, to a Devs: that has none; 44.10 reads its version as 0.0 (checked on the rig) and leaves it, InstallerLG reads 1.1 from its RomTag. PASS under the rule of issue #83 (the user, 2026-12-16: "PASS with a note.") and the user's decision on issue #171 ("Copy versionless when destination is missing").
+
 ### <a name="driver-print-ipp_dev-pretend"></a>ipp_dev · Pretend
 
 ipp_dev_r1/Install, InstallerLG 4f89436. Both end alike with nothing installed.
