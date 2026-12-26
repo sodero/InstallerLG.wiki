@@ -968,6 +968,10 @@ PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both go ro
 
 PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between asking for the PowerWindows drawer and the message that the chosen one is wrong, and are at different pages of that loop at the timeout; no change on disk. Commodore's run is 20261226-070831-pkg-commodore, from an earlier round with the same package, settings and rig.
 
+### <a name="util-misc-pw_icon95-explorative"></a>PW_Icon95 · Explorative
+
+PASS: both stop at the same point (the user, 2026-12-10, 2026-12-13): both loop between the script's page for the PowerWindows drawer and its message that the drawer chosen is not the right one, with the same files on disk.
+
 ### <a name="util-pack-packit119-novice"></a>PackIt119 · Novice
 
 PackIt/Install_PackIt, InstallerLG 7c4dce4. Both end alike and leave the same results.
